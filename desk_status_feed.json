@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "feed_id": "desk_status_feed",
- "generated_at": "2026-12-13T20:43:59.435780Z",
+ "generated_at": "2026-12-13T20:49:37.607333Z",
  "pt_date": "2026-12-13",
  "public_url": "https://raw.githubusercontent.com/wyantkevin-cell/desk-status-feed/main/desk_status_feed.json",
  "read_only": true,
@@ -14,13 +14,13 @@
  },
  "sources": {
   "box": {
-   "generated_at": "2026-12-13T20:43:59.435780Z",
+   "generated_at": "2026-12-13T20:49:37.607333Z",
    "age_s": 0.0,
    "stale": false
   },
   "laptop": {
-   "generated_at": "2026-12-13T20:41:56.923248Z",
-   "age_s": 122.5,
+   "generated_at": "2026-12-13T20:46:56.913500Z",
+   "age_s": 160.7,
    "stale": false
   }
  },
@@ -53,8 +53,8 @@
    "orders_today_by_state": {
     "REJECTED": 1
    },
-   "last_successful_scan_at": "2026-12-13T20:41:16.643567Z",
-   "daemon_heartbeat_age_s": 40.3,
+   "last_successful_scan_at": "2026-12-13T20:46:23.977238Z",
+   "daemon_heartbeat_age_s": 32.9,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -80,12 +80,14 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-13T20:41:56.923248Z"
+    "cash_balance_usd": "2026-12-13T20:46:56.913500Z"
    },
    "notes": [],
    "daemon_backoff_s": 0.0,
-   "slice_age_s": 122.5,
-   "slice_generated_at": "2026-12-13T20:41:56.923248Z"
+   "slice_age_s": 160.7,
+   "slice_generated_at": "2026-12-13T20:46:56.913500Z",
+   "armed_configured": true,
+   "armed_state": "armed"
   },
   "polymarket_us": {
    "venue": "polymarket_us",
@@ -110,11 +112,17 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-13T20:43:55.340400Z",
-   "daemon_heartbeat_age_s": 4.1,
+   "last_successful_scan_at": "2026-12-13T20:49:12.632642Z",
+   "daemon_heartbeat_age_s": 5.1,
    "daemon_alive": true,
+   "daemon_phase": "sleep",
+   "daemon_iteration_age_s": null,
+   "daemon_loop_stalled": false,
+   "last_loop_completed_at": "2026-12-13T20:49:12.632642+00:00",
    "kill_switch_active": false,
    "armed": true,
+   "armed_configured": true,
+   "armed_state": "armed",
    "modes_armed": [
     "seq_leg",
     "swing"
@@ -132,17 +140,17 @@
     "realized_pnl_today_usd": "same as realized_pnl_booked_usd (settlement booking verified, or no unsettled filled position)",
     "cash_balance_usd": "GET api.polymarket.us/v1/account/balances displayedCash (read-only)",
     "last_successful_scan_at": "daemon_heartbeat.json last_cycle (backoff 0) else newest cycle/idle event in daemon.log",
-    "armed": "LIVE_ARMED file (empty under KILL_STALE)",
+    "armed": "armed = LIVE_ARMED file lists the venue AND no kill switch AND daemon pid alive AND heartbeat < 180s old; armed_configured = the LIVE_ARMED file alone; armed_state names the failing condition",
     "kill_switch_active": "KILL_STALE file present",
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-13T20:43:59.435780Z"
+    "cash_balance_usd": "2026-12-13T20:49:37.607333Z"
    },
    "notes": [],
    "daemon_backoff_s": 0.0,
    "slice_age_s": 0.0,
-   "slice_generated_at": "2026-12-13T20:43:59.435780Z"
+   "slice_generated_at": "2026-12-13T20:49:37.607333Z"
   },
   "prophetx": {
    "venue": "prophetx",
@@ -253,11 +261,17 @@
    "orders_today_by_state": {
     "FILLED": 1
    },
-   "last_successful_scan_at": "2026-12-13T20:43:55.340400Z",
-   "daemon_heartbeat_age_s": 4.1,
+   "last_successful_scan_at": "2026-12-13T20:49:12.632642Z",
+   "daemon_heartbeat_age_s": 5.1,
    "daemon_alive": true,
+   "daemon_phase": "sleep",
+   "daemon_iteration_age_s": null,
+   "daemon_loop_stalled": false,
+   "last_loop_completed_at": "2026-12-13T20:49:12.632642+00:00",
    "kill_switch_active": false,
    "armed": true,
+   "armed_configured": true,
+   "armed_state": "armed",
    "modes_armed": [
     "seq_leg",
     "swing"
@@ -275,17 +289,17 @@
     "realized_pnl_today_usd": "same as realized_pnl_booked_usd (settlement booking verified, or no unsettled filled position)",
     "cash_balance_usd": "GET cash.api.prophetx.co/v4/mm/get_balance balance (read-only; free cash, matched stake excluded)",
     "last_successful_scan_at": "daemon_heartbeat.json last_cycle (backoff 0) else newest cycle/idle event in daemon.log",
-    "armed": "LIVE_ARMED file (empty under KILL_STALE)",
+    "armed": "armed = LIVE_ARMED file lists the venue AND no kill switch AND daemon pid alive AND heartbeat < 180s old; armed_configured = the LIVE_ARMED file alone; armed_state names the failing condition",
     "kill_switch_active": "KILL_STALE file present",
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-13T20:43:59.435780Z"
+    "cash_balance_usd": "2026-12-13T20:49:37.607333Z"
    },
    "notes": [],
    "daemon_backoff_s": 0.0,
    "slice_age_s": 0.0,
-   "slice_generated_at": "2026-12-13T20:43:59.435780Z"
+   "slice_generated_at": "2026-12-13T20:49:37.607333Z"
   },
   "novig": {
    "venue": "novig",
@@ -393,8 +407,8 @@
    "orders_today_by_state": {
     "FILLED": 2
    },
-   "last_successful_scan_at": "2026-12-13T20:41:16.643567Z",
-   "daemon_heartbeat_age_s": 40.3,
+   "last_successful_scan_at": "2026-12-13T20:46:23.977238Z",
+   "daemon_heartbeat_age_s": 32.9,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -420,14 +434,16 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-13T20:41:56.923248Z"
+    "cash_balance_usd": "2026-12-13T20:46:56.913500Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
    ],
    "daemon_backoff_s": 0.0,
-   "slice_age_s": 122.5,
-   "slice_generated_at": "2026-12-13T20:41:56.923248Z"
+   "slice_age_s": 160.7,
+   "slice_generated_at": "2026-12-13T20:46:56.913500Z",
+   "armed_configured": true,
+   "armed_state": "armed"
   }
  },
  "totals": {
