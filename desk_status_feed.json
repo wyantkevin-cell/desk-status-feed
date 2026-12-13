@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "feed_id": "desk_status_feed",
- "generated_at": "2026-12-13T21:07:45.882094Z",
+ "generated_at": "2026-12-13T21:10:29.447807Z",
  "pt_date": "2026-12-13",
  "public_url": "https://raw.githubusercontent.com/wyantkevin-cell/desk-status-feed/main/desk_status_feed.json",
  "read_only": true,
@@ -14,13 +14,13 @@
  },
  "sources": {
   "box": {
-   "generated_at": "2026-12-13T21:07:45.882094Z",
+   "generated_at": "2026-12-13T21:10:29.447807Z",
    "age_s": 0.0,
    "stale": false
   },
   "laptop": {
    "generated_at": "2026-12-13T21:06:56.942264Z",
-   "age_s": 48.9,
+   "age_s": 212.5,
    "stale": false
   }
  },
@@ -84,7 +84,7 @@
    },
    "notes": [],
    "daemon_backoff_s": 0.0,
-   "slice_age_s": 48.9,
+   "slice_age_s": 212.5,
    "slice_generated_at": "2026-12-13T21:06:56.942264Z",
    "armed_configured": true,
    "armed_state": "armed"
@@ -112,13 +112,13 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-13T21:07:45.254844Z",
-   "daemon_heartbeat_age_s": 0.6,
+   "last_successful_scan_at": "2026-12-13T21:10:15.346294Z",
+   "daemon_heartbeat_age_s": 0.0,
    "daemon_alive": true,
    "daemon_phase": "sleep",
    "daemon_iteration_age_s": null,
    "daemon_loop_stalled": false,
-   "last_loop_completed_at": "2026-12-13T21:07:45.254844+00:00",
+   "last_loop_completed_at": "2026-12-13T21:10:15.346294+00:00",
    "kill_switch_active": false,
    "armed": true,
    "armed_configured": true,
@@ -145,12 +145,12 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-13T21:07:45.882094Z"
+    "cash_balance_usd": "2026-12-13T21:10:29.447807Z"
    },
    "notes": [],
    "daemon_backoff_s": 0.0,
    "slice_age_s": 0.0,
-   "slice_generated_at": "2026-12-13T21:07:45.882094Z"
+   "slice_generated_at": "2026-12-13T21:10:29.447807Z"
   },
   "prophetx": {
    "venue": "prophetx",
@@ -293,19 +293,38 @@
      "side": "USC",
      "pre_event": false,
      "evidence": "live_exits.jsonl"
+    },
+    {
+     "venue": "prophetx",
+     "exit_id": "ccf36621ff6ce125",
+     "position_id": "4c78e1392c8a7b52",
+     "at": "2026-12-13T21:09:59.688331+00:00",
+     "mode": "swing",
+     "kind": "swing_exit",
+     "tier": "25to50",
+     "result": "exit_rejected",
+     "state": "rejected",
+     "filled_units": null,
+     "net_proceeds_usd": null,
+     "realized_pnl_usd": null,
+     "mechanism": "close_position",
+     "market": "USC Trojans @ Texas Tech Red Raiders - h2h",
+     "side": "USC",
+     "pre_event": false,
+     "evidence": "live_exits.jsonl"
     }
    ],
    "settlements_today": [],
    "orders_today_by_state": {
     "FILLED": 1
    },
-   "last_successful_scan_at": "2026-12-13T21:07:45.254844Z",
-   "daemon_heartbeat_age_s": 0.6,
+   "last_successful_scan_at": "2026-12-13T21:10:15.346294Z",
+   "daemon_heartbeat_age_s": 0.0,
    "daemon_alive": true,
    "daemon_phase": "sleep",
    "daemon_iteration_age_s": null,
    "daemon_loop_stalled": false,
-   "last_loop_completed_at": "2026-12-13T21:07:45.254844+00:00",
+   "last_loop_completed_at": "2026-12-13T21:10:15.346294+00:00",
    "kill_switch_active": false,
    "armed": true,
    "armed_configured": true,
@@ -332,12 +351,12 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-13T21:07:45.882094Z"
+    "cash_balance_usd": "2026-12-13T21:10:29.447807Z"
    },
    "notes": [],
    "daemon_backoff_s": 0.0,
    "slice_age_s": 0.0,
-   "slice_generated_at": "2026-12-13T21:07:45.882094Z"
+   "slice_generated_at": "2026-12-13T21:10:29.447807Z"
   },
   "novig": {
    "venue": "novig",
@@ -478,7 +497,7 @@
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
    ],
    "daemon_backoff_s": 0.0,
-   "slice_age_s": 48.9,
+   "slice_age_s": 212.5,
    "slice_generated_at": "2026-12-13T21:06:56.942264Z",
    "armed_configured": true,
    "armed_state": "armed"
@@ -495,8 +514,8 @@
   "open_positions_known_venues_only": 4,
   "fills_today": 3,
   "fills_today_known_venues_only": 3,
-  "exits_today": 3,
-  "exits_today_known_venues_only": 3,
+  "exits_today": 4,
+  "exits_today_known_venues_only": 4,
   "loss_budget_left_usd_sum": 31.9218,
   "loss_budget_left_usd_min": 5.9194,
   "venues_reporting": [
