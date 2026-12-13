@@ -1,0 +1,312 @@
+{
+ "schema_version": 1,
+ "feed_id": "desk_status_feed",
+ "generated_at": "2026-12-13T19:56:27.332822Z",
+ "pt_date": "2026-12-13",
+ "public_url": "https://raw.githubusercontent.com/wyantkevin-cell/desk-status-feed/main/desk_status_feed.json",
+ "read_only": true,
+ "limits": {
+  "max_trade_usd": 2.0,
+  "daily_loss_cap_usd": 10.0,
+  "daily_stop_usd": -10.0,
+  "one_position_per_game_side_market": true,
+  "leg1_ask_must_beat_pinnacle_fair": true
+ },
+ "sources": {
+  "box": {
+   "generated_at": "2026-12-13T19:56:27.332822Z",
+   "age_s": 0.0,
+   "stale": false
+  },
+  "laptop": {
+   "generated_at": "2026-12-13T19:29:38.517786Z",
+   "age_s": 1608.8,
+   "stale": true
+  }
+ },
+ "venues": {
+  "kalshi": {
+   "venue": "kalshi",
+   "stale": true,
+   "status": "stale_slice",
+   "cash_balance_usd": null,
+   "cash_detail": null,
+   "open_positions": null,
+   "open_positions_count": null,
+   "open_stake_at_risk_usd": null,
+   "realized_pnl_today_usd": null,
+   "realized_pnl_booked_usd": null,
+   "loss_cap_usd": 10.0,
+   "loss_budget_left_usd": null,
+   "halted_by_daily_stop": null,
+   "fills_today": null,
+   "exits_today": null,
+   "settlements_today": null,
+   "orders_today_by_state": null,
+   "last_successful_scan_at": null,
+   "daemon_heartbeat_age_s": null,
+   "daemon_alive": null,
+   "kill_switch_active": null,
+   "armed": null,
+   "modes_armed": null,
+   "exit_mechanism_verified": null,
+   "evidence": {
+    "all": "null: stale_slice"
+   },
+   "as_of": {},
+   "notes": [
+    "no fresh slice from the host that owns this venue (Kalshi/Novig signed calls only work from the laptop); every dynamic field is null"
+   ],
+   "last_slice_generated_at": "2026-12-13T19:29:38.517786Z"
+  },
+  "polymarket_us": {
+   "venue": "polymarket_us",
+   "stale": false,
+   "status": "ok",
+   "cash_balance_usd": 24.5218,
+   "cash_detail": {
+    "bonus_usd": 10.0,
+    "current_balance_incl_bonus_usd": 34.5218,
+    "buying_power_usd": 34.5218,
+    "open_orders": 0
+   },
+   "open_positions": [],
+   "open_positions_count": 0,
+   "open_stake_at_risk_usd": 0.0,
+   "realized_pnl_today_usd": 0,
+   "realized_pnl_booked_usd": 0,
+   "loss_cap_usd": 10.0,
+   "loss_budget_left_usd": 10.0,
+   "halted_by_daily_stop": false,
+   "fills_today": [],
+   "exits_today": [],
+   "settlements_today": [],
+   "orders_today_by_state": {},
+   "last_successful_scan_at": "2026-12-13T19:56:12.547497Z",
+   "daemon_heartbeat_age_s": 14.8,
+   "daemon_alive": true,
+   "kill_switch_active": false,
+   "armed": true,
+   "modes_armed": [
+    "seq_leg",
+    "swing"
+   ],
+   "exit_mechanism_verified": true,
+   "evidence": {
+    "open_positions": "live_trades.jsonl + live_order_recon.jsonl + live_settlements.jsonl via live_guardrails.cap_status",
+    "open_stake_at_risk_usd": "live_guardrails.open_at_risk (worst case: PENDING counts at full cost)",
+    "realized_pnl_booked_usd": "live_settlements.jsonl rows (settlements + exits) with pt_date == today (PT)",
+    "loss_budget_left_usd": "live_guardrails.loss_state: 10.00 + realized - open_at_risk (never below 0)",
+    "fills_today": "live_trades.jsonl + live_order_recon.jsonl",
+    "exits_today": "live_exits.jsonl (dry-run rows excluded)",
+    "settlements_today": "live_settlements.jsonl",
+    "orders_today_by_state": "live_trades.jsonl via cap_status",
+    "realized_pnl_today_usd": "same as realized_pnl_booked_usd (settlement booking verified, or no unsettled filled position)",
+    "cash_balance_usd": "GET api.polymarket.us/v1/account/balances displayedCash (read-only)",
+    "last_successful_scan_at": "daemon_heartbeat.json last_cycle (backoff 0) else newest cycle/idle event in daemon.log",
+    "armed": "LIVE_ARMED file (empty under KILL_STALE)",
+    "kill_switch_active": "KILL_STALE file present",
+    "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
+   },
+   "as_of": {
+    "cash_balance_usd": "2026-12-13T19:56:27.332822Z"
+   },
+   "notes": [],
+   "daemon_backoff_s": 0.0,
+   "slice_age_s": 0.0,
+   "slice_generated_at": "2026-12-13T19:56:27.332822Z"
+  },
+  "prophetx": {
+   "venue": "prophetx",
+   "stale": false,
+   "status": "ok",
+   "cash_balance_usd": 25.1,
+   "cash_detail": {
+    "matched_order_balance_usd": 4.0,
+    "unmatched_order_balance_usd": 0.0
+   },
+   "open_positions": [
+    {
+     "venue": "prophetx",
+     "position_id": "238dd0a1c2c46ff4",
+     "order_id": "partner_daa4a0ce-0bb3-4d59-be46-ca0a07cf24ca",
+     "market": "Chicago Bears @ Miami Dolphins - h2h",
+     "side": "Miami Dolphins",
+     "game": "Chicago Bears @ Miami Dolphins",
+     "pre_event": false,
+     "commence_time": "2026-12-13T18:00:00Z",
+     "sport": "NFL",
+     "stake_usd": 2.0,
+     "stake_basis": "excl_fee",
+     "entry_price": 0.08,
+     "fee_usd": null,
+     "fee_est_usd": 0.046,
+     "fill_state": "FILLED",
+     "opened_at": "2026-12-12T14:33:09.107193+00:00",
+     "cost_logged_usd": 2.0,
+     "evidence": "live_trades.jsonl + live_order_recon.jsonl",
+     "closed_fraction": 0.0,
+     "at_risk_usd": 2.046
+    },
+    {
+     "venue": "prophetx",
+     "position_id": "4c78e1392c8a7b52",
+     "order_id": "partner_3b263267-32c4-4710-b169-f1c57057930b",
+     "market": "USC Trojans @ Texas Tech Red Raiders - h2h",
+     "side": "USC",
+     "game": "USC Trojans @ Texas Tech Red Raiders",
+     "pre_event": false,
+     "commence_time": "2026-12-13T19:00:00Z",
+     "sport": "NCAAB",
+     "stake_usd": 2.0,
+     "stake_basis": "excl_fee",
+     "entry_price": 0.307692,
+     "fee_usd": 0.03,
+     "fee_est_usd": null,
+     "fill_state": "FILLED",
+     "opened_at": "2026-12-13T17:18:10.698964+00:00",
+     "cost_logged_usd": 2.0,
+     "evidence": "live_trades.jsonl + live_order_recon.jsonl",
+     "closed_fraction": 0.0,
+     "at_risk_usd": 2.0346
+    }
+   ],
+   "open_positions_count": 2,
+   "open_stake_at_risk_usd": 4.0806,
+   "realized_pnl_today_usd": 0,
+   "realized_pnl_booked_usd": 0,
+   "loss_cap_usd": 10.0,
+   "loss_budget_left_usd": 5.9194,
+   "halted_by_daily_stop": false,
+   "fills_today": [
+    {
+     "venue": "prophetx",
+     "position_id": "4c78e1392c8a7b52",
+     "order_id": "partner_3b263267-32c4-4710-b169-f1c57057930b",
+     "market": "USC Trojans @ Texas Tech Red Raiders - h2h",
+     "side": "USC",
+     "game": "USC Trojans @ Texas Tech Red Raiders",
+     "pre_event": false,
+     "commence_time": "2026-12-13T19:00:00Z",
+     "sport": "NCAAB",
+     "stake_usd": 2.0,
+     "stake_basis": "excl_fee",
+     "entry_price": 0.307692,
+     "fee_usd": 0.03,
+     "fee_est_usd": null,
+     "fill_state": "FILLED",
+     "opened_at": "2026-12-13T17:18:10.698964+00:00",
+     "cost_logged_usd": 2.0,
+     "evidence": "live_trades.jsonl + live_order_recon.jsonl"
+    }
+   ],
+   "exits_today": [],
+   "settlements_today": [],
+   "orders_today_by_state": {
+    "FILLED": 1
+   },
+   "last_successful_scan_at": "2026-12-13T19:56:12.547497Z",
+   "daemon_heartbeat_age_s": 14.8,
+   "daemon_alive": true,
+   "kill_switch_active": false,
+   "armed": true,
+   "modes_armed": [
+    "seq_leg",
+    "swing"
+   ],
+   "exit_mechanism_verified": true,
+   "evidence": {
+    "open_positions": "live_trades.jsonl + live_order_recon.jsonl + live_settlements.jsonl via live_guardrails.cap_status",
+    "open_stake_at_risk_usd": "live_guardrails.open_at_risk (worst case: PENDING counts at full cost)",
+    "realized_pnl_booked_usd": "live_settlements.jsonl rows (settlements + exits) with pt_date == today (PT)",
+    "loss_budget_left_usd": "live_guardrails.loss_state: 10.00 + realized - open_at_risk (never below 0)",
+    "fills_today": "live_trades.jsonl + live_order_recon.jsonl",
+    "exits_today": "live_exits.jsonl (dry-run rows excluded)",
+    "settlements_today": "live_settlements.jsonl",
+    "orders_today_by_state": "live_trades.jsonl via cap_status",
+    "realized_pnl_today_usd": "same as realized_pnl_booked_usd (settlement booking verified, or no unsettled filled position)",
+    "cash_balance_usd": "GET cash.api.prophetx.co/v4/mm/get_balance balance (read-only; free cash, matched stake excluded)",
+    "last_successful_scan_at": "daemon_heartbeat.json last_cycle (backoff 0) else newest cycle/idle event in daemon.log",
+    "armed": "LIVE_ARMED file (empty under KILL_STALE)",
+    "kill_switch_active": "KILL_STALE file present",
+    "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
+   },
+   "as_of": {
+    "cash_balance_usd": "2026-12-13T19:56:27.332822Z"
+   },
+   "notes": [],
+   "daemon_backoff_s": 0.0,
+   "slice_age_s": 0.0,
+   "slice_generated_at": "2026-12-13T19:56:27.332822Z"
+  },
+  "novig": {
+   "venue": "novig",
+   "stale": true,
+   "status": "stale_slice",
+   "cash_balance_usd": null,
+   "cash_detail": null,
+   "open_positions": null,
+   "open_positions_count": null,
+   "open_stake_at_risk_usd": null,
+   "realized_pnl_today_usd": null,
+   "realized_pnl_booked_usd": null,
+   "loss_cap_usd": 10.0,
+   "loss_budget_left_usd": null,
+   "halted_by_daily_stop": null,
+   "fills_today": null,
+   "exits_today": null,
+   "settlements_today": null,
+   "orders_today_by_state": null,
+   "last_successful_scan_at": null,
+   "daemon_heartbeat_age_s": null,
+   "daemon_alive": null,
+   "kill_switch_active": null,
+   "armed": null,
+   "modes_armed": null,
+   "exit_mechanism_verified": null,
+   "evidence": {
+    "all": "null: stale_slice"
+   },
+   "as_of": {},
+   "notes": [
+    "no fresh slice from the host that owns this venue (Kalshi/Novig signed calls only work from the laptop); every dynamic field is null"
+   ],
+   "last_slice_generated_at": "2026-12-13T19:29:38.517786Z"
+  }
+ },
+ "totals": {
+  "cash_balance_usd": null,
+  "cash_balance_usd_known_venues_only": 49.6218,
+  "open_stake_at_risk_usd": null,
+  "open_stake_at_risk_usd_known_venues_only": 4.0806,
+  "realized_pnl_today_usd": null,
+  "realized_pnl_today_usd_known_venues_only": 0,
+  "open_positions": null,
+  "open_positions_known_venues_only": 2,
+  "fills_today": null,
+  "fills_today_known_venues_only": 1,
+  "exits_today": null,
+  "exits_today_known_venues_only": 0,
+  "loss_budget_left_usd_sum": null,
+  "loss_budget_left_usd_min": null,
+  "venues_reporting": [
+   "polymarket_us",
+   "prophetx"
+  ],
+  "venues_stale_or_missing": [
+   "kalshi",
+   "novig"
+  ],
+  "venues_with_null_cash": [
+   "kalshi",
+   "novig"
+  ],
+  "note": "a total is null when any venue's component is null; *_known_venues_only sums only the venues that reported"
+ },
+ "privacy": "positions on games that have not started show a salted hash label only; names appear after commence time",
+ "notes": [
+  "null = not verified (never estimated)",
+  "loss_budget_left_usd is per account: 10.00 + realized P&L - open stake at risk",
+  "published to its own repo wyantkevin-cell/desk-status-feed (no Pages); the box checks every 5 min and publishes when something changed (at most one commit per 5 min) and at least every 30 min; a fill/exit forces an immediate refresh"
+ ]
+}
