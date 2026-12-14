@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-14T21:56:57.211606Z",
+ "generated_at": "2026-12-14T22:01:57.221077Z",
  "pt_date": "2026-12-14",
  "venues": {
   "kalshi": {
@@ -89,8 +89,8 @@
    "orders_today_by_state": {
     "FILLED": 1
    },
-   "last_successful_scan_at": "2026-12-14T21:55:52.683349Z",
-   "daemon_heartbeat_age_s": 64.5,
+   "last_successful_scan_at": "2026-12-14T22:01:55.142440Z",
+   "daemon_heartbeat_age_s": 2.1,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -116,7 +116,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-14T21:56:57.211606Z"
+    "cash_balance_usd": "2026-12-14T22:01:57.221077Z"
    },
    "notes": [],
    "daemon_backoff_s": 0.0
@@ -149,28 +149,6 @@
      "evidence": "live_trades.jsonl + live_order_recon.jsonl",
      "closed_fraction": 0.0,
      "at_risk_usd": 1.9996
-    },
-    {
-     "venue": "novig",
-     "position_id": "9ccc3e8e197a6b35",
-     "order_id": "01a274e2-9944-7852-b6b2-76df835d3596",
-     "market": "Queens University Royals @ Sacred Heart Pioneers - h2h",
-     "side": "Sacred Heart",
-     "game": "Queens University Royals @ Sacred Heart Pioneers",
-     "pre_event": false,
-     "commence_time": "2026-12-14T16:00:00Z",
-     "sport": "NCAAB",
-     "stake_usd": 1.9971,
-     "stake_basis": "all_in_incl_fee",
-     "entry_price": 0.3,
-     "fee_usd": 0.04108,
-     "fee_est_usd": null,
-     "fill_state": "FILLED",
-     "opened_at": "2026-12-14T14:08:50.358696+00:00",
-     "cost_logged_usd": 1.9971,
-     "evidence": "live_trades.jsonl + live_order_recon.jsonl",
-     "closed_fraction": 0.0,
-     "at_risk_usd": 1.9971
     },
     {
      "venue": "novig",
@@ -239,10 +217,10 @@
      "at_risk_usd": 1.9992
     }
    ],
-   "open_positions_count": 5,
-   "open_stake_at_risk_usd": 9.9936,
-   "realized_pnl_today_usd": null,
-   "realized_pnl_booked_usd": 0,
+   "open_positions_count": 4,
+   "open_stake_at_risk_usd": 7.9965,
+   "realized_pnl_today_usd": -1.9971,
+   "realized_pnl_booked_usd": -1.9971,
    "loss_cap_usd": 10.0,
    "loss_budget_left_usd": 0.0064,
    "halted_by_daily_stop": false,
@@ -265,7 +243,7 @@
      "fill_state": "FILLED",
      "opened_at": "2026-12-14T14:08:50.358696+00:00",
      "cost_logged_usd": 1.9971,
-     "evidence": "live_trades.jsonl + live_order_recon.jsonl"
+     "evidence": "live_trades.jsonl + live_order_recon.jsonl + live_settlements.jsonl"
     },
     {
      "venue": "novig",
@@ -329,12 +307,25 @@
     }
    ],
    "exits_today": [],
-   "settlements_today": [],
+   "settlements_today": [
+    {
+     "venue": "novig",
+     "position_id": "9ccc3e8e197a6b35",
+     "kind": "settlement",
+     "pnl_usd": -1.9971,
+     "fee_usd": 0.0411,
+     "result": "loss",
+     "settled_at": null,
+     "market": "Queens University Royals @ Sacred Heart Pioneers - h2h",
+     "side": "Sacred Heart",
+     "evidence": "live_settlements.jsonl"
+    }
+   ],
    "orders_today_by_state": {
     "FILLED": 4
    },
-   "last_successful_scan_at": "2026-12-14T21:55:52.683349Z",
-   "daemon_heartbeat_age_s": 64.5,
+   "last_successful_scan_at": "2026-12-14T22:01:55.142440Z",
+   "daemon_heartbeat_age_s": 2.1,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -352,7 +343,7 @@
     "exits_today": "live_exits.jsonl (dry-run rows excluded)",
     "settlements_today": "live_settlements.jsonl",
     "orders_today_by_state": "live_trades.jsonl via cap_status",
-    "realized_pnl_today_usd": "null: this venue's settlements are not booked by the live layer, so unsettled filled positions may be missing",
+    "realized_pnl_today_usd": "same as realized_pnl_booked_usd (settlement booking verified, or no unsettled filled position)",
     "cash_balance_usd": "GET api.novig.com/v3/account/subaccounts/<key>/balance (read-only, signed, laptop only)",
     "last_successful_scan_at": "daemon_heartbeat.json last_cycle (backoff 0) else newest cycle/idle event in daemon.log",
     "armed": "LIVE_ARMED file (empty under KILL_STALE)",
@@ -360,11 +351,9 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-14T21:56:57.211606Z"
+    "cash_balance_usd": "2026-12-14T22:01:57.221077Z"
    },
-   "notes": [
-    "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
-   ],
+   "notes": [],
    "daemon_backoff_s": 0.0
   }
  }
