@@ -1,8 +1,8 @@
 {
  "schema_version": 1,
  "feed_id": "desk_status_feed",
- "generated_at": "2026-12-14T05:35:54.933470Z",
- "pt_date": "2026-12-13",
+ "generated_at": "2026-12-14T12:53:45.022641Z",
+ "pt_date": "2026-12-14",
  "public_url": "https://raw.githubusercontent.com/wyantkevin-cell/desk-status-feed/main/desk_status_feed.json",
  "read_only": true,
  "limits": {
@@ -14,13 +14,13 @@
  },
  "sources": {
   "box": {
-   "generated_at": "2026-12-14T05:35:54.933470Z",
+   "generated_at": "2026-12-14T12:53:45.022641Z",
    "age_s": 0.0,
    "stale": false
   },
   "laptop": {
-   "generated_at": "2026-12-14T05:31:56.889788Z",
-   "age_s": 238.0,
+   "generated_at": "2026-12-14T12:51:56.589876Z",
+   "age_s": 108.4,
    "stale": false
   }
  },
@@ -50,11 +50,9 @@
    "fills_today": [],
    "exits_today": [],
    "settlements_today": [],
-   "orders_today_by_state": {
-    "REJECTED": 1
-   },
-   "last_successful_scan_at": "2026-12-14T05:31:24.448460Z",
-   "daemon_heartbeat_age_s": 32.4,
+   "orders_today_by_state": {},
+   "last_successful_scan_at": "2026-12-14T12:51:11.338704Z",
+   "daemon_heartbeat_age_s": 45.3,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -80,12 +78,12 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-14T05:31:56.889788Z"
+    "cash_balance_usd": "2026-12-14T12:51:56.589876Z"
    },
    "notes": [],
    "daemon_backoff_s": 0.0,
-   "slice_age_s": 238.0,
-   "slice_generated_at": "2026-12-14T05:31:56.889788Z",
+   "slice_age_s": 108.4,
+   "slice_generated_at": "2026-12-14T12:51:56.589876Z",
    "armed_configured": true,
    "armed_state": "armed"
   },
@@ -112,13 +110,13 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-14T05:35:47.619927Z",
-   "daemon_heartbeat_age_s": 0.0,
+   "last_successful_scan_at": "2026-12-14T12:53:32.545395Z",
+   "daemon_heartbeat_age_s": 4.3,
    "daemon_alive": true,
    "daemon_phase": "sleep",
    "daemon_iteration_age_s": null,
    "daemon_loop_stalled": false,
-   "last_loop_completed_at": "2026-12-14T05:35:47.619927+00:00",
+   "last_loop_completed_at": "2026-12-14T12:53:32.545395+00:00",
    "kill_switch_active": false,
    "armed": true,
    "armed_configured": true,
@@ -145,12 +143,12 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-14T05:35:54.933470Z"
+    "cash_balance_usd": "2026-12-14T12:53:45.022641Z"
    },
    "notes": [],
    "daemon_backoff_s": 0.0,
    "slice_age_s": 0.0,
-   "slice_generated_at": "2026-12-14T05:35:54.933470Z"
+   "slice_generated_at": "2026-12-14T12:53:45.022641Z"
   },
   "prophetx": {
    "venue": "prophetx",
@@ -164,147 +162,22 @@
    "open_positions": [],
    "open_positions_count": 0,
    "open_stake_at_risk_usd": 0.0,
-   "realized_pnl_today_usd": 2.42,
-   "realized_pnl_booked_usd": 2.42,
+   "realized_pnl_today_usd": 0,
+   "realized_pnl_booked_usd": 0,
    "loss_cap_usd": 10.0,
-   "loss_budget_left_usd": 12.42,
+   "loss_budget_left_usd": 10.0,
    "halted_by_daily_stop": false,
-   "fills_today": [
-    {
-     "venue": "prophetx",
-     "position_id": "4c78e1392c8a7b52",
-     "order_id": "partner_3b263267-32c4-4710-b169-f1c57057930b",
-     "market": "USC Trojans @ Texas Tech Red Raiders - h2h",
-     "side": "USC",
-     "game": "USC Trojans @ Texas Tech Red Raiders",
-     "pre_event": false,
-     "commence_time": "2026-12-13T19:00:00Z",
-     "sport": "NCAAB",
-     "stake_usd": 2.0,
-     "stake_basis": "excl_fee",
-     "entry_price": 0.307692,
-     "fee_usd": 0.03,
-     "fee_est_usd": null,
-     "fill_state": "FILLED",
-     "opened_at": "2026-12-13T17:18:10.698964+00:00",
-     "cost_logged_usd": 2.0,
-     "evidence": "live_trades.jsonl + live_order_recon.jsonl + live_settlements.jsonl"
-    }
-   ],
-   "exits_today": [
-    {
-     "venue": "prophetx",
-     "exit_id": "b9bca8429458fae8",
-     "position_id": "238dd0a1c2c46ff4",
-     "at": "2026-12-13T20:43:43.364440+00:00",
-     "mode": "swing",
-     "kind": "swing_exit",
-     "tier": "lt25",
-     "result": "exit_rejected",
-     "state": "rejected",
-     "filled_units": null,
-     "net_proceeds_usd": null,
-     "realized_pnl_usd": null,
-     "mechanism": "close_position",
-     "market": "Chicago Bears @ Miami Dolphins - h2h",
-     "side": "Miami Dolphins",
-     "pre_event": false,
-     "evidence": "live_exits.jsonl"
-    },
-    {
-     "venue": "prophetx",
-     "exit_id": "8a86b40ab579b6b5",
-     "position_id": "4c78e1392c8a7b52",
-     "at": "2026-12-13T20:54:05.187238+00:00",
-     "mode": "swing",
-     "kind": "swing_exit",
-     "tier": "25to50",
-     "result": "exit_rejected",
-     "state": "rejected",
-     "filled_units": null,
-     "net_proceeds_usd": null,
-     "realized_pnl_usd": null,
-     "mechanism": "close_position",
-     "market": "USC Trojans @ Texas Tech Red Raiders - h2h",
-     "side": "USC",
-     "pre_event": false,
-     "evidence": "live_exits.jsonl"
-    },
-    {
-     "venue": "prophetx",
-     "exit_id": "e7693cb8ff8bb2c2",
-     "position_id": "4c78e1392c8a7b52",
-     "at": "2026-12-13T21:05:45.782442+00:00",
-     "mode": "swing",
-     "kind": "swing_exit",
-     "tier": "25to50",
-     "result": "exit_rejected",
-     "state": "rejected",
-     "filled_units": null,
-     "net_proceeds_usd": null,
-     "realized_pnl_usd": null,
-     "mechanism": "close_position",
-     "market": "USC Trojans @ Texas Tech Red Raiders - h2h",
-     "side": "USC",
-     "pre_event": false,
-     "evidence": "live_exits.jsonl"
-    },
-    {
-     "venue": "prophetx",
-     "exit_id": "ccf36621ff6ce125",
-     "position_id": "4c78e1392c8a7b52",
-     "at": "2026-12-13T21:09:59.688331+00:00",
-     "mode": "swing",
-     "kind": "swing_exit",
-     "tier": "25to50",
-     "result": "exit_rejected",
-     "state": "rejected",
-     "filled_units": null,
-     "net_proceeds_usd": null,
-     "realized_pnl_usd": null,
-     "mechanism": "close_position",
-     "market": "USC Trojans @ Texas Tech Red Raiders - h2h",
-     "side": "USC",
-     "pre_event": false,
-     "evidence": "live_exits.jsonl"
-    }
-   ],
-   "settlements_today": [
-    {
-     "venue": "prophetx",
-     "position_id": "238dd0a1c2c46ff4",
-     "kind": "settlement",
-     "pnl_usd": -2.05,
-     "fee_usd": 0.05,
-     "result": "loss",
-     "settled_at": "2026-12-13T21:15:04Z",
-     "market": "Chicago Bears @ Miami Dolphins - h2h",
-     "side": "Miami Dolphins",
-     "evidence": "live_settlements.jsonl"
-    },
-    {
-     "venue": "prophetx",
-     "position_id": "4c78e1392c8a7b52",
-     "kind": "settlement",
-     "pnl_usd": 4.47,
-     "fee_usd": 0.03,
-     "result": "profit",
-     "settled_at": "2026-12-13T21:12:03Z",
-     "market": "USC Trojans @ Texas Tech Red Raiders - h2h",
-     "side": "USC",
-     "evidence": "live_settlements.jsonl"
-    }
-   ],
-   "orders_today_by_state": {
-    "FILLED": 1
-   },
-   "last_successful_scan_at": "2026-12-14T05:35:47.619927Z",
-   "daemon_heartbeat_age_s": 0.0,
+   "fills_today": [],
+   "exits_today": [],
+   "settlements_today": [],
+   "orders_today_by_state": {},
+   "last_successful_scan_at": "2026-12-14T12:53:32.545395Z",
+   "daemon_heartbeat_age_s": 4.3,
    "daemon_alive": true,
    "daemon_phase": "sleep",
    "daemon_iteration_age_s": null,
    "daemon_loop_stalled": false,
-   "last_loop_completed_at": "2026-12-14T05:35:47.619927+00:00",
+   "last_loop_completed_at": "2026-12-14T12:53:32.545395+00:00",
    "kill_switch_active": false,
    "armed": true,
    "armed_configured": true,
@@ -331,12 +204,12 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-14T05:35:54.933470Z"
+    "cash_balance_usd": "2026-12-14T12:53:45.022641Z"
    },
    "notes": [],
    "daemon_backoff_s": 0.0,
    "slice_age_s": 0.0,
-   "slice_generated_at": "2026-12-14T05:35:54.933470Z"
+   "slice_generated_at": "2026-12-14T12:53:45.022641Z"
   },
   "novig": {
    "venue": "novig",
@@ -370,105 +243,17 @@
    ],
    "open_positions_count": 1,
    "open_stake_at_risk_usd": 1.9996,
-   "realized_pnl_today_usd": 2.4224,
-   "realized_pnl_booked_usd": 2.4224,
+   "realized_pnl_today_usd": 0,
+   "realized_pnl_booked_usd": 0,
    "loss_cap_usd": 10.0,
-   "loss_budget_left_usd": 10.4228,
+   "loss_budget_left_usd": 8.0004,
    "halted_by_daily_stop": false,
-   "fills_today": [
-    {
-     "venue": "novig",
-     "position_id": "4c78e1392c8a7b52",
-     "order_id": "01a27069-ded1-7ce2-a78c-362a37bd3f31",
-     "market": "USC Trojans @ Texas Tech Red Raiders - h2h",
-     "side": "USC",
-     "game": "USC Trojans @ Texas Tech Red Raiders",
-     "pre_event": false,
-     "commence_time": "2026-12-13T19:00:00Z",
-     "sport": "NCAAB",
-     "stake_usd": 1.9989,
-     "stake_basis": "all_in_incl_fee",
-     "entry_price": 0.305,
-     "fee_usd": 0.04083,
-     "fee_est_usd": null,
-     "fill_state": "FILLED",
-     "opened_at": "2026-12-13T17:18:30.832905+00:00",
-     "cost_logged_usd": 1.9989,
-     "evidence": "live_trades.jsonl + live_order_recon.jsonl + live_settlements.jsonl"
-    },
-    {
-     "venue": "novig",
-     "position_id": "7154db5d2fbd595a",
-     "order_id": "01a27085-9a24-7ee1-b9aa-6951d28346d3",
-     "market": "Tennessee Titans @ Detroit Lions - h2h",
-     "side": "Tennessee Titans",
-     "game": "Tennessee Titans @ Detroit Lions",
-     "pre_event": false,
-     "commence_time": "2026-12-13T18:05:00Z",
-     "sport": "NFL",
-     "stake_usd": 1.9987,
-     "stake_basis": "all_in_incl_fee",
-     "entry_price": 0.19,
-     "fee_usd": 0.04742,
-     "fee_est_usd": null,
-     "fill_state": "FILLED",
-     "opened_at": "2026-12-13T17:48:45.024396+00:00",
-     "cost_logged_usd": 1.9987,
-     "evidence": "live_trades.jsonl + live_order_recon.jsonl + live_settlements.jsonl"
-    },
-    {
-     "venue": "novig",
-     "position_id": "cdc12ac56e98304c",
-     "order_id": "01a27281-e173-7080-8168-af51a7137787",
-     "market": "NFL h2h #443992 (pre-event)",
-     "side": "pre-event",
-     "game": null,
-     "pre_event": true,
-     "commence_time": null,
-     "sport": "NFL",
-     "stake_usd": 1.9996,
-     "stake_basis": "all_in_incl_fee",
-     "entry_price": 0.13,
-     "fee_usd": 0.05087,
-     "fee_est_usd": null,
-     "fill_state": "FILLED",
-     "opened_at": "2026-12-14T03:04:02.220707+00:00",
-     "cost_logged_usd": 1.9996,
-     "evidence": "live_trades.jsonl + live_order_recon.jsonl"
-    }
-   ],
+   "fills_today": [],
    "exits_today": [],
-   "settlements_today": [
-    {
-     "venue": "novig",
-     "position_id": "4c78e1392c8a7b52",
-     "kind": "settlement",
-     "pnl_usd": 4.4211,
-     "fee_usd": 0.0408,
-     "result": "profit",
-     "settled_at": "2026-12-13T21:13:41.085000+00:00",
-     "market": "USC Trojans @ Texas Tech Red Raiders - h2h",
-     "side": "USC",
-     "evidence": "live_settlements.jsonl"
-    },
-    {
-     "venue": "novig",
-     "position_id": "7154db5d2fbd595a",
-     "kind": "settlement",
-     "pnl_usd": -1.9987,
-     "fee_usd": 0.0474,
-     "result": "loss",
-     "settled_at": null,
-     "market": "Tennessee Titans @ Detroit Lions - h2h",
-     "side": "Tennessee Titans",
-     "evidence": "live_settlements.jsonl"
-    }
-   ],
-   "orders_today_by_state": {
-    "FILLED": 3
-   },
-   "last_successful_scan_at": "2026-12-14T05:31:24.448460Z",
-   "daemon_heartbeat_age_s": 32.4,
+   "settlements_today": [],
+   "orders_today_by_state": {},
+   "last_successful_scan_at": "2026-12-14T12:51:11.338704Z",
+   "daemon_heartbeat_age_s": 45.3,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -494,12 +279,12 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-14T05:31:56.889788Z"
+    "cash_balance_usd": "2026-12-14T12:51:56.589876Z"
    },
    "notes": [],
    "daemon_backoff_s": 0.0,
-   "slice_age_s": 238.0,
-   "slice_generated_at": "2026-12-14T05:31:56.889788Z",
+   "slice_age_s": 108.4,
+   "slice_generated_at": "2026-12-14T12:51:56.589876Z",
    "armed_configured": true,
    "armed_state": "armed"
   }
@@ -509,16 +294,16 @@
   "cash_balance_usd_known_venues_only": 126.3803,
   "open_stake_at_risk_usd": 1.9996,
   "open_stake_at_risk_usd_known_venues_only": 1.9996,
-  "realized_pnl_today_usd": 4.8424,
-  "realized_pnl_today_usd_known_venues_only": 4.8424,
+  "realized_pnl_today_usd": 0,
+  "realized_pnl_today_usd_known_venues_only": 0,
   "open_positions": 1,
   "open_positions_known_venues_only": 1,
-  "fills_today": 4,
-  "fills_today_known_venues_only": 4,
-  "exits_today": 4,
-  "exits_today_known_venues_only": 4,
-  "loss_budget_left_usd_sum": 42.8428,
-  "loss_budget_left_usd_min": 10.0,
+  "fills_today": 0,
+  "fills_today_known_venues_only": 0,
+  "exits_today": 0,
+  "exits_today_known_venues_only": 0,
+  "loss_budget_left_usd_sum": 38.0004,
+  "loss_budget_left_usd_min": 8.0004,
   "venues_reporting": [
    "kalshi",
    "polymarket_us",
