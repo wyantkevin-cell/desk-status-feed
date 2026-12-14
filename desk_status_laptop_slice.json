@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-14T19:31:56.999206Z",
+ "generated_at": "2026-12-14T19:36:57.009012Z",
  "pt_date": "2026-12-14",
  "venues": {
   "kalshi": {
@@ -89,8 +89,8 @@
    "orders_today_by_state": {
     "FILLED": 1
    },
-   "last_successful_scan_at": "2026-12-14T19:30:50.511679Z",
-   "daemon_heartbeat_age_s": 66.5,
+   "last_successful_scan_at": "2026-12-14T19:35:54.139339Z",
+   "daemon_heartbeat_age_s": 62.9,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -116,7 +116,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-14T19:31:56.999206Z"
+    "cash_balance_usd": "2026-12-14T19:36:57.009012Z"
    },
    "notes": [],
    "daemon_backoff_s": 0.0
@@ -125,7 +125,7 @@
    "venue": "novig",
    "stale": false,
    "status": "ok",
-   "cash_balance_usd": 19.7408,
+   "cash_balance_usd": 17.7416,
    "cash_detail": null,
    "open_positions": [
     {
@@ -215,14 +215,36 @@
      "evidence": "live_trades.jsonl + live_order_recon.jsonl",
      "closed_fraction": 0.0,
      "at_risk_usd": 1.9992
+    },
+    {
+     "venue": "novig",
+     "position_id": "babc787d36797e64",
+     "order_id": "01a2760c-1cd0-7ed0-8df0-6148dc573f01",
+     "market": "NFL h2h #2fddc1 (pre-event)",
+     "side": "pre-event",
+     "game": null,
+     "pre_event": true,
+     "commence_time": null,
+     "sport": "NFL",
+     "stake_usd": 1.9992,
+     "stake_basis": "all_in_incl_fee",
+     "entry_price": 0.18,
+     "fee_usd": 0.048,
+     "fee_est_usd": null,
+     "fill_state": "FILLED",
+     "opened_at": "2026-12-14T19:33:52.748054+00:00",
+     "cost_logged_usd": 1.9992,
+     "evidence": "live_trades.jsonl + live_order_recon.jsonl",
+     "closed_fraction": 0.0,
+     "at_risk_usd": 1.9992
     }
    ],
-   "open_positions_count": 4,
-   "open_stake_at_risk_usd": 7.9944,
+   "open_positions_count": 5,
+   "open_stake_at_risk_usd": 9.9936,
    "realized_pnl_today_usd": null,
    "realized_pnl_booked_usd": 0,
    "loss_cap_usd": 10.0,
-   "loss_budget_left_usd": 2.0056,
+   "loss_budget_left_usd": 0.0064,
    "halted_by_daily_stop": false,
    "fills_today": [
     {
@@ -284,15 +306,35 @@
      "opened_at": "2026-12-14T18:33:11.734481+00:00",
      "cost_logged_usd": 1.9992,
      "evidence": "live_trades.jsonl + live_order_recon.jsonl"
+    },
+    {
+     "venue": "novig",
+     "position_id": "babc787d36797e64",
+     "order_id": "01a2760c-1cd0-7ed0-8df0-6148dc573f01",
+     "market": "NFL h2h #2fddc1 (pre-event)",
+     "side": "pre-event",
+     "game": null,
+     "pre_event": true,
+     "commence_time": null,
+     "sport": "NFL",
+     "stake_usd": 1.9992,
+     "stake_basis": "all_in_incl_fee",
+     "entry_price": 0.18,
+     "fee_usd": 0.048,
+     "fee_est_usd": null,
+     "fill_state": "FILLED",
+     "opened_at": "2026-12-14T19:33:52.748054+00:00",
+     "cost_logged_usd": 1.9992,
+     "evidence": "live_trades.jsonl + live_order_recon.jsonl"
     }
    ],
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {
-    "FILLED": 3
+    "FILLED": 4
    },
-   "last_successful_scan_at": "2026-12-14T19:30:50.511679Z",
-   "daemon_heartbeat_age_s": 66.5,
+   "last_successful_scan_at": "2026-12-14T19:35:54.139339Z",
+   "daemon_heartbeat_age_s": 62.9,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -318,7 +360,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-14T19:31:56.999206Z"
+    "cash_balance_usd": "2026-12-14T19:36:57.009012Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
