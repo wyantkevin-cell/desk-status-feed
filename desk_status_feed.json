@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "feed_id": "desk_status_feed",
- "generated_at": "2026-12-14T18:03:09.473876Z",
+ "generated_at": "2026-12-14T18:05:44.181103Z",
  "pt_date": "2026-12-14",
  "public_url": "https://raw.githubusercontent.com/wyantkevin-cell/desk-status-feed/main/desk_status_feed.json",
  "read_only": true,
@@ -14,13 +14,13 @@
  },
  "sources": {
   "box": {
-   "generated_at": "2026-12-14T18:03:09.473876Z",
+   "generated_at": "2026-12-14T18:05:44.181103Z",
    "age_s": 0.0,
    "stale": false
   },
   "laptop": {
    "generated_at": "2026-12-14T18:01:56.908243Z",
-   "age_s": 72.6,
+   "age_s": 227.3,
    "stale": false
   }
  },
@@ -141,7 +141,7 @@
    },
    "notes": [],
    "daemon_backoff_s": 0.0,
-   "slice_age_s": 72.6,
+   "slice_age_s": 227.3,
    "slice_generated_at": "2026-12-14T18:01:56.908243Z",
    "armed_configured": true,
    "armed_state": "armed"
@@ -336,7 +336,27 @@
      "evidence": "live_trades.jsonl + live_order_recon.jsonl"
     }
    ],
-   "exits_today": [],
+   "exits_today": [
+    {
+     "venue": "polymarket_us",
+     "exit_id": "c909ff9ac0efd1d8",
+     "position_id": "8456e57e32d850b6",
+     "at": "2026-12-14T18:05:09.913739+00:00",
+     "mode": "swing",
+     "kind": "swing_exit",
+     "tier": "gt50",
+     "result": "exit_blocked",
+     "state": "blocked",
+     "filled_units": null,
+     "net_proceeds_usd": null,
+     "realized_pnl_usd": null,
+     "mechanism": "sell_intent",
+     "market": "Queens University Royals @ Sacred Heart Pioneers - h2h",
+     "side": "Queens University",
+     "pre_event": false,
+     "evidence": "live_exits.jsonl"
+    }
+   ],
    "settlements_today": [
     {
      "venue": "polymarket_us",
@@ -355,13 +375,13 @@
     "FILLED": 4,
     "UNFILLED": 1
    },
-   "last_successful_scan_at": "2026-12-14T18:02:33.372188Z",
-   "daemon_heartbeat_age_s": 2.1,
+   "last_successful_scan_at": "2026-12-14T18:05:36.183749Z",
+   "daemon_heartbeat_age_s": 8.0,
    "daemon_alive": true,
-   "daemon_phase": "cycle",
-   "daemon_iteration_age_s": 2.1,
+   "daemon_phase": "sleep",
+   "daemon_iteration_age_s": null,
    "daemon_loop_stalled": false,
-   "last_loop_completed_at": "2026-12-14T18:02:33.372188+00:00",
+   "last_loop_completed_at": "2026-12-14T18:05:36.183749+00:00",
    "kill_switch_active": false,
    "armed": true,
    "armed_configured": true,
@@ -388,14 +408,14 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-14T18:03:09.473876Z"
+    "cash_balance_usd": "2026-12-14T18:05:44.181103Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
    ],
    "daemon_backoff_s": 0.0,
    "slice_age_s": 0.0,
-   "slice_generated_at": "2026-12-14T18:03:09.473876Z"
+   "slice_generated_at": "2026-12-14T18:05:44.181103Z"
   },
   "prophetx": {
    "venue": "prophetx",
@@ -418,13 +438,13 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-14T18:02:33.372188Z",
-   "daemon_heartbeat_age_s": 2.1,
+   "last_successful_scan_at": "2026-12-14T18:05:36.183749Z",
+   "daemon_heartbeat_age_s": 8.0,
    "daemon_alive": true,
-   "daemon_phase": "cycle",
-   "daemon_iteration_age_s": 2.1,
+   "daemon_phase": "sleep",
+   "daemon_iteration_age_s": null,
    "daemon_loop_stalled": false,
-   "last_loop_completed_at": "2026-12-14T18:02:33.372188+00:00",
+   "last_loop_completed_at": "2026-12-14T18:05:36.183749+00:00",
    "kill_switch_active": false,
    "armed": true,
    "armed_configured": true,
@@ -451,12 +471,12 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-14T18:03:09.473876Z"
+    "cash_balance_usd": "2026-12-14T18:05:44.181103Z"
    },
    "notes": [],
    "daemon_backoff_s": 0.0,
    "slice_age_s": 0.0,
-   "slice_generated_at": "2026-12-14T18:03:09.473876Z"
+   "slice_generated_at": "2026-12-14T18:05:44.181103Z"
   },
   "novig": {
    "venue": "novig",
@@ -619,7 +639,7 @@
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
    ],
    "daemon_backoff_s": 0.0,
-   "slice_age_s": 72.6,
+   "slice_age_s": 227.3,
    "slice_generated_at": "2026-12-14T18:01:56.908243Z",
    "armed_configured": true,
    "armed_state": "armed"
@@ -636,8 +656,8 @@
   "open_positions_known_venues_only": 8,
   "fills_today": 7,
   "fills_today_known_venues_only": 7,
-  "exits_today": 0,
-  "exits_today_known_venues_only": 0,
+  "exits_today": 1,
+  "exits_today_known_venues_only": 1,
   "loss_budget_left_usd_sum": 24.6908,
   "loss_budget_left_usd_min": 2.7267,
   "venues_reporting": [
