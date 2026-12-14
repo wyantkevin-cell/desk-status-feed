@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "feed_id": "desk_status_feed",
- "generated_at": "2026-12-14T21:21:29.778166Z",
+ "generated_at": "2026-12-14T21:47:55.542269Z",
  "pt_date": "2026-12-14",
  "public_url": "https://raw.githubusercontent.com/wyantkevin-cell/desk-status-feed/main/desk_status_feed.json",
  "read_only": true,
@@ -14,13 +14,13 @@
  },
  "sources": {
   "box": {
-   "generated_at": "2026-12-14T21:21:29.778166Z",
+   "generated_at": "2026-12-14T21:47:55.542269Z",
    "age_s": 0.0,
    "stale": false
   },
   "laptop": {
-   "generated_at": "2026-12-14T21:16:57.184943Z",
-   "age_s": 272.6,
+   "generated_at": "2026-12-14T21:46:57.242208Z",
+   "age_s": 58.3,
    "stale": false
   }
  },
@@ -110,8 +110,8 @@
    "orders_today_by_state": {
     "FILLED": 1
    },
-   "last_successful_scan_at": "2026-12-14T21:16:46.648088Z",
-   "daemon_heartbeat_age_s": 10.5,
+   "last_successful_scan_at": "2026-12-14T21:45:47.703369Z",
+   "daemon_heartbeat_age_s": 69.5,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -137,12 +137,12 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-14T21:16:57.184943Z"
+    "cash_balance_usd": "2026-12-14T21:46:57.242208Z"
    },
    "notes": [],
    "daemon_backoff_s": 0.0,
-   "slice_age_s": 272.6,
-   "slice_generated_at": "2026-12-14T21:16:57.184943Z",
+   "slice_age_s": 58.3,
+   "slice_generated_at": "2026-12-14T21:46:57.242208Z",
    "armed_configured": true,
    "armed_state": "armed"
   },
@@ -150,11 +150,11 @@
    "venue": "polymarket_us",
    "stale": false,
    "status": "ok",
-   "cash_balance_usd": 39.4987,
+   "cash_balance_usd": 43.4587,
    "cash_detail": {
     "bonus_usd": 8.415,
-    "current_balance_incl_bonus_usd": 61.9137,
-    "buying_power_usd": 47.9137,
+    "current_balance_incl_bonus_usd": 65.8737,
+    "buying_power_usd": 51.8737,
     "open_orders": 0
    },
    "open_positions": [
@@ -265,8 +265,8 @@
      "opened_at": "2026-12-14T19:16:33.343366+00:00",
      "cost_logged_usd": 1.7641,
      "evidence": "live_trades.jsonl + live_order_recon.jsonl",
-     "closed_fraction": 0.0,
-     "at_risk_usd": 1.7641
+     "closed_fraction": 0.6667,
+     "at_risk_usd": 0.588
     },
     {
      "venue": "polymarket_us",
@@ -292,11 +292,11 @@
     }
    ],
    "open_positions_count": 6,
-   "open_stake_at_risk_usd": 10.5378,
+   "open_stake_at_risk_usd": 9.3617,
    "realized_pnl_today_usd": null,
-   "realized_pnl_booked_usd": -0.045,
+   "realized_pnl_booked_usd": 2.7362,
    "loss_cap_usd": 10.0,
-   "loss_budget_left_usd": 0.0,
+   "loss_budget_left_usd": 3.3745,
    "halted_by_daily_stop": false,
    "fills_today": [
     {
@@ -496,6 +496,44 @@
      "side": "Queens University",
      "pre_event": false,
      "evidence": "live_exits.jsonl"
+    },
+    {
+     "venue": "polymarket_us",
+     "exit_id": "fe9e0d1f2b27b78c",
+     "position_id": "01e14460ffafde29",
+     "at": "2026-12-14T21:45:53.249296+00:00",
+     "mode": "swing",
+     "kind": "swing_exit",
+     "tier": "25to50",
+     "result": "exit_sent",
+     "state": "partial",
+     "filled_units": 4.0,
+     "net_proceeds_usd": 3.9572,
+     "realized_pnl_usd": 2.7812,
+     "mechanism": "sell_intent",
+     "market": "Buffalo Sabres @ Ottawa Senators - h2h",
+     "side": "Sabres",
+     "pre_event": false,
+     "evidence": "live_exits.jsonl"
+    },
+    {
+     "venue": "polymarket_us",
+     "exit_id": "36cf11c7b25e76a5",
+     "position_id": "01e14460ffafde29",
+     "at": "2026-12-14T21:46:53.445828+00:00",
+     "mode": "swing",
+     "kind": "swing_exit",
+     "tier": "25to50",
+     "result": "exit_blocked",
+     "state": "blocked",
+     "filled_units": null,
+     "net_proceeds_usd": null,
+     "realized_pnl_usd": null,
+     "mechanism": "sell_intent",
+     "market": "Buffalo Sabres @ Ottawa Senators - h2h",
+     "side": "Sabres",
+     "pre_event": false,
+     "evidence": "live_exits.jsonl"
     }
    ],
    "settlements_today": [
@@ -510,19 +548,31 @@
      "market": null,
      "side": null,
      "evidence": "live_settlements.jsonl"
+    },
+    {
+     "venue": "polymarket_us",
+     "position_id": "01e14460ffafde29",
+     "kind": "exit",
+     "pnl_usd": 2.7812,
+     "fee_usd": null,
+     "result": null,
+     "settled_at": null,
+     "market": "Buffalo Sabres @ Ottawa Senators - h2h",
+     "side": "Sabres",
+     "evidence": "live_settlements.jsonl"
     }
    ],
    "orders_today_by_state": {
     "FILLED": 6,
     "UNFILLED": 1
    },
-   "last_successful_scan_at": "2026-12-14T21:17:28.517149Z",
-   "daemon_heartbeat_age_s": -0.0,
+   "last_successful_scan_at": "2026-12-14T21:47:30.058909Z",
+   "daemon_heartbeat_age_s": 1.5,
    "daemon_alive": true,
-   "daemon_phase": "monitor",
-   "daemon_iteration_age_s": 217.3,
+   "daemon_phase": "cycle",
+   "daemon_iteration_age_s": 1.5,
    "daemon_loop_stalled": false,
-   "last_loop_completed_at": "2026-12-14T21:17:28.517149+00:00",
+   "last_loop_completed_at": "2026-12-14T21:47:30.058909+00:00",
    "kill_switch_active": false,
    "armed": true,
    "armed_configured": true,
@@ -549,14 +599,14 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-14T21:21:29.778166Z"
+    "cash_balance_usd": "2026-12-14T21:47:55.542269Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
    ],
    "daemon_backoff_s": 0.0,
    "slice_age_s": 0.0,
-   "slice_generated_at": "2026-12-14T21:21:29.778166Z"
+   "slice_generated_at": "2026-12-14T21:47:55.542269Z"
   },
   "prophetx": {
    "venue": "prophetx",
@@ -579,13 +629,13 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-14T21:17:28.517149Z",
-   "daemon_heartbeat_age_s": -0.0,
+   "last_successful_scan_at": "2026-12-14T21:47:30.058909Z",
+   "daemon_heartbeat_age_s": 1.5,
    "daemon_alive": true,
-   "daemon_phase": "monitor",
-   "daemon_iteration_age_s": 217.3,
+   "daemon_phase": "cycle",
+   "daemon_iteration_age_s": 1.5,
    "daemon_loop_stalled": false,
-   "last_loop_completed_at": "2026-12-14T21:17:28.517149+00:00",
+   "last_loop_completed_at": "2026-12-14T21:47:30.058909+00:00",
    "kill_switch_active": false,
    "armed": true,
    "armed_configured": true,
@@ -612,12 +662,12 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-14T21:21:29.778166Z"
+    "cash_balance_usd": "2026-12-14T21:47:55.542269Z"
    },
    "notes": [],
    "daemon_backoff_s": 0.0,
    "slice_age_s": 0.0,
-   "slice_generated_at": "2026-12-14T21:21:29.778166Z"
+   "slice_generated_at": "2026-12-14T21:47:55.542269Z"
   },
   "novig": {
    "venue": "novig",
@@ -831,8 +881,8 @@
    "orders_today_by_state": {
     "FILLED": 4
    },
-   "last_successful_scan_at": "2026-12-14T21:16:46.648088Z",
-   "daemon_heartbeat_age_s": 10.5,
+   "last_successful_scan_at": "2026-12-14T21:45:47.703369Z",
+   "daemon_heartbeat_age_s": 69.5,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -858,33 +908,33 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-14T21:16:57.184943Z"
+    "cash_balance_usd": "2026-12-14T21:46:57.242208Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
    ],
    "daemon_backoff_s": 0.0,
-   "slice_age_s": 272.6,
-   "slice_generated_at": "2026-12-14T21:16:57.184943Z",
+   "slice_age_s": 58.3,
+   "slice_generated_at": "2026-12-14T21:46:57.242208Z",
    "armed_configured": true,
    "armed_state": "armed"
   }
  },
  "totals": {
-  "cash_balance_usd": 111.3144,
-  "cash_balance_usd_known_venues_only": 111.3144,
-  "open_stake_at_risk_usd": 22.5214,
-  "open_stake_at_risk_usd_known_venues_only": 22.5214,
+  "cash_balance_usd": 115.2744,
+  "cash_balance_usd_known_venues_only": 115.2744,
+  "open_stake_at_risk_usd": 21.3453,
+  "open_stake_at_risk_usd_known_venues_only": 21.3453,
   "realized_pnl_today_usd": null,
   "realized_pnl_today_usd_known_venues_only": -0.0507,
   "open_positions": 12,
   "open_positions_known_venues_only": 12,
   "fills_today": 11,
   "fills_today_known_venues_only": 11,
-  "exits_today": 4,
-  "exits_today_known_venues_only": 4,
-  "loss_budget_left_usd_sum": 17.9657,
-  "loss_budget_left_usd_min": 0.0,
+  "exits_today": 6,
+  "exits_today_known_venues_only": 6,
+  "loss_budget_left_usd_sum": 21.3402,
+  "loss_budget_left_usd_min": 0.0064,
   "venues_reporting": [
    "kalshi",
    "polymarket_us",
