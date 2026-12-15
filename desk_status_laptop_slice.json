@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-15T22:26:56.469860Z",
+ "generated_at": "2026-12-15T22:31:56.474138Z",
  "pt_date": "2026-12-15",
  "venues": {
   "kalshi": {
@@ -206,8 +206,8 @@
    "orders_today_by_state": {
     "FILLED": 2
    },
-   "last_successful_scan_at": "2026-12-15T22:26:55.003378Z",
-   "daemon_heartbeat_age_s": 1.5,
+   "last_successful_scan_at": "2026-12-15T22:31:49.180451Z",
+   "daemon_heartbeat_age_s": 7.3,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -234,7 +234,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-15T22:26:56.469860Z"
+    "cash_balance_usd": "2026-12-15T22:31:56.474138Z"
    },
    "notes": [],
    "open_at_risk_usd": 10.0,
@@ -245,7 +245,16 @@
    "stale": false,
    "status": "ok",
    "cash_balance_usd": 15.7387,
-   "cash_detail": null,
+   "cash_detail": {
+    "bot_usable_cash_usd": 15.7387,
+    "bot_usable_note": "trading-key subaccount cash; the bot sizes from this (never from the main wallet or trade credits)",
+    "main_cash_wallet_usd": 68.36,
+    "main_cash_wallet_note": "NOT bot-usable: separate wallet; only the management key can move it into the bot subaccount",
+    "trade_credits_usd": 10.0,
+    "trade_credits_note": "NOT bot-usable (excluded from sizing, same as Gemini promo cash)",
+    "open_positions_app_usd": 9.74,
+    "app_snapshot_as_of": "2026-12-15T14:20:00-08:00"
+   },
    "open_positions": [
     {
      "venue": "novig",
@@ -436,8 +445,8 @@
    "orders_today_by_state": {
     "FILLED": 1
    },
-   "last_successful_scan_at": "2026-12-15T22:26:55.003378Z",
-   "daemon_heartbeat_age_s": 1.5,
+   "last_successful_scan_at": "2026-12-15T22:31:49.180451Z",
+   "daemon_heartbeat_age_s": 7.3,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -457,14 +466,14 @@
     "settlements_today": "live_settlements.jsonl",
     "orders_today_by_state": "live_trades.jsonl via cap_status",
     "realized_pnl_today_usd": "same as realized_pnl_booked_usd (settlement booking verified, or no unsettled filled position)",
-    "cash_balance_usd": "GET api.novig.com/v3/account/subaccounts/<key>/balance (read-only, signed, laptop only)",
+    "cash_balance_usd": "GET api.novig.com/v3/account/subaccounts/<key>/balance (read-only, signed, laptop only) = the bot subaccount's cash; the ONLY cash the trading key can spend",
     "last_successful_scan_at": "daemon_heartbeat.json last_cycle (backoff 0) else newest cycle/idle event in daemon.log",
     "armed": "LIVE_ARMED file (empty under KILL_STALE)",
     "kill_switch_active": "KILL_STALE file present",
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-15T22:26:56.469860Z"
+    "cash_balance_usd": "2026-12-15T22:31:56.474138Z"
    },
    "notes": [],
    "open_at_risk_usd": 9.9994,
@@ -493,7 +502,7 @@
  "invariants": {
   "pause_entries_active": false,
   "pause_entries_note": "new entries blocked; exits and hedges stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-  "last_check_at": "2026-12-15T22:26:54.438006+00:00",
+  "last_check_at": "2026-12-15T22:31:48.577055+00:00",
   "last_check_ok": true,
   "checks": {
    "positions:kalshi": "ok",
