@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-15T01:26:56.629705Z",
+ "generated_at": "2026-12-15T01:31:56.612261Z",
  "pt_date": "2026-12-14",
  "venues": {
   "kalshi": {
@@ -23,11 +23,11 @@
      "venue": "kalshi",
      "position_id": "c351d3215feb3945",
      "order_id": "01a274e2-a848-727e-9319-5a1c7cb51de5",
-     "market": "NCAAB h2h #018cda (pre-event)",
-     "side": "pre-event",
-     "game": null,
-     "pre_event": true,
-     "commence_time": null,
+     "market": "Winthrop Eagles @ Wyoming Cowboys - h2h",
+     "side": "Winthrop",
+     "game": "Winthrop Eagles @ Wyoming Cowboys",
+     "pre_event": false,
+     "commence_time": "2026-12-15T01:30:00Z",
      "sport": "NCAAB",
      "stake_usd": 1.99,
      "stake_basis": "all_in_incl_fee",
@@ -44,7 +44,7 @@
    ],
    "open_positions_count": 1,
    "open_stake_at_risk_usd": 1.99,
-   "realized_pnl_today_usd": -0.0507,
+   "realized_pnl_today_usd": null,
    "realized_pnl_booked_usd": -0.0507,
    "loss_cap_usd": 10.0,
    "loss_budget_left_usd": 7.9593,
@@ -54,11 +54,11 @@
      "venue": "kalshi",
      "position_id": "c351d3215feb3945",
      "order_id": "01a274e2-a848-727e-9319-5a1c7cb51de5",
-     "market": "NCAAB h2h #018cda (pre-event)",
-     "side": "pre-event",
-     "game": null,
-     "pre_event": true,
-     "commence_time": null,
+     "market": "Winthrop Eagles @ Wyoming Cowboys - h2h",
+     "side": "Winthrop",
+     "game": "Winthrop Eagles @ Wyoming Cowboys",
+     "pre_event": false,
+     "commence_time": "2026-12-15T01:30:00Z",
      "sport": "NCAAB",
      "stake_usd": 1.99,
      "stake_basis": "all_in_incl_fee",
@@ -89,8 +89,8 @@
    "orders_today_by_state": {
     "FILLED": 1
    },
-   "last_successful_scan_at": "2026-12-15T01:26:33.717270Z",
-   "daemon_heartbeat_age_s": 22.9,
+   "last_successful_scan_at": "2026-12-15T01:31:29.070755Z",
+   "daemon_heartbeat_age_s": 27.5,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -108,7 +108,7 @@
     "exits_today": "live_exits.jsonl (dry-run rows excluded)",
     "settlements_today": "live_settlements.jsonl",
     "orders_today_by_state": "live_trades.jsonl via cap_status",
-    "realized_pnl_today_usd": "same as realized_pnl_booked_usd (settlement booking verified, or no unsettled filled position)",
+    "realized_pnl_today_usd": "null: this venue's settlements are not booked by the live layer, so unsettled filled positions may be missing",
     "cash_balance_usd": "GET api.elections.kalshi.com/trade-api/v2/portfolio/balance balance_breakdown (read-only); sum of exchange shards",
     "last_successful_scan_at": "daemon_heartbeat.json last_cycle (backoff 0) else newest cycle/idle event in daemon.log",
     "armed": "LIVE_ARMED file (empty under KILL_STALE)",
@@ -116,9 +116,11 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-15T01:26:56.629705Z"
+    "cash_balance_usd": "2026-12-15T01:31:56.612261Z"
    },
-   "notes": [],
+   "notes": [
+    "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
+   ],
    "daemon_backoff_s": 0.0
   },
   "novig": {
@@ -324,8 +326,8 @@
    "orders_today_by_state": {
     "FILLED": 4
    },
-   "last_successful_scan_at": "2026-12-15T01:26:33.717270Z",
-   "daemon_heartbeat_age_s": 22.9,
+   "last_successful_scan_at": "2026-12-15T01:31:29.070755Z",
+   "daemon_heartbeat_age_s": 27.5,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -351,7 +353,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-15T01:26:56.629705Z"
+    "cash_balance_usd": "2026-12-15T01:31:56.612261Z"
    },
    "notes": [],
    "daemon_backoff_s": 0.0
