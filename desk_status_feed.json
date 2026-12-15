@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "feed_id": "desk_status_feed",
- "generated_at": "2026-12-15T02:05:43.422249Z",
+ "generated_at": "2026-12-15T02:08:01.165402Z",
  "pt_date": "2026-12-14",
  "public_url": "https://raw.githubusercontent.com/wyantkevin-cell/desk-status-feed/main/desk_status_feed.json",
  "read_only": true,
@@ -14,13 +14,13 @@
  },
  "sources": {
   "box": {
-   "generated_at": "2026-12-15T02:05:43.422249Z",
+   "generated_at": "2026-12-15T02:08:01.165402Z",
    "age_s": 0.0,
    "stale": false
   },
   "laptop": {
-   "generated_at": "2026-12-15T02:01:56.739177Z",
-   "age_s": 226.7,
+   "generated_at": "2026-12-15T02:06:56.615163Z",
+   "age_s": 64.6,
    "stale": false
   }
  },
@@ -68,7 +68,7 @@
    "realized_pnl_today_usd": null,
    "realized_pnl_booked_usd": -0.0507,
    "loss_cap_usd": 10.0,
-   "loss_budget_left_usd": 9.9493,
+   "loss_budget_left_usd": 7.9593,
    "halted_by_daily_stop": false,
    "fills_today": [
     {
@@ -110,8 +110,8 @@
    "orders_today_by_state": {
     "FILLED": 1
    },
-   "last_successful_scan_at": "2026-12-15T02:01:40.901873Z",
-   "daemon_heartbeat_age_s": 15.8,
+   "last_successful_scan_at": "2026-12-15T02:06:23.961054Z",
+   "daemon_heartbeat_age_s": 32.7,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -124,7 +124,7 @@
     "open_positions": "live_trades.jsonl + live_order_recon.jsonl + live_settlements.jsonl via live_guardrails.cap_status",
     "open_stake_at_risk_usd": "live_guardrails.open_at_risk (worst case: PENDING counts at full cost)",
     "realized_pnl_booked_usd": "live_settlements.jsonl rows (settlements + exits) with pt_date == today (PT)",
-    "loss_budget_left_usd": "live_guardrails.loss_state: max(0, 10.00 + realized_today) (realized-only, Dec 14 2026)",
+    "loss_budget_left_usd": "live_guardrails.loss_state: max(0, 10.00 + min(0, realized_today) - open_at_risk) in loss_cap_mode realized_plus_open (default since Dec 14 2026 5:50 PM PT)",
     "open_at_risk_usd": "live_guardrails.open_at_risk (reported only; not part of the loss cap)",
     "fills_today": "live_trades.jsonl + live_order_recon.jsonl",
     "exits_today": "live_exits.jsonl (dry-run rows excluded)",
@@ -138,15 +138,15 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-15T02:01:56.739177Z"
+    "cash_balance_usd": "2026-12-15T02:06:56.615163Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
    ],
    "open_at_risk_usd": 1.99,
    "daemon_backoff_s": 0.0,
-   "slice_age_s": 226.7,
-   "slice_generated_at": "2026-12-15T02:01:56.739177Z",
+   "slice_age_s": 64.6,
+   "slice_generated_at": "2026-12-15T02:06:56.615163Z",
    "armed_configured": true,
    "armed_state": "armed"
   },
@@ -154,11 +154,11 @@
    "venue": "polymarket_us",
    "stale": false,
    "status": "ok",
-   "cash_balance_usd": 38.7262,
+   "cash_balance_usd": 40.6362,
    "cash_detail": {
     "bonus_usd": 8.345,
-    "current_balance_incl_bonus_usd": 84.0712,
-    "buying_power_usd": 47.0712,
+    "current_balance_incl_bonus_usd": 83.9812,
+    "buying_power_usd": 48.9812,
     "open_orders": 0
    },
    "open_positions": [
@@ -337,80 +337,14 @@
      "evidence": "live_trades.jsonl + live_order_recon.jsonl",
      "closed_fraction": 0.0,
      "at_risk_usd": 1.778
-    },
-    {
-     "venue": "polymarket_us",
-     "position_id": "f95ae3bf2f15f7a0",
-     "order_id": "EB0YQYZG16MW",
-     "market": "Charleston Cougars @ Belmont Bruins - h2h",
-     "side": "Charleston",
-     "game": "Charleston Cougars @ Belmont Bruins",
-     "pre_event": false,
-     "commence_time": "2026-12-15T00:30:00+00:00",
-     "sport": "NCAAB",
-     "stake_usd": 1.6667,
-     "stake_basis": "all_in_incl_fee",
-     "entry_price": 0.4,
-     "fee_usd": null,
-     "fee_est_usd": 0.11,
-     "fill_state": "FILLED",
-     "opened_at": "2026-12-15T01:52:46.951499+00:00",
-     "cost_logged_usd": 1.6667,
-     "evidence": "live_trades.jsonl + live_order_recon.jsonl",
-     "closed_fraction": 0.0,
-     "at_risk_usd": 1.6667
-    },
-    {
-     "venue": "polymarket_us",
-     "position_id": "bf:EB0SX8T016TR",
-     "order_id": "EB0SX8T016TR",
-     "market": "Charleston Cougars @ Belmont Bruins - h2h",
-     "side": "Belmont",
-     "game": "Charleston Cougars @ Belmont Bruins",
-     "pre_event": false,
-     "commence_time": "2026-12-15T00:30:00+00:00",
-     "sport": "NCAAB",
-     "stake_usd": 1.97,
-     "stake_basis": "all_in_incl_fee",
-     "entry_price": 0.45,
-     "fee_usd": null,
-     "fee_est_usd": 0.0825,
-     "fill_state": "FILLED",
-     "opened_at": "2026-12-15T01:42:13.864875760Z",
-     "cost_logged_usd": 1.97,
-     "evidence": "live_trades.jsonl + live_order_recon.jsonl",
-     "closed_fraction": 0.0,
-     "at_risk_usd": 1.97
-    },
-    {
-     "venue": "polymarket_us",
-     "position_id": "bf:EB0TQPXG16T5",
-     "order_id": "EB0TQPXG16T5",
-     "market": "Charleston Cougars @ Belmont Bruins - h2h",
-     "side": "Belmont",
-     "game": "Charleston Cougars @ Belmont Bruins",
-     "pre_event": false,
-     "commence_time": "2026-12-15T00:30:00+00:00",
-     "sport": "NCAAB",
-     "stake_usd": 1.82,
-     "stake_basis": "all_in_incl_fee",
-     "entry_price": 0.45,
-     "fee_usd": null,
-     "fee_est_usd": 0.0825,
-     "fill_state": "FILLED",
-     "opened_at": "2026-12-15T01:44:02.166608474Z",
-     "cost_logged_usd": 1.82,
-     "evidence": "live_trades.jsonl + live_order_recon.jsonl",
-     "closed_fraction": 0.0,
-     "at_risk_usd": 1.82
     }
    ],
-   "open_positions_count": 11,
-   "open_stake_at_risk_usd": 20.405,
+   "open_positions_count": 8,
+   "open_stake_at_risk_usd": 14.9483,
    "realized_pnl_today_usd": null,
-   "realized_pnl_booked_usd": 9.3843,
+   "realized_pnl_booked_usd": 9.7657,
    "loss_cap_usd": 10.0,
-   "loss_budget_left_usd": 0.0,
+   "loss_budget_left_usd": 4.8174,
    "halted_by_daily_stop": false,
    "fills_today": [
     {
@@ -1102,6 +1036,25 @@
      "side": "Belmont",
      "pre_event": false,
      "evidence": "live_exits.jsonl"
+    },
+    {
+     "venue": "polymarket_us",
+     "exit_id": "b151cdf67a646be6",
+     "position_id": "bf:EB0TQPXG16T5",
+     "at": "2026-12-15T02:05:28.364281+00:00",
+     "mode": "swing",
+     "kind": "swing_exit",
+     "tier": "25to50",
+     "result": "exit_sent",
+     "state": "partial",
+     "filled_units": 2.0,
+     "net_proceeds_usd": 1.9147,
+     "realized_pnl_usd": 0.7013,
+     "mechanism": "sell_intent",
+     "market": "Charleston Cougars @ Belmont Bruins - h2h",
+     "side": "Belmont",
+     "pre_event": false,
+     "evidence": "live_exits.jsonl"
     }
    ],
    "settlements_today": [
@@ -1284,19 +1237,67 @@
      "market": "Toronto Raptors @ Charlotte Hornets - h2h",
      "side": "Toronto Raptors",
      "evidence": "live_settlements.jsonl"
+    },
+    {
+     "venue": "polymarket_us",
+     "position_id": "bf:EB0TQPXG16T5",
+     "kind": "exit",
+     "pnl_usd": 0.7013,
+     "fee_usd": null,
+     "result": null,
+     "settled_at": null,
+     "market": "Charleston Cougars @ Belmont Bruins - h2h",
+     "side": "Belmont",
+     "evidence": "live_settlements.jsonl"
+    },
+    {
+     "venue": "polymarket_us",
+     "position_id": "f95ae3bf2f15f7a0",
+     "kind": "exchange_reconcile",
+     "pnl_usd": -0.1256,
+     "fee_usd": null,
+     "result": null,
+     "settled_at": "2026-12-15T02:07:21.002141+00:00",
+     "market": "Charleston Cougars @ Belmont Bruins - h2h",
+     "side": "Charleston",
+     "evidence": "live_settlements.jsonl"
+    },
+    {
+     "venue": "polymarket_us",
+     "position_id": "bf:EB0SX8T016TR",
+     "kind": "exchange_reconcile",
+     "pnl_usd": -0.1485,
+     "fee_usd": null,
+     "result": null,
+     "settled_at": "2026-12-15T02:07:21.002141+00:00",
+     "market": "Charleston Cougars @ Belmont Bruins - h2h",
+     "side": "Belmont",
+     "evidence": "live_settlements.jsonl"
+    },
+    {
+     "venue": "polymarket_us",
+     "position_id": "bf:EB0TQPXG16T5",
+     "kind": "exchange_reconcile",
+     "pnl_usd": -0.0458,
+     "fee_usd": null,
+     "result": null,
+     "settled_at": "2026-12-15T02:07:21.002141+00:00",
+     "market": "Charleston Cougars @ Belmont Bruins - h2h",
+     "side": "Belmont",
+     "evidence": "live_settlements.jsonl"
     }
    ],
    "orders_today_by_state": {
     "FILLED": 23,
     "UNFILLED": 8
    },
-   "last_successful_scan_at": "2026-12-15T02:05:22.051100Z",
-   "daemon_heartbeat_age_s": 12.4,
+   "last_successful_scan_at": "2026-12-15T02:07:24.780770Z",
+   "daemon_heartbeat_age_s": 15.0,
    "daemon_alive": true,
    "daemon_phase": "monitor",
-   "daemon_iteration_age_s": 15.4,
+   "daemon_iteration_age_s": 30.4,
    "daemon_loop_stalled": false,
-   "last_loop_completed_at": "2026-12-15T02:05:22.051100+00:00",
+   "last_loop_completed_at": "2026-12-15T02:07:24.780770+00:00",
    "kill_switch_active": false,
    "armed": true,
    "armed_configured": true,
@@ -1323,14 +1324,14 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-15T02:05:43.422249Z"
+    "cash_balance_usd": "2026-12-15T02:08:01.165402Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
    ],
    "daemon_backoff_s": 0.0,
    "slice_age_s": 0.0,
-   "slice_generated_at": "2026-12-15T02:05:43.422249Z"
+   "slice_generated_at": "2026-12-15T02:08:01.165402Z"
   },
   "prophetx": {
    "venue": "prophetx",
@@ -1353,13 +1354,13 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-15T02:05:22.051100Z",
-   "daemon_heartbeat_age_s": 12.4,
+   "last_successful_scan_at": "2026-12-15T02:07:24.780770Z",
+   "daemon_heartbeat_age_s": 15.0,
    "daemon_alive": true,
    "daemon_phase": "monitor",
-   "daemon_iteration_age_s": 15.4,
+   "daemon_iteration_age_s": 30.4,
    "daemon_loop_stalled": false,
-   "last_loop_completed_at": "2026-12-15T02:05:22.051100+00:00",
+   "last_loop_completed_at": "2026-12-15T02:07:24.780770+00:00",
    "kill_switch_active": false,
    "armed": true,
    "armed_configured": true,
@@ -1386,12 +1387,12 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-15T02:05:43.422249Z"
+    "cash_balance_usd": "2026-12-15T02:08:01.165402Z"
    },
    "notes": [],
    "daemon_backoff_s": 0.0,
    "slice_age_s": 0.0,
-   "slice_generated_at": "2026-12-15T02:05:43.422249Z"
+   "slice_generated_at": "2026-12-15T02:08:01.165402Z"
   },
   "novig": {
    "venue": "novig",
@@ -1494,7 +1495,7 @@
    "realized_pnl_today_usd": -1.9971,
    "realized_pnl_booked_usd": -1.9971,
    "loss_cap_usd": 10.0,
-   "loss_budget_left_usd": 8.0029,
+   "loss_budget_left_usd": 0.0064,
    "halted_by_daily_stop": false,
    "fills_today": [
     {
@@ -1596,8 +1597,8 @@
    "orders_today_by_state": {
     "FILLED": 4
    },
-   "last_successful_scan_at": "2026-12-15T02:01:40.901873Z",
-   "daemon_heartbeat_age_s": 15.8,
+   "last_successful_scan_at": "2026-12-15T02:06:23.961054Z",
+   "daemon_heartbeat_age_s": 32.7,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -1610,7 +1611,7 @@
     "open_positions": "live_trades.jsonl + live_order_recon.jsonl + live_settlements.jsonl via live_guardrails.cap_status",
     "open_stake_at_risk_usd": "live_guardrails.open_at_risk (worst case: PENDING counts at full cost)",
     "realized_pnl_booked_usd": "live_settlements.jsonl rows (settlements + exits) with pt_date == today (PT)",
-    "loss_budget_left_usd": "live_guardrails.loss_state: max(0, 10.00 + realized_today) (realized-only, Dec 14 2026)",
+    "loss_budget_left_usd": "live_guardrails.loss_state: max(0, 10.00 + min(0, realized_today) - open_at_risk) in loss_cap_mode realized_plus_open (default since Dec 14 2026 5:50 PM PT)",
     "open_at_risk_usd": "live_guardrails.open_at_risk (reported only; not part of the loss cap)",
     "fills_today": "live_trades.jsonl + live_order_recon.jsonl",
     "exits_today": "live_exits.jsonl (dry-run rows excluded)",
@@ -1624,32 +1625,32 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-15T02:01:56.739177Z"
+    "cash_balance_usd": "2026-12-15T02:06:56.615163Z"
    },
    "notes": [],
    "open_at_risk_usd": 7.9965,
    "daemon_backoff_s": 0.0,
-   "slice_age_s": 226.7,
-   "slice_generated_at": "2026-12-15T02:01:56.739177Z",
+   "slice_age_s": 64.6,
+   "slice_generated_at": "2026-12-15T02:06:56.615163Z",
    "armed_configured": true,
    "armed_state": "armed"
   }
  },
  "totals": {
-  "cash_balance_usd": 110.5419,
-  "cash_balance_usd_known_venues_only": 110.5419,
-  "open_stake_at_risk_usd": 30.3915,
-  "open_stake_at_risk_usd_known_venues_only": 30.3915,
+  "cash_balance_usd": 112.4519,
+  "cash_balance_usd_known_venues_only": 112.4519,
+  "open_stake_at_risk_usd": 24.9348,
+  "open_stake_at_risk_usd_known_venues_only": 24.9348,
   "realized_pnl_today_usd": null,
   "realized_pnl_today_usd_known_venues_only": -1.9971,
-  "open_positions": 16,
-  "open_positions_known_venues_only": 16,
+  "open_positions": 13,
+  "open_positions_known_venues_only": 13,
   "fills_today": 28,
   "fills_today_known_venues_only": 28,
-  "exits_today": 12,
-  "exits_today_known_venues_only": 12,
-  "loss_budget_left_usd_sum": 27.9522,
-  "loss_budget_left_usd_min": 0.0,
+  "exits_today": 13,
+  "exits_today_known_venues_only": 13,
+  "loss_budget_left_usd_sum": 22.7831,
+  "loss_budget_left_usd_min": 0.0064,
   "venues_reporting": [
    "kalshi",
    "polymarket_us",
