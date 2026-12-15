@@ -1,20 +1,20 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-15T16:26:56.954142Z",
+ "generated_at": "2026-12-15T16:31:57.602376Z",
  "pt_date": "2026-12-15",
  "venues": {
   "kalshi": {
    "venue": "kalshi",
    "stale": false,
    "status": "ok",
-   "cash_balance_usd": 10.0033,
+   "cash_balance_usd": 10.7283,
    "cash_detail": {
     "shards_usd": {
      "0": 0.0,
      "1": 0.0,
      "2": 0.0,
-     "3": 10.0033
+     "3": 10.7283
     },
     "shard_note": "an order spends only its own shard's cash; the bot auto-transfers between shards of this account"
    },
@@ -164,8 +164,8 @@
    "orders_today_by_state": {
     "FILLED": 1
    },
-   "last_successful_scan_at": "2026-12-15T16:26:30.929655Z",
-   "daemon_heartbeat_age_s": 26.0,
+   "last_successful_scan_at": "2026-12-15T16:31:51.422106Z",
+   "daemon_heartbeat_age_s": 6.2,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -192,7 +192,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-15T16:26:56.954142Z"
+    "cash_balance_usd": "2026-12-15T16:31:57.602376Z"
    },
    "notes": [],
    "open_at_risk_usd": 9.83,
@@ -394,8 +394,8 @@
    "orders_today_by_state": {
     "FILLED": 1
    },
-   "last_successful_scan_at": "2026-12-15T16:26:30.929655Z",
-   "daemon_heartbeat_age_s": 26.0,
+   "last_successful_scan_at": "2026-12-15T16:31:51.422106Z",
+   "daemon_heartbeat_age_s": 6.2,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -422,7 +422,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-15T16:26:56.954142Z"
+    "cash_balance_usd": "2026-12-15T16:31:57.602376Z"
    },
    "notes": [],
    "open_at_risk_usd": 9.9994,
@@ -450,7 +450,7 @@
  "invariants": {
   "pause_entries_active": true,
   "pause_entries_note": "new entries blocked; exits and hedges stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-  "last_check_at": "2026-12-15T16:26:30.396701+00:00",
+  "last_check_at": "2026-12-15T16:31:50.905637+00:00",
   "last_check_ok": false,
   "checks": {
    "positions:kalshi": "mismatch",
@@ -468,15 +468,6 @@
     "market": "b09d4cc6293d",
     "ledger_units": 0.0,
     "venue_units": 187.03,
-    "positions": [],
-    "kind": "untracked_venue_position"
-   },
-   {
-    "check": "positions",
-    "venue": "kalshi",
-    "market": "0ff8a13b1633",
-    "ledger_units": 0.0,
-    "venue_units": 5.78,
     "positions": [],
     "kind": "untracked_venue_position"
    },
@@ -604,6 +595,60 @@
      }
     ],
     "n": 7,
+    "pause_entries_written": false
+   },
+   {
+    "at": "2026-12-15T16:31:50.905637+00:00",
+    "event": "invariant_mismatch",
+    "mismatches": [
+     {
+      "check": "positions",
+      "kind": "untracked_venue_position",
+      "ledger_units": 0.0,
+      "market": "b09d4cc6293d",
+      "positions": [],
+      "venue": "kalshi",
+      "venue_units": 187.03
+     },
+     {
+      "check": "positions",
+      "kind": "untracked_venue_position",
+      "ledger_units": 0.0,
+      "market": "f3b01dfd06c8",
+      "positions": [],
+      "venue": "kalshi",
+      "venue_units": 42.53
+     },
+     {
+      "at": "2026-12-15T16:20:35.008029Z",
+      "check": "history",
+      "kind": "venue_fill_not_in_log",
+      "order": "e4f568419afb",
+      "venue": "kalshi"
+     },
+     {
+      "at": "2026-12-15T16:20:35.008029Z",
+      "check": "history",
+      "kind": "venue_fill_not_in_log",
+      "order": "e4f568419afb",
+      "venue": "kalshi"
+     },
+     {
+      "at": "2026-12-15T16:20:26.025751Z",
+      "check": "history",
+      "kind": "venue_fill_not_in_log",
+      "order": "46c7f1206f30",
+      "venue": "kalshi"
+     },
+     {
+      "at": "2026-12-15T16:14:36.38422Z",
+      "check": "history",
+      "kind": "venue_fill_not_in_log",
+      "order": "bdd23f225197",
+      "venue": "kalshi"
+     }
+    ],
+    "n": 6,
     "pause_entries_written": false
    }
   ]
