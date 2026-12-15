@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-15T22:41:56.506982Z",
+ "generated_at": "2026-12-15T22:46:56.486666Z",
  "pt_date": "2026-12-15",
  "venues": {
   "kalshi": {
@@ -206,8 +206,8 @@
    "orders_today_by_state": {
     "FILLED": 2
    },
-   "last_successful_scan_at": "2026-12-15T22:41:15.564070Z",
-   "daemon_heartbeat_age_s": 40.9,
+   "last_successful_scan_at": "2026-12-15T22:46:06.755050Z",
+   "daemon_heartbeat_age_s": 49.7,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -234,7 +234,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-15T22:41:56.506982Z"
+    "cash_balance_usd": "2026-12-15T22:46:56.486666Z"
    },
    "notes": [],
    "open_at_risk_usd": 10.0,
@@ -247,13 +247,13 @@
    "cash_balance_usd": 84.0987,
    "cash_detail": {
     "bot_usable_cash_usd": 84.0987,
-    "bot_usable_note": "trading-key subaccount cash; the bot sizes from this (never from the main wallet or trade credits)",
-    "main_cash_wallet_usd": 68.36,
-    "main_cash_wallet_note": "NOT bot-usable: separate wallet; only the management key can move it into the bot subaccount",
+    "bot_usable_note": "trading-key subaccount cash; the bot sizes from this (all main-wallet cash was swept into it Dec 15 2026 2:41 PM PT; trade credits are excluded)",
+    "main_cash_wallet_usd": 0.0,
+    "main_cash_wallet_note": "swept into the bot subaccount (counted in bot_usable_cash_usd)",
     "trade_credits_usd": 10.0,
-    "trade_credits_note": "NOT bot-usable (excluded from sizing, same as Gemini promo cash)",
+    "trade_credits_note": "NOT bot-usable: app-only promo balance; Novig API docs give no way to spend trade credits on API orders (excluded from sizing, same as Gemini promo cash)",
     "open_positions_app_usd": 9.74,
-    "app_snapshot_as_of": "2026-12-15T14:20:00-08:00"
+    "app_snapshot_as_of": "2026-12-15T14:41:00-08:00"
    },
    "open_positions": [
     {
@@ -445,8 +445,8 @@
    "orders_today_by_state": {
     "FILLED": 1
    },
-   "last_successful_scan_at": "2026-12-15T22:41:15.564070Z",
-   "daemon_heartbeat_age_s": 40.9,
+   "last_successful_scan_at": "2026-12-15T22:46:06.755050Z",
+   "daemon_heartbeat_age_s": 49.7,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -473,7 +473,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-15T22:41:56.506982Z"
+    "cash_balance_usd": "2026-12-15T22:46:56.486666Z"
    },
    "notes": [],
    "open_at_risk_usd": 9.9994,
@@ -502,7 +502,7 @@
  "invariants": {
   "pause_entries_active": false,
   "pause_entries_note": "new entries blocked; exits and hedges stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-  "last_check_at": "2026-12-15T22:41:14.986989+00:00",
+  "last_check_at": "2026-12-15T22:46:06.193608+00:00",
   "last_check_ok": true,
   "checks": {
    "positions:kalshi": "ok",
