@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "feed_id": "desk_status_feed",
- "generated_at": "2026-12-15T01:46:22.022745Z",
+ "generated_at": "2026-12-15T01:48:26.195245Z",
  "pt_date": "2026-12-14",
  "public_url": "https://raw.githubusercontent.com/wyantkevin-cell/desk-status-feed/main/desk_status_feed.json",
  "read_only": true,
@@ -14,13 +14,13 @@
  },
  "sources": {
   "box": {
-   "generated_at": "2026-12-15T01:46:22.022745Z",
+   "generated_at": "2026-12-15T01:48:26.195245Z",
    "age_s": 0.0,
    "stale": false
   },
   "laptop": {
-   "generated_at": "2026-12-15T01:41:56.608760Z",
-   "age_s": 265.4,
+   "generated_at": "2026-12-15T01:46:56.755264Z",
+   "age_s": 89.4,
    "stale": false
   }
  },
@@ -110,8 +110,8 @@
    "orders_today_by_state": {
     "FILLED": 1
    },
-   "last_successful_scan_at": "2026-12-15T01:41:13.123319Z",
-   "daemon_heartbeat_age_s": 43.5,
+   "last_successful_scan_at": "2026-12-15T01:46:08.111544Z",
+   "daemon_heartbeat_age_s": 48.6,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -138,15 +138,15 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-15T01:41:56.608760Z"
+    "cash_balance_usd": "2026-12-15T01:46:56.755264Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
    ],
    "open_at_risk_usd": 1.99,
    "daemon_backoff_s": 0.0,
-   "slice_age_s": 265.4,
-   "slice_generated_at": "2026-12-15T01:41:56.608760Z",
+   "slice_age_s": 89.4,
+   "slice_generated_at": "2026-12-15T01:46:56.755264Z",
    "armed_configured": true,
    "armed_state": "armed"
   },
@@ -154,11 +154,11 @@
    "venue": "polymarket_us",
    "stale": false,
    "status": "ok",
-   "cash_balance_usd": 19.9862,
+   "cash_balance_usd": 26.5962,
    "cash_detail": {
     "bonus_usd": 8.415,
-    "current_balance_incl_bonus_usd": 84.4012,
-    "buying_power_usd": 28.4012,
+    "current_balance_incl_bonus_usd": 87.0112,
+    "buying_power_usd": 35.0112,
     "open_orders": 0
    },
    "open_positions": [
@@ -340,28 +340,6 @@
     },
     {
      "venue": "polymarket_us",
-     "position_id": "a48196d5f3412e20",
-     "order_id": "EB00N8TG16T7",
-     "market": "Brooklyn Nets @ Detroit Pistons - h2h",
-     "side": "Brooklyn Nets",
-     "game": "Brooklyn Nets @ Detroit Pistons",
-     "pre_event": false,
-     "commence_time": "2026-12-15T00:11:00+00:00",
-     "sport": "NBA",
-     "stake_usd": 1.7981,
-     "stake_basis": "all_in_incl_fee",
-     "entry_price": 0.17,
-     "fee_usd": null,
-     "fee_est_usd": 0.16,
-     "fill_state": "FILLED",
-     "opened_at": "2026-12-15T00:47:03.031002+00:00",
-     "cost_logged_usd": 1.7981,
-     "evidence": "live_trades.jsonl + live_order_recon.jsonl",
-     "closed_fraction": 0.0,
-     "at_risk_usd": 1.7981
-    },
-    {
-     "venue": "polymarket_us",
      "position_id": "94538a7902273c8c",
      "order_id": "EB0HXXG016MW",
      "market": "Washington Wizards @ Boston Celtics - h2h",
@@ -449,10 +427,10 @@
      "at_risk_usd": 1.778
     }
    ],
-   "open_positions_count": 13,
-   "open_stake_at_risk_usd": 22.2153,
+   "open_positions_count": 12,
+   "open_stake_at_risk_usd": 20.4172,
    "realized_pnl_today_usd": null,
-   "realized_pnl_booked_usd": 2.7362,
+   "realized_pnl_booked_usd": 5.1669,
    "loss_cap_usd": 10.0,
    "loss_budget_left_usd": 0.0,
    "halted_by_daily_stop": false,
@@ -832,6 +810,25 @@
      "side": "Sabres",
      "pre_event": false,
      "evidence": "live_exits.jsonl"
+    },
+    {
+     "venue": "polymarket_us",
+     "exit_id": "8791c0bb8bf042ba",
+     "position_id": "a48196d5f3412e20",
+     "at": "2026-12-15T01:46:18.341747+00:00",
+     "mode": "swing",
+     "kind": "swing_exit",
+     "tier": "lt25",
+     "result": "exit_sent",
+     "state": "filled",
+     "filled_units": 10.0,
+     "net_proceeds_usd": 4.2288,
+     "realized_pnl_usd": 2.4307,
+     "mechanism": "sell_intent",
+     "market": "Brooklyn Nets @ Detroit Pistons - h2h",
+     "side": "Brooklyn Nets",
+     "pre_event": false,
+     "evidence": "live_exits.jsonl"
     }
    ],
    "settlements_today": [
@@ -858,19 +855,31 @@
      "market": "Buffalo Sabres @ Ottawa Senators - h2h",
      "side": "Sabres",
      "evidence": "live_settlements.jsonl"
+    },
+    {
+     "venue": "polymarket_us",
+     "position_id": "a48196d5f3412e20",
+     "kind": "exit",
+     "pnl_usd": 2.4307,
+     "fee_usd": null,
+     "result": null,
+     "settled_at": null,
+     "market": "Brooklyn Nets @ Detroit Pistons - h2h",
+     "side": "Brooklyn Nets",
+     "evidence": "live_settlements.jsonl"
     }
    ],
    "orders_today_by_state": {
     "FILLED": 13,
     "UNFILLED": 5
    },
-   "last_successful_scan_at": "2026-12-15T01:46:12.072223Z",
-   "daemon_heartbeat_age_s": -0.0,
+   "last_successful_scan_at": "2026-12-15T01:48:04.940332Z",
+   "daemon_heartbeat_age_s": 4.2,
    "daemon_alive": true,
    "daemon_phase": "monitor",
-   "daemon_iteration_age_s": 4.0,
+   "daemon_iteration_age_s": 15.3,
    "daemon_loop_stalled": false,
-   "last_loop_completed_at": "2026-12-15T01:46:12.072223+00:00",
+   "last_loop_completed_at": "2026-12-15T01:48:04.940332+00:00",
    "kill_switch_active": false,
    "armed": true,
    "armed_configured": true,
@@ -897,14 +906,14 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-15T01:46:22.022745Z"
+    "cash_balance_usd": "2026-12-15T01:48:26.195245Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
    ],
    "daemon_backoff_s": 0.0,
    "slice_age_s": 0.0,
-   "slice_generated_at": "2026-12-15T01:46:22.022745Z"
+   "slice_generated_at": "2026-12-15T01:48:26.195245Z"
   },
   "prophetx": {
    "venue": "prophetx",
@@ -927,13 +936,13 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-15T01:46:12.072223Z",
-   "daemon_heartbeat_age_s": -0.0,
+   "last_successful_scan_at": "2026-12-15T01:48:04.940332Z",
+   "daemon_heartbeat_age_s": 4.2,
    "daemon_alive": true,
    "daemon_phase": "monitor",
-   "daemon_iteration_age_s": 4.0,
+   "daemon_iteration_age_s": 15.3,
    "daemon_loop_stalled": false,
-   "last_loop_completed_at": "2026-12-15T01:46:12.072223+00:00",
+   "last_loop_completed_at": "2026-12-15T01:48:04.940332+00:00",
    "kill_switch_active": false,
    "armed": true,
    "armed_configured": true,
@@ -960,12 +969,12 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-15T01:46:22.022745Z"
+    "cash_balance_usd": "2026-12-15T01:48:26.195245Z"
    },
    "notes": [],
    "daemon_backoff_s": 0.0,
    "slice_age_s": 0.0,
-   "slice_generated_at": "2026-12-15T01:46:22.022745Z"
+   "slice_generated_at": "2026-12-15T01:48:26.195245Z"
   },
   "novig": {
    "venue": "novig",
@@ -1170,8 +1179,8 @@
    "orders_today_by_state": {
     "FILLED": 4
    },
-   "last_successful_scan_at": "2026-12-15T01:41:13.123319Z",
-   "daemon_heartbeat_age_s": 43.5,
+   "last_successful_scan_at": "2026-12-15T01:46:08.111544Z",
+   "daemon_heartbeat_age_s": 48.6,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -1198,30 +1207,30 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-15T01:41:56.608760Z"
+    "cash_balance_usd": "2026-12-15T01:46:56.755264Z"
    },
    "notes": [],
    "open_at_risk_usd": 7.9965,
    "daemon_backoff_s": 0.0,
-   "slice_age_s": 265.4,
-   "slice_generated_at": "2026-12-15T01:41:56.608760Z",
+   "slice_age_s": 89.4,
+   "slice_generated_at": "2026-12-15T01:46:56.755264Z",
    "armed_configured": true,
    "armed_state": "armed"
   }
  },
  "totals": {
-  "cash_balance_usd": 91.8019,
-  "cash_balance_usd_known_venues_only": 91.8019,
-  "open_stake_at_risk_usd": 32.2018,
-  "open_stake_at_risk_usd_known_venues_only": 32.2018,
+  "cash_balance_usd": 98.4119,
+  "cash_balance_usd_known_venues_only": 98.4119,
+  "open_stake_at_risk_usd": 30.4037,
+  "open_stake_at_risk_usd_known_venues_only": 30.4037,
   "realized_pnl_today_usd": null,
   "realized_pnl_today_usd_known_venues_only": -1.9971,
-  "open_positions": 18,
-  "open_positions_known_venues_only": 18,
+  "open_positions": 17,
+  "open_positions_known_venues_only": 17,
   "fills_today": 18,
   "fills_today_known_venues_only": 18,
-  "exits_today": 6,
-  "exits_today_known_venues_only": 6,
+  "exits_today": 7,
+  "exits_today_known_venues_only": 7,
   "loss_budget_left_usd_sum": 27.9522,
   "loss_budget_left_usd_min": 0.0,
   "venues_reporting": [
