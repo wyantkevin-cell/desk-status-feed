@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "feed_id": "desk_status_feed",
- "generated_at": "2026-12-15T05:43:40.375001Z",
+ "generated_at": "2026-12-15T05:45:45.514566Z",
  "pt_date": "2026-12-14",
  "public_url": "https://raw.githubusercontent.com/wyantkevin-cell/desk-status-feed/main/desk_status_feed.json",
  "read_only": true,
@@ -14,13 +14,13 @@
  },
  "sources": {
   "box": {
-   "generated_at": "2026-12-15T05:43:40.375001Z",
+   "generated_at": "2026-12-15T05:45:45.514566Z",
    "age_s": 0.0,
    "stale": false
   },
   "laptop": {
    "generated_at": "2026-12-15T05:41:56.913745Z",
-   "age_s": 103.5,
+   "age_s": 228.6,
    "stale": false
   }
  },
@@ -321,7 +321,7 @@
    "notes": [],
    "open_at_risk_usd": 7.89,
    "daemon_backoff_s": 0.0,
-   "slice_age_s": 103.5,
+   "slice_age_s": 228.6,
    "slice_generated_at": "2026-12-15T05:41:56.913745Z",
    "armed_configured": true,
    "armed_state": "armed"
@@ -403,36 +403,14 @@
      "evidence": "live_trades.jsonl + live_order_recon.jsonl",
      "closed_fraction": 0.0,
      "at_risk_usd": 0.13
-    },
-    {
-     "venue": "polymarket_us",
-     "position_id": "13dec3c1614245c4",
-     "order_id": "EB2NFHW016T9",
-     "market": "New Orleans Pelicans @ Los Angeles Lakers - h2h",
-     "side": "New Orleans Pelicans",
-     "game": "New Orleans Pelicans @ Los Angeles Lakers",
-     "pre_event": false,
-     "commence_time": "2026-12-15T03:11:00+00:00",
-     "sport": "NBA",
-     "stake_usd": 1.82,
-     "stake_basis": "all_in_incl_fee",
-     "entry_price": 0.24,
-     "fee_usd": 0.14,
-     "fee_est_usd": null,
-     "fill_state": "FILLED",
-     "opened_at": "2026-12-15T03:52:21.123781+00:00",
-     "cost_logged_usd": 1.7687,
-     "evidence": "live_trades.jsonl + live_order_recon.jsonl",
-     "closed_fraction": 0.0,
-     "at_risk_usd": 1.82
     }
    ],
-   "open_positions_count": 4,
-   "open_stake_at_risk_usd": 5.7975,
-   "realized_pnl_today_usd": null,
-   "realized_pnl_booked_usd": 8.945,
+   "open_positions_count": 3,
+   "open_stake_at_risk_usd": 3.9775,
+   "realized_pnl_today_usd": 7.125,
+   "realized_pnl_booked_usd": 7.125,
    "loss_cap_usd": 10.0,
-   "loss_budget_left_usd": 4.2025,
+   "loss_budget_left_usd": 6.0225,
    "halted_by_daily_stop": false,
    "fills_today": [
     {
@@ -1943,6 +1921,18 @@
      "market": "Buffalo Sabres @ Ottawa Senators - h2h",
      "side": "Sabres",
      "evidence": "live_settlements.jsonl"
+    },
+    {
+     "venue": "polymarket_us",
+     "position_id": "13dec3c1614245c4",
+     "kind": "settlement",
+     "pnl_usd": -1.82,
+     "fee_usd": null,
+     "result": null,
+     "settled_at": "2026-12-15T05:34:50.009892+00:00",
+     "market": "New Orleans Pelicans @ Los Angeles Lakers - h2h",
+     "side": "New Orleans Pelicans",
+     "evidence": "live_settlements.jsonl"
     }
    ],
    "orders_today_by_state": {
@@ -1950,17 +1940,17 @@
     "UNFILLED": 10,
     "PARTIAL": 3
    },
-   "last_successful_scan_at": "2026-12-15T05:23:20.561819Z",
-   "daemon_heartbeat_age_s": 1129.2,
-   "daemon_alive": false,
+   "last_successful_scan_at": "2026-12-15T05:44:28.614576Z",
+   "daemon_heartbeat_age_s": 1.9,
+   "daemon_alive": true,
    "daemon_phase": "monitor",
-   "daemon_iteration_age_s": 1213.8,
-   "daemon_loop_stalled": true,
-   "last_loop_completed_at": "2026-12-15T05:23:20.561819+00:00",
+   "daemon_iteration_age_s": 70.9,
+   "daemon_loop_stalled": false,
+   "last_loop_completed_at": "2026-12-15T05:44:28.614576+00:00",
    "kill_switch_active": false,
-   "armed": false,
+   "armed": true,
    "armed_configured": true,
-   "armed_state": "armed_but_daemon_down",
+   "armed_state": "armed",
    "modes_armed": [
     "seq_leg",
     "swing"
@@ -1976,7 +1966,7 @@
     "exits_today": "live_exits.jsonl (dry-run rows excluded)",
     "settlements_today": "live_settlements.jsonl",
     "orders_today_by_state": "live_trades.jsonl via cap_status",
-    "realized_pnl_today_usd": "null: this venue's settlements are not booked by the live layer, so unsettled filled positions may be missing",
+    "realized_pnl_today_usd": "same as realized_pnl_booked_usd (settlement booking verified, or no unsettled filled position)",
     "cash_balance_usd": "GET api.polymarket.us/v1/account/balances displayedCash (read-only)",
     "last_successful_scan_at": "daemon_heartbeat.json last_cycle (backoff 0) else newest cycle/idle event in daemon.log",
     "armed": "armed = LIVE_ARMED file lists the venue AND no kill switch AND daemon pid alive AND heartbeat < 180s old; armed_configured = the LIVE_ARMED file alone; armed_state names the failing condition",
@@ -1984,15 +1974,13 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-15T05:43:40.375001Z"
+    "cash_balance_usd": "2026-12-15T05:45:45.514566Z"
    },
-   "notes": [
-    "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
-   ],
-   "open_at_risk_usd": 5.7975,
+   "notes": [],
+   "open_at_risk_usd": 3.9775,
    "daemon_backoff_s": 0.0,
    "slice_age_s": 0.0,
-   "slice_generated_at": "2026-12-15T05:43:40.375001Z"
+   "slice_generated_at": "2026-12-15T05:45:45.514566Z"
   },
   "prophetx": {
    "venue": "prophetx",
@@ -2015,17 +2003,17 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-15T05:23:20.561819Z",
-   "daemon_heartbeat_age_s": 1129.2,
-   "daemon_alive": false,
+   "last_successful_scan_at": "2026-12-15T05:44:28.614576Z",
+   "daemon_heartbeat_age_s": 1.9,
+   "daemon_alive": true,
    "daemon_phase": "monitor",
-   "daemon_iteration_age_s": 1213.8,
-   "daemon_loop_stalled": true,
-   "last_loop_completed_at": "2026-12-15T05:23:20.561819+00:00",
+   "daemon_iteration_age_s": 70.9,
+   "daemon_loop_stalled": false,
+   "last_loop_completed_at": "2026-12-15T05:44:28.614576+00:00",
    "kill_switch_active": false,
-   "armed": false,
+   "armed": true,
    "armed_configured": true,
-   "armed_state": "armed_but_daemon_down",
+   "armed_state": "armed",
    "modes_armed": [
     "seq_leg",
     "swing"
@@ -2049,13 +2037,13 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-15T05:43:40.375001Z"
+    "cash_balance_usd": "2026-12-15T05:45:45.514566Z"
    },
    "notes": [],
    "open_at_risk_usd": 0.0,
    "daemon_backoff_s": 0.0,
    "slice_age_s": 0.0,
-   "slice_generated_at": "2026-12-15T05:43:40.375001Z"
+   "slice_generated_at": "2026-12-15T05:45:45.514566Z"
   },
   "novig": {
    "venue": "novig",
@@ -2377,7 +2365,7 @@
    "notes": [],
    "open_at_risk_usd": 8.0027,
    "daemon_backoff_s": 0.0,
-   "slice_age_s": 103.5,
+   "slice_age_s": 228.6,
    "slice_generated_at": "2026-12-15T05:41:56.913745Z",
    "armed_configured": true,
    "armed_state": "armed"
@@ -2386,17 +2374,17 @@
  "totals": {
   "cash_balance_usd": 94.1758,
   "cash_balance_usd_known_venues_only": 94.1758,
-  "open_stake_at_risk_usd": 21.6902,
-  "open_stake_at_risk_usd_known_venues_only": 21.6902,
-  "realized_pnl_today_usd": null,
-  "realized_pnl_today_usd_known_venues_only": 0.0122,
-  "open_positions": 14,
-  "open_positions_known_venues_only": 14,
+  "open_stake_at_risk_usd": 19.8702,
+  "open_stake_at_risk_usd_known_venues_only": 19.8702,
+  "realized_pnl_today_usd": 7.1372,
+  "realized_pnl_today_usd_known_venues_only": 7.1372,
+  "open_positions": 13,
+  "open_positions_known_venues_only": 13,
   "fills_today": 40,
   "fills_today_known_venues_only": 40,
   "exits_today": 20,
   "exits_today_known_venues_only": 20,
-  "loss_budget_left_usd_sum": 16.3127,
+  "loss_budget_left_usd_sum": 18.1327,
   "loss_budget_left_usd_min": 0.0002,
   "venues_reporting": [
    "kalshi",
@@ -2464,7 +2452,7 @@
   "box": {
    "pause_entries_active": true,
    "pause_entries_note": "new entries blocked; exits and hedges stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-   "last_check_at": "2026-12-15T05:23:26.563419+00:00",
+   "last_check_at": "2026-12-15T05:44:34.616569+00:00",
    "last_check_ok": true,
    "checks": {
     "positions:gemini": "ok",
