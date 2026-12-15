@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-15T01:31:56.612261Z",
+ "generated_at": "2026-12-15T01:36:56.643891Z",
  "pt_date": "2026-12-14",
  "venues": {
   "kalshi": {
@@ -47,7 +47,7 @@
    "realized_pnl_today_usd": null,
    "realized_pnl_booked_usd": -0.0507,
    "loss_cap_usd": 10.0,
-   "loss_budget_left_usd": 7.9593,
+   "loss_budget_left_usd": 9.9493,
    "halted_by_daily_stop": false,
    "fills_today": [
     {
@@ -89,8 +89,8 @@
    "orders_today_by_state": {
     "FILLED": 1
    },
-   "last_successful_scan_at": "2026-12-15T01:31:29.070755Z",
-   "daemon_heartbeat_age_s": 27.5,
+   "last_successful_scan_at": "2026-12-15T01:36:41.150203Z",
+   "daemon_heartbeat_age_s": 15.5,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -103,7 +103,8 @@
     "open_positions": "live_trades.jsonl + live_order_recon.jsonl + live_settlements.jsonl via live_guardrails.cap_status",
     "open_stake_at_risk_usd": "live_guardrails.open_at_risk (worst case: PENDING counts at full cost)",
     "realized_pnl_booked_usd": "live_settlements.jsonl rows (settlements + exits) with pt_date == today (PT)",
-    "loss_budget_left_usd": "live_guardrails.loss_state: 10.00 + realized - open_at_risk (never below 0)",
+    "loss_budget_left_usd": "live_guardrails.loss_state: max(0, 10.00 + realized_today) (realized-only, Dec 14 2026)",
+    "open_at_risk_usd": "live_guardrails.open_at_risk (reported only; not part of the loss cap)",
     "fills_today": "live_trades.jsonl + live_order_recon.jsonl",
     "exits_today": "live_exits.jsonl (dry-run rows excluded)",
     "settlements_today": "live_settlements.jsonl",
@@ -116,11 +117,12 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-15T01:31:56.612261Z"
+    "cash_balance_usd": "2026-12-15T01:36:56.643891Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
    ],
+   "open_at_risk_usd": 1.99,
    "daemon_backoff_s": 0.0
   },
   "novig": {
@@ -224,7 +226,7 @@
    "realized_pnl_today_usd": -1.9971,
    "realized_pnl_booked_usd": -1.9971,
    "loss_cap_usd": 10.0,
-   "loss_budget_left_usd": 0.0064,
+   "loss_budget_left_usd": 8.0029,
    "halted_by_daily_stop": false,
    "fills_today": [
     {
@@ -326,8 +328,8 @@
    "orders_today_by_state": {
     "FILLED": 4
    },
-   "last_successful_scan_at": "2026-12-15T01:31:29.070755Z",
-   "daemon_heartbeat_age_s": 27.5,
+   "last_successful_scan_at": "2026-12-15T01:36:41.150203Z",
+   "daemon_heartbeat_age_s": 15.5,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -340,7 +342,8 @@
     "open_positions": "live_trades.jsonl + live_order_recon.jsonl + live_settlements.jsonl via live_guardrails.cap_status",
     "open_stake_at_risk_usd": "live_guardrails.open_at_risk (worst case: PENDING counts at full cost)",
     "realized_pnl_booked_usd": "live_settlements.jsonl rows (settlements + exits) with pt_date == today (PT)",
-    "loss_budget_left_usd": "live_guardrails.loss_state: 10.00 + realized - open_at_risk (never below 0)",
+    "loss_budget_left_usd": "live_guardrails.loss_state: max(0, 10.00 + realized_today) (realized-only, Dec 14 2026)",
+    "open_at_risk_usd": "live_guardrails.open_at_risk (reported only; not part of the loss cap)",
     "fills_today": "live_trades.jsonl + live_order_recon.jsonl",
     "exits_today": "live_exits.jsonl (dry-run rows excluded)",
     "settlements_today": "live_settlements.jsonl",
@@ -353,9 +356,10 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-15T01:31:56.612261Z"
+    "cash_balance_usd": "2026-12-15T01:36:56.643891Z"
    },
    "notes": [],
+   "open_at_risk_usd": 7.9965,
    "daemon_backoff_s": 0.0
   }
  }
