@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "feed_id": "desk_status_feed",
- "generated_at": "2026-12-15T01:32:00.209982Z",
+ "generated_at": "2026-12-15T01:37:05.007137Z",
  "pt_date": "2026-12-14",
  "public_url": "https://raw.githubusercontent.com/wyantkevin-cell/desk-status-feed/main/desk_status_feed.json",
  "read_only": true,
@@ -14,13 +14,13 @@
  },
  "sources": {
   "box": {
-   "generated_at": "2026-12-15T01:32:00.209982Z",
+   "generated_at": "2026-12-15T01:37:05.007137Z",
    "age_s": 0.0,
    "stale": false
   },
   "laptop": {
-   "generated_at": "2026-12-15T01:31:56.612261Z",
-   "age_s": 3.6,
+   "generated_at": "2026-12-15T01:36:56.643891Z",
+   "age_s": 8.4,
    "stale": false
   }
  },
@@ -68,7 +68,7 @@
    "realized_pnl_today_usd": null,
    "realized_pnl_booked_usd": -0.0507,
    "loss_cap_usd": 10.0,
-   "loss_budget_left_usd": 7.9593,
+   "loss_budget_left_usd": 9.9493,
    "halted_by_daily_stop": false,
    "fills_today": [
     {
@@ -110,8 +110,8 @@
    "orders_today_by_state": {
     "FILLED": 1
    },
-   "last_successful_scan_at": "2026-12-15T01:31:29.070755Z",
-   "daemon_heartbeat_age_s": 27.5,
+   "last_successful_scan_at": "2026-12-15T01:36:41.150203Z",
+   "daemon_heartbeat_age_s": 15.5,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -124,7 +124,8 @@
     "open_positions": "live_trades.jsonl + live_order_recon.jsonl + live_settlements.jsonl via live_guardrails.cap_status",
     "open_stake_at_risk_usd": "live_guardrails.open_at_risk (worst case: PENDING counts at full cost)",
     "realized_pnl_booked_usd": "live_settlements.jsonl rows (settlements + exits) with pt_date == today (PT)",
-    "loss_budget_left_usd": "live_guardrails.loss_state: 10.00 + realized - open_at_risk (never below 0)",
+    "loss_budget_left_usd": "live_guardrails.loss_state: max(0, 10.00 + realized_today) (realized-only, Dec 14 2026)",
+    "open_at_risk_usd": "live_guardrails.open_at_risk (reported only; not part of the loss cap)",
     "fills_today": "live_trades.jsonl + live_order_recon.jsonl",
     "exits_today": "live_exits.jsonl (dry-run rows excluded)",
     "settlements_today": "live_settlements.jsonl",
@@ -137,14 +138,15 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-15T01:31:56.612261Z"
+    "cash_balance_usd": "2026-12-15T01:36:56.643891Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
    ],
+   "open_at_risk_usd": 1.99,
    "daemon_backoff_s": 0.0,
-   "slice_age_s": 3.6,
-   "slice_generated_at": "2026-12-15T01:31:56.612261Z",
+   "slice_age_s": 8.4,
+   "slice_generated_at": "2026-12-15T01:36:56.643891Z",
    "armed_configured": true,
    "armed_state": "armed"
   },
@@ -820,13 +822,13 @@
     "FILLED": 12,
     "UNFILLED": 5
    },
-   "last_successful_scan_at": "2026-12-15T01:31:46.584175Z",
-   "daemon_heartbeat_age_s": 7.6,
+   "last_successful_scan_at": "2026-12-15T01:36:59.263158Z",
+   "daemon_heartbeat_age_s": -0.3,
    "daemon_alive": true,
    "daemon_phase": "cycle",
-   "daemon_iteration_age_s": 7.6,
+   "daemon_iteration_age_s": -0.3,
    "daemon_loop_stalled": false,
-   "last_loop_completed_at": "2026-12-15T01:31:46.584175+00:00",
+   "last_loop_completed_at": "2026-12-15T01:36:59.263158+00:00",
    "kill_switch_active": false,
    "armed": true,
    "armed_configured": true,
@@ -853,14 +855,14 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-15T01:32:00.209982Z"
+    "cash_balance_usd": "2026-12-15T01:37:05.007137Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
    ],
    "daemon_backoff_s": 0.0,
    "slice_age_s": 0.0,
-   "slice_generated_at": "2026-12-15T01:32:00.209982Z"
+   "slice_generated_at": "2026-12-15T01:37:05.007137Z"
   },
   "prophetx": {
    "venue": "prophetx",
@@ -883,13 +885,13 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-15T01:31:46.584175Z",
-   "daemon_heartbeat_age_s": 7.6,
+   "last_successful_scan_at": "2026-12-15T01:36:59.263158Z",
+   "daemon_heartbeat_age_s": -0.3,
    "daemon_alive": true,
    "daemon_phase": "cycle",
-   "daemon_iteration_age_s": 7.6,
+   "daemon_iteration_age_s": -0.3,
    "daemon_loop_stalled": false,
-   "last_loop_completed_at": "2026-12-15T01:31:46.584175+00:00",
+   "last_loop_completed_at": "2026-12-15T01:36:59.263158+00:00",
    "kill_switch_active": false,
    "armed": true,
    "armed_configured": true,
@@ -916,12 +918,12 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-15T01:32:00.209982Z"
+    "cash_balance_usd": "2026-12-15T01:37:05.007137Z"
    },
    "notes": [],
    "daemon_backoff_s": 0.0,
    "slice_age_s": 0.0,
-   "slice_generated_at": "2026-12-15T01:32:00.209982Z"
+   "slice_generated_at": "2026-12-15T01:37:05.007137Z"
   },
   "novig": {
    "venue": "novig",
@@ -1024,7 +1026,7 @@
    "realized_pnl_today_usd": -1.9971,
    "realized_pnl_booked_usd": -1.9971,
    "loss_cap_usd": 10.0,
-   "loss_budget_left_usd": 0.0064,
+   "loss_budget_left_usd": 8.0029,
    "halted_by_daily_stop": false,
    "fills_today": [
     {
@@ -1126,8 +1128,8 @@
    "orders_today_by_state": {
     "FILLED": 4
    },
-   "last_successful_scan_at": "2026-12-15T01:31:29.070755Z",
-   "daemon_heartbeat_age_s": 27.5,
+   "last_successful_scan_at": "2026-12-15T01:36:41.150203Z",
+   "daemon_heartbeat_age_s": 15.5,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -1140,7 +1142,8 @@
     "open_positions": "live_trades.jsonl + live_order_recon.jsonl + live_settlements.jsonl via live_guardrails.cap_status",
     "open_stake_at_risk_usd": "live_guardrails.open_at_risk (worst case: PENDING counts at full cost)",
     "realized_pnl_booked_usd": "live_settlements.jsonl rows (settlements + exits) with pt_date == today (PT)",
-    "loss_budget_left_usd": "live_guardrails.loss_state: 10.00 + realized - open_at_risk (never below 0)",
+    "loss_budget_left_usd": "live_guardrails.loss_state: max(0, 10.00 + realized_today) (realized-only, Dec 14 2026)",
+    "open_at_risk_usd": "live_guardrails.open_at_risk (reported only; not part of the loss cap)",
     "fills_today": "live_trades.jsonl + live_order_recon.jsonl",
     "exits_today": "live_exits.jsonl (dry-run rows excluded)",
     "settlements_today": "live_settlements.jsonl",
@@ -1153,12 +1156,13 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-15T01:31:56.612261Z"
+    "cash_balance_usd": "2026-12-15T01:36:56.643891Z"
    },
    "notes": [],
+   "open_at_risk_usd": 7.9965,
    "daemon_backoff_s": 0.0,
-   "slice_age_s": 3.6,
-   "slice_generated_at": "2026-12-15T01:31:56.612261Z",
+   "slice_age_s": 8.4,
+   "slice_generated_at": "2026-12-15T01:36:56.643891Z",
    "armed_configured": true,
    "armed_state": "armed"
   }
@@ -1176,7 +1180,7 @@
   "fills_today_known_venues_only": 17,
   "exits_today": 6,
   "exits_today_known_venues_only": 6,
-  "loss_budget_left_usd_sum": 17.9657,
+  "loss_budget_left_usd_sum": 27.9522,
   "loss_budget_left_usd_min": 0.0,
   "venues_reporting": [
    "kalshi",
