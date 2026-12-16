@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-16T04:01:56.896965Z",
+ "generated_at": "2026-12-16T04:06:56.946043Z",
  "pt_date": "2026-12-15",
  "venues": {
   "kalshi": {
@@ -223,8 +223,8 @@
    "orders_today_by_state": {
     "FILLED": 2
    },
-   "last_successful_scan_at": "2026-12-16T04:00:57.683460Z",
-   "daemon_heartbeat_age_s": 59.2,
+   "last_successful_scan_at": "2026-12-16T04:06:13.960481Z",
+   "daemon_heartbeat_age_s": 43.0,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -251,7 +251,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-16T04:01:56.896965Z"
+    "cash_balance_usd": "2026-12-16T04:06:56.946043Z"
    },
    "notes": [],
    "open_at_risk_usd": 0.0,
@@ -462,8 +462,8 @@
    "orders_today_by_state": {
     "FILLED": 1
    },
-   "last_successful_scan_at": "2026-12-16T04:00:57.683460Z",
-   "daemon_heartbeat_age_s": 59.2,
+   "last_successful_scan_at": "2026-12-16T04:06:13.960481Z",
+   "daemon_heartbeat_age_s": 43.0,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -490,7 +490,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-16T04:01:56.896965Z"
+    "cash_balance_usd": "2026-12-16T04:06:56.946043Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
@@ -521,96 +521,31 @@
  "invariants": {
   "pause_entries_active": true,
   "pause_entries_note": "new entries blocked; exits and hedges stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-  "last_check_at": "2026-12-16T04:00:56.904919+00:00",
-  "last_check_ok": true,
+  "last_check_at": "2026-12-16T04:06:13.411059+00:00",
+  "last_check_ok": false,
   "checks": {
    "positions:kalshi": "ok",
    "history:kalshi": "ok",
-   "positions:novig": "ok",
+   "positions:novig": "mismatch",
    "history:novig": "ok",
    "opposite_sides": "ok",
    "stakes": "ok",
    "worst_case": "ok"
   },
-  "mismatches": [],
-  "last_alerts": [
+  "mismatches": [
    {
-    "at": "2026-12-15T16:33:54.755709+00:00",
-    "event": "invariant_mismatch",
-    "mismatches": [
-     {
-      "check": "positions",
-      "kind": "untracked_venue_position",
-      "ledger_units": 0.0,
-      "market": "b09d4cc6293d",
-      "positions": [],
-      "venue": "kalshi",
-      "venue_units": 187.03
-     },
-     {
-      "check": "positions",
-      "kind": "untracked_venue_position",
-      "ledger_units": 0.0,
-      "market": "0ff8a13b1633",
-      "positions": [],
-      "venue": "kalshi",
-      "venue_units": 2.88
-     },
-     {
-      "check": "positions",
-      "kind": "untracked_venue_position",
-      "ledger_units": 0.0,
-      "market": "f3b01dfd06c8",
-      "positions": [],
-      "venue": "kalshi",
-      "venue_units": 42.53
-     },
-     {
-      "at": "2026-12-15T16:32:19.282448Z",
-      "check": "history",
-      "kind": "venue_fill_not_in_log",
-      "order": "a2d74ebac611",
-      "venue": "kalshi"
-     },
-     {
-      "at": "2026-12-15T16:30:53.962988Z",
-      "check": "history",
-      "kind": "venue_fill_not_in_log",
-      "order": "1c1a14e02373",
-      "venue": "kalshi"
-     },
-     {
-      "at": "2026-12-15T16:20:35.008029Z",
-      "check": "history",
-      "kind": "venue_fill_not_in_log",
-      "order": "e4f568419afb",
-      "venue": "kalshi"
-     },
-     {
-      "at": "2026-12-15T16:20:35.008029Z",
-      "check": "history",
-      "kind": "venue_fill_not_in_log",
-      "order": "e4f568419afb",
-      "venue": "kalshi"
-     },
-     {
-      "at": "2026-12-15T16:20:26.025751Z",
-      "check": "history",
-      "kind": "venue_fill_not_in_log",
-      "order": "46c7f1206f30",
-      "venue": "kalshi"
-     },
-     {
-      "at": "2026-12-15T16:14:36.38422Z",
-      "check": "history",
-      "kind": "venue_fill_not_in_log",
-      "order": "bdd23f225197",
-      "venue": "kalshi"
-     }
+    "check": "positions",
+    "venue": "novig",
+    "market": "eaf15c5c8fb6",
+    "ledger_units": 2775.0,
+    "venue_units": 0.0,
+    "positions": [
+     "69aef925be5a"
     ],
-    "n": 9,
-    "pause_entries_written": false
-   },
+    "kind": "size_mismatch"
+   }
+  ],
+  "last_alerts": [
    {
     "at": "2026-12-15T16:47:42.754889+00:00",
     "event": "invariant_mismatch",
@@ -738,6 +673,25 @@
     ],
     "n": 1,
     "pause_entries_written": true
+   },
+   {
+    "at": "2026-12-16T04:02:59.725779+00:00",
+    "event": "invariant_mismatch",
+    "mismatches": [
+     {
+      "check": "positions",
+      "kind": "size_mismatch",
+      "ledger_units": 2775.0,
+      "market": "eaf15c5c8fb6",
+      "positions": [
+       "69aef925be5a"
+      ],
+      "venue": "novig",
+      "venue_units": 0.0
+     }
+    ],
+    "n": 1,
+    "pause_entries_written": false
    }
   ]
  }
