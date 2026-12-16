@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "feed_id": "desk_status_feed",
- "generated_at": "2026-12-16T01:31:35.065710Z",
+ "generated_at": "2026-12-16T01:33:40.600676Z",
  "pt_date": "2026-12-15",
  "public_url": "https://raw.githubusercontent.com/wyantkevin-cell/desk-status-feed/main/desk_status_feed.json",
  "read_only": true,
@@ -14,13 +14,13 @@
  },
  "sources": {
   "box": {
-   "generated_at": "2026-12-16T01:31:35.065710Z",
+   "generated_at": "2026-12-16T01:33:40.600676Z",
    "age_s": 0.0,
    "stale": false
   },
   "laptop": {
-   "generated_at": "2026-12-16T01:26:56.698399Z",
-   "age_s": 278.4,
+   "generated_at": "2026-12-16T01:31:56.851296Z",
+   "age_s": 103.7,
    "stale": false
   }
  },
@@ -247,8 +247,8 @@
    "orders_today_by_state": {
     "FILLED": 2
    },
-   "last_successful_scan_at": "2026-12-16T01:26:14.687099Z",
-   "daemon_heartbeat_age_s": 42.0,
+   "last_successful_scan_at": "2026-12-16T01:31:36.163108Z",
+   "daemon_heartbeat_age_s": 20.7,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -275,15 +275,15 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-16T01:26:56.698399Z"
+    "cash_balance_usd": "2026-12-16T01:31:56.851296Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
    ],
    "open_at_risk_usd": 6.07,
    "daemon_backoff_s": 0.0,
-   "slice_age_s": 278.4,
-   "slice_generated_at": "2026-12-16T01:26:56.698399Z",
+   "slice_age_s": 103.7,
+   "slice_generated_at": "2026-12-16T01:31:56.851296Z",
    "armed_configured": true,
    "armed_state": "armed"
   },
@@ -291,14 +291,14 @@
    "venue": "polymarket_us",
    "stale": false,
    "status": "ok",
-   "cash_balance_usd": 58.6693,
+   "cash_balance_usd": 54.9205,
    "cash_detail": {
-    "available_buying_power_usd": 58.6693,
-    "displayed_cash_usd": 58.6693,
+    "available_buying_power_usd": 54.9205,
+    "displayed_cash_usd": 54.9205,
     "bonus_usd": 0.0,
     "open_orders": 0,
     "api_current_balance_not_published": "API currentBalance does not match the app; ignored",
-    "portfolio_est_usd": 64.5868,
+    "portfolio_est_usd": 62.6468,
     "portfolio_est_note": "estimate = available + open stake at cost; the app's portfolio marks positions to market"
    },
    "open_positions": [
@@ -370,33 +370,77 @@
     },
     {
      "venue": "polymarket_us",
-     "position_id": "e8018bafa5ccf79c",
-     "order_id": "EBJPBDN016TG",
-     "market": "Siena Saints @ Monmouth Hawks - h2h",
-     "side": "Monmouth",
-     "game": "Siena Saints @ Monmouth Hawks",
+     "position_id": "1d08d91c6f040493",
+     "order_id": "EBN8YBBG16TR",
+     "market": "UC San Diego Tritons @ St. Thomas (MN) Tommies - h2h",
+     "side": "UC San Diego",
+     "game": "UC San Diego Tritons @ St. Thomas (MN) Tommies",
      "pre_event": false,
-     "commence_time": "2026-12-15T22:00:00+00:00",
+     "commence_time": "2026-12-16T01:00:00+00:00",
      "sport": "NCAAB",
-     "stake_usd": 1.94,
+     "stake_usd": 1.8,
      "stake_basis": "all_in_incl_fee",
-     "entry_price": 0.23,
+     "entry_price": 0.17,
      "fee_usd": 0.1,
      "fee_est_usd": null,
      "fill_state": "PARTIAL",
-     "opened_at": "2026-12-15T22:32:42.774386+00:00",
-     "cost_logged_usd": 1.9958,
+     "opened_at": "2026-12-16T01:33:00.430614+00:00",
+     "cost_logged_usd": 1.8552,
      "evidence": "live_trades.jsonl + live_order_recon.jsonl",
      "closed_fraction": 0.0,
-     "at_risk_usd": 1.94
+     "at_risk_usd": 1.8
+    },
+    {
+     "venue": "polymarket_us",
+     "position_id": "ec0068602821ee2d",
+     "order_id": "EBN8Z3T016TP",
+     "market": "New York Rangers @ New Jersey Devils - h2h",
+     "side": "Rangers",
+     "game": "New York Rangers @ New Jersey Devils",
+     "pre_event": false,
+     "commence_time": "2026-12-16T00:08:28+00:00",
+     "sport": "NHL",
+     "stake_usd": 1.92,
+     "stake_basis": "all_in_incl_fee",
+     "entry_price": 0.05,
+     "fee_usd": 0.12,
+     "fee_est_usd": null,
+     "fill_state": "PARTIAL",
+     "opened_at": "2026-12-16T01:33:00.430614+00:00",
+     "cost_logged_usd": 1.9881,
+     "evidence": "live_trades.jsonl + live_order_recon.jsonl",
+     "closed_fraction": 0.0,
+     "at_risk_usd": 1.92
+    },
+    {
+     "venue": "polymarket_us",
+     "position_id": "0afdb4a2d49c2b4f",
+     "order_id": "EBN8ZJQ016TE",
+     "market": "Tampa Bay Lightning @ Pittsburgh Penguins - h2h",
+     "side": "Lightning",
+     "game": "Tampa Bay Lightning @ Pittsburgh Penguins",
+     "pre_event": false,
+     "commence_time": "2026-12-16T00:08:34+00:00",
+     "sport": "NHL",
+     "stake_usd": 0.0288,
+     "stake_basis": "all_in_incl_fee",
+     "entry_price": 0.16,
+     "fee_usd": 0.0,
+     "fee_est_usd": null,
+     "fill_state": "PARTIAL",
+     "opened_at": "2026-12-16T01:33:00.430614+00:00",
+     "cost_logged_usd": 0.3496,
+     "evidence": "live_trades.jsonl + live_order_recon.jsonl",
+     "closed_fraction": 0.0,
+     "at_risk_usd": 0.0288
     }
    ],
-   "open_positions_count": 4,
-   "open_stake_at_risk_usd": 5.9175,
+   "open_positions_count": 6,
+   "open_stake_at_risk_usd": 7.7263,
    "realized_pnl_today_usd": null,
-   "realized_pnl_booked_usd": 0,
+   "realized_pnl_booked_usd": -1.94,
    "loss_cap_usd": 10.0,
-   "loss_budget_left_usd": 4.0825,
+   "loss_budget_left_usd": 0.3337,
    "halted_by_daily_stop": false,
    "fills_today": [
     {
@@ -418,24 +462,97 @@
      "opened_at": "2026-12-15T22:32:42.774386+00:00",
      "cost_logged_usd": 1.9958,
      "evidence": "live_trades.jsonl + live_order_recon.jsonl"
+    },
+    {
+     "venue": "polymarket_us",
+     "position_id": "1d08d91c6f040493",
+     "order_id": "EBN8YBBG16TR",
+     "market": "UC San Diego Tritons @ St. Thomas (MN) Tommies - h2h",
+     "side": "UC San Diego",
+     "game": "UC San Diego Tritons @ St. Thomas (MN) Tommies",
+     "pre_event": false,
+     "commence_time": "2026-12-16T01:00:00+00:00",
+     "sport": "NCAAB",
+     "stake_usd": 1.8,
+     "stake_basis": "all_in_incl_fee",
+     "entry_price": 0.17,
+     "fee_usd": 0.1,
+     "fee_est_usd": null,
+     "fill_state": "PARTIAL",
+     "opened_at": "2026-12-16T01:33:00.430614+00:00",
+     "cost_logged_usd": 1.8552,
+     "evidence": "live_trades.jsonl + live_order_recon.jsonl"
+    },
+    {
+     "venue": "polymarket_us",
+     "position_id": "ec0068602821ee2d",
+     "order_id": "EBN8Z3T016TP",
+     "market": "New York Rangers @ New Jersey Devils - h2h",
+     "side": "Rangers",
+     "game": "New York Rangers @ New Jersey Devils",
+     "pre_event": false,
+     "commence_time": "2026-12-16T00:08:28+00:00",
+     "sport": "NHL",
+     "stake_usd": 1.92,
+     "stake_basis": "all_in_incl_fee",
+     "entry_price": 0.05,
+     "fee_usd": 0.12,
+     "fee_est_usd": null,
+     "fill_state": "PARTIAL",
+     "opened_at": "2026-12-16T01:33:00.430614+00:00",
+     "cost_logged_usd": 1.9881,
+     "evidence": "live_trades.jsonl + live_order_recon.jsonl"
+    },
+    {
+     "venue": "polymarket_us",
+     "position_id": "0afdb4a2d49c2b4f",
+     "order_id": "EBN8ZJQ016TE",
+     "market": "Tampa Bay Lightning @ Pittsburgh Penguins - h2h",
+     "side": "Lightning",
+     "game": "Tampa Bay Lightning @ Pittsburgh Penguins",
+     "pre_event": false,
+     "commence_time": "2026-12-16T00:08:34+00:00",
+     "sport": "NHL",
+     "stake_usd": 0.0288,
+     "stake_basis": "all_in_incl_fee",
+     "entry_price": 0.16,
+     "fee_usd": 0.0,
+     "fee_est_usd": null,
+     "fill_state": "PARTIAL",
+     "opened_at": "2026-12-16T01:33:00.430614+00:00",
+     "cost_logged_usd": 0.3496,
+     "evidence": "live_trades.jsonl + live_order_recon.jsonl"
     }
    ],
    "exits_today": [],
-   "settlements_today": [],
+   "settlements_today": [
+    {
+     "venue": "polymarket_us",
+     "position_id": "e8018bafa5ccf79c",
+     "kind": "settlement",
+     "pnl_usd": -1.94,
+     "fee_usd": null,
+     "result": null,
+     "settled_at": "2026-12-16T00:16:49.798574+00:00",
+     "market": "Siena Saints @ Monmouth Hawks - h2h",
+     "side": "Monmouth",
+     "evidence": "live_settlements.jsonl"
+    }
+   ],
    "orders_today_by_state": {
-    "PARTIAL": 1
+    "PARTIAL": 4
    },
-   "last_successful_scan_at": "2026-12-16T00:08:47.010967Z",
-   "daemon_heartbeat_age_s": -1.0,
+   "last_successful_scan_at": "2026-12-16T01:33:22.655254Z",
+   "daemon_heartbeat_age_s": 4.6,
    "daemon_alive": true,
-   "daemon_phase": "monitor",
-   "daemon_iteration_age_s": 4962.0,
-   "daemon_loop_stalled": true,
-   "last_loop_completed_at": "2026-12-16T00:08:47.010967+00:00",
+   "daemon_phase": "cycle",
+   "daemon_iteration_age_s": 12.0,
+   "daemon_loop_stalled": false,
+   "last_loop_completed_at": "2026-12-16T01:33:22.655254+00:00",
    "kill_switch_active": false,
-   "armed": false,
+   "armed": true,
    "armed_configured": true,
-   "armed_state": "armed_but_loop_stalled",
+   "armed_state": "armed",
    "modes_armed": [
     "seq_leg",
     "swing"
@@ -459,15 +576,15 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-16T01:31:35.065710Z"
+    "cash_balance_usd": "2026-12-16T01:33:40.600676Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
    ],
-   "open_at_risk_usd": 5.9175,
+   "open_at_risk_usd": 7.7263,
    "daemon_backoff_s": 0.0,
    "slice_age_s": 0.0,
-   "slice_generated_at": "2026-12-16T01:31:35.065710Z"
+   "slice_generated_at": "2026-12-16T01:33:40.600676Z"
   },
   "prophetx": {
    "venue": "prophetx",
@@ -485,28 +602,6 @@
     "split_app_as_of": "2026-12-15T14:20:00-08:00"
    },
    "open_positions": [
-    {
-     "venue": "prophetx",
-     "position_id": "1258659bd0982815",
-     "order_id": "partner_a6ac5ff8-61ba-4a63-a1e9-d698c35dae4c",
-     "market": "Stony Brook Seawolves @ Ohio State Buckeyes - h2h",
-     "side": "Stony Brook",
-     "game": "Stony Brook Seawolves @ Ohio State Buckeyes",
-     "pre_event": false,
-     "commence_time": "2026-12-15T23:00:00Z",
-     "sport": "NCAAB",
-     "stake_usd": 2.0,
-     "stake_basis": "excl_fee",
-     "entry_price": 0.05,
-     "fee_usd": null,
-     "fee_est_usd": 0.0475,
-     "fill_state": "FILLED",
-     "opened_at": "2026-12-15T16:34:18.212301+00:00",
-     "cost_logged_usd": 2.0,
-     "evidence": "live_trades.jsonl + live_order_recon.jsonl",
-     "closed_fraction": 0.0,
-     "at_risk_usd": 2.0475
-    },
     {
      "venue": "prophetx",
      "position_id": "e85915d3edbeeb3c",
@@ -552,12 +647,12 @@
      "at_risk_usd": 2.0465
     }
    ],
-   "open_positions_count": 3,
-   "open_stake_at_risk_usd": 6.1426,
-   "realized_pnl_today_usd": 0,
-   "realized_pnl_booked_usd": 0,
+   "open_positions_count": 2,
+   "open_stake_at_risk_usd": 4.0951,
+   "realized_pnl_today_usd": -2.05,
+   "realized_pnl_booked_usd": -2.05,
    "loss_cap_usd": 10.0,
-   "loss_budget_left_usd": 3.8574,
+   "loss_budget_left_usd": 3.8549,
    "halted_by_daily_stop": false,
    "fills_today": [
     {
@@ -573,12 +668,12 @@
      "stake_usd": 2.0,
      "stake_basis": "excl_fee",
      "entry_price": 0.05,
-     "fee_usd": null,
-     "fee_est_usd": 0.0475,
+     "fee_usd": 0.05,
+     "fee_est_usd": null,
      "fill_state": "FILLED",
      "opened_at": "2026-12-15T16:34:18.212301+00:00",
      "cost_logged_usd": 2.0,
-     "evidence": "live_trades.jsonl + live_order_recon.jsonl"
+     "evidence": "live_trades.jsonl + live_order_recon.jsonl + live_settlements.jsonl"
     },
     {
      "venue": "prophetx",
@@ -622,21 +717,34 @@
     }
    ],
    "exits_today": [],
-   "settlements_today": [],
+   "settlements_today": [
+    {
+     "venue": "prophetx",
+     "position_id": "1258659bd0982815",
+     "kind": "settlement",
+     "pnl_usd": -2.05,
+     "fee_usd": 0.05,
+     "result": "loss",
+     "settled_at": "2026-12-16T01:10:15Z",
+     "market": "Stony Brook Seawolves @ Ohio State Buckeyes - h2h",
+     "side": "Stony Brook",
+     "evidence": "live_settlements.jsonl"
+    }
+   ],
    "orders_today_by_state": {
     "FILLED": 3
    },
-   "last_successful_scan_at": "2026-12-16T00:08:47.010967Z",
-   "daemon_heartbeat_age_s": -1.0,
+   "last_successful_scan_at": "2026-12-16T01:33:22.655254Z",
+   "daemon_heartbeat_age_s": 4.6,
    "daemon_alive": true,
-   "daemon_phase": "monitor",
-   "daemon_iteration_age_s": 4962.0,
-   "daemon_loop_stalled": true,
-   "last_loop_completed_at": "2026-12-16T00:08:47.010967+00:00",
+   "daemon_phase": "cycle",
+   "daemon_iteration_age_s": 12.0,
+   "daemon_loop_stalled": false,
+   "last_loop_completed_at": "2026-12-16T01:33:22.655254+00:00",
    "kill_switch_active": false,
-   "armed": false,
+   "armed": true,
    "armed_configured": true,
-   "armed_state": "armed_but_loop_stalled",
+   "armed_state": "armed",
    "modes_armed": [
     "seq_leg",
     "swing"
@@ -660,13 +768,13 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-16T01:31:35.065710Z"
+    "cash_balance_usd": "2026-12-16T01:33:40.600676Z"
    },
    "notes": [],
-   "open_at_risk_usd": 6.1426,
+   "open_at_risk_usd": 4.0951,
    "daemon_backoff_s": 0.0,
    "slice_age_s": 0.0,
-   "slice_generated_at": "2026-12-16T01:31:35.065710Z"
+   "slice_generated_at": "2026-12-16T01:33:40.600676Z"
   },
   "novig": {
    "venue": "novig",
@@ -873,8 +981,8 @@
    "orders_today_by_state": {
     "FILLED": 1
    },
-   "last_successful_scan_at": "2026-12-16T01:26:14.687099Z",
-   "daemon_heartbeat_age_s": 42.0,
+   "last_successful_scan_at": "2026-12-16T01:31:36.163108Z",
+   "daemon_heartbeat_age_s": 20.7,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -901,15 +1009,15 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-16T01:26:56.698399Z"
+    "cash_balance_usd": "2026-12-16T01:31:56.851296Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
    ],
    "open_at_risk_usd": 9.9994,
    "daemon_backoff_s": 0.0,
-   "slice_age_s": 278.4,
-   "slice_generated_at": "2026-12-16T01:26:56.698399Z",
+   "slice_age_s": 103.7,
+   "slice_generated_at": "2026-12-16T01:31:56.851296Z",
    "armed_configured": true,
    "armed_state": "armed"
   },
@@ -917,35 +1025,81 @@
    "venue": "gemini",
    "stale": false,
    "status": "ok",
-   "cash_balance_usd": 18.384,
+   "cash_balance_usd": 16.3848,
    "cash_detail": {
-    "usd_available_usd": 18.384,
+    "usd_available_usd": 16.3848,
     "promo_counted_usd": 0.0,
     "promo_note": "Predict Cash / promo is app-only and never counted for sizing"
    },
-   "open_positions": [],
-   "open_positions_count": 0,
-   "open_stake_at_risk_usd": 0.0,
-   "realized_pnl_today_usd": 0,
+   "open_positions": [
+    {
+     "venue": "gemini",
+     "position_id": "6e158ab7200c75b4",
+     "order_id": null,
+     "market": "North Carolina Tar Heels @ NC State Wolfpack - h2h",
+     "side": "NC State",
+     "game": "North Carolina Tar Heels @ NC State Wolfpack",
+     "pre_event": false,
+     "commence_time": "2026-12-16T00:00:00+00:00",
+     "sport": "NCAAB",
+     "stake_usd": 1.9992,
+     "stake_basis": "all_in_incl_fee",
+     "entry_price": 0.09,
+     "fee_usd": null,
+     "fee_est_usd": null,
+     "fill_state": "FILLED",
+     "opened_at": "2026-12-16T01:33:00.430614+00:00",
+     "cost_logged_usd": 1.9992,
+     "evidence": "live_trades.jsonl + live_order_recon.jsonl",
+     "closed_fraction": 0.0,
+     "at_risk_usd": 1.9992
+    }
+   ],
+   "open_positions_count": 1,
+   "open_stake_at_risk_usd": 1.9992,
+   "realized_pnl_today_usd": null,
    "realized_pnl_booked_usd": 0,
    "loss_cap_usd": 10.0,
-   "loss_budget_left_usd": 10.0,
+   "loss_budget_left_usd": 8.0008,
    "halted_by_daily_stop": false,
-   "fills_today": [],
+   "fills_today": [
+    {
+     "venue": "gemini",
+     "position_id": "6e158ab7200c75b4",
+     "order_id": null,
+     "market": "North Carolina Tar Heels @ NC State Wolfpack - h2h",
+     "side": "NC State",
+     "game": "North Carolina Tar Heels @ NC State Wolfpack",
+     "pre_event": false,
+     "commence_time": "2026-12-16T00:00:00+00:00",
+     "sport": "NCAAB",
+     "stake_usd": 1.9992,
+     "stake_basis": "all_in_incl_fee",
+     "entry_price": 0.09,
+     "fee_usd": null,
+     "fee_est_usd": null,
+     "fill_state": "FILLED",
+     "opened_at": "2026-12-16T01:33:00.430614+00:00",
+     "cost_logged_usd": 1.9992,
+     "evidence": "live_trades.jsonl + live_order_recon.jsonl"
+    }
+   ],
    "exits_today": [],
    "settlements_today": [],
-   "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-16T00:08:47.010967Z",
-   "daemon_heartbeat_age_s": -1.0,
+   "orders_today_by_state": {
+    "FILLED": 1
+   },
+   "last_successful_scan_at": "2026-12-16T01:33:22.655254Z",
+   "daemon_heartbeat_age_s": 4.6,
    "daemon_alive": true,
-   "daemon_phase": "monitor",
-   "daemon_iteration_age_s": 4962.0,
-   "daemon_loop_stalled": true,
-   "last_loop_completed_at": "2026-12-16T00:08:47.010967+00:00",
+   "daemon_phase": "cycle",
+   "daemon_iteration_age_s": 12.0,
+   "daemon_loop_stalled": false,
+   "last_loop_completed_at": "2026-12-16T01:33:22.655254+00:00",
    "kill_switch_active": false,
-   "armed": false,
+   "armed": true,
    "armed_configured": true,
-   "armed_state": "armed_but_loop_stalled",
+   "armed_state": "armed",
    "modes_armed": [
     "seq_leg",
     "swing"
@@ -961,7 +1115,7 @@
     "exits_today": "live_exits.jsonl (dry-run rows excluded)",
     "settlements_today": "live_settlements.jsonl",
     "orders_today_by_state": "live_trades.jsonl via cap_status",
-    "realized_pnl_today_usd": "same as realized_pnl_booked_usd (settlement booking verified, or no unsettled filled position)",
+    "realized_pnl_today_usd": "null: this venue's settlements are not booked by the live layer, so unsettled filled positions may be missing",
     "cash_balance_usd": "signed read POST api.gemini.com/v1/balances USD available (read-only); USD only, promo/Predict Cash excluded",
     "last_successful_scan_at": "daemon_heartbeat.json last_cycle (backoff 0) else newest cycle/idle event in daemon.log",
     "armed": "armed = LIVE_ARMED file lists the venue AND no kill switch AND daemon pid alive AND heartbeat < 180s old; armed_configured = the LIVE_ARMED file alone; armed_state names the failing condition",
@@ -969,27 +1123,29 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-16T01:31:35.065710Z"
+    "cash_balance_usd": "2026-12-16T01:33:40.600676Z"
    },
-   "notes": [],
-   "open_at_risk_usd": 0.0,
+   "notes": [
+    "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
+   ],
+   "open_at_risk_usd": 1.9992,
    "daemon_backoff_s": 0.0
   }
  },
  "totals": {
-  "cash_balance_usd": 195.0907,
-  "cash_balance_usd_known_venues_only": 195.0907,
-  "open_stake_at_risk_usd": 28.1295,
-  "open_stake_at_risk_usd_known_venues_only": 28.1295,
+  "cash_balance_usd": 189.3427,
+  "cash_balance_usd_known_venues_only": 189.3427,
+  "open_stake_at_risk_usd": 29.89,
+  "open_stake_at_risk_usd_known_venues_only": 29.89,
   "realized_pnl_today_usd": null,
-  "realized_pnl_today_usd_known_venues_only": 0,
-  "open_positions": 18,
-  "open_positions_known_venues_only": 18,
-  "fills_today": 7,
-  "fills_today_known_venues_only": 7,
+  "realized_pnl_today_usd_known_venues_only": -2.05,
+  "open_positions": 20,
+  "open_positions_known_venues_only": 20,
+  "fills_today": 11,
+  "fills_today_known_venues_only": 11,
   "exits_today": 2,
   "exits_today_known_venues_only": 2,
-  "loss_budget_left_usd_sum": 21.8705,
+  "loss_budget_left_usd_sum": 16.12,
   "loss_budget_left_usd_min": 0.0006,
   "venues_reporting": [
    "kalshi",
@@ -1003,10 +1159,10 @@
   "note": "a total is null when any venue's component is null; *_known_venues_only sums only the venues that reported"
  },
  "gemini_predict_cash": {
-  "as_of": "2026-12-16T00:08:54.366292+00:00",
-  "cash_amount_usd": -11.616,
-  "usd_available_usd": 18.384,
-  "available_usd": 18.384,
+  "as_of": "2026-12-16T01:33:30.227636+00:00",
+  "cash_amount_usd": -13.6152,
+  "usd_available_usd": 16.3848,
+  "available_usd": 16.3848,
   "withdrawable_usd": 0.0,
   "promo_cash_usd": 0.0,
   "promo_cash_source": "Kevin, Dec 15 2026 2:51 PM PT: the $40 Predict Cash was spent on the Pelicans last night",
@@ -1020,30 +1176,30 @@
    "pt_date": "2026-12-15",
    "dedupe": "distinct game-sides (sport|game|market|side|point) per PT day; a game-side counts once under its best outcome; flag_rows/unique_flag_ids are raw (each fair refresh is a new flag id)",
    "pregame": {
-    "flag_rows": 86,
-    "unique_flag_ids": 86,
-    "game_sides": 25,
-    "games": 24,
+    "flag_rows": 89,
+    "unique_flag_ids": 89,
+    "game_sides": 27,
+    "games": 26,
     "game_sides_entered": 3,
     "game_sides_by_best_status": {
      "duplicate_side_locked": 2,
      "no_qualifying_ask": 6,
      "order_sent": 3,
-     "skipped_stale_reference": 14
+     "skipped_stale_reference": 16
     },
-    "fair_unverified_rows": 74
+    "fair_unverified_rows": 77
    },
    "inplay": {
-    "flag_rows": 76,
-    "unique_flag_ids": 76,
-    "game_sides": 8,
-    "games": 4,
-    "game_sides_entered": 1,
+    "flag_rows": 108,
+    "unique_flag_ids": 108,
+    "game_sides": 40,
+    "games": 20,
+    "game_sides_entered": 5,
     "game_sides_by_best_status": {
-     "cross_machine_locked": 2,
-     "no_qualifying_ask": 4,
-     "opposite_side_game_locked": 1,
-     "order_sent": 1
+     "cross_machine_locked": 6,
+     "no_qualifying_ask": 27,
+     "opposite_side_game_locked": 2,
+     "order_sent": 5
     },
     "fair_unverified_rows": 0
    }
@@ -1072,12 +1228,12 @@
   "box": {
    "pause_entries_active": false,
    "pause_entries_note": "new entries blocked; exits and hedges stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-   "last_check_at": "2026-12-16T00:08:53.012282+00:00",
-   "last_check_ok": true,
+   "last_check_at": "2026-12-16T01:33:28.656576+00:00",
+   "last_check_ok": null,
    "checks": {
     "positions:gemini": "ok",
     "history:gemini": "ok",
-    "positions:polymarket_us": "ok",
+    "positions:polymarket_us": "mismatch",
     "history:polymarket_us": "ok",
     "positions:prophetx": "ok",
     "history:prophetx": "ok",
@@ -1164,7 +1320,7 @@
   "laptop": {
    "pause_entries_active": true,
    "pause_entries_note": "new entries blocked; exits and hedges stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-   "last_check_at": "2026-12-16T01:26:14.143578+00:00",
+   "last_check_at": "2026-12-16T01:31:35.596658+00:00",
    "last_check_ok": false,
    "checks": {
     "positions:kalshi": "ok",
