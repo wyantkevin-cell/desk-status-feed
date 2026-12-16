@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-16T05:56:57.085166Z",
+ "generated_at": "2026-12-16T06:01:57.109283Z",
  "pt_date": "2026-12-15",
  "venues": {
   "kalshi": {
@@ -223,8 +223,8 @@
    "orders_today_by_state": {
     "FILLED": 2
    },
-   "last_successful_scan_at": "2026-12-16T05:56:15.315793Z",
-   "daemon_heartbeat_age_s": 41.8,
+   "last_successful_scan_at": "2026-12-16T06:01:10.708246Z",
+   "daemon_heartbeat_age_s": 46.4,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -251,7 +251,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-16T05:56:57.085166Z"
+    "cash_balance_usd": "2026-12-16T06:01:57.109283Z"
    },
    "notes": [],
    "open_at_risk_usd": 0.0,
@@ -363,28 +363,6 @@
     },
     {
      "venue": "novig",
-     "position_id": "e85915d3edbeeb3c",
-     "order_id": "01a2778c-5f8e-7f21-a98f-e1870a02dd4f",
-     "market": "UNC Greensboro Spartans @ Seton Hall Pirates - h2h",
-     "side": "UNC Greensboro",
-     "game": "UNC Greensboro Spartans @ Seton Hall Pirates",
-     "pre_event": false,
-     "commence_time": "2026-12-16T00:00:00Z",
-     "sport": "NCAAB",
-     "stake_usd": 0.0006,
-     "stake_basis": "all_in_incl_fee",
-     "entry_price": 0.028,
-     "fee_usd": 2e-05,
-     "fee_est_usd": null,
-     "fill_state": "FILLED",
-     "opened_at": "2026-12-15T02:33:29.350373+00:00",
-     "cost_logged_usd": 0.0006,
-     "evidence": "live_trades.jsonl + live_order_recon.jsonl",
-     "closed_fraction": 0.0,
-     "at_risk_usd": 0.0006
-    },
-    {
-     "venue": "novig",
      "position_id": "1c503c3bfbf319f0",
      "order_id": "01a27a11-f925-7fb0-a0d0-8153f0fa2fbe",
      "market": "Cal Poly Mustangs @ Colorado Buffaloes - h2h",
@@ -406,10 +384,10 @@
      "at_risk_usd": 1.9967
     }
    ],
-   "open_positions_count": 6,
-   "open_stake_at_risk_usd": 9.9938,
+   "open_positions_count": 5,
+   "open_stake_at_risk_usd": 9.9932,
    "realized_pnl_today_usd": null,
-   "realized_pnl_booked_usd": -0.0056,
+   "realized_pnl_booked_usd": -0.0062,
    "loss_cap_usd": 10.0,
    "loss_budget_left_usd": 0.0006,
    "halted_by_daily_stop": false,
@@ -448,13 +426,25 @@
      "market": "Stony Brook Seawolves @ Ohio State Buckeyes - h2h",
      "side": "Stony Brook",
      "evidence": "live_settlements.jsonl"
+    },
+    {
+     "venue": "novig",
+     "position_id": "e85915d3edbeeb3c",
+     "kind": "settlement",
+     "pnl_usd": -0.0006,
+     "fee_usd": 0.0,
+     "result": "loss",
+     "settled_at": null,
+     "market": "UNC Greensboro Spartans @ Seton Hall Pirates - h2h",
+     "side": "UNC Greensboro",
+     "evidence": "live_settlements.jsonl"
     }
    ],
    "orders_today_by_state": {
     "FILLED": 1
    },
-   "last_successful_scan_at": "2026-12-16T05:56:15.315793Z",
-   "daemon_heartbeat_age_s": 41.8,
+   "last_successful_scan_at": "2026-12-16T06:01:10.708246Z",
+   "daemon_heartbeat_age_s": 46.4,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -481,12 +471,12 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-16T05:56:57.085166Z"
+    "cash_balance_usd": "2026-12-16T06:01:57.109283Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
    ],
-   "open_at_risk_usd": 9.9938,
+   "open_at_risk_usd": 9.9932,
    "daemon_backoff_s": 0.0
   }
  },
@@ -512,7 +502,7 @@
  "invariants": {
   "pause_entries_active": true,
   "pause_entries_note": "new entries blocked; exits and hedges stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-  "last_check_at": "2026-12-16T05:56:14.752315+00:00",
+  "last_check_at": "2026-12-16T06:01:10.105859+00:00",
   "last_check_ok": false,
   "checks": {
    "positions:kalshi": "mismatch",
