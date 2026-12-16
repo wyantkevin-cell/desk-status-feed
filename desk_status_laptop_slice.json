@@ -1,20 +1,20 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-16T02:56:56.828142Z",
+ "generated_at": "2026-12-16T03:01:56.836324Z",
  "pt_date": "2026-12-15",
  "venues": {
   "kalshi": {
    "venue": "kalshi",
    "stale": false,
    "status": "ok",
-   "cash_balance_usd": 24.0788,
+   "cash_balance_usd": 28.1362,
    "cash_detail": {
     "shards_usd": {
      "0": 0.0,
      "1": 0.0,
      "2": 0.0,
-     "3": 24.0788
+     "3": 28.1362
     },
     "shard_note": "an order spends only its own shard's cash; the bot auto-transfers between shards of this account"
    },
@@ -28,28 +28,6 @@
      "game": "Middle Tennessee Blue Raiders @ Auburn Tigers",
      "pre_event": false,
      "commence_time": "2026-12-16T01:00:00Z",
-     "sport": "NCAAB",
-     "stake_usd": 1.99,
-     "stake_basis": "all_in_incl_fee",
-     "entry_price": 0.03,
-     "fee_usd": null,
-     "fee_est_usd": 0.1263,
-     "fill_state": "FILLED",
-     "opened_at": "2026-12-15T02:33:29.350373+00:00",
-     "cost_logged_usd": 1.99,
-     "evidence": "live_trades.jsonl + live_order_recon.jsonl",
-     "closed_fraction": 0.0,
-     "at_risk_usd": 1.99
-    },
-    {
-     "venue": "kalshi",
-     "position_id": "dd8b1d1399ab20b2",
-     "order_id": "01a2778c-7f10-788c-a778-bd7794b0844b",
-     "market": "Mercer Bears @ New Mexico Lobos - h2h",
-     "side": "Mercer",
-     "game": "Mercer Bears @ New Mexico Lobos",
-     "pre_event": false,
-     "commence_time": "2026-12-16T02:00:00Z",
      "sport": "NCAAB",
      "stake_usd": 1.99,
      "stake_basis": "all_in_incl_fee",
@@ -86,12 +64,12 @@
      "at_risk_usd": 0.17
     }
    ],
-   "open_positions_count": 3,
-   "open_stake_at_risk_usd": 4.15,
+   "open_positions_count": 2,
+   "open_stake_at_risk_usd": 2.16,
    "realized_pnl_today_usd": null,
-   "realized_pnl_booked_usd": 8.3,
+   "realized_pnl_booked_usd": 10.36,
    "loss_cap_usd": 10.0,
-   "loss_budget_left_usd": 5.85,
+   "loss_budget_left_usd": 7.84,
    "halted_by_daily_stop": false,
    "fills_today": [
     {
@@ -192,6 +170,25 @@
      "side": "Iona",
      "pre_event": false,
      "evidence": "live_exits.jsonl"
+    },
+    {
+     "venue": "kalshi",
+     "exit_id": "8cf69cdc81521b68",
+     "position_id": "dd8b1d1399ab20b2",
+     "at": "2026-12-16T02:57:55.798689+00:00",
+     "mode": "swing",
+     "kind": "swing_exit",
+     "tier": "lt25",
+     "result": "exit_sent",
+     "state": "filled",
+     "filled_units": 62.0,
+     "net_proceeds_usd": 4.05,
+     "realized_pnl_usd": 2.06,
+     "mechanism": "v2_reduce_only_sell",
+     "market": "Mercer Bears @ New Mexico Lobos - h2h",
+     "side": "Mercer",
+     "pre_event": false,
+     "evidence": "live_exits.jsonl"
     }
    ],
    "settlements_today": [
@@ -230,13 +227,25 @@
      "market": "Iona Gaels @ Charlotte 49ers - h2h",
      "side": "Iona",
      "evidence": "live_settlements.jsonl"
+    },
+    {
+     "venue": "kalshi",
+     "position_id": "dd8b1d1399ab20b2",
+     "kind": "exit",
+     "pnl_usd": 2.06,
+     "fee_usd": null,
+     "result": null,
+     "settled_at": null,
+     "market": "Mercer Bears @ New Mexico Lobos - h2h",
+     "side": "Mercer",
+     "evidence": "live_settlements.jsonl"
     }
    ],
    "orders_today_by_state": {
     "FILLED": 2
    },
-   "last_successful_scan_at": "2026-12-16T02:56:55.583678Z",
-   "daemon_heartbeat_age_s": 1.2,
+   "last_successful_scan_at": "2026-12-16T03:01:00.478639Z",
+   "daemon_heartbeat_age_s": 56.4,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -263,12 +272,12 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-16T02:56:56.828142Z"
+    "cash_balance_usd": "2026-12-16T03:01:56.836324Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
    ],
-   "open_at_risk_usd": 4.15,
+   "open_at_risk_usd": 2.16,
    "daemon_backoff_s": 0.0
   },
   "novig": {
@@ -476,8 +485,8 @@
    "orders_today_by_state": {
     "FILLED": 1
    },
-   "last_successful_scan_at": "2026-12-16T02:56:55.583678Z",
-   "daemon_heartbeat_age_s": 1.2,
+   "last_successful_scan_at": "2026-12-16T03:01:00.478639Z",
+   "daemon_heartbeat_age_s": 56.4,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -504,7 +513,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-16T02:56:56.828142Z"
+    "cash_balance_usd": "2026-12-16T03:01:56.836324Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
@@ -535,7 +544,7 @@
  "invariants": {
   "pause_entries_active": true,
   "pause_entries_note": "new entries blocked; exits and hedges stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-  "last_check_at": "2026-12-16T02:56:54.982974+00:00",
+  "last_check_at": "2026-12-16T03:00:59.776589+00:00",
   "last_check_ok": true,
   "checks": {
    "positions:kalshi": "ok",
