@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-16T22:01:56.504173Z",
+ "generated_at": "2026-12-16T22:11:56.513736Z",
  "pt_date": "2026-12-16",
  "venues": {
   "kalshi": {
@@ -30,8 +30,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-16T22:01:50.461271Z",
-   "daemon_heartbeat_age_s": 6.0,
+   "last_successful_scan_at": "2026-12-16T22:10:52.122716Z",
+   "daemon_heartbeat_age_s": 64.4,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -58,7 +58,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-16T22:01:56.504173Z"
+    "cash_balance_usd": "2026-12-16T22:11:56.513736Z"
    },
    "notes": [],
    "open_at_risk_usd": 0.0,
@@ -225,8 +225,8 @@
    "orders_today_by_state": {
     "FILLED": 1
    },
-   "last_successful_scan_at": "2026-12-16T22:01:50.461271Z",
-   "daemon_heartbeat_age_s": 6.0,
+   "last_successful_scan_at": "2026-12-16T22:10:52.122716Z",
+   "daemon_heartbeat_age_s": 64.4,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -253,7 +253,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-16T22:01:56.504173Z"
+    "cash_balance_usd": "2026-12-16T22:11:56.513736Z"
    },
    "notes": [],
    "open_at_risk_usd": 5.9963,
@@ -264,8 +264,8 @@
   "pt_date": "2026-12-16",
   "dedupe": "distinct game-sides (sport|game|market|side|point) per PT day; a game-side counts once under its best outcome; flag_rows/unique_flag_ids are raw (each fair refresh is a new flag id)",
   "pregame": {
-   "flag_rows": 105,
-   "unique_flag_ids": 105,
+   "flag_rows": 110,
+   "unique_flag_ids": 110,
    "game_sides": 38,
    "games": 38,
    "game_sides_entered": 1,
@@ -283,7 +283,7 @@
  "invariants": {
   "pause_entries_active": false,
   "pause_entries_note": "new entries blocked; exits and hedges stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-  "last_check_at": "2026-12-16T22:01:49.721492+00:00",
+  "last_check_at": "2026-12-16T22:10:51.374268+00:00",
   "last_check_ok": true,
   "checks": {
    "positions:kalshi": "ok",
@@ -296,30 +296,6 @@
   },
   "mismatches": [],
   "last_alerts": [
-   {
-    "at": "2026-12-16T05:26:29.960060+00:00",
-    "event": "invariant_mismatch",
-    "mismatches": [
-     {
-      "check": "positions",
-      "kind": "untracked_venue_position",
-      "ledger_units": 0.0,
-      "market": "56354f88949a",
-      "positions": [],
-      "venue": "kalshi",
-      "venue_units": 30.25
-     },
-     {
-      "at": "2026-12-16T05:25:17.213187Z",
-      "check": "history",
-      "kind": "venue_fill_not_in_log",
-      "order": "65a84bcee398",
-      "venue": "kalshi"
-     }
-    ],
-    "n": 2,
-    "pause_entries_written": false
-   },
    {
     "at": "2026-12-16T07:04:14.675407+00:00",
     "event": "invariant_mismatch",
@@ -354,6 +330,13 @@
     "event": "pause_webhook",
     "host": "box",
     "sent": "tripped",
+    "status": 200
+   },
+   {
+    "at": "2026-12-16T22:06:58.600240+00:00",
+    "event": "pause_webhook",
+    "host": "box",
+    "sent": "cleared",
     "status": 200
    }
   ]
