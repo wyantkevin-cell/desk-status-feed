@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "feed_id": "desk_status_feed",
- "generated_at": "2026-12-16T21:26:56.435336Z",
+ "generated_at": "2026-12-16T21:34:19.716686Z",
  "pt_date": "2026-12-16",
  "public_url": "https://raw.githubusercontent.com/wyantkevin-cell/desk-status-feed/main/desk_status_feed.json",
  "read_only": true,
@@ -15,12 +15,12 @@
  "sources": {
   "box": {
    "generated_at": "2026-12-16T20:31:57.030121Z",
-   "age_s": 3299.4,
+   "age_s": 3742.7,
    "stale": true,
    "via": "desk_status_box_slice.json"
   },
   "laptop": {
-   "generated_at": "2026-12-16T21:26:56.435336Z",
+   "generated_at": "2026-12-16T21:34:19.716686Z",
    "age_s": 0.0,
    "stale": false
   }
@@ -52,8 +52,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-16T21:26:10.361480Z",
-   "daemon_heartbeat_age_s": 46.1,
+   "last_successful_scan_at": "2026-12-16T21:33:10.286946Z",
+   "daemon_heartbeat_age_s": 69.4,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -80,13 +80,13 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-16T21:26:56.435336Z"
+    "cash_balance_usd": "2026-12-16T21:34:19.716686Z"
    },
    "notes": [],
    "open_at_risk_usd": 0.0,
    "daemon_backoff_s": 0.0,
    "slice_age_s": 0.0,
-   "slice_generated_at": "2026-12-16T21:26:56.435336Z"
+   "slice_generated_at": "2026-12-16T21:34:19.716686Z"
   },
   "polymarket_us": {
    "venue": "polymarket_us",
@@ -118,10 +118,10 @@
    },
    "as_of": {},
    "notes": [
-    "box venue: data comes from the box slice; the box slice is stale or missing (age_s=3299.4), so every dynamic field is null"
+    "box venue: data comes from the box slice; the box slice is stale or missing (age_s=3742.7), so every dynamic field is null"
    ],
    "last_slice_generated_at": "2026-12-16T20:31:57.030121Z",
-   "slice_age_s": 3299.4,
+   "slice_age_s": 3742.7,
    "last_known": {
     "cash_balance_usd": 55.0752,
     "open_stake_at_risk_usd": 3.8475,
@@ -159,10 +159,10 @@
    },
    "as_of": {},
    "notes": [
-    "box venue: data comes from the box slice; the box slice is stale or missing (age_s=3299.4), so every dynamic field is null"
+    "box venue: data comes from the box slice; the box slice is stale or missing (age_s=3742.7), so every dynamic field is null"
    ],
    "last_slice_generated_at": "2026-12-16T20:31:57.030121Z",
-   "slice_age_s": 3299.4,
+   "slice_age_s": 3742.7,
    "last_known": {
     "cash_balance_usd": 11.79,
     "open_stake_at_risk_usd": 2.1665,
@@ -174,9 +174,9 @@
    "venue": "novig",
    "stale": false,
    "status": "ok",
-   "cash_balance_usd": 84.0987,
+   "cash_balance_usd": 82.1005,
    "cash_detail": {
-    "bot_usable_cash_usd": 84.0987,
+    "bot_usable_cash_usd": 82.1005,
     "bot_usable_note": "trading-key subaccount cash; the bot sizes from this (all main-wallet cash was swept into it Dec 15 2026 2:41 PM PT; trade credits are excluded)",
     "main_cash_wallet_usd": 0.0,
     "main_cash_wallet_note": "swept into the bot subaccount (counted in bot_usable_cash_usd)",
@@ -273,21 +273,66 @@
      "evidence": "live_trades.jsonl + live_order_recon.jsonl",
      "closed_fraction": 0.0,
      "at_risk_usd": 1.9992
+    },
+    {
+     "venue": "novig",
+     "position_id": "laptop:novig:ddc289f93df03127",
+     "order_id": "01a280c7-0632-73c3-82cb-d219c49dfcc0",
+     "market": "NBA h2h #05f75d (pre-event)",
+     "side": "pre-event",
+     "game": null,
+     "pre_event": true,
+     "commence_time": null,
+     "sport": "NBA",
+     "stake_usd": 1.9982,
+     "stake_basis": "all_in_incl_fee",
+     "entry_price": 0.35,
+     "fee_usd": 0.03822,
+     "fee_est_usd": null,
+     "fill_state": "FILLED",
+     "opened_at": "2026-12-16T21:34:10.461884+00:00",
+     "cost_logged_usd": 1.9982,
+     "evidence": "live_trades.jsonl + live_order_recon.jsonl",
+     "closed_fraction": 0.0,
+     "at_risk_usd": 1.9982
     }
    ],
-   "open_positions_count": 4,
-   "open_stake_at_risk_usd": 3.9981,
+   "open_positions_count": 5,
+   "open_stake_at_risk_usd": 5.9963,
    "realized_pnl_today_usd": 0,
    "realized_pnl_booked_usd": 0,
    "loss_cap_usd": 10.0,
-   "loss_budget_left_usd": 6.0019,
+   "loss_budget_left_usd": 4.0037,
    "halted_by_daily_stop": false,
-   "fills_today": [],
+   "fills_today": [
+    {
+     "venue": "novig",
+     "position_id": "laptop:novig:ddc289f93df03127",
+     "order_id": "01a280c7-0632-73c3-82cb-d219c49dfcc0",
+     "market": "NBA h2h #05f75d (pre-event)",
+     "side": "pre-event",
+     "game": null,
+     "pre_event": true,
+     "commence_time": null,
+     "sport": "NBA",
+     "stake_usd": 1.9982,
+     "stake_basis": "all_in_incl_fee",
+     "entry_price": 0.35,
+     "fee_usd": 0.03822,
+     "fee_est_usd": null,
+     "fill_state": "FILLED",
+     "opened_at": "2026-12-16T21:34:10.461884+00:00",
+     "cost_logged_usd": 1.9982,
+     "evidence": "live_trades.jsonl + live_order_recon.jsonl"
+    }
+   ],
    "exits_today": [],
    "settlements_today": [],
-   "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-16T21:26:10.361480Z",
-   "daemon_heartbeat_age_s": 46.1,
+   "orders_today_by_state": {
+    "FILLED": 1
+   },
+   "last_successful_scan_at": "2026-12-16T21:33:10.286946Z",
+   "daemon_heartbeat_age_s": 69.4,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -314,13 +359,13 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-16T21:26:56.435336Z"
+    "cash_balance_usd": "2026-12-16T21:34:19.716686Z"
    },
    "notes": [],
-   "open_at_risk_usd": 3.9981,
+   "open_at_risk_usd": 5.9963,
    "daemon_backoff_s": 0.0,
    "slice_age_s": 0.0,
-   "slice_generated_at": "2026-12-16T21:26:56.435336Z"
+   "slice_generated_at": "2026-12-16T21:34:19.716686Z"
   },
   "gemini": {
    "venue": "gemini",
@@ -352,10 +397,10 @@
    },
    "as_of": {},
    "notes": [
-    "box venue: data comes from the box slice; the box slice is stale or missing (age_s=3299.4), so every dynamic field is null"
+    "box venue: data comes from the box slice; the box slice is stale or missing (age_s=3742.7), so every dynamic field is null"
    ],
    "last_slice_generated_at": "2026-12-16T20:31:57.030121Z",
-   "slice_age_s": 3299.4,
+   "slice_age_s": 3742.7,
    "last_known": {
     "cash_balance_usd": 16.3848,
     "open_stake_at_risk_usd": 0.0,
@@ -366,15 +411,15 @@
  },
  "totals": {
   "cash_balance_usd": null,
-  "cash_balance_usd_known_venues_only": 110.2362,
+  "cash_balance_usd_known_venues_only": 108.238,
   "open_stake_at_risk_usd": null,
-  "open_stake_at_risk_usd_known_venues_only": 3.9981,
+  "open_stake_at_risk_usd_known_venues_only": 5.9963,
   "realized_pnl_today_usd": null,
   "realized_pnl_today_usd_known_venues_only": 0,
   "open_positions": null,
-  "open_positions_known_venues_only": 4,
+  "open_positions_known_venues_only": 5,
   "fills_today": null,
-  "fills_today_known_venues_only": 0,
+  "fills_today_known_venues_only": 1,
   "exits_today": null,
   "exits_today_known_venues_only": 0,
   "loss_budget_left_usd_sum": null,
@@ -408,14 +453,15 @@
    "pt_date": "2026-12-16",
    "dedupe": "distinct game-sides (sport|game|market|side|point) per PT day; a game-side counts once under its best outcome; flag_rows/unique_flag_ids are raw (each fair refresh is a new flag id)",
    "pregame": {
-    "flag_rows": 97,
-    "unique_flag_ids": 97,
-    "game_sides": 36,
-    "games": 36,
-    "game_sides_entered": 0,
+    "flag_rows": 98,
+    "unique_flag_ids": 98,
+    "game_sides": 37,
+    "games": 37,
+    "game_sides_entered": 1,
     "game_sides_by_best_status": {
      "duplicate_side_locked": 3,
      "no_qualifying_ask": 22,
+     "order_sent": 1,
      "qualified_but_blocked": 10,
      "skipped_stale_reference": 1
     },
@@ -522,13 +568,13 @@
      ]
     }
    ],
-   "slice_age_s": 3299.4,
+   "slice_age_s": 3742.7,
    "stale": true
   },
   "laptop": {
    "pause_entries_active": false,
    "pause_entries_note": "new entries blocked; exits and hedges stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-   "last_check_at": "2026-12-16T21:26:09.592667+00:00",
+   "last_check_at": "2026-12-16T21:33:09.606691+00:00",
    "last_check_ok": true,
    "checks": {
     "positions:kalshi": "ok",
