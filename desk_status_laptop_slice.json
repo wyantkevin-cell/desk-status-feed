@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-16T18:06:57.276636Z",
+ "generated_at": "2026-12-16T18:16:57.280636Z",
  "pt_date": "2026-12-16",
  "venues": {
   "kalshi": {
@@ -30,8 +30,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-16T18:06:25.089652Z",
-   "daemon_heartbeat_age_s": 32.2,
+   "last_successful_scan_at": "2026-12-16T18:16:32.366847Z",
+   "daemon_heartbeat_age_s": 24.9,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -58,7 +58,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-16T18:06:57.276636Z"
+    "cash_balance_usd": "2026-12-16T18:16:57.280636Z"
    },
    "notes": [],
    "open_at_risk_usd": 0.0,
@@ -170,18 +170,18 @@
     }
    ],
    "open_positions_count": 4,
-   "open_stake_at_risk_usd": 7.9965,
+   "open_stake_at_risk_usd": 1.9996,
    "realized_pnl_today_usd": 0,
    "realized_pnl_booked_usd": 0,
    "loss_cap_usd": 10.0,
-   "loss_budget_left_usd": 2.0035,
+   "loss_budget_left_usd": 8.0004,
    "halted_by_daily_stop": false,
    "fills_today": [],
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-16T18:06:25.089652Z",
-   "daemon_heartbeat_age_s": 32.2,
+   "last_successful_scan_at": "2026-12-16T18:16:32.366847Z",
+   "daemon_heartbeat_age_s": 24.9,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -208,10 +208,10 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-16T18:06:57.276636Z"
+    "cash_balance_usd": "2026-12-16T18:16:57.280636Z"
    },
    "notes": [],
-   "open_at_risk_usd": 7.9965,
+   "open_at_risk_usd": 1.9996,
    "daemon_backoff_s": 0.0
   }
  },
@@ -237,7 +237,7 @@
  "invariants": {
   "pause_entries_active": false,
   "pause_entries_note": "new entries blocked; exits and hedges stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-  "last_check_at": "2026-12-16T18:06:24.359195+00:00",
+  "last_check_at": "2026-12-16T18:16:31.632630+00:00",
   "last_check_ok": true,
   "checks": {
    "positions:kalshi": "ok",
@@ -250,35 +250,6 @@
   },
   "mismatches": [],
   "last_alerts": [
-   {
-    "at": "2026-12-15T17:57:21.249354+00:00",
-    "event": "invariant_mismatch",
-    "mismatches": [
-     {
-      "at": "2026-12-15T16:47:22.226472Z",
-      "check": "history",
-      "kind": "venue_fill_not_in_log",
-      "order": "a31a3aa583c1",
-      "venue": "kalshi"
-     },
-     {
-      "at": "2026-12-15T16:47:14.91727Z",
-      "check": "history",
-      "kind": "venue_fill_not_in_log",
-      "order": "22296a7bb29d",
-      "venue": "kalshi"
-     },
-     {
-      "at": "2026-12-15T16:46:52.489759Z",
-      "check": "history",
-      "kind": "venue_fill_not_in_log",
-      "order": "bf2e5938c636",
-      "venue": "kalshi"
-     }
-    ],
-    "n": 3,
-    "pause_entries_written": false
-   },
    {
     "at": "2026-12-16T01:10:55.587777+00:00",
     "event": "invariant_mismatch",
@@ -355,6 +326,13 @@
     ],
     "n": 1,
     "pause_entries_written": false
+   },
+   {
+    "at": "2026-12-16T18:11:59.580719+00:00",
+    "event": "pause_webhook",
+    "host": "box",
+    "sent": "tripped",
+    "status": 200
    }
   ]
  }
