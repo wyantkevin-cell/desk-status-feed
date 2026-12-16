@@ -1,20 +1,20 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-16T00:36:56.614647Z",
+ "generated_at": "2026-12-16T00:41:56.608691Z",
  "pt_date": "2026-12-15",
  "venues": {
   "kalshi": {
    "venue": "kalshi",
    "stale": false,
    "status": "ok",
-   "cash_balance_usd": 9.918,
+   "cash_balance_usd": 15.7274,
    "cash_detail": {
     "shards_usd": {
      "0": 0.0,
      "1": 0.0,
      "2": 0.0,
-     "3": 9.918
+     "3": 15.7274
     },
     "shard_note": "an order spends only its own shard's cash; the bot auto-transfers between shards of this account"
    },
@@ -40,28 +40,6 @@
      "evidence": "live_trades.jsonl + live_order_recon.jsonl",
      "closed_fraction": 0.0,
      "at_risk_usd": 1.92
-    },
-    {
-     "venue": "kalshi",
-     "position_id": "24eb3355211f67a7",
-     "order_id": "01a2778c-7358-7d98-85ca-303eeb8611de",
-     "market": "Drexel Dragons @ Pittsburgh Panthers - h2h",
-     "side": "Drexel",
-     "game": "Drexel Dragons @ Pittsburgh Panthers",
-     "pre_event": false,
-     "commence_time": "2026-12-16T00:00:00Z",
-     "sport": "NCAAB",
-     "stake_usd": 1.99,
-     "stake_basis": "all_in_incl_fee",
-     "entry_price": 0.03,
-     "fee_usd": null,
-     "fee_est_usd": 0.1263,
-     "fill_state": "FILLED",
-     "opened_at": "2026-12-15T02:33:29.350373+00:00",
-     "cost_logged_usd": 1.99,
-     "evidence": "live_trades.jsonl + live_order_recon.jsonl",
-     "closed_fraction": 0.0,
-     "at_risk_usd": 1.99
     },
     {
      "venue": "kalshi",
@@ -152,12 +130,12 @@
      "at_risk_usd": 0.17
     }
    ],
-   "open_positions_count": 6,
-   "open_stake_at_risk_usd": 10.0,
+   "open_positions_count": 5,
+   "open_stake_at_risk_usd": 8.01,
    "realized_pnl_today_usd": null,
-   "realized_pnl_booked_usd": 0,
+   "realized_pnl_booked_usd": 3.81,
    "loss_cap_usd": 10.0,
-   "loss_budget_left_usd": 0.0,
+   "loss_budget_left_usd": 1.99,
    "halted_by_daily_stop": false,
    "fills_today": [
     {
@@ -201,13 +179,46 @@
      "evidence": "live_trades.jsonl + live_order_recon.jsonl"
     }
    ],
-   "exits_today": [],
-   "settlements_today": [],
+   "exits_today": [
+    {
+     "venue": "kalshi",
+     "exit_id": "aed3b0c27b6d7cd1",
+     "position_id": "24eb3355211f67a7",
+     "at": "2026-12-16T00:39:20.400664+00:00",
+     "mode": "swing",
+     "kind": "swing_exit",
+     "tier": "lt25",
+     "result": "exit_sent",
+     "state": "filled",
+     "filled_units": 62.0,
+     "net_proceeds_usd": 5.8,
+     "realized_pnl_usd": 3.81,
+     "mechanism": "v2_reduce_only_sell",
+     "market": "Drexel Dragons @ Pittsburgh Panthers - h2h",
+     "side": "Drexel",
+     "pre_event": false,
+     "evidence": "live_exits.jsonl"
+    }
+   ],
+   "settlements_today": [
+    {
+     "venue": "kalshi",
+     "position_id": "24eb3355211f67a7",
+     "kind": "exit",
+     "pnl_usd": 3.81,
+     "fee_usd": null,
+     "result": null,
+     "settled_at": null,
+     "market": "Drexel Dragons @ Pittsburgh Panthers - h2h",
+     "side": "Drexel",
+     "evidence": "live_settlements.jsonl"
+    }
+   ],
    "orders_today_by_state": {
     "FILLED": 2
    },
-   "last_successful_scan_at": "2026-12-16T00:36:18.349906Z",
-   "daemon_heartbeat_age_s": 38.3,
+   "last_successful_scan_at": "2026-12-16T00:41:39.216792Z",
+   "daemon_heartbeat_age_s": 17.4,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -234,12 +245,12 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-16T00:36:56.614647Z"
+    "cash_balance_usd": "2026-12-16T00:41:56.608691Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
    ],
-   "open_at_risk_usd": 10.0,
+   "open_at_risk_usd": 8.01,
    "daemon_backoff_s": 0.0
   },
   "novig": {
@@ -447,8 +458,8 @@
    "orders_today_by_state": {
     "FILLED": 1
    },
-   "last_successful_scan_at": "2026-12-16T00:36:18.349906Z",
-   "daemon_heartbeat_age_s": 38.3,
+   "last_successful_scan_at": "2026-12-16T00:41:39.216792Z",
+   "daemon_heartbeat_age_s": 17.4,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -475,7 +486,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-16T00:36:56.614647Z"
+    "cash_balance_usd": "2026-12-16T00:41:56.608691Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
@@ -506,7 +517,7 @@
  "invariants": {
   "pause_entries_active": false,
   "pause_entries_note": "new entries blocked; exits and hedges stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-  "last_check_at": "2026-12-16T00:36:17.734254+00:00",
+  "last_check_at": "2026-12-16T00:41:38.643916+00:00",
   "last_check_ok": true,
   "checks": {
    "positions:kalshi": "ok",
