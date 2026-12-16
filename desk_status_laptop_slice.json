@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-16T01:56:56.745689Z",
+ "generated_at": "2026-12-16T02:01:56.717912Z",
  "pt_date": "2026-12-15",
  "venues": {
   "kalshi": {
@@ -45,11 +45,11 @@
      "venue": "kalshi",
      "position_id": "dd8b1d1399ab20b2",
      "order_id": "01a2778c-7f10-788c-a778-bd7794b0844b",
-     "market": "NCAAB h2h #8b746f (pre-event)",
-     "side": "pre-event",
-     "game": null,
-     "pre_event": true,
-     "commence_time": null,
+     "market": "Mercer Bears @ New Mexico Lobos - h2h",
+     "side": "Mercer",
+     "game": "Mercer Bears @ New Mexico Lobos",
+     "pre_event": false,
+     "commence_time": "2026-12-16T02:00:00Z",
      "sport": "NCAAB",
      "stake_usd": 1.99,
      "stake_basis": "all_in_incl_fee",
@@ -235,8 +235,8 @@
    "orders_today_by_state": {
     "FILLED": 2
    },
-   "last_successful_scan_at": "2026-12-16T01:56:51.846261Z",
-   "daemon_heartbeat_age_s": 4.9,
+   "last_successful_scan_at": "2026-12-16T02:00:58.268972Z",
+   "daemon_heartbeat_age_s": 58.4,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -263,7 +263,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-16T01:56:56.745689Z"
+    "cash_balance_usd": "2026-12-16T02:01:56.717912Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
@@ -423,11 +423,11 @@
      "venue": "novig",
      "position_id": "1c503c3bfbf319f0",
      "order_id": "01a27a11-f925-7fb0-a0d0-8153f0fa2fbe",
-     "market": "NCAAB h2h #b34b53 (pre-event)",
-     "side": "pre-event",
-     "game": null,
-     "pre_event": true,
-     "commence_time": null,
+     "market": "Cal Poly Mustangs @ Colorado Buffaloes - h2h",
+     "side": "Cal Poly",
+     "game": "Cal Poly Mustangs @ Colorado Buffaloes",
+     "pre_event": false,
+     "commence_time": "2026-12-16T02:00:00Z",
      "sport": "NCAAB",
      "stake_usd": 1.9967,
      "stake_basis": "all_in_incl_fee",
@@ -454,11 +454,11 @@
      "venue": "novig",
      "position_id": "1c503c3bfbf319f0",
      "order_id": "01a27a11-f925-7fb0-a0d0-8153f0fa2fbe",
-     "market": "NCAAB h2h #b34b53 (pre-event)",
-     "side": "pre-event",
-     "game": null,
-     "pre_event": true,
-     "commence_time": null,
+     "market": "Cal Poly Mustangs @ Colorado Buffaloes - h2h",
+     "side": "Cal Poly",
+     "game": "Cal Poly Mustangs @ Colorado Buffaloes",
+     "pre_event": false,
+     "commence_time": "2026-12-16T02:00:00Z",
      "sport": "NCAAB",
      "stake_usd": 1.9967,
      "stake_basis": "all_in_incl_fee",
@@ -476,8 +476,8 @@
    "orders_today_by_state": {
     "FILLED": 1
    },
-   "last_successful_scan_at": "2026-12-16T01:56:51.846261Z",
-   "daemon_heartbeat_age_s": 4.9,
+   "last_successful_scan_at": "2026-12-16T02:00:58.268972Z",
+   "daemon_heartbeat_age_s": 58.4,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -504,7 +504,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-16T01:56:56.745689Z"
+    "cash_balance_usd": "2026-12-16T02:01:56.717912Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
@@ -535,30 +535,18 @@
  "invariants": {
   "pause_entries_active": true,
   "pause_entries_note": "new entries blocked; exits and hedges stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-  "last_check_at": "2026-12-16T01:56:51.251346+00:00",
-  "last_check_ok": false,
+  "last_check_at": "2026-12-16T02:00:57.693794+00:00",
+  "last_check_ok": true,
   "checks": {
    "positions:kalshi": "ok",
    "history:kalshi": "ok",
-   "positions:novig": "mismatch",
+   "positions:novig": "ok",
    "history:novig": "ok",
    "opposite_sides": "ok",
    "stakes": "ok",
    "worst_case": "ok"
   },
-  "mismatches": [
-   {
-    "check": "positions",
-    "venue": "novig",
-    "market": "e0cdfafca057",
-    "ledger_units": 12.1333,
-    "venue_units": 0.0,
-    "positions": [
-     "dd87c3c9c926"
-    ],
-    "kind": "size_mismatch"
-   }
-  ],
+  "mismatches": [],
   "last_alerts": [
    {
     "at": "2026-12-15T16:33:54.755709+00:00",
