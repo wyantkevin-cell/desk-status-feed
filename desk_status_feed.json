@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "feed_id": "desk_status_feed",
- "generated_at": "2026-12-16T19:36:57.347887Z",
+ "generated_at": "2026-12-16T19:46:57.352159Z",
  "pt_date": "2026-12-16",
  "public_url": "https://raw.githubusercontent.com/wyantkevin-cell/desk-status-feed/main/desk_status_feed.json",
  "read_only": true,
@@ -14,13 +14,13 @@
  },
  "sources": {
   "box": {
-   "generated_at": "2026-12-16T19:34:46.467368Z",
-   "age_s": 130.9,
+   "generated_at": "2026-12-16T19:45:11.567690Z",
+   "age_s": 105.8,
    "stale": false,
    "via": "desk_status_box_slice.json"
   },
   "laptop": {
-   "generated_at": "2026-12-16T19:36:57.347887Z",
+   "generated_at": "2026-12-16T19:46:57.352159Z",
    "age_s": 0.0,
    "stale": false
   }
@@ -52,8 +52,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-16T19:36:01.085078Z",
-   "daemon_heartbeat_age_s": 56.3,
+   "last_successful_scan_at": "2026-12-16T19:46:13.523899Z",
+   "daemon_heartbeat_age_s": 43.8,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -80,28 +80,20 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-16T19:36:57.347887Z"
+    "cash_balance_usd": "2026-12-16T19:46:57.352159Z"
    },
    "notes": [],
    "open_at_risk_usd": 0.0,
    "daemon_backoff_s": 0.0,
    "slice_age_s": 0.0,
-   "slice_generated_at": "2026-12-16T19:36:57.347887Z"
+   "slice_generated_at": "2026-12-16T19:46:57.352159Z"
   },
   "polymarket_us": {
    "venue": "polymarket_us",
    "stale": false,
    "status": "ok",
-   "cash_balance_usd": 55.0752,
-   "cash_detail": {
-    "available_buying_power_usd": 55.0752,
-    "displayed_cash_usd": 55.0752,
-    "bonus_usd": 0.0,
-    "open_orders": 0,
-    "api_current_balance_not_published": "API currentBalance does not match the app; ignored",
-    "portfolio_est_usd": 58.9227,
-    "portfolio_est_note": "estimate = available + open stake at cost; the app's portfolio marks positions to market"
-   },
+   "cash_balance_usd": null,
+   "cash_detail": null,
    "open_positions": [
     {
      "venue": "polymarket_us",
@@ -159,13 +151,13 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-16T19:33:39.371654Z",
-   "daemon_heartbeat_age_s": 24.3,
+   "last_successful_scan_at": "2026-12-16T19:46:16.452238Z",
+   "daemon_heartbeat_age_s": 2.9,
    "daemon_alive": true,
    "daemon_phase": "monitor",
-   "daemon_iteration_age_s": 61.1,
+   "daemon_iteration_age_s": 28.6,
    "daemon_loop_stalled": false,
-   "last_loop_completed_at": "2026-12-16T19:33:39.371654+00:00",
+   "last_loop_completed_at": "2026-12-16T19:46:16.452238+00:00",
    "kill_switch_active": false,
    "armed": true,
    "armed_configured": true,
@@ -186,20 +178,19 @@
     "settlements_today": "live_settlements.jsonl",
     "orders_today_by_state": "live_trades.jsonl via cap_status",
     "realized_pnl_today_usd": "same as realized_pnl_booked_usd (settlement booking verified, or no unsettled filled position)",
-    "cash_balance_usd": "GET api.polymarket.us/v1/account/balances buyingPower (read-only; = app available cash)",
+    "cash_balance_usd": "null: balance read failed or not attempted (HttpError 401)",
     "last_successful_scan_at": "daemon_heartbeat.json last_cycle (backoff 0) else newest cycle/idle event in daemon.log",
     "armed": "armed = LIVE_ARMED file lists the venue AND no kill switch AND daemon pid alive AND heartbeat < 180s old; armed_configured = the LIVE_ARMED file alone; armed_state names the failing condition",
     "kill_switch_active": "KILL_STALE file present",
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
-   "as_of": {
-    "cash_balance_usd": "2026-12-16T19:34:46.467368Z"
-   },
+   "as_of": {},
    "notes": [],
    "open_at_risk_usd": 3.8475,
    "daemon_backoff_s": 0.0,
-   "slice_age_s": 130.9,
-   "slice_generated_at": "2026-12-16T19:34:46.467368Z"
+   "slice_age_s": 6.4,
+   "slice_generated_at": "2026-12-16T19:46:50.978262Z",
+   "source": "laptop_boxhost"
   },
   "prophetx": {
    "venue": "prophetx",
@@ -317,13 +308,13 @@
     "PARTIAL": 1,
     "FILLED": 1
    },
-   "last_successful_scan_at": "2026-12-16T19:33:39.371654Z",
-   "daemon_heartbeat_age_s": 24.3,
+   "last_successful_scan_at": "2026-12-16T19:44:07.896794Z",
+   "daemon_heartbeat_age_s": 22.9,
    "daemon_alive": true,
    "daemon_phase": "monitor",
-   "daemon_iteration_age_s": 61.1,
+   "daemon_iteration_age_s": 57.7,
    "daemon_loop_stalled": false,
-   "last_loop_completed_at": "2026-12-16T19:33:39.371654+00:00",
+   "last_loop_completed_at": "2026-12-16T19:44:07.896794+00:00",
    "kill_switch_active": false,
    "armed": true,
    "armed_configured": true,
@@ -351,13 +342,13 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-16T19:34:46.467368Z"
+    "cash_balance_usd": "2026-12-16T19:45:11.567690Z"
    },
    "notes": [],
    "open_at_risk_usd": 2.1665,
    "daemon_backoff_s": 0.0,
-   "slice_age_s": 130.9,
-   "slice_generated_at": "2026-12-16T19:34:46.467368Z"
+   "slice_age_s": 105.8,
+   "slice_generated_at": "2026-12-16T19:45:11.567690Z"
   },
   "novig": {
    "venue": "novig",
@@ -475,8 +466,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-16T19:36:01.085078Z",
-   "daemon_heartbeat_age_s": 56.3,
+   "last_successful_scan_at": "2026-12-16T19:46:13.523899Z",
+   "daemon_heartbeat_age_s": 43.8,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -503,24 +494,20 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-16T19:36:57.347887Z"
+    "cash_balance_usd": "2026-12-16T19:46:57.352159Z"
    },
    "notes": [],
    "open_at_risk_usd": 3.9981,
    "daemon_backoff_s": 0.0,
    "slice_age_s": 0.0,
-   "slice_generated_at": "2026-12-16T19:36:57.347887Z"
+   "slice_generated_at": "2026-12-16T19:46:57.352159Z"
   },
   "gemini": {
    "venue": "gemini",
    "stale": false,
    "status": "ok",
-   "cash_balance_usd": 16.3848,
-   "cash_detail": {
-    "usd_available_usd": 16.3848,
-    "promo_counted_usd": 0.0,
-    "promo_note": "Predict Cash / promo is app-only and never counted for sizing"
-   },
+   "cash_balance_usd": null,
+   "cash_detail": null,
    "open_positions": [],
    "open_positions_count": 0,
    "open_stake_at_risk_usd": 0.0,
@@ -533,13 +520,13 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-16T19:33:39.371654Z",
-   "daemon_heartbeat_age_s": 24.3,
+   "last_successful_scan_at": "2026-12-16T19:46:16.452238Z",
+   "daemon_heartbeat_age_s": 2.9,
    "daemon_alive": true,
    "daemon_phase": "monitor",
-   "daemon_iteration_age_s": 61.1,
+   "daemon_iteration_age_s": 28.6,
    "daemon_loop_stalled": false,
-   "last_loop_completed_at": "2026-12-16T19:33:39.371654+00:00",
+   "last_loop_completed_at": "2026-12-16T19:46:16.452238+00:00",
    "kill_switch_active": false,
    "armed": true,
    "armed_configured": true,
@@ -560,25 +547,24 @@
     "settlements_today": "live_settlements.jsonl",
     "orders_today_by_state": "live_trades.jsonl via cap_status",
     "realized_pnl_today_usd": "same as realized_pnl_booked_usd (settlement booking verified, or no unsettled filled position)",
-    "cash_balance_usd": "signed read POST api.gemini.com/v1/balances USD available (read-only); USD only, promo/Predict Cash excluded",
+    "cash_balance_usd": "null: balance read failed or not attempted (unreadable)",
     "last_successful_scan_at": "daemon_heartbeat.json last_cycle (backoff 0) else newest cycle/idle event in daemon.log",
     "armed": "armed = LIVE_ARMED file lists the venue AND no kill switch AND daemon pid alive AND heartbeat < 180s old; armed_configured = the LIVE_ARMED file alone; armed_state names the failing condition",
     "kill_switch_active": "KILL_STALE file present",
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
-   "as_of": {
-    "cash_balance_usd": "2026-12-16T19:34:46.467368Z"
-   },
+   "as_of": {},
    "notes": [],
    "open_at_risk_usd": 0.0,
    "daemon_backoff_s": 0.0,
-   "slice_age_s": 130.9,
-   "slice_generated_at": "2026-12-16T19:34:46.467368Z"
+   "slice_age_s": 6.4,
+   "slice_generated_at": "2026-12-16T19:46:50.978262Z",
+   "source": "laptop_boxhost"
   }
  },
  "totals": {
-  "cash_balance_usd": 193.4862,
-  "cash_balance_usd_known_venues_only": 193.4862,
+  "cash_balance_usd": null,
+  "cash_balance_usd_known_venues_only": 122.0262,
   "open_stake_at_risk_usd": 10.0121,
   "open_stake_at_risk_usd_known_venues_only": 10.0121,
   "realized_pnl_today_usd": 0,
@@ -599,7 +585,10 @@
    "gemini"
   ],
   "venues_stale_or_missing": [],
-  "venues_with_null_cash": [],
+  "venues_with_null_cash": [
+   "polymarket_us",
+   "gemini"
+  ],
   "note": "a total is null when any venue's component is null; *_known_venues_only sums only the venues that reported"
  },
  "privacy": "positions on games that have not started show a salted hash label only; names appear after commence time",
@@ -609,7 +598,7 @@
   "published by the LAPTOP to wyantkevin-cell/desk-status-feed (no Pages): built every 5 min (Task Scheduler, hidden) and right after a fill/exit; published on change at most once per 5 min (forced: 2 min) and at least every 30 min. Box venues come from the box's own slice file and carry its age; stale beyond 900 s -> null"
  ],
  "gemini_predict_cash": {
-  "as_of": "2026-12-16T19:33:46.702192+00:00",
+  "as_of": "2026-12-16T19:36:00.352924+00:00",
   "cash_amount_usd": -13.6152,
   "usd_available_usd": 16.3848,
   "available_usd": 16.3848,
@@ -676,11 +665,9 @@
   "box": {
    "pause_entries_active": false,
    "pause_entries_note": "new entries blocked; exits and hedges stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-   "last_check_at": "2026-12-16T19:33:45.373462+00:00",
+   "last_check_at": "2026-12-16T19:44:13.898245+00:00",
    "last_check_ok": true,
    "checks": {
-    "positions:gemini": "ok",
-    "history:gemini": "ok",
     "positions:polymarket_us": "ok",
     "history:polymarket_us": "ok",
     "positions:prophetx": "ok",
@@ -691,17 +678,6 @@
    },
    "mismatches": [],
    "last_alerts": [
-    {
-     "at": "2026-12-15T17:32:06.140255+00:00",
-     "event": "invariant_unreadable",
-     "unreadable": [
-      {
-       "check": "history",
-       "error": "HttpError",
-       "venue": "prophetx"
-      }
-     ]
-    },
     {
      "at": "2026-12-16T00:00:41.418690+00:00",
      "event": "invariant_unreadable",
@@ -770,15 +746,26 @@
      ],
      "n": 2,
      "pause_entries_written": true
+    },
+    {
+     "at": "2026-12-16T19:37:32.376703+00:00",
+     "event": "invariant_unreadable",
+     "unreadable": [
+      {
+       "check": "positions",
+       "error": "URLError",
+       "venue": "gemini"
+      }
+     ]
     }
    ],
-   "slice_age_s": 130.9,
+   "slice_age_s": 105.8,
    "stale": false
   },
   "laptop": {
    "pause_entries_active": false,
    "pause_entries_note": "new entries blocked; exits and hedges stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-   "last_check_at": "2026-12-16T19:36:00.443726+00:00",
+   "last_check_at": "2026-12-16T19:46:12.691819+00:00",
    "last_check_ok": true,
    "checks": {
     "positions:kalshi": "ok",
