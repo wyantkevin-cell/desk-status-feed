@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "feed_id": "desk_status_feed",
- "generated_at": "2026-12-16T19:46:57.352159Z",
+ "generated_at": "2026-12-16T19:56:57.382132Z",
  "pt_date": "2026-12-16",
  "public_url": "https://raw.githubusercontent.com/wyantkevin-cell/desk-status-feed/main/desk_status_feed.json",
  "read_only": true,
@@ -14,13 +14,13 @@
  },
  "sources": {
   "box": {
-   "generated_at": "2026-12-16T19:45:11.567690Z",
-   "age_s": 105.8,
+   "generated_at": "2026-12-16T19:55:34.256453Z",
+   "age_s": 83.1,
    "stale": false,
    "via": "desk_status_box_slice.json"
   },
   "laptop": {
-   "generated_at": "2026-12-16T19:46:57.352159Z",
+   "generated_at": "2026-12-16T19:56:57.382132Z",
    "age_s": 0.0,
    "stale": false
   }
@@ -52,8 +52,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-16T19:46:13.523899Z",
-   "daemon_heartbeat_age_s": 43.8,
+   "last_successful_scan_at": "2026-12-16T19:56:22.679647Z",
+   "daemon_heartbeat_age_s": 34.7,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -80,13 +80,13 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-16T19:46:57.352159Z"
+    "cash_balance_usd": "2026-12-16T19:56:57.382132Z"
    },
    "notes": [],
    "open_at_risk_usd": 0.0,
    "daemon_backoff_s": 0.0,
    "slice_age_s": 0.0,
-   "slice_generated_at": "2026-12-16T19:46:57.352159Z"
+   "slice_generated_at": "2026-12-16T19:56:57.382132Z"
   },
   "polymarket_us": {
    "venue": "polymarket_us",
@@ -151,13 +151,13 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-16T19:46:16.452238Z",
-   "daemon_heartbeat_age_s": 2.9,
+   "last_successful_scan_at": "2026-12-16T19:51:34.588177Z",
+   "daemon_heartbeat_age_s": 4.0,
    "daemon_alive": true,
    "daemon_phase": "monitor",
-   "daemon_iteration_age_s": 28.6,
+   "daemon_iteration_age_s": 71.6,
    "daemon_loop_stalled": false,
-   "last_loop_completed_at": "2026-12-16T19:46:16.452238+00:00",
+   "last_loop_completed_at": "2026-12-16T19:51:34.588177+00:00",
    "kill_switch_active": false,
    "armed": true,
    "armed_configured": true,
@@ -188,25 +188,16 @@
    "notes": [],
    "open_at_risk_usd": 3.8475,
    "daemon_backoff_s": 0.0,
-   "slice_age_s": 6.4,
-   "slice_generated_at": "2026-12-16T19:46:50.978262Z",
+   "slice_age_s": 245.2,
+   "slice_generated_at": "2026-12-16T19:52:52.145246Z",
    "source": "laptop_boxhost"
   },
   "prophetx": {
    "venue": "prophetx",
    "stale": false,
    "status": "ok",
-   "cash_balance_usd": 11.79,
-   "cash_detail": {
-    "matched_order_balance_usd": 2.12,
-    "unmatched_order_balance_usd": 0.0,
-    "total_usd": 11.79,
-    "promo_usd": 7.95,
-    "cash_usd": 3.84,
-    "bonus_used_estimate_usd": 2.05,
-    "split_source": "promo amount = Kevin's ProphetX app reading (API has no promo field); cash = API total - promo",
-    "split_app_as_of": "2026-12-15T14:20:00-08:00"
-   },
+   "cash_balance_usd": null,
+   "cash_detail": null,
    "open_positions": [
     {
      "venue": "prophetx",
@@ -308,13 +299,13 @@
     "PARTIAL": 1,
     "FILLED": 1
    },
-   "last_successful_scan_at": "2026-12-16T19:44:07.896794Z",
-   "daemon_heartbeat_age_s": 22.9,
+   "last_successful_scan_at": "2026-12-16T19:51:34.588177Z",
+   "daemon_heartbeat_age_s": 4.0,
    "daemon_alive": true,
    "daemon_phase": "monitor",
-   "daemon_iteration_age_s": 57.7,
+   "daemon_iteration_age_s": 71.6,
    "daemon_loop_stalled": false,
-   "last_loop_completed_at": "2026-12-16T19:44:07.896794+00:00",
+   "last_loop_completed_at": "2026-12-16T19:51:34.588177+00:00",
    "kill_switch_active": false,
    "armed": true,
    "armed_configured": true,
@@ -335,20 +326,19 @@
     "settlements_today": "live_settlements.jsonl",
     "orders_today_by_state": "live_trades.jsonl via cap_status",
     "realized_pnl_today_usd": "same as realized_pnl_booked_usd (settlement booking verified, or no unsettled filled position)",
-    "cash_balance_usd": "GET cash.api.prophetx.co/v4/mm/get_balance balance (read-only; TOTAL incl. promotional funds, matched stake excluded)",
+    "cash_balance_usd": "null: balance read failed or not attempted (RuntimeError )",
     "last_successful_scan_at": "daemon_heartbeat.json last_cycle (backoff 0) else newest cycle/idle event in daemon.log",
     "armed": "armed = LIVE_ARMED file lists the venue AND no kill switch AND daemon pid alive AND heartbeat < 180s old; armed_configured = the LIVE_ARMED file alone; armed_state names the failing condition",
     "kill_switch_active": "KILL_STALE file present",
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
-   "as_of": {
-    "cash_balance_usd": "2026-12-16T19:45:11.567690Z"
-   },
+   "as_of": {},
    "notes": [],
    "open_at_risk_usd": 2.1665,
    "daemon_backoff_s": 0.0,
-   "slice_age_s": 105.8,
-   "slice_generated_at": "2026-12-16T19:45:11.567690Z"
+   "slice_age_s": 245.2,
+   "slice_generated_at": "2026-12-16T19:52:52.145246Z",
+   "source": "laptop_boxhost"
   },
   "novig": {
    "venue": "novig",
@@ -466,8 +456,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-16T19:46:13.523899Z",
-   "daemon_heartbeat_age_s": 43.8,
+   "last_successful_scan_at": "2026-12-16T19:56:22.679647Z",
+   "daemon_heartbeat_age_s": 34.7,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -494,13 +484,13 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-16T19:46:57.352159Z"
+    "cash_balance_usd": "2026-12-16T19:56:57.382132Z"
    },
    "notes": [],
    "open_at_risk_usd": 3.9981,
    "daemon_backoff_s": 0.0,
    "slice_age_s": 0.0,
-   "slice_generated_at": "2026-12-16T19:46:57.352159Z"
+   "slice_generated_at": "2026-12-16T19:56:57.382132Z"
   },
   "gemini": {
    "venue": "gemini",
@@ -520,13 +510,13 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-16T19:46:16.452238Z",
-   "daemon_heartbeat_age_s": 2.9,
+   "last_successful_scan_at": "2026-12-16T19:51:34.588177Z",
+   "daemon_heartbeat_age_s": 4.0,
    "daemon_alive": true,
    "daemon_phase": "monitor",
-   "daemon_iteration_age_s": 28.6,
+   "daemon_iteration_age_s": 71.6,
    "daemon_loop_stalled": false,
-   "last_loop_completed_at": "2026-12-16T19:46:16.452238+00:00",
+   "last_loop_completed_at": "2026-12-16T19:51:34.588177+00:00",
    "kill_switch_active": false,
    "armed": true,
    "armed_configured": true,
@@ -557,14 +547,14 @@
    "notes": [],
    "open_at_risk_usd": 0.0,
    "daemon_backoff_s": 0.0,
-   "slice_age_s": 6.4,
-   "slice_generated_at": "2026-12-16T19:46:50.978262Z",
+   "slice_age_s": 245.2,
+   "slice_generated_at": "2026-12-16T19:52:52.145246Z",
    "source": "laptop_boxhost"
   }
  },
  "totals": {
   "cash_balance_usd": null,
-  "cash_balance_usd_known_venues_only": 122.0262,
+  "cash_balance_usd_known_venues_only": 110.2362,
   "open_stake_at_risk_usd": 10.0121,
   "open_stake_at_risk_usd_known_venues_only": 10.0121,
   "realized_pnl_today_usd": 0,
@@ -587,6 +577,7 @@
   "venues_stale_or_missing": [],
   "venues_with_null_cash": [
    "polymarket_us",
+   "prophetx",
    "gemini"
   ],
   "note": "a total is null when any venue's component is null; *_known_venues_only sums only the venues that reported"
@@ -645,8 +636,8 @@
    "pt_date": "2026-12-16",
    "dedupe": "distinct game-sides (sport|game|market|side|point) per PT day; a game-side counts once under its best outcome; flag_rows/unique_flag_ids are raw (each fair refresh is a new flag id)",
    "pregame": {
-    "flag_rows": 84,
-    "unique_flag_ids": 84,
+    "flag_rows": 85,
+    "unique_flag_ids": 85,
     "game_sides": 34,
     "games": 34,
     "game_sides_entered": 0,
@@ -665,7 +656,7 @@
   "box": {
    "pause_entries_active": false,
    "pause_entries_note": "new entries blocked; exits and hedges stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-   "last_check_at": "2026-12-16T19:44:13.898245+00:00",
+   "last_check_at": "2026-12-16T19:54:43.830194+00:00",
    "last_check_ok": true,
    "checks": {
     "positions:polymarket_us": "ok",
@@ -759,13 +750,13 @@
      ]
     }
    ],
-   "slice_age_s": 105.8,
+   "slice_age_s": 83.1,
    "stale": false
   },
   "laptop": {
    "pause_entries_active": false,
    "pause_entries_note": "new entries blocked; exits and hedges stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-   "last_check_at": "2026-12-16T19:46:12.691819+00:00",
+   "last_check_at": "2026-12-16T19:56:21.880968+00:00",
    "last_check_ok": true,
    "checks": {
     "positions:kalshi": "ok",
