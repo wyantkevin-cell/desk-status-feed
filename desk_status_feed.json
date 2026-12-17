@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "feed_id": "desk_status_feed",
- "generated_at": "2026-12-17T01:36:56.835040Z",
+ "generated_at": "2026-12-17T01:46:56.835497Z",
  "pt_date": "2026-12-16",
  "public_url": "https://raw.githubusercontent.com/wyantkevin-cell/desk-status-feed/main/desk_status_feed.json",
  "read_only": true,
@@ -15,18 +15,18 @@
  "sources": {
   "box": {
    "generated_at": "2026-12-17T01:13:22.439098Z",
-   "age_s": 1414.4,
+   "age_s": 2014.4,
    "stale": true,
    "via": "desk_status_box_slice.json"
   },
   "laptop": {
-   "generated_at": "2026-12-17T01:36:56.835040Z",
+   "generated_at": "2026-12-17T01:46:56.835497Z",
    "age_s": 0.0,
    "stale": false
   },
   "laptop_boxhost": {
-   "generated_at": "2026-12-17T01:36:58.934314Z",
-   "age_s": -2.1,
+   "generated_at": "2026-12-17T01:46:59.014331Z",
+   "age_s": -2.2,
    "stale": false,
    "via": "stale_desk_boxhost/stale_line/data/desk_status_box_slice.json"
   }
@@ -104,8 +104,8 @@
    "orders_today_by_state": {
     "FILLED": 1
    },
-   "last_successful_scan_at": "2026-12-17T01:36:16.741457Z",
-   "daemon_heartbeat_age_s": 40.1,
+   "last_successful_scan_at": "2026-12-17T01:46:29.110906Z",
+   "daemon_heartbeat_age_s": 27.7,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -132,7 +132,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-17T01:36:56.835040Z"
+    "cash_balance_usd": "2026-12-17T01:46:56.835497Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
@@ -140,7 +140,7 @@
    "open_at_risk_usd": 1.9498,
    "daemon_backoff_s": 0.0,
    "slice_age_s": 0.0,
-   "slice_generated_at": "2026-12-17T01:36:56.835040Z"
+   "slice_generated_at": "2026-12-17T01:46:56.835497Z"
   },
   "polymarket_us": {
    "venue": "polymarket_us",
@@ -213,13 +213,13 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-17T01:36:58.890733Z",
-   "daemon_heartbeat_age_s": 0.0,
+   "last_successful_scan_at": "2026-12-17T01:46:18.444258Z",
+   "daemon_heartbeat_age_s": 22.9,
    "daemon_alive": true,
-   "daemon_phase": "sleep",
-   "daemon_iteration_age_s": null,
+   "daemon_phase": "monitor",
+   "daemon_iteration_age_s": 34.5,
    "daemon_loop_stalled": false,
-   "last_loop_completed_at": "2026-12-17T01:36:58.890733+00:00",
+   "last_loop_completed_at": "2026-12-17T01:46:18.444258+00:00",
    "kill_switch_active": false,
    "armed": true,
    "armed_configured": true,
@@ -247,13 +247,13 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-17T01:36:58.934314Z"
+    "cash_balance_usd": "2026-12-17T01:46:59.014331Z"
    },
    "notes": [],
    "open_at_risk_usd": 3.8475,
    "daemon_backoff_s": 0.0,
-   "slice_age_s": -2.1,
-   "slice_generated_at": "2026-12-17T01:36:58.934314Z",
+   "slice_age_s": -2.2,
+   "slice_generated_at": "2026-12-17T01:46:59.014331Z",
    "source": "laptop_boxhost",
    "writer": "laptop"
   },
@@ -271,11 +271,11 @@
      "venue": "prophetx",
      "position_id": "ec1e924701a8d37b",
      "order_id": "partner_20eb563a-0bfd-466b-8d2f-bca368b9eac6",
-     "market": "NBA h2h #c9437e (pre-event)",
-     "side": "pre-event",
-     "game": null,
-     "pre_event": true,
-     "commence_time": null,
+     "market": "Milwaukee Bucks @ Houston Rockets - h2h",
+     "side": "Milwaukee Bucks",
+     "game": "Milwaukee Bucks @ Houston Rockets",
+     "pre_event": false,
+     "commence_time": "2026-12-17T01:40:00Z",
      "sport": "NBA",
      "stake_usd": 2.0,
      "stake_basis": "excl_fee",
@@ -410,11 +410,11 @@
      "venue": "prophetx",
      "position_id": "ec1e924701a8d37b",
      "order_id": "partner_20eb563a-0bfd-466b-8d2f-bca368b9eac6",
-     "market": "NBA h2h #c9437e (pre-event)",
-     "side": "pre-event",
-     "game": null,
-     "pre_event": true,
-     "commence_time": null,
+     "market": "Milwaukee Bucks @ Houston Rockets - h2h",
+     "side": "Milwaukee Bucks",
+     "game": "Milwaukee Bucks @ Houston Rockets",
+     "pre_event": false,
+     "commence_time": "2026-12-17T01:40:00Z",
      "sport": "NBA",
      "stake_usd": 2.0,
      "stake_basis": "excl_fee",
@@ -565,13 +565,13 @@
     "PARTIAL": 1,
     "FILLED": 5
    },
-   "last_successful_scan_at": "2026-12-17T01:36:58.890733Z",
-   "daemon_heartbeat_age_s": 0.0,
+   "last_successful_scan_at": "2026-12-17T01:46:18.444258Z",
+   "daemon_heartbeat_age_s": 22.9,
    "daemon_alive": true,
-   "daemon_phase": "sleep",
-   "daemon_iteration_age_s": null,
+   "daemon_phase": "monitor",
+   "daemon_iteration_age_s": 34.5,
    "daemon_loop_stalled": false,
-   "last_loop_completed_at": "2026-12-17T01:36:58.890733+00:00",
+   "last_loop_completed_at": "2026-12-17T01:46:18.444258+00:00",
    "kill_switch_active": false,
    "armed": true,
    "armed_configured": true,
@@ -599,13 +599,13 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-17T01:36:58.934314Z"
+    "cash_balance_usd": "2026-12-17T01:46:59.014331Z"
    },
    "notes": [],
    "open_at_risk_usd": 9.9793,
    "daemon_backoff_s": 0.0,
-   "slice_age_s": -2.1,
-   "slice_generated_at": "2026-12-17T01:36:58.934314Z",
+   "slice_age_s": -2.2,
+   "slice_generated_at": "2026-12-17T01:46:59.014331Z",
    "source": "laptop_boxhost",
    "writer": "laptop"
   },
@@ -854,8 +854,8 @@
    "orders_today_by_state": {
     "FILLED": 3
    },
-   "last_successful_scan_at": "2026-12-17T01:36:16.741457Z",
-   "daemon_heartbeat_age_s": 40.1,
+   "last_successful_scan_at": "2026-12-17T01:46:29.110906Z",
+   "daemon_heartbeat_age_s": 27.7,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -882,7 +882,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-17T01:36:56.835040Z"
+    "cash_balance_usd": "2026-12-17T01:46:56.835497Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
@@ -890,7 +890,7 @@
    "open_at_risk_usd": 9.9947,
    "daemon_backoff_s": 0.0,
    "slice_age_s": 0.0,
-   "slice_generated_at": "2026-12-17T01:36:56.835040Z"
+   "slice_generated_at": "2026-12-17T01:46:56.835497Z"
   },
   "gemini": {
    "venue": "gemini",
@@ -914,13 +914,13 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-17T01:36:58.890733Z",
-   "daemon_heartbeat_age_s": 0.0,
+   "last_successful_scan_at": "2026-12-17T01:46:18.444258Z",
+   "daemon_heartbeat_age_s": 22.9,
    "daemon_alive": true,
-   "daemon_phase": "sleep",
-   "daemon_iteration_age_s": null,
+   "daemon_phase": "monitor",
+   "daemon_iteration_age_s": 34.5,
    "daemon_loop_stalled": false,
-   "last_loop_completed_at": "2026-12-17T01:36:58.890733+00:00",
+   "last_loop_completed_at": "2026-12-17T01:46:18.444258+00:00",
    "kill_switch_active": false,
    "armed": true,
    "armed_configured": true,
@@ -948,13 +948,13 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-17T01:36:58.934314Z"
+    "cash_balance_usd": "2026-12-17T01:46:59.014331Z"
    },
    "notes": [],
    "open_at_risk_usd": 0.0,
    "daemon_backoff_s": 0.0,
-   "slice_age_s": -2.1,
-   "slice_generated_at": "2026-12-17T01:36:58.934314Z",
+   "slice_age_s": -2.2,
+   "slice_generated_at": "2026-12-17T01:46:59.014331Z",
    "source": "laptop_boxhost",
    "writer": "laptop"
   }
@@ -992,7 +992,7 @@
   "published by the LAPTOP to wyantkevin-cell/desk-status-feed (no Pages): built every 5 min (Task Scheduler, hidden) and right after a fill/exit; published on change at most once per 5 min (forced: 2 min) and at least every 30 min. Box venues come from the box's own slice file and carry its age; stale beyond 900 s -> null"
  ],
  "gemini_predict_cash": {
-  "as_of": "2026-12-17T01:36:05.257924+00:00",
+  "as_of": "2026-12-17T01:46:25.324066+00:00",
   "cash_amount_usd": -13.6152,
   "usd_available_usd": 16.3848,
   "available_usd": 16.3848,
@@ -1050,20 +1050,32 @@
   "box": {
    "pause_entries_active": true,
    "pause_entries_note": "new entries blocked; exits and hedges stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-   "last_check_at": "2026-12-17T01:36:04.506844+00:00",
-   "last_check_ok": true,
+   "last_check_at": "2026-12-17T01:46:24.448315+00:00",
+   "last_check_ok": false,
    "checks": {
     "positions:gemini": "ok",
     "history:gemini": "ok",
     "positions:polymarket_us": "ok",
     "history:polymarket_us": "ok",
-    "positions:prophetx": "ok",
+    "positions:prophetx": "mismatch",
     "history:prophetx": "ok",
     "opposite_sides": "ok",
     "stakes": "ok",
     "worst_case": "ok"
    },
-   "mismatches": [],
+   "mismatches": [
+    {
+     "check": "positions",
+     "venue": "prophetx",
+     "market": "a35184fe5d6e",
+     "ledger_units": 12.0,
+     "venue_units": 0.0,
+     "positions": [
+      "c2f19bdd5186"
+     ],
+     "kind": "size_mismatch"
+    }
+   ],
    "last_alerts": [
     {
      "at": "2026-12-16T21:37:34.973698+00:00",
@@ -1150,16 +1162,35 @@
      ],
      "n": 1,
      "pause_entries_written": true
+    },
+    {
+     "at": "2026-12-17T01:38:06.379678+00:00",
+     "event": "invariant_mismatch",
+     "mismatches": [
+      {
+       "check": "positions",
+       "kind": "size_mismatch",
+       "ledger_units": 12.0,
+       "market": "a35184fe5d6e",
+       "positions": [
+        "c2f19bdd5186"
+       ],
+       "venue": "prophetx",
+       "venue_units": 0.0
+      }
+     ],
+     "n": 1,
+     "pause_entries_written": false
     }
    ],
-   "slice_age_s": -2.1,
+   "slice_age_s": -2.2,
    "stale": false,
    "source": "laptop_boxhost"
   },
   "laptop": {
    "pause_entries_active": false,
    "pause_entries_note": "new entries blocked; exits and hedges stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-   "last_check_at": "2026-12-17T01:36:15.983759+00:00",
+   "last_check_at": "2026-12-17T01:46:28.370205+00:00",
    "last_check_ok": true,
    "checks": {
     "positions:kalshi": "ok",
