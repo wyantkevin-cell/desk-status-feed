@@ -1,15 +1,23 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-17T01:11:00.766885Z",
+ "generated_at": "2026-12-17T01:16:56.811011Z",
  "pt_date": "2026-12-16",
  "venues": {
   "kalshi": {
    "venue": "kalshi",
    "stale": false,
    "status": "ok",
-   "cash_balance_usd": null,
-   "cash_detail": null,
+   "cash_balance_usd": 24.1877,
+   "cash_detail": {
+    "shards_usd": {
+     "0": 0.0,
+     "1": 0.01,
+     "2": 0.0,
+     "3": 24.1777
+    },
+    "shard_note": "an order spends only its own shard's cash; the bot auto-transfers between shards of this account"
+   },
    "open_positions": [
     {
      "venue": "kalshi",
@@ -21,25 +29,25 @@
      "pre_event": false,
      "commence_time": "2026-12-17T00:40:00Z",
      "sport": "NBA",
-     "stake_usd": null,
+     "stake_usd": 1.9498,
      "stake_basis": "all_in_incl_fee",
      "entry_price": 0.47,
-     "fee_usd": null,
-     "fee_est_usd": 0.0697,
-     "fill_state": "PENDING",
+     "fee_usd": 0.0698,
+     "fee_est_usd": null,
+     "fill_state": "FILLED",
      "opened_at": "2026-12-17T01:10:44.131192+00:00",
      "cost_logged_usd": 1.95,
-     "evidence": "live_trades.jsonl",
+     "evidence": "live_trades.jsonl + live_order_recon.jsonl",
      "closed_fraction": 0.0,
-     "at_risk_usd": 1.95
+     "at_risk_usd": 1.9498
     }
    ],
    "open_positions_count": 1,
-   "open_stake_at_risk_usd": 1.95,
+   "open_stake_at_risk_usd": 1.9498,
    "realized_pnl_today_usd": null,
    "realized_pnl_booked_usd": 0,
    "loss_cap_usd": 10.0,
-   "loss_budget_left_usd": 8.05,
+   "loss_budget_left_usd": 8.0502,
    "halted_by_daily_stop": false,
    "fills_today": [
     {
@@ -52,24 +60,24 @@
      "pre_event": false,
      "commence_time": "2026-12-17T00:40:00Z",
      "sport": "NBA",
-     "stake_usd": null,
+     "stake_usd": 1.9498,
      "stake_basis": "all_in_incl_fee",
      "entry_price": 0.47,
-     "fee_usd": null,
-     "fee_est_usd": 0.0697,
-     "fill_state": "PENDING",
+     "fee_usd": 0.0698,
+     "fee_est_usd": null,
+     "fill_state": "FILLED",
      "opened_at": "2026-12-17T01:10:44.131192+00:00",
      "cost_logged_usd": 1.95,
-     "evidence": "live_trades.jsonl"
+     "evidence": "live_trades.jsonl + live_order_recon.jsonl"
     }
    ],
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {
-    "PENDING": 1
+    "FILLED": 1
    },
-   "last_successful_scan_at": "2026-12-17T01:09:43.988206Z",
-   "daemon_heartbeat_age_s": 76.8,
+   "last_successful_scan_at": "2026-12-17T01:15:51.943049Z",
+   "daemon_heartbeat_age_s": 64.9,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -89,17 +97,19 @@
     "settlements_today": "live_settlements.jsonl",
     "orders_today_by_state": "live_trades.jsonl via cap_status",
     "realized_pnl_today_usd": "null: this venue's settlements are not booked by the live layer, so unsettled filled positions may be missing",
-    "cash_balance_usd": "null: balance read failed or not attempted (HTTP 429)",
+    "cash_balance_usd": "GET api.elections.kalshi.com/trade-api/v2/portfolio/balance balance_breakdown (read-only); sum of exchange shards",
     "last_successful_scan_at": "daemon_heartbeat.json last_cycle (backoff 0) else newest cycle/idle event in daemon.log",
     "armed": "LIVE_ARMED file (empty under KILL_STALE)",
     "kill_switch_active": "KILL_STALE file present",
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
-   "as_of": {},
+   "as_of": {
+    "cash_balance_usd": "2026-12-17T01:16:56.811011Z"
+   },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
    ],
-   "open_at_risk_usd": 1.95,
+   "open_at_risk_usd": 1.9498,
    "daemon_backoff_s": 0.0
   },
   "novig": {
@@ -347,8 +357,8 @@
    "orders_today_by_state": {
     "FILLED": 3
    },
-   "last_successful_scan_at": "2026-12-17T01:09:43.988206Z",
-   "daemon_heartbeat_age_s": 76.8,
+   "last_successful_scan_at": "2026-12-17T01:15:51.943049Z",
+   "daemon_heartbeat_age_s": 64.9,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -375,7 +385,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-17T01:11:00.766885Z"
+    "cash_balance_usd": "2026-12-17T01:16:56.811011Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
@@ -407,7 +417,7 @@
  "invariants": {
   "pause_entries_active": false,
   "pause_entries_note": "new entries blocked; exits and hedges stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-  "last_check_at": "2026-12-17T01:09:43.123681+00:00",
+  "last_check_at": "2026-12-17T01:15:51.216886+00:00",
   "last_check_ok": true,
   "checks": {
    "positions:kalshi": "ok",
