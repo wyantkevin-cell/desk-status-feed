@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-18T06:51:56.534936Z",
+ "generated_at": "2026-12-18T07:01:56.564291Z",
  "pt_date": "2026-12-17",
  "venues": {
   "kalshi": {
@@ -30,8 +30,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-18T06:51:18.520617Z",
-   "daemon_heartbeat_age_s": 38.0,
+   "last_successful_scan_at": "2026-12-18T07:01:29.552376Z",
+   "daemon_heartbeat_age_s": 27.0,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -58,7 +58,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-18T06:51:56.534936Z"
+    "cash_balance_usd": "2026-12-18T07:01:56.564291Z"
    },
    "notes": [],
    "open_at_risk_usd": 0.0,
@@ -68,17 +68,8 @@
    "venue": "novig",
    "stale": false,
    "status": "ok",
-   "cash_balance_usd": 90.9136,
-   "cash_detail": {
-    "bot_usable_cash_usd": 90.9136,
-    "bot_usable_note": "trading-key subaccount cash; the bot sizes from this (all main-wallet cash was swept into it Dec 15 2026 2:41 PM PT; trade credits are excluded)",
-    "main_cash_wallet_usd": 0.0,
-    "main_cash_wallet_note": "swept into the bot subaccount (counted in bot_usable_cash_usd)",
-    "trade_credits_usd": 0.0,
-    "trade_credits_note": "0: the $10 Novig trade credit was used Dec 15 2026 (manual bet). Never counted as cash or bot-usable; its bet's settlement is P&L only, never cash + P&L.",
-    "open_positions_app_usd": 9.74,
-    "app_snapshot_as_of": "2026-12-15T14:41:00-08:00"
-   },
+   "cash_balance_usd": null,
+   "cash_detail": null,
    "open_positions": [
     {
      "event_id": "1d834741e4677038",
@@ -278,8 +269,8 @@
    "orders_today_by_state": {
     "FILLED": 2
    },
-   "last_successful_scan_at": "2026-12-18T06:51:18.520617Z",
-   "daemon_heartbeat_age_s": 38.0,
+   "last_successful_scan_at": "2026-12-18T07:01:29.552376Z",
+   "daemon_heartbeat_age_s": 27.0,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -299,15 +290,13 @@
     "settlements_today": "live_settlements.jsonl",
     "orders_today_by_state": "live_trades.jsonl via cap_status",
     "realized_pnl_today_usd": "same as realized_pnl_booked_usd (settlement booking verified, or no unsettled filled position)",
-    "cash_balance_usd": "GET api.novig.com/v3/account/subaccounts/<key>/balance (read-only, signed, laptop only) = the bot subaccount's cash; the ONLY cash the trading key can spend",
+    "cash_balance_usd": "null: balance read failed or not attempted (HTTP 423)",
     "last_successful_scan_at": "daemon_heartbeat.json last_cycle (backoff 0) else newest cycle/idle event in daemon.log",
     "armed": "LIVE_ARMED file (empty under KILL_STALE)",
     "kill_switch_active": "KILL_STALE file present",
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
-   "as_of": {
-    "cash_balance_usd": "2026-12-18T06:51:56.534936Z"
-   },
+   "as_of": {},
    "notes": [],
    "open_at_risk_usd": 5.9963,
    "daemon_backoff_s": 0.0
@@ -334,26 +323,19 @@
  "invariants": {
   "pause_entries_active": false,
   "pause_entries_note": "new entries blocked; exits and hedges stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-  "last_check_at": "2026-12-18T06:51:17.767424+00:00",
+  "last_check_at": "2026-12-18T07:01:28.809428+00:00",
   "last_check_ok": true,
   "checks": {
    "positions:kalshi": "ok",
    "history:kalshi": "ok",
-   "positions:novig": "ok",
-   "history:novig": "ok",
+   "positions:novig": "unreadable",
+   "history:novig": "unreadable",
    "opposite_sides": "ok",
    "stakes": "ok",
    "worst_case": "ok"
   },
   "mismatches": [],
   "last_alerts": [
-   {
-    "at": "2026-12-16T21:51:58.523134+00:00",
-    "event": "pause_webhook",
-    "host": "box",
-    "sent": "tripped",
-    "status": 200
-   },
    {
     "at": "2026-12-16T22:06:58.600240+00:00",
     "event": "pause_webhook",
@@ -400,6 +382,22 @@
      {
       "check": "history",
       "error": "TimeoutError",
+      "venue": "novig"
+     }
+    ]
+   },
+   {
+    "at": "2026-12-18T07:00:37.469814+00:00",
+    "event": "invariant_unreadable",
+    "unreadable": [
+     {
+      "check": "positions",
+      "error": "RuntimeError",
+      "venue": "novig"
+     },
+     {
+      "check": "history",
+      "error": "RuntimeError",
       "venue": "novig"
      }
     ]
