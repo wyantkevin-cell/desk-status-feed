@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-18T14:11:57.278429Z",
+ "generated_at": "2026-12-18T14:21:57.290354Z",
  "pt_date": "2026-12-18",
  "venues": {
   "kalshi": {
@@ -30,8 +30,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-18T14:11:29.554793Z",
-   "daemon_heartbeat_age_s": 27.7,
+   "last_successful_scan_at": "2026-12-18T14:21:42.295119Z",
+   "daemon_heartbeat_age_s": 15.0,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -58,7 +58,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-18T14:11:57.278429Z"
+    "cash_balance_usd": "2026-12-18T14:21:57.290354Z"
    },
    "notes": [],
    "open_at_risk_usd": 0.0,
@@ -200,8 +200,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-18T14:11:29.554793Z",
-   "daemon_heartbeat_age_s": 27.7,
+   "last_successful_scan_at": "2026-12-18T14:21:42.295119Z",
+   "daemon_heartbeat_age_s": 15.0,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -228,7 +228,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-18T14:11:57.278429Z"
+    "cash_balance_usd": "2026-12-18T14:21:57.290354Z"
    },
    "notes": [],
    "open_at_risk_usd": 5.9963,
@@ -239,23 +239,24 @@
   "pt_date": "2026-12-18",
   "dedupe": "distinct game-sides (sport|game|market|side|point) per PT day; a game-side counts once under its best outcome; flag_rows/unique_flag_ids are raw (each fair refresh is a new flag id)",
   "pregame": {
-   "flag_rows": 10,
-   "unique_flag_ids": 10,
-   "game_sides": 6,
-   "games": 6,
+   "flag_rows": 28,
+   "unique_flag_ids": 28,
+   "game_sides": 13,
+   "games": 13,
    "game_sides_entered": 0,
    "game_sides_by_best_status": {
     "duplicate_side_locked": 1,
-    "no_qualifying_ask": 5
+    "no_qualifying_ask": 11,
+    "skipped_stale_reference": 1
    },
-   "fair_unverified_rows": 0
+   "fair_unverified_rows": 2
   },
   "inplay": null
  },
  "invariants": {
   "pause_entries_active": false,
   "pause_entries_note": "new entries blocked; exits and hedges stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-  "last_check_at": "2026-12-18T14:11:28.903241+00:00",
+  "last_check_at": "2026-12-18T14:21:41.652585+00:00",
   "last_check_ok": true,
   "checks": {
    "positions:kalshi": "ok",
