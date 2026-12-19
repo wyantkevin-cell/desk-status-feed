@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-19T02:49:00.697526Z",
+ "generated_at": "2026-12-19T02:52:01.115367Z",
  "pt_date": "2026-12-18",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -104,13 +104,13 @@
    "venue": "kalshi",
    "stale": false,
    "status": "ok",
-   "cash_balance_usd": 18.2069,
+   "cash_balance_usd": 19.0795,
    "cash_detail": {
     "shards_usd": {
      "0": 0.0,
      "1": 0.01,
      "2": 0.0,
-     "3": 18.1969
+     "3": 19.0695
     },
     "shard_note": "an order spends only its own shard's cash; the bot auto-transfers between shards of this account"
    },
@@ -170,33 +170,6 @@
      "at_risk_usd": 1.9072
     },
     {
-     "event_id": "2170fa3c3257eba0",
-     "side_id": "e7b996c037f4280d",
-     "market_type": "h2h",
-     "event_id_fallback": false,
-     "mode_kind": "entry",
-     "venue": "kalshi",
-     "position_id": "laptop:kalshi:71c0a701e3ed8a66",
-     "order_id": "01a28bed-6a50-7376-b712-500ae1701e55",
-     "market": "Chicago Bulls @ San Antonio Spurs - h2h",
-     "side": "San Antonio",
-     "game": "Chicago Bulls @ San Antonio Spurs",
-     "pre_event": false,
-     "commence_time": "2026-12-19T01:12:00Z",
-     "sport": "NBA",
-     "stake_usd": 0.7824,
-     "stake_basis": "all_in_incl_fee",
-     "entry_price": 0.77,
-     "fee_usd": 0.0124,
-     "fee_est_usd": null,
-     "fill_state": "FILLED",
-     "opened_at": "2026-12-19T01:31:52.538174+00:00",
-     "cost_logged_usd": 0.79,
-     "evidence": "live_trades.jsonl + live_order_recon.jsonl",
-     "closed_fraction": 0.0,
-     "at_risk_usd": 0.7824
-    },
-    {
      "event_id": "8430051643c07452",
      "side_id": "b32dbd07277c99f2",
      "market_type": "h2h",
@@ -224,10 +197,10 @@
      "at_risk_usd": 4.18
     }
    ],
-   "open_positions_count": 4,
-   "open_stake_at_risk_usd": 8.7496,
+   "open_positions_count": 3,
+   "open_stake_at_risk_usd": 7.9672,
    "realized_pnl_today_usd": null,
-   "realized_pnl_booked_usd": -5.4099,
+   "realized_pnl_booked_usd": -5.3299,
    "loss_cap_usd": 10.0,
    "loss_budget_left_usd": 0.0,
    "halted_by_daily_stop": false,
@@ -668,6 +641,25 @@
      "side": "San Antonio",
      "pre_event": false,
      "evidence": "live_exits.jsonl"
+    },
+    {
+     "venue": "kalshi",
+     "exit_id": "23495c1d71732639",
+     "position_id": "laptop:kalshi:71c0a701e3ed8a66",
+     "at": "2026-12-19T02:51:52.888704+00:00",
+     "mode": "swing",
+     "kind": "swing_exit",
+     "tier": "gt50",
+     "result": "exit_sent",
+     "state": "filled",
+     "filled_units": 1.0,
+     "net_proceeds_usd": 0.87,
+     "realized_pnl_usd": 0.08,
+     "mechanism": "v2_reduce_only_sell",
+     "market": "Chicago Bulls @ San Antonio Spurs - h2h",
+     "side": "San Antonio",
+     "pre_event": false,
+     "evidence": "live_exits.jsonl"
     }
    ],
    "settlements_today": [
@@ -706,14 +698,26 @@
      "market": "New York Knicks @ Washington Wizards - h2h",
      "side": "New York",
      "evidence": "live_settlements.jsonl"
+    },
+    {
+     "venue": "kalshi",
+     "position_id": "laptop:kalshi:71c0a701e3ed8a66",
+     "kind": "exit",
+     "pnl_usd": 0.08,
+     "fee_usd": null,
+     "result": null,
+     "settled_at": null,
+     "market": "Chicago Bulls @ San Antonio Spurs - h2h",
+     "side": "San Antonio",
+     "evidence": "live_settlements.jsonl"
     }
    ],
    "orders_today_by_state": {
     "FILLED": 5,
     "PENDING": 1
    },
-   "last_successful_scan_at": "2026-12-19T02:48:05.542942Z",
-   "daemon_heartbeat_age_s": 55.2,
+   "last_successful_scan_at": "2026-12-19T02:50:54.625686Z",
+   "daemon_heartbeat_age_s": 66.5,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -740,14 +744,14 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-19T02:49:00.697526Z"
+    "cash_balance_usd": "2026-12-19T02:52:01.115367Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
    ],
    "cap_reset_active": true,
    "cap_reset_at_pt": "2026-12-18T15:50:40.096009-08:00",
-   "open_at_risk_usd": 8.7496,
+   "open_at_risk_usd": 7.9672,
    "daemon_backoff_s": 0.0
   },
   "novig": {
@@ -1001,8 +1005,8 @@
    "orders_today_by_state": {
     "FILLED": 3
    },
-   "last_successful_scan_at": "2026-12-19T02:48:05.542942Z",
-   "daemon_heartbeat_age_s": 55.2,
+   "last_successful_scan_at": "2026-12-19T02:50:54.625686Z",
+   "daemon_heartbeat_age_s": 66.5,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -1029,7 +1033,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-19T02:49:00.697526Z"
+    "cash_balance_usd": "2026-12-19T02:52:01.115367Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
@@ -1058,8 +1062,8 @@
    "fair_unverified_rows": 14
   },
   "inplay": {
-   "flag_rows": 1522,
-   "unique_flag_ids": 1522,
+   "flag_rows": 1550,
+   "unique_flag_ids": 1550,
    "game_sides": 64,
    "games": 32,
    "game_sides_entered": 4,
