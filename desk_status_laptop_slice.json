@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-19T22:21:56.813080Z",
+ "generated_at": "2026-12-19T22:23:35.964969Z",
  "pt_date": "2026-12-19",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -40,44 +40,17 @@
    "venue": "kalshi",
    "stale": false,
    "status": "ok",
-   "cash_balance_usd": 12.0353,
+   "cash_balance_usd": 12.5579,
    "cash_detail": {
     "shards_usd": {
      "0": 3.5279,
      "1": 0.01,
      "2": 0.0,
-     "3": 8.4974
+     "3": 9.02
     },
     "shard_note": "an order spends only its own shard's cash; the bot auto-transfers between shards of this account"
    },
    "open_positions": [
-    {
-     "event_id": "aae3dea55d52dbdb",
-     "side_id": "30ea529f9736b2f2",
-     "market_type": "h2h",
-     "event_id_fallback": false,
-     "mode_kind": "entry",
-     "venue": "kalshi",
-     "position_id": "laptop:kalshi:4c7e2ab27f8199cf",
-     "order_id": "01a29037-be30-7ceb-8c45-458d47a38423",
-     "market": "Appalachian St Mountaineers @ Louisiana Tech Bulldogs - h2h",
-     "side": "Appalachian St.",
-     "game": "Appalachian St Mountaineers @ Louisiana Tech Bulldogs",
-     "pre_event": false,
-     "commence_time": "2026-12-19T21:00:00Z",
-     "sport": "NCAAB",
-     "stake_usd": 1.9866,
-     "stake_basis": "all_in_incl_fee",
-     "entry_price": 0.27,
-     "fee_usd": 0.0966,
-     "fee_est_usd": null,
-     "fill_state": "FILLED",
-     "opened_at": "2026-12-19T21:31:40.241625+00:00",
-     "cost_logged_usd": 1.99,
-     "evidence": "live_trades.jsonl + live_order_recon.jsonl",
-     "closed_fraction": 0.8586,
-     "at_risk_usd": 0.2809
-    },
     {
      "event_id": "a25c912929ac8001",
      "side_id": "e9c283bf9bccda1a",
@@ -133,12 +106,12 @@
      "at_risk_usd": 0.4168
     }
    ],
-   "open_positions_count": 3,
-   "open_stake_at_risk_usd": 2.2837,
+   "open_positions_count": 2,
+   "open_stake_at_risk_usd": 2.0028,
    "realized_pnl_today_usd": null,
-   "realized_pnl_booked_usd": -4.7605,
+   "realized_pnl_booked_usd": -4.5248,
    "loss_cap_usd": 10.0,
-   "loss_budget_left_usd": 2.9558,
+   "loss_budget_left_usd": 3.4724,
    "halted_by_daily_stop": false,
    "fills_today": [
     {
@@ -892,6 +865,25 @@
      "side": "Appalachian St.",
      "pre_event": false,
      "evidence": "live_exits.jsonl"
+    },
+    {
+     "venue": "kalshi",
+     "exit_id": "cabf61789b09b6b5",
+     "position_id": "laptop:kalshi:4c7e2ab27f8199cf",
+     "at": "2026-12-19T22:23:25.150018+00:00",
+     "mode": "swing",
+     "kind": "swing_exit",
+     "tier": "25to50",
+     "result": "exit_sent",
+     "state": "filled",
+     "filled_units": 1.0,
+     "net_proceeds_usd": 0.52,
+     "realized_pnl_usd": 0.2357,
+     "mechanism": "v2_reduce_only_sell",
+     "market": "Appalachian St Mountaineers @ Louisiana Tech Bulldogs - h2h",
+     "side": "Appalachian St.",
+     "pre_event": false,
+     "evidence": "live_exits.jsonl"
     }
    ],
    "settlements_today": [
@@ -1365,6 +1357,18 @@
     },
     {
      "venue": "kalshi",
+     "position_id": "laptop:kalshi:4c7e2ab27f8199cf",
+     "kind": "exit",
+     "pnl_usd": 0.2357,
+     "fee_usd": null,
+     "result": null,
+     "settled_at": null,
+     "market": "Appalachian St Mountaineers @ Louisiana Tech Bulldogs - h2h",
+     "side": "Appalachian St.",
+     "evidence": "live_settlements.jsonl"
+    },
+    {
+     "venue": "kalshi",
      "position_id": "laptop:kalshi:72a36bd25b1946c0",
      "kind": "provisional_worst_case",
      "pnl_usd": -0.3546,
@@ -1379,8 +1383,8 @@
    "orders_today_by_state": {
     "FILLED": 11
    },
-   "last_successful_scan_at": "2026-12-19T22:21:38.285889Z",
-   "daemon_heartbeat_age_s": 18.5,
+   "last_successful_scan_at": "2026-12-19T22:22:26.936578Z",
+   "daemon_heartbeat_age_s": 69.0,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -1407,14 +1411,14 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-19T22:21:56.813080Z"
+    "cash_balance_usd": "2026-12-19T22:23:35.964969Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
    ],
    "cap_reset_active": false,
    "cap_reset_at_pt": null,
-   "open_at_risk_usd": 2.2837,
+   "open_at_risk_usd": 2.0028,
    "daemon_backoff_s": 0.0
   },
   "novig": {
@@ -1616,8 +1620,8 @@
    "orders_today_by_state": {
     "FILLED": 2
    },
-   "last_successful_scan_at": "2026-12-19T22:21:38.285889Z",
-   "daemon_heartbeat_age_s": 18.5,
+   "last_successful_scan_at": "2026-12-19T22:22:26.936578Z",
+   "daemon_heartbeat_age_s": 69.0,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -1644,7 +1648,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-19T22:21:56.813080Z"
+    "cash_balance_usd": "2026-12-19T22:23:35.964969Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
@@ -1675,8 +1679,8 @@
    "fair_unverified_rows": 5
   },
   "inplay": {
-   "flag_rows": 601,
-   "unique_flag_ids": 601,
+   "flag_rows": 602,
+   "unique_flag_ids": 602,
    "game_sides": 60,
    "games": 43,
    "game_sides_entered": 10,
