@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-19T19:06:56.530337Z",
+ "generated_at": "2026-12-19T19:10:30.858549Z",
  "pt_date": "2026-12-19",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -40,13 +40,13 @@
    "venue": "kalshi",
    "stale": false,
    "status": "ok",
-   "cash_balance_usd": 14.5057,
+   "cash_balance_usd": 14.6931,
    "cash_detail": {
     "shards_usd": {
      "0": 3.5279,
      "1": 0.01,
      "2": 0.0,
-     "3": 10.9678
+     "3": 11.1552
     },
     "shard_note": "an order spends only its own shard's cash; the bot auto-transfers between shards of this account"
    },
@@ -102,16 +102,16 @@
      "opened_at": "2026-12-19T18:22:15.144495+00:00",
      "cost_logged_usd": 1.56,
      "evidence": "live_trades.jsonl + live_order_recon.jsonl",
-     "closed_fraction": 0.0,
-     "at_risk_usd": 1.5525
+     "closed_fraction": 0.6699,
+     "at_risk_usd": 0.5125
     }
    ],
    "open_positions_count": 2,
-   "open_stake_at_risk_usd": 3.4659,
+   "open_stake_at_risk_usd": 2.4259,
    "realized_pnl_today_usd": null,
-   "realized_pnl_booked_usd": -1.1079,
+   "realized_pnl_booked_usd": -1.9679,
    "loss_cap_usd": 10.0,
-   "loss_budget_left_usd": 5.4262,
+   "loss_budget_left_usd": 5.6062,
    "halted_by_daily_stop": false,
    "fills_today": [
     {
@@ -525,6 +525,25 @@
      "side": "Seton Hall",
      "pre_event": false,
      "evidence": "live_exits.jsonl"
+    },
+    {
+     "venue": "kalshi",
+     "exit_id": "01df75112da752db",
+     "position_id": "laptop:kalshi:9b7928b64d0d2a5d",
+     "at": "2026-12-19T19:10:15.430159+00:00",
+     "mode": "swing",
+     "kind": "swing_exit",
+     "tier": "25to50",
+     "result": "exit_sent",
+     "state": "partial",
+     "filled_units": 2.0,
+     "net_proceeds_usd": 0.18,
+     "realized_pnl_usd": -0.86,
+     "mechanism": "v2_reduce_only_sell",
+     "market": "Rhode Island Rams @ Northeastern Huskies - h2h",
+     "side": "Northeastern",
+     "pre_event": false,
+     "evidence": "live_exits.jsonl"
     }
    ],
    "settlements_today": [
@@ -707,13 +726,25 @@
      "market": "Seton Hall Pirates @ Georgetown Hoyas - h2h",
      "side": "Seton Hall",
      "evidence": "live_settlements.jsonl"
+    },
+    {
+     "venue": "kalshi",
+     "position_id": "laptop:kalshi:9b7928b64d0d2a5d",
+     "kind": "exit",
+     "pnl_usd": -0.86,
+     "fee_usd": null,
+     "result": null,
+     "settled_at": null,
+     "market": "Rhode Island Rams @ Northeastern Huskies - h2h",
+     "side": "Northeastern",
+     "evidence": "live_settlements.jsonl"
     }
    ],
    "orders_today_by_state": {
     "FILLED": 5
    },
-   "last_successful_scan_at": "2026-12-19T19:06:27.360320Z",
-   "daemon_heartbeat_age_s": 29.2,
+   "last_successful_scan_at": "2026-12-19T19:09:15.217162Z",
+   "daemon_heartbeat_age_s": 75.6,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -740,14 +771,14 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-19T19:06:56.530337Z"
+    "cash_balance_usd": "2026-12-19T19:10:30.858549Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
    ],
    "cap_reset_active": false,
    "cap_reset_at_pt": null,
-   "open_at_risk_usd": 3.4659,
+   "open_at_risk_usd": 2.4259,
    "daemon_backoff_s": 0.0
   },
   "novig": {
@@ -993,8 +1024,8 @@
    "orders_today_by_state": {
     "FILLED": 2
    },
-   "last_successful_scan_at": "2026-12-19T19:06:27.360320Z",
-   "daemon_heartbeat_age_s": 29.2,
+   "last_successful_scan_at": "2026-12-19T19:09:15.217162Z",
+   "daemon_heartbeat_age_s": 75.6,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -1021,7 +1052,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-19T19:06:56.530337Z"
+    "cash_balance_usd": "2026-12-19T19:10:30.858549Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
@@ -1052,8 +1083,8 @@
    "fair_unverified_rows": 5
   },
   "inplay": {
-   "flag_rows": 214,
-   "unique_flag_ids": 214,
+   "flag_rows": 219,
+   "unique_flag_ids": 219,
    "game_sides": 28,
    "games": 21,
    "game_sides_entered": 4,
