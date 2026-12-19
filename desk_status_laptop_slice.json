@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-19T15:11:57.149970Z",
+ "generated_at": "2026-12-19T15:19:15.791548Z",
  "pt_date": "2026-12-19",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -118,8 +118,8 @@
    "orders_today_by_state": {
     "FILLED": 1
    },
-   "last_successful_scan_at": "2026-12-19T15:11:13.644806Z",
-   "daemon_heartbeat_age_s": 43.5,
+   "last_successful_scan_at": "2026-12-19T15:18:11.713108Z",
+   "daemon_heartbeat_age_s": 64.1,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -146,7 +146,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-19T15:11:57.149970Z"
+    "cash_balance_usd": "2026-12-19T15:19:15.791548Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -158,9 +158,9 @@
    "venue": "novig",
    "stale": false,
    "status": "ok",
-   "cash_balance_usd": 95.8186,
+   "cash_balance_usd": 95.8152,
    "cash_detail": {
-    "bot_usable_cash_usd": 95.8186,
+    "bot_usable_cash_usd": 95.8152,
     "bot_usable_note": "trading-key subaccount cash; the bot sizes from this (all main-wallet cash was swept into it Dec 15 2026 2:41 PM PT; trade credits are excluded)",
     "main_cash_wallet_usd": 0.0,
     "main_cash_wallet_note": "swept into the bot subaccount (counted in bot_usable_cash_usd)",
@@ -304,14 +304,41 @@
      "evidence": "live_trades.jsonl + live_order_recon.jsonl",
      "closed_fraction": 0.0,
      "at_risk_usd": 1.999
+    },
+    {
+     "event_id": "e42a68e9251c0084",
+     "side_id": "5fd9ccdcaca5925d",
+     "market_type": "h2h",
+     "event_id_fallback": false,
+     "mode_kind": "entry",
+     "venue": "novig",
+     "position_id": "laptop:novig:9ff05791dd63b1a3",
+     "order_id": "01a28ee2-b9c4-7451-8c90-df6a11386bff",
+     "market": "NCAAB h2h #bbe8b2 (pre-event)",
+     "side": "pre-event",
+     "game": null,
+     "pre_event": true,
+     "commence_time": null,
+     "sport": "NCAAB",
+     "stake_usd": 0.0034,
+     "stake_basis": "all_in_incl_fee",
+     "entry_price": 0.11,
+     "fee_usd": 9e-05,
+     "fee_est_usd": null,
+     "fill_state": "FILLED",
+     "opened_at": "2026-12-19T15:19:07.890658+00:00",
+     "cost_logged_usd": 0.0034,
+     "evidence": "live_trades.jsonl + live_order_recon.jsonl",
+     "closed_fraction": 0.0,
+     "at_risk_usd": 0.0034
     }
    ],
-   "open_positions_count": 5,
-   "open_stake_at_risk_usd": 9.9965,
+   "open_positions_count": 6,
+   "open_stake_at_risk_usd": 9.9999,
    "realized_pnl_today_usd": 0,
    "realized_pnl_booked_usd": 0,
    "loss_cap_usd": 10.0,
-   "loss_budget_left_usd": 0.0035,
+   "loss_budget_left_usd": 0.0001,
    "halted_by_daily_stop": false,
    "fills_today": [
     {
@@ -338,15 +365,40 @@
      "opened_at": "2026-12-19T14:03:33.957337+00:00",
      "cost_logged_usd": 1.999,
      "evidence": "live_trades.jsonl + live_order_recon.jsonl"
+    },
+    {
+     "event_id": "e42a68e9251c0084",
+     "side_id": "5fd9ccdcaca5925d",
+     "market_type": "h2h",
+     "event_id_fallback": false,
+     "mode_kind": "entry",
+     "venue": "novig",
+     "position_id": "laptop:novig:9ff05791dd63b1a3",
+     "order_id": "01a28ee2-b9c4-7451-8c90-df6a11386bff",
+     "market": "NCAAB h2h #bbe8b2 (pre-event)",
+     "side": "pre-event",
+     "game": null,
+     "pre_event": true,
+     "commence_time": null,
+     "sport": "NCAAB",
+     "stake_usd": 0.0034,
+     "stake_basis": "all_in_incl_fee",
+     "entry_price": 0.11,
+     "fee_usd": 9e-05,
+     "fee_est_usd": null,
+     "fill_state": "FILLED",
+     "opened_at": "2026-12-19T15:19:07.890658+00:00",
+     "cost_logged_usd": 0.0034,
+     "evidence": "live_trades.jsonl + live_order_recon.jsonl"
     }
    ],
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {
-    "FILLED": 1
+    "FILLED": 2
    },
-   "last_successful_scan_at": "2026-12-19T15:11:13.644806Z",
-   "daemon_heartbeat_age_s": 43.5,
+   "last_successful_scan_at": "2026-12-19T15:18:11.713108Z",
+   "daemon_heartbeat_age_s": 64.1,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -373,12 +425,12 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-19T15:11:57.149970Z"
+    "cash_balance_usd": "2026-12-19T15:19:15.791548Z"
    },
    "notes": [],
    "cap_reset_active": false,
    "cap_reset_at_pt": null,
-   "open_at_risk_usd": 9.9965,
+   "open_at_risk_usd": 9.9999,
    "daemon_backoff_s": 0.0
   }
  },
@@ -386,16 +438,16 @@
   "pt_date": "2026-12-19",
   "dedupe": "distinct game-sides (sport|game|market|side|point) per PT day; a game-side counts once under its best outcome; flag_rows/unique_flag_ids are raw (each fair refresh is a new flag id)",
   "pregame": {
-   "flag_rows": 67,
-   "unique_flag_ids": 67,
-   "game_sides": 31,
-   "games": 31,
-   "game_sides_entered": 2,
+   "flag_rows": 70,
+   "unique_flag_ids": 70,
+   "game_sides": 32,
+   "games": 32,
+   "game_sides_entered": 3,
    "game_sides_by_best_status": {
     "cross_venue_blocked": 1,
     "duplicate_side_locked": 3,
     "no_qualifying_ask": 24,
-    "order_sent": 2,
+    "order_sent": 3,
     "qualified_but_blocked": 1
    },
    "fair_unverified_rows": 0
