@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-19T22:49:58.314396Z",
+ "generated_at": "2026-12-19T22:54:00.190467Z",
  "pt_date": "2026-12-19",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -40,13 +40,13 @@
    "venue": "kalshi",
    "stale": false,
    "status": "ok",
-   "cash_balance_usd": 5.1539,
+   "cash_balance_usd": 5.5814,
    "cash_detail": {
     "shards_usd": {
      "0": 0.0155,
      "1": 0.01,
      "2": 0.0,
-     "3": 5.1284
+     "3": 5.5559
     },
     "shard_note": "an order spends only its own shard's cash; the bot auto-transfers between shards of this account"
    },
@@ -75,8 +75,8 @@
      "opened_at": "2026-12-19T21:41:49.198788+00:00",
      "cost_logged_usd": 1.59,
      "evidence": "live_trades.jsonl + live_order_recon.jsonl",
-     "closed_fraction": 0.0,
-     "at_risk_usd": 1.586
+     "closed_fraction": 0.7519,
+     "at_risk_usd": 0.3935
     },
     {
      "event_id": "eefef297a8c81d55",
@@ -106,33 +106,6 @@
      "at_risk_usd": 1.8693
     },
     {
-     "event_id": "5741ba76ae59ffb6",
-     "side_id": "5cfb8ebbdb398b29",
-     "market_type": "h2h",
-     "event_id_fallback": false,
-     "mode_kind": "entry",
-     "venue": "kalshi",
-     "position_id": "laptop:kalshi:d2cc060efb9b507a",
-     "order_id": "01a29070-98e0-7b31-8131-62b7c2e89b2a",
-     "market": "Coastal Carolina Chanticleers @ Troy Trojans - h2h",
-     "side": "Coastal Carolina",
-     "game": "Coastal Carolina Chanticleers @ Troy Trojans",
-     "pre_event": false,
-     "commence_time": "2026-12-19T21:33:00Z",
-     "sport": "NCAAB",
-     "stake_usd": 1.5788,
-     "stake_basis": "all_in_incl_fee",
-     "entry_price": 0.25,
-     "fee_usd": 0.0788,
-     "fee_est_usd": null,
-     "fill_state": "FILLED",
-     "opened_at": "2026-12-19T22:33:47.140930+00:00",
-     "cost_logged_usd": 1.58,
-     "evidence": "live_trades.jsonl + live_order_recon.jsonl",
-     "closed_fraction": 0.834,
-     "at_risk_usd": 0.2621
-    },
-    {
      "event_id": "283c805fd86aabf8",
      "side_id": "da28b39e74a853ec",
      "market_type": "h2h",
@@ -160,10 +133,10 @@
      "at_risk_usd": 6.9524
     }
    ],
-   "open_positions_count": 4,
-   "open_stake_at_risk_usd": 10.6698,
+   "open_positions_count": 3,
+   "open_stake_at_risk_usd": 9.2152,
    "realized_pnl_today_usd": null,
-   "realized_pnl_booked_usd": -3.2583,
+   "realized_pnl_booked_usd": -4.1576,
    "loss_cap_usd": 10.0,
    "loss_budget_left_usd": 0.0,
    "halted_by_daily_stop": false,
@@ -1051,6 +1024,44 @@
      "side": "Coastal Carolina",
      "pre_event": false,
      "evidence": "live_exits.jsonl"
+    },
+    {
+     "venue": "kalshi",
+     "exit_id": "8021337c3a0ae831",
+     "position_id": "laptop:kalshi:d2cc060efb9b507a",
+     "at": "2026-12-19T22:51:50.120419+00:00",
+     "mode": "swing",
+     "kind": "swing_exit",
+     "tier": "25to50",
+     "result": "exit_sent",
+     "state": "partial",
+     "filled_units": 0.5,
+     "net_proceeds_usd": 0.24,
+     "realized_pnl_usd": 0.1083,
+     "mechanism": "v2_reduce_only_sell",
+     "market": "Coastal Carolina Chanticleers @ Troy Trojans - h2h",
+     "side": "Coastal Carolina",
+     "pre_event": false,
+     "evidence": "live_exits.jsonl"
+    },
+    {
+     "venue": "kalshi",
+     "exit_id": "72d11ec4bf8a0586",
+     "position_id": "laptop:kalshi:1211c22bdc16c02b",
+     "at": "2026-12-19T22:53:51.557310+00:00",
+     "mode": "swing",
+     "kind": "swing_exit",
+     "tier": "25to50",
+     "result": "exit_sent",
+     "state": "partial",
+     "filled_units": 3.0,
+     "net_proceeds_usd": 0.19,
+     "realized_pnl_usd": -1.0025,
+     "mechanism": "v2_reduce_only_sell",
+     "market": "Marshall Thundering Herd @ Louisiana Ragin' Cajuns - h2h",
+     "side": "Marshall",
+     "pre_event": false,
+     "evidence": "live_exits.jsonl"
     }
    ],
    "settlements_today": [
@@ -1608,6 +1619,66 @@
     },
     {
      "venue": "kalshi",
+     "position_id": "laptop:kalshi:d2cc060efb9b507a",
+     "kind": "kalshi_fill_trueup",
+     "pnl_usd": 0.0025,
+     "fee_usd": null,
+     "result": null,
+     "settled_at": null,
+     "market": "Coastal Carolina Chanticleers @ Troy Trojans - h2h",
+     "side": "Coastal Carolina",
+     "evidence": "live_settlements.jsonl"
+    },
+    {
+     "venue": "kalshi",
+     "position_id": "laptop:kalshi:d2cc060efb9b507a",
+     "kind": "exit",
+     "pnl_usd": 0.1083,
+     "fee_usd": null,
+     "result": null,
+     "settled_at": null,
+     "market": "Coastal Carolina Chanticleers @ Troy Trojans - h2h",
+     "side": "Coastal Carolina",
+     "evidence": "live_settlements.jsonl"
+    },
+    {
+     "venue": "kalshi",
+     "position_id": "laptop:kalshi:d2cc060efb9b507a",
+     "kind": "kalshi_fill_trueup",
+     "pnl_usd": 0.0012,
+     "fee_usd": null,
+     "result": null,
+     "settled_at": null,
+     "market": "Coastal Carolina Chanticleers @ Troy Trojans - h2h",
+     "side": "Coastal Carolina",
+     "evidence": "live_settlements.jsonl"
+    },
+    {
+     "venue": "kalshi",
+     "position_id": "laptop:kalshi:d2cc060efb9b507a",
+     "kind": "kalshi_fill_trueup",
+     "pnl_usd": -0.0088,
+     "fee_usd": null,
+     "result": null,
+     "settled_at": null,
+     "market": "Coastal Carolina Chanticleers @ Troy Trojans - h2h",
+     "side": "Coastal Carolina",
+     "evidence": "live_settlements.jsonl"
+    },
+    {
+     "venue": "kalshi",
+     "position_id": "laptop:kalshi:1211c22bdc16c02b",
+     "kind": "exit",
+     "pnl_usd": -1.0025,
+     "fee_usd": null,
+     "result": null,
+     "settled_at": null,
+     "market": "Marshall Thundering Herd @ Louisiana Ragin' Cajuns - h2h",
+     "side": "Marshall",
+     "evidence": "live_settlements.jsonl"
+    },
+    {
+     "venue": "kalshi",
      "position_id": "laptop:kalshi:72a36bd25b1946c0",
      "kind": "provisional_worst_case",
      "pnl_usd": -0.3546,
@@ -1622,8 +1693,8 @@
    "orders_today_by_state": {
     "FILLED": 14
    },
-   "last_successful_scan_at": "2026-12-19T22:48:50.899699Z",
-   "daemon_heartbeat_age_s": 67.4,
+   "last_successful_scan_at": "2026-12-19T22:52:53.362096Z",
+   "daemon_heartbeat_age_s": 66.8,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -1650,14 +1721,14 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-19T22:49:58.314396Z"
+    "cash_balance_usd": "2026-12-19T22:54:00.190467Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
    ],
    "cap_reset_active": false,
    "cap_reset_at_pt": null,
-   "open_at_risk_usd": 10.6698,
+   "open_at_risk_usd": 9.2152,
    "daemon_backoff_s": 0.0
   },
   "novig": {
@@ -1859,8 +1930,8 @@
    "orders_today_by_state": {
     "FILLED": 2
    },
-   "last_successful_scan_at": "2026-12-19T22:48:50.899699Z",
-   "daemon_heartbeat_age_s": 67.4,
+   "last_successful_scan_at": "2026-12-19T22:52:53.362096Z",
+   "daemon_heartbeat_age_s": 66.8,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -1887,7 +1958,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-19T22:49:58.314396Z"
+    "cash_balance_usd": "2026-12-19T22:54:00.190467Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
@@ -1918,14 +1989,14 @@
    "fair_unverified_rows": 5
   },
   "inplay": {
-   "flag_rows": 665,
-   "unique_flag_ids": 665,
-   "game_sides": 67,
-   "games": 48,
+   "flag_rows": 675,
+   "unique_flag_ids": 675,
+   "game_sides": 68,
+   "games": 49,
    "game_sides_entered": 12,
    "game_sides_by_best_status": {
     "cross_venue_blocked": 1,
-    "duplicate_side_locked": 2,
+    "duplicate_side_locked": 3,
     "no_qualifying_ask": 37,
     "opposite_side_game_locked": 5,
     "order_sent": 12,
