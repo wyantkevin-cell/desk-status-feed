@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-19T21:01:56.883679Z",
+ "generated_at": "2026-12-19T21:04:24.738505Z",
  "pt_date": "2026-12-19",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -40,13 +40,13 @@
    "venue": "kalshi",
    "stale": false,
    "status": "ok",
-   "cash_balance_usd": 9.6006,
+   "cash_balance_usd": 12.8545,
    "cash_detail": {
     "shards_usd": {
      "0": 3.5279,
      "1": 0.01,
      "2": 0.0,
-     "3": 6.0627
+     "3": 9.3166
     },
     "shard_note": "an order spends only its own shard's cash; the bot auto-transfers between shards of this account"
    },
@@ -79,33 +79,6 @@
      "at_risk_usd": 1.9134
     },
     {
-     "event_id": "061d0f1873e1def5",
-     "side_id": "ddfb6b5ae3c7fd55",
-     "market_type": "h2h",
-     "event_id_fallback": false,
-     "mode_kind": "entry",
-     "venue": "kalshi",
-     "position_id": "laptop:kalshi:312b1a93f5c00e14",
-     "order_id": "01a28fc6-fee8-7d69-a0af-0703cd36049e",
-     "market": "Kennesaw St Owls @ South Florida Bulls - h2h",
-     "side": "Kennesaw St.",
-     "game": "Kennesaw St Owls @ South Florida Bulls",
-     "pre_event": false,
-     "commence_time": "2026-12-19T19:00:00Z",
-     "sport": "NCAAB",
-     "stake_usd": 1.9392,
-     "stake_basis": "all_in_incl_fee",
-     "entry_price": 0.23,
-     "fee_usd": 0.0992,
-     "fee_est_usd": null,
-     "fill_state": "FILLED",
-     "opened_at": "2026-12-19T19:28:32.028358+00:00",
-     "cost_logged_usd": 1.94,
-     "evidence": "live_trades.jsonl + live_order_recon.jsonl",
-     "closed_fraction": 0.0,
-     "at_risk_usd": 1.9392
-    },
-    {
      "event_id": "dd173d267c30cc1e",
      "side_id": "e9409ac3d6f411ab",
      "market_type": "h2h",
@@ -133,12 +106,12 @@
      "at_risk_usd": 0.3546
     }
    ],
-   "open_positions_count": 3,
-   "open_stake_at_risk_usd": 4.2072,
+   "open_positions_count": 2,
+   "open_stake_at_risk_usd": 2.268,
    "realized_pnl_today_usd": null,
-   "realized_pnl_booked_usd": -5.2717,
+   "realized_pnl_booked_usd": -3.9603,
    "loss_cap_usd": 10.0,
-   "loss_budget_left_usd": 0.5211,
+   "loss_budget_left_usd": 3.7717,
    "halted_by_daily_stop": false,
    "fills_today": [
     {
@@ -722,6 +695,44 @@
      "side": "Wright St.",
      "pre_event": false,
      "evidence": "live_exits.jsonl"
+    },
+    {
+     "venue": "kalshi",
+     "exit_id": "8f9b6c8f0b1d64e4",
+     "position_id": "laptop:kalshi:312b1a93f5c00e14",
+     "at": "2026-12-19T21:02:09.155288+00:00",
+     "mode": "swing",
+     "kind": "swing_exit",
+     "tier": "lt25",
+     "result": "exit_sent",
+     "state": "partial",
+     "filled_units": 7.0,
+     "net_proceeds_usd": 2.75,
+     "realized_pnl_usd": 1.0525,
+     "mechanism": "v2_reduce_only_sell",
+     "market": "Kennesaw St Owls @ South Florida Bulls - h2h",
+     "side": "Kennesaw St.",
+     "pre_event": false,
+     "evidence": "live_exits.jsonl"
+    },
+    {
+     "venue": "kalshi",
+     "exit_id": "ed703358a8dd2482",
+     "position_id": "laptop:kalshi:312b1a93f5c00e14",
+     "at": "2026-12-19T21:04:11.447575+00:00",
+     "mode": "swing",
+     "kind": "swing_exit",
+     "tier": "lt25",
+     "result": "exit_sent",
+     "state": "filled",
+     "filled_units": 1.0,
+     "net_proceeds_usd": 0.5,
+     "realized_pnl_usd": 0.2575,
+     "mechanism": "v2_reduce_only_sell",
+     "market": "Kennesaw St Owls @ South Florida Bulls - h2h",
+     "side": "Kennesaw St.",
+     "pre_event": false,
+     "evidence": "live_exits.jsonl"
     }
    ],
    "settlements_today": [
@@ -1048,13 +1059,49 @@
      "market": "Wright St Raiders @ Temple Owls - h2h",
      "side": "Wright St.",
      "evidence": "live_settlements.jsonl"
+    },
+    {
+     "venue": "kalshi",
+     "position_id": "laptop:kalshi:312b1a93f5c00e14",
+     "kind": "exit",
+     "pnl_usd": 1.0525,
+     "fee_usd": null,
+     "result": null,
+     "settled_at": null,
+     "market": "Kennesaw St Owls @ South Florida Bulls - h2h",
+     "side": "Kennesaw St.",
+     "evidence": "live_settlements.jsonl"
+    },
+    {
+     "venue": "kalshi",
+     "position_id": "laptop:kalshi:312b1a93f5c00e14",
+     "kind": "kalshi_fill_trueup",
+     "pnl_usd": 0.0014,
+     "fee_usd": null,
+     "result": null,
+     "settled_at": null,
+     "market": "Kennesaw St Owls @ South Florida Bulls - h2h",
+     "side": "Kennesaw St.",
+     "evidence": "live_settlements.jsonl"
+    },
+    {
+     "venue": "kalshi",
+     "position_id": "laptop:kalshi:312b1a93f5c00e14",
+     "kind": "exit",
+     "pnl_usd": 0.2575,
+     "fee_usd": null,
+     "result": null,
+     "settled_at": null,
+     "market": "Kennesaw St Owls @ South Florida Bulls - h2h",
+     "side": "Kennesaw St.",
+     "evidence": "live_settlements.jsonl"
     }
    ],
    "orders_today_by_state": {
     "FILLED": 8
    },
-   "last_successful_scan_at": "2026-12-19T21:01:10.908371Z",
-   "daemon_heartbeat_age_s": 46.0,
+   "last_successful_scan_at": "2026-12-19T21:03:13.268221Z",
+   "daemon_heartbeat_age_s": 71.5,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -1081,14 +1128,14 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-19T21:01:56.883679Z"
+    "cash_balance_usd": "2026-12-19T21:04:24.738505Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
    ],
    "cap_reset_active": false,
    "cap_reset_at_pt": null,
-   "open_at_risk_usd": 4.2072,
+   "open_at_risk_usd": 2.268,
    "daemon_backoff_s": 0.0
   },
   "novig": {
@@ -1305,8 +1352,8 @@
    "orders_today_by_state": {
     "FILLED": 2
    },
-   "last_successful_scan_at": "2026-12-19T21:01:10.908371Z",
-   "daemon_heartbeat_age_s": 46.0,
+   "last_successful_scan_at": "2026-12-19T21:03:13.268221Z",
+   "daemon_heartbeat_age_s": 71.5,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -1333,7 +1380,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-19T21:01:56.883679Z"
+    "cash_balance_usd": "2026-12-19T21:04:24.738505Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
@@ -1364,15 +1411,15 @@
    "fair_unverified_rows": 5
   },
   "inplay": {
-   "flag_rows": 420,
-   "unique_flag_ids": 420,
-   "game_sides": 46,
-   "games": 34,
+   "flag_rows": 424,
+   "unique_flag_ids": 424,
+   "game_sides": 47,
+   "games": 35,
    "game_sides_entered": 7,
    "game_sides_by_best_status": {
     "cross_venue_blocked": 1,
     "duplicate_side_locked": 2,
-    "no_qualifying_ask": 27,
+    "no_qualifying_ask": 28,
     "opposite_side_game_locked": 2,
     "order_sent": 7,
     "qualified_but_blocked": 7
