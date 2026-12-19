@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-19T17:31:56.441120Z",
+ "generated_at": "2026-12-19T17:31:58.481122Z",
  "pt_date": "2026-12-19",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -40,16 +40,8 @@
    "venue": "kalshi",
    "stale": false,
    "status": "ok",
-   "cash_balance_usd": 13.4275,
-   "cash_detail": {
-    "shards_usd": {
-     "0": 0.0084,
-     "1": 0.01,
-     "2": 0.0,
-     "3": 13.4091
-    },
-    "shard_note": "an order spends only its own shard's cash; the bot auto-transfers between shards of this account"
-   },
+   "cash_balance_usd": null,
+   "cash_detail": null,
    "open_positions": [
     {
      "event_id": "24d44272a3a312ca",
@@ -131,14 +123,41 @@
      "evidence": "live_trades.jsonl + live_order_recon.jsonl",
      "closed_fraction": 0.0,
      "at_risk_usd": 1.9316
+    },
+    {
+     "event_id": "3346da80568efc4b",
+     "side_id": "72d5c742aa593b14",
+     "market_type": "h2h",
+     "event_id_fallback": false,
+     "mode_kind": "entry",
+     "venue": "kalshi",
+     "position_id": "laptop:kalshi:74a7aee53de03a0d",
+     "order_id": "01a28f5c-42b0-7144-95ae-550249d6e7a8",
+     "market": "Seton Hall Pirates @ Georgetown Hoyas - h2h",
+     "side": "Seton Hall",
+     "game": "Seton Hall Pirates @ Georgetown Hoyas",
+     "pre_event": false,
+     "commence_time": "2026-12-19T17:00:00Z",
+     "sport": "NCAAB",
+     "stake_usd": 1.94,
+     "stake_basis": "all_in_incl_fee",
+     "entry_price": 0.37,
+     "fee_usd": null,
+     "fee_est_usd": 0.0816,
+     "fill_state": "FILLED",
+     "opened_at": "2026-12-19T17:31:57.393263+00:00",
+     "cost_logged_usd": 1.94,
+     "evidence": "live_trades.jsonl + live_order_recon.jsonl",
+     "closed_fraction": 0.0,
+     "at_risk_usd": 1.94
     }
    ],
-   "open_positions_count": 3,
-   "open_stake_at_risk_usd": 5.652,
+   "open_positions_count": 4,
+   "open_stake_at_risk_usd": 7.592,
    "realized_pnl_today_usd": null,
    "realized_pnl_booked_usd": 0,
    "loss_cap_usd": 10.0,
-   "loss_budget_left_usd": 4.348,
+   "loss_budget_left_usd": 2.408,
    "halted_by_daily_stop": false,
    "fills_today": [
     {
@@ -215,15 +234,40 @@
      "opened_at": "2026-12-19T17:22:30.980265+00:00",
      "cost_logged_usd": 1.94,
      "evidence": "live_trades.jsonl + live_order_recon.jsonl"
+    },
+    {
+     "event_id": "3346da80568efc4b",
+     "side_id": "72d5c742aa593b14",
+     "market_type": "h2h",
+     "event_id_fallback": false,
+     "mode_kind": "entry",
+     "venue": "kalshi",
+     "position_id": "laptop:kalshi:74a7aee53de03a0d",
+     "order_id": "01a28f5c-42b0-7144-95ae-550249d6e7a8",
+     "market": "Seton Hall Pirates @ Georgetown Hoyas - h2h",
+     "side": "Seton Hall",
+     "game": "Seton Hall Pirates @ Georgetown Hoyas",
+     "pre_event": false,
+     "commence_time": "2026-12-19T17:00:00Z",
+     "sport": "NCAAB",
+     "stake_usd": 1.94,
+     "stake_basis": "all_in_incl_fee",
+     "entry_price": 0.37,
+     "fee_usd": null,
+     "fee_est_usd": 0.0816,
+     "fill_state": "FILLED",
+     "opened_at": "2026-12-19T17:31:57.393263+00:00",
+     "cost_logged_usd": 1.94,
+     "evidence": "live_trades.jsonl + live_order_recon.jsonl"
     }
    ],
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {
-    "FILLED": 3
+    "FILLED": 4
    },
    "last_successful_scan_at": "2026-12-19T17:30:42.162250Z",
-   "daemon_heartbeat_age_s": 74.3,
+   "daemon_heartbeat_age_s": 76.3,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -243,21 +287,19 @@
     "settlements_today": "live_settlements.jsonl",
     "orders_today_by_state": "live_trades.jsonl via cap_status",
     "realized_pnl_today_usd": "null: this venue's settlements are not booked by the live layer, so unsettled filled positions may be missing",
-    "cash_balance_usd": "GET api.elections.kalshi.com/trade-api/v2/portfolio/balance balance_breakdown (read-only); sum of exchange shards",
+    "cash_balance_usd": "null: balance read failed or not attempted (HTTP 429)",
     "last_successful_scan_at": "daemon_heartbeat.json last_cycle (backoff 0) else newest cycle/idle event in daemon.log",
     "armed": "LIVE_ARMED file (empty under KILL_STALE)",
     "kill_switch_active": "KILL_STALE file present",
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
-   "as_of": {
-    "cash_balance_usd": "2026-12-19T17:31:56.441120Z"
-   },
+   "as_of": {},
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
    ],
    "cap_reset_active": false,
    "cap_reset_at_pt": null,
-   "open_at_risk_usd": 5.652,
+   "open_at_risk_usd": 7.592,
    "daemon_backoff_s": 0.0
   },
   "novig": {
@@ -504,7 +546,7 @@
     "FILLED": 2
    },
    "last_successful_scan_at": "2026-12-19T17:30:42.162250Z",
-   "daemon_heartbeat_age_s": 74.3,
+   "daemon_heartbeat_age_s": 76.3,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -531,7 +573,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-19T17:31:56.441120Z"
+    "cash_balance_usd": "2026-12-19T17:31:58.481122Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -560,14 +602,14 @@
    "fair_unverified_rows": 5
   },
   "inplay": {
-   "flag_rows": 45,
-   "unique_flag_ids": 45,
+   "flag_rows": 49,
+   "unique_flag_ids": 49,
    "game_sides": 7,
    "games": 7,
-   "game_sides_entered": 2,
+   "game_sides_entered": 3,
    "game_sides_by_best_status": {
-    "no_qualifying_ask": 5,
-    "order_sent": 2
+    "no_qualifying_ask": 4,
+    "order_sent": 3
    },
    "fair_unverified_rows": 0
   }
