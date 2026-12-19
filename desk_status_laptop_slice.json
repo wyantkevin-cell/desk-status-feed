@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-19T00:21:57.222268Z",
+ "generated_at": "2026-12-19T00:26:57.231211Z",
  "pt_date": "2026-12-18",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -93,13 +93,13 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-19T00:21:04.538342Z",
-   "daemon_heartbeat_age_s": 52.7,
+   "last_successful_scan_at": "2026-12-19T00:26:23.982071Z",
+   "daemon_heartbeat_age_s": 33.2,
    "daemon_alive": true,
    "daemon_phase": null,
    "daemon_iteration_age_s": null,
    "daemon_loop_stalled": false,
-   "last_loop_completed_at": "2026-12-19T00:21:04.538342+00:00",
+   "last_loop_completed_at": "2026-12-19T00:26:23.982071+00:00",
    "kill_switch_active": false,
    "armed": true,
    "armed_configured": true,
@@ -127,7 +127,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-19T00:21:57.222268Z"
+    "cash_balance_usd": "2026-12-19T00:26:57.231211Z"
    },
    "notes": [],
    "open_at_risk_usd": 0.0,
@@ -232,33 +232,6 @@
      "at_risk_usd": 1.9986
     },
     {
-     "event_id": "3e7fd03aa5fcb6b1",
-     "side_id": "e877ff262bb3eb42",
-     "market_type": "h2h",
-     "event_id_fallback": false,
-     "mode_kind": "entry",
-     "venue": "novig",
-     "position_id": "laptop:novig:5cb468ff9fd95629",
-     "order_id": "01a28a29-f906-7bc1-984c-db6299314298",
-     "market": "Missouri Tigers @ Indiana Hoosiers - h2h",
-     "side": "Missouri",
-     "game": "Missouri Tigers @ Indiana Hoosiers",
-     "pre_event": false,
-     "commence_time": "2026-12-18T22:30:00Z",
-     "sport": "NCAAB",
-     "stake_usd": 1.9982,
-     "stake_basis": "all_in_incl_fee",
-     "entry_price": 0.205,
-     "fee_usd": 0.04655,
-     "fee_est_usd": null,
-     "fill_state": "FILLED",
-     "opened_at": "2026-12-18T17:18:52.255530+00:00",
-     "cost_logged_usd": 1.9981,
-     "evidence": "live_trades.jsonl + live_order_recon.jsonl",
-     "closed_fraction": 0.0,
-     "at_risk_usd": 1.9982
-    },
-    {
      "event_id": "87217c59769037d5",
      "side_id": "3933530e327beec7",
      "market_type": "h2h",
@@ -286,7 +259,7 @@
      "at_risk_usd": 1.9988
     }
    ],
-   "open_positions_count": 5,
+   "open_positions_count": 4,
    "open_stake_at_risk_usd": 0.0,
    "realized_pnl_today_usd": null,
    "realized_pnl_booked_usd": 0,
@@ -317,7 +290,7 @@
      "fill_state": "FILLED",
      "opened_at": "2026-12-18T17:18:52.255530+00:00",
      "cost_logged_usd": 1.9981,
-     "evidence": "live_trades.jsonl + live_order_recon.jsonl"
+     "evidence": "live_trades.jsonl + live_order_recon.jsonl + live_settlements.jsonl"
     },
     {
      "event_id": "87217c59769037d5",
@@ -358,18 +331,30 @@
      "market": "Cincinnati Bearcats @ Alabama Crimson Tide - h2h",
      "side": "Cincinnati",
      "evidence": "live_settlements.jsonl"
+    },
+    {
+     "venue": "novig",
+     "position_id": "laptop:novig:5cb468ff9fd95629",
+     "kind": "settlement",
+     "pnl_usd": -1.9982,
+     "fee_usd": 0.0466,
+     "result": "loss",
+     "settled_at": "2026-12-19T00:25:16.042000+00:00",
+     "market": "Missouri Tigers @ Indiana Hoosiers - h2h",
+     "side": "Missouri",
+     "evidence": "live_settlements.jsonl"
     }
    ],
    "orders_today_by_state": {
     "FILLED": 2
    },
-   "last_successful_scan_at": "2026-12-19T00:21:04.538342Z",
-   "daemon_heartbeat_age_s": 52.7,
+   "last_successful_scan_at": "2026-12-19T00:26:23.982071Z",
+   "daemon_heartbeat_age_s": 33.2,
    "daemon_alive": true,
    "daemon_phase": null,
    "daemon_iteration_age_s": null,
    "daemon_loop_stalled": false,
-   "last_loop_completed_at": "2026-12-19T00:21:04.538342+00:00",
+   "last_loop_completed_at": "2026-12-19T00:26:23.982071+00:00",
    "kill_switch_active": false,
    "armed": true,
    "armed_configured": true,
@@ -397,7 +382,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-19T00:21:57.222268Z"
+    "cash_balance_usd": "2026-12-19T00:26:57.231211Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
@@ -405,8 +390,8 @@
    "open_at_risk_usd": 0.0,
    "cap_reset_active": true,
    "cap_reset_at_pt": "2026-12-18T15:50:40.096009-08:00",
-   "full_day_realized_pnl_usd": -1.9985,
-   "full_day_open_at_risk_usd": 9.994,
+   "full_day_realized_pnl_usd": -3.9967,
+   "full_day_open_at_risk_usd": 7.9958,
    "full_day_worst_case_usd": -11.9925,
    "pre_reset_worst_case": {
     "realized_usd": -1.9985,
@@ -438,7 +423,7 @@
  "invariants": {
   "pause_entries_active": false,
   "pause_entries_note": "new entries blocked; exits and hedges stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-  "last_check_at": "2026-12-19T00:21:03.772631+00:00",
+  "last_check_at": "2026-12-19T00:26:21.900296+00:00",
   "last_check_ok": true,
   "checks": {
    "positions:kalshi": "ok",
