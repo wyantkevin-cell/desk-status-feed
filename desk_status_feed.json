@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "feed_id": "desk_status_feed",
- "generated_at": "2026-12-19T18:06:56.441977Z",
+ "generated_at": "2026-12-19T18:10:13.265731Z",
  "pt_date": "2026-12-19",
  "public_url": "https://raw.githubusercontent.com/wyantkevin-cell/desk-status-feed/main/desk_status_feed.json",
  "read_only": true,
@@ -15,18 +15,18 @@
  "sources": {
   "box": {
    "generated_at": "2026-12-19T17:11:55.030691Z",
-   "age_s": 3301.4,
+   "age_s": 3498.2,
    "stale": true,
    "via": "desk_status_box_slice.json"
   },
   "laptop": {
-   "generated_at": "2026-12-19T18:06:56.441977Z",
+   "generated_at": "2026-12-19T18:10:13.265731Z",
    "age_s": 0.0,
    "stale": false
   },
   "laptop_boxhost": {
-   "generated_at": "2026-12-19T18:06:59.018294Z",
-   "age_s": -2.6,
+   "generated_at": "2026-12-19T18:10:15.533984Z",
+   "age_s": -2.3,
    "stale": false,
    "via": "stale_desk_boxhost/stale_line/data/desk_status_box_slice.json"
   }
@@ -36,13 +36,13 @@
    "venue": "kalshi",
    "stale": false,
    "status": "ok",
-   "cash_balance_usd": 15.0154,
+   "cash_balance_usd": 15.8981,
    "cash_detail": {
     "shards_usd": {
      "0": 3.5279,
      "1": 0.01,
      "2": 0.0,
-     "3": 11.4775
+     "3": 12.3602
     },
     "shard_note": "an order spends only its own shard's cash; the bot auto-transfers between shards of this account"
    },
@@ -75,33 +75,6 @@
      "at_risk_usd": 1.9134
     },
     {
-     "event_id": "411ac03cf57638e8",
-     "side_id": "8f251441fd98616b",
-     "market_type": "h2h",
-     "event_id_fallback": false,
-     "mode_kind": "entry",
-     "venue": "kalshi",
-     "position_id": "laptop:kalshi:2a50496bd01d33c4",
-     "order_id": "01a28f46-de20-712b-adbc-fa0431d230f5",
-     "market": "Chicago St Cougars @ South Dakota Coyotes - h2h",
-     "side": "Chicago St.",
-     "game": "Chicago St Cougars @ South Dakota Coyotes",
-     "pre_event": false,
-     "commence_time": "2026-12-19T17:00:00Z",
-     "sport": "NCAAB",
-     "stake_usd": 1.807,
-     "stake_basis": "all_in_incl_fee",
-     "entry_price": 0.19,
-     "fee_usd": 0.097,
-     "fee_est_usd": null,
-     "fill_state": "FILLED",
-     "opened_at": "2026-12-19T17:08:34.328887+00:00",
-     "cost_logged_usd": 1.81,
-     "evidence": "live_trades.jsonl + live_order_recon.jsonl",
-     "closed_fraction": 0.0,
-     "at_risk_usd": 1.807
-    },
-    {
      "event_id": "3346da80568efc4b",
      "side_id": "72d5c742aa593b14",
      "market_type": "h2h",
@@ -125,16 +98,16 @@
      "opened_at": "2026-12-19T17:31:57.393263+00:00",
      "cost_logged_usd": 1.94,
      "evidence": "live_trades.jsonl + live_order_recon.jsonl",
-     "closed_fraction": 0.0,
-     "at_risk_usd": 1.9316
+     "closed_fraction": 0.8035,
+     "at_risk_usd": 0.3796
     }
    ],
-   "open_positions_count": 3,
-   "open_stake_at_risk_usd": 5.652,
+   "open_positions_count": 2,
+   "open_stake_at_risk_usd": 2.293,
    "realized_pnl_today_usd": null,
-   "realized_pnl_booked_usd": 1.5879,
+   "realized_pnl_booked_usd": -0.9,
    "loss_cap_usd": 10.0,
-   "loss_budget_left_usd": 4.348,
+   "loss_budget_left_usd": 6.807,
    "halted_by_daily_stop": false,
    "fills_today": [
     {
@@ -447,6 +420,63 @@
      "side": "Iowa",
      "pre_event": false,
      "evidence": "live_exits.jsonl"
+    },
+    {
+     "venue": "kalshi",
+     "exit_id": "8ad98f578e0e5a07",
+     "position_id": "laptop:kalshi:2a50496bd01d33c4",
+     "at": "2026-12-19T18:07:54.852041+00:00",
+     "mode": "swing",
+     "kind": "swing_exit",
+     "tier": "lt25",
+     "result": "exit_sent",
+     "state": "partial",
+     "filled_units": 8.0,
+     "net_proceeds_usd": 0.22,
+     "realized_pnl_usd": -1.3889,
+     "mechanism": "v2_reduce_only_sell",
+     "market": "Chicago St Cougars @ South Dakota Coyotes - h2h",
+     "side": "Chicago St.",
+     "pre_event": false,
+     "evidence": "live_exits.jsonl"
+    },
+    {
+     "venue": "kalshi",
+     "exit_id": "feeff7902b97203f",
+     "position_id": "laptop:kalshi:74a7aee53de03a0d",
+     "at": "2026-12-19T18:07:54.852041+00:00",
+     "mode": "swing",
+     "kind": "swing_exit",
+     "tier": "25to50",
+     "result": "exit_sent",
+     "state": "partial",
+     "filled_units": 4.0,
+     "net_proceeds_usd": 0.64,
+     "realized_pnl_usd": -0.912,
+     "mechanism": "v2_reduce_only_sell",
+     "market": "Seton Hall Pirates @ Georgetown Hoyas - h2h",
+     "side": "Seton Hall",
+     "pre_event": false,
+     "evidence": "live_exits.jsonl"
+    },
+    {
+     "venue": "kalshi",
+     "exit_id": "58c13951d20afb08",
+     "position_id": "laptop:kalshi:2a50496bd01d33c4",
+     "at": "2026-12-19T18:09:58.179735+00:00",
+     "mode": "swing",
+     "kind": "swing_exit",
+     "tier": "lt25",
+     "result": "exit_sent",
+     "state": "filled",
+     "filled_units": 1.0,
+     "net_proceeds_usd": 0.01,
+     "realized_pnl_usd": -0.1911,
+     "mechanism": "v2_reduce_only_sell",
+     "market": "Chicago St Cougars @ South Dakota Coyotes - h2h",
+     "side": "Chicago St.",
+     "pre_event": false,
+     "evidence": "live_exits.jsonl"
     }
    ],
    "settlements_today": [
@@ -509,13 +539,73 @@
      "market": "Iowa Hawkeyes @ Tennessee Volunteers - h2h",
      "side": "Iowa",
      "evidence": "live_settlements.jsonl"
+    },
+    {
+     "venue": "kalshi",
+     "position_id": "laptop:kalshi:2a50496bd01d33c4",
+     "kind": "exit",
+     "pnl_usd": -1.3889,
+     "fee_usd": null,
+     "result": null,
+     "settled_at": null,
+     "market": "Chicago St Cougars @ South Dakota Coyotes - h2h",
+     "side": "Chicago St.",
+     "evidence": "live_settlements.jsonl"
+    },
+    {
+     "venue": "kalshi",
+     "position_id": "laptop:kalshi:74a7aee53de03a0d",
+     "kind": "exit",
+     "pnl_usd": -0.912,
+     "fee_usd": null,
+     "result": null,
+     "settled_at": null,
+     "market": "Seton Hall Pirates @ Georgetown Hoyas - h2h",
+     "side": "Seton Hall",
+     "evidence": "live_settlements.jsonl"
+    },
+    {
+     "venue": "kalshi",
+     "position_id": "laptop:kalshi:2a50496bd01d33c4",
+     "kind": "kalshi_fill_trueup",
+     "pnl_usd": 0.0037,
+     "fee_usd": null,
+     "result": null,
+     "settled_at": null,
+     "market": "Chicago St Cougars @ South Dakota Coyotes - h2h",
+     "side": "Chicago St.",
+     "evidence": "live_settlements.jsonl"
+    },
+    {
+     "venue": "kalshi",
+     "position_id": "laptop:kalshi:74a7aee53de03a0d",
+     "kind": "kalshi_fill_trueup",
+     "pnl_usd": 0.0004,
+     "fee_usd": null,
+     "result": null,
+     "settled_at": null,
+     "market": "Seton Hall Pirates @ Georgetown Hoyas - h2h",
+     "side": "Seton Hall",
+     "evidence": "live_settlements.jsonl"
+    },
+    {
+     "venue": "kalshi",
+     "position_id": "laptop:kalshi:2a50496bd01d33c4",
+     "kind": "exit",
+     "pnl_usd": -0.1911,
+     "fee_usd": null,
+     "result": null,
+     "settled_at": null,
+     "market": "Chicago St Cougars @ South Dakota Coyotes - h2h",
+     "side": "Chicago St.",
+     "evidence": "live_settlements.jsonl"
     }
    ],
    "orders_today_by_state": {
     "FILLED": 4
    },
-   "last_successful_scan_at": "2026-12-19T18:06:04.179365Z",
-   "daemon_heartbeat_age_s": 52.3,
+   "last_successful_scan_at": "2026-12-19T18:08:58.007099Z",
+   "daemon_heartbeat_age_s": 75.3,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -542,17 +632,17 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-19T18:06:56.441977Z"
+    "cash_balance_usd": "2026-12-19T18:10:13.265731Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
    ],
    "cap_reset_active": false,
    "cap_reset_at_pt": null,
-   "open_at_risk_usd": 5.652,
+   "open_at_risk_usd": 2.293,
    "daemon_backoff_s": 0.0,
    "slice_age_s": 0.0,
-   "slice_generated_at": "2026-12-19T18:06:56.441977Z"
+   "slice_generated_at": "2026-12-19T18:10:13.265731Z"
   },
   "polymarket_us": {
    "venue": "polymarket_us",
@@ -715,13 +805,13 @@
    "orders_today_by_state": {
     "PARTIAL": 2
    },
-   "last_successful_scan_at": "2026-12-19T18:05:13.151767Z",
-   "daemon_heartbeat_age_s": 22.5,
+   "last_successful_scan_at": "2026-12-19T18:10:05.616375Z",
+   "daemon_heartbeat_age_s": 9.9,
    "daemon_alive": true,
-   "daemon_phase": "monitor",
-   "daemon_iteration_age_s": 99.9,
+   "daemon_phase": "cycle",
+   "daemon_iteration_age_s": 9.9,
    "daemon_loop_stalled": false,
-   "last_loop_completed_at": "2026-12-19T18:05:13.151767+00:00",
+   "last_loop_completed_at": "2026-12-19T18:10:05.616375+00:00",
    "kill_switch_active": false,
    "armed": true,
    "armed_configured": true,
@@ -749,15 +839,15 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-19T18:06:59.018294Z"
+    "cash_balance_usd": "2026-12-19T18:10:15.533984Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
    ],
    "open_at_risk_usd": 5.7125,
    "daemon_backoff_s": 0.0,
-   "slice_age_s": -2.6,
-   "slice_generated_at": "2026-12-19T18:06:59.018294Z",
+   "slice_age_s": -2.3,
+   "slice_generated_at": "2026-12-19T18:10:15.533984Z",
    "source": "laptop_boxhost",
    "writer": "laptop"
   },
@@ -917,13 +1007,13 @@
    "orders_today_by_state": {
     "FILLED": 2
    },
-   "last_successful_scan_at": "2026-12-19T18:05:13.151767Z",
-   "daemon_heartbeat_age_s": 22.5,
+   "last_successful_scan_at": "2026-12-19T18:10:05.616375Z",
+   "daemon_heartbeat_age_s": 9.9,
    "daemon_alive": true,
-   "daemon_phase": "monitor",
-   "daemon_iteration_age_s": 99.9,
+   "daemon_phase": "cycle",
+   "daemon_iteration_age_s": 9.9,
    "daemon_loop_stalled": false,
-   "last_loop_completed_at": "2026-12-19T18:05:13.151767+00:00",
+   "last_loop_completed_at": "2026-12-19T18:10:05.616375+00:00",
    "kill_switch_active": false,
    "armed": true,
    "armed_configured": true,
@@ -951,13 +1041,13 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-19T18:06:59.018294Z"
+    "cash_balance_usd": "2026-12-19T18:10:15.533984Z"
    },
    "notes": [],
    "open_at_risk_usd": 6.1202,
    "daemon_backoff_s": 0.0,
-   "slice_age_s": -2.6,
-   "slice_generated_at": "2026-12-19T18:06:59.018294Z",
+   "slice_age_s": -2.3,
+   "slice_generated_at": "2026-12-19T18:10:15.533984Z",
    "source": "laptop_boxhost",
    "writer": "laptop"
   },
@@ -1204,8 +1294,8 @@
    "orders_today_by_state": {
     "FILLED": 2
    },
-   "last_successful_scan_at": "2026-12-19T18:06:04.179365Z",
-   "daemon_heartbeat_age_s": 52.3,
+   "last_successful_scan_at": "2026-12-19T18:08:58.007099Z",
+   "daemon_heartbeat_age_s": 75.3,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -1232,7 +1322,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-19T18:06:56.441977Z"
+    "cash_balance_usd": "2026-12-19T18:10:13.265731Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
@@ -1242,7 +1332,7 @@
    "open_at_risk_usd": 9.9999,
    "daemon_backoff_s": 0.0,
    "slice_age_s": 0.0,
-   "slice_generated_at": "2026-12-19T18:06:56.441977Z"
+   "slice_generated_at": "2026-12-19T18:10:13.265731Z"
   },
   "gemini": {
    "venue": "gemini",
@@ -1374,13 +1464,13 @@
    "orders_today_by_state": {
     "FILLED": 2
    },
-   "last_successful_scan_at": "2026-12-19T18:05:13.151767Z",
-   "daemon_heartbeat_age_s": 22.5,
+   "last_successful_scan_at": "2026-12-19T18:10:05.616375Z",
+   "daemon_heartbeat_age_s": 9.9,
    "daemon_alive": true,
-   "daemon_phase": "monitor",
-   "daemon_iteration_age_s": 99.9,
+   "daemon_phase": "cycle",
+   "daemon_iteration_age_s": 9.9,
    "daemon_loop_stalled": false,
-   "last_loop_completed_at": "2026-12-19T18:05:13.151767+00:00",
+   "last_loop_completed_at": "2026-12-19T18:10:05.616375+00:00",
    "kill_switch_active": false,
    "armed": true,
    "armed_configured": true,
@@ -1408,33 +1498,33 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-19T18:06:59.018294Z"
+    "cash_balance_usd": "2026-12-19T18:10:15.533984Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
    ],
    "open_at_risk_usd": 3.9994,
    "daemon_backoff_s": 0.0,
-   "slice_age_s": -2.6,
-   "slice_generated_at": "2026-12-19T18:06:59.018294Z",
+   "slice_age_s": -2.3,
+   "slice_generated_at": "2026-12-19T18:10:15.533984Z",
    "source": "laptop_boxhost",
    "writer": "laptop"
   }
  },
  "totals": {
-  "cash_balance_usd": 176.3105,
-  "cash_balance_usd_known_venues_only": 176.3105,
-  "open_stake_at_risk_usd": 31.484,
-  "open_stake_at_risk_usd_known_venues_only": 31.484,
+  "cash_balance_usd": 177.1932,
+  "cash_balance_usd_known_venues_only": 177.1932,
+  "open_stake_at_risk_usd": 28.125,
+  "open_stake_at_risk_usd_known_venues_only": 28.125,
   "realized_pnl_today_usd": null,
   "realized_pnl_today_usd_known_venues_only": 0,
-  "open_positions": 17,
-  "open_positions_known_venues_only": 17,
+  "open_positions": 16,
+  "open_positions_known_venues_only": 16,
   "fills_today": 12,
   "fills_today_known_venues_only": 12,
-  "exits_today": 11,
-  "exits_today_known_venues_only": 11,
-  "loss_budget_left_usd_sum": 18.516,
+  "exits_today": 14,
+  "exits_today_known_venues_only": 14,
+  "loss_budget_left_usd_sum": 20.975,
   "loss_budget_left_usd_min": 0.0001,
   "venues_reporting": [
    "kalshi",
@@ -1454,7 +1544,7 @@
   "published by the LAPTOP to wyantkevin-cell/desk-status-feed (no Pages): built every 5 min (Task Scheduler, hidden) and right after a fill/exit; published on change at most once per 5 min (forced: 2 min) and at least every 30 min. Box venues come from the box's own slice file and carry its age; stale beyond 900 s -> null"
  ],
  "gemini_predict_cash": {
-  "as_of": "2026-12-19T18:05:19.995179+00:00",
+  "as_of": "2026-12-19T18:10:06.474725+00:00",
   "cash_amount_usd": 7.1694,
   "usd_available_usd": 7.1694,
   "available_usd": 7.1694,
@@ -1540,7 +1630,7 @@
   "box": {
    "pause_entries_active": false,
    "pause_entries_note": "new entries blocked; exits and hedges stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-   "last_check_at": "2026-12-19T18:05:19.156481+00:00",
+   "last_check_at": "2026-12-19T18:10:05.620624+00:00",
    "last_check_ok": true,
    "checks": {
     "positions:gemini": "ok",
@@ -1631,7 +1721,7 @@
      "pause_entries_written": true
     }
    ],
-   "slice_age_s": -2.6,
+   "slice_age_s": -2.3,
    "stale": false,
    "source": "laptop_boxhost"
   },
@@ -2219,12 +2309,12 @@
    "pt_date": "2026-12-19",
    "venues": {
     "kalshi": {
-     "realized_pnl_usd": 1.5879,
+     "realized_pnl_usd": -1.1079,
      "fees_usd": 0.0,
-     "bot_pnl_usd": 1.5879,
+     "bot_pnl_usd": -1.1079,
      "manual_pnl_usd": 0.0,
      "unknown_pnl_usd": 0.0,
-     "n_rows": 5,
+     "n_rows": 15,
      "venue_recon": "unverified"
     },
     "novig": null,
@@ -2233,9 +2323,9 @@
     "gemini": null
    },
    "totals": {
-    "realized_pnl_usd": 1.5879,
+    "realized_pnl_usd": -1.1079,
     "fees_usd": 0.0,
-    "bot_pnl_usd": 1.5879,
+    "bot_pnl_usd": -1.1079,
     "manual_pnl_usd": 0.0,
     "unknown_pnl_usd": 0.0
    },
@@ -2420,10 +2510,10 @@
    }
   },
   "exit_cost_5": {
-   "n_exits": 27,
+   "n_exits": 31,
    "weekly_fee_drag_by_venue": {
     "kalshi": {
-     "gross_usd": 26.63,
+     "gross_usd": 27.66,
      "fees_usd": 0.0,
      "fee_drag_pct": 0.0
     },
@@ -2616,9 +2706,9 @@
   "cash_drag_11": {
    "by_venue": {
     "kalshi": {
-     "cash_usd": 15.0154,
-     "open_at_risk_usd": 5.652,
-     "utilization_pct": 27.35
+     "cash_usd": 15.8981,
+     "open_at_risk_usd": 2.293,
+     "utilization_pct": 12.61
     },
     "polymarket_us": {
      "cash_usd": 53.1905,
@@ -5878,6 +5968,44 @@
   },
   {
    "date": "2026-12-19",
+   "game": "Chicago St Cougars @ South Dakota Coyotes",
+   "event": "Chicago St Cougars @ South Dakota Coyotes",
+   "event_id": "ef90de3df4a4b3c58b51edf394ad1367",
+   "sport": "basketball_ncaab",
+   "market": "h2h",
+   "market_id": "KXNCAAMBGAME-26DEC19CHSSDAK-SDAK",
+   "side": "Chicago St Cougars",
+   "point": null,
+   "venue": "kalshi",
+   "leg": 1,
+   "entry_price": 0.19,
+   "stake": 1.807,
+   "exit_settle_price": 0.025556,
+   "exit_price": 0.025556,
+   "settle_price": null,
+   "settle_price_basis": null,
+   "close_kind": "exit",
+   "pnl_net_fees": -1.5647,
+   "fees": 0.0,
+   "clv_pp": null,
+   "reference_book": null,
+   "close_ref_source": null,
+   "clv_ref_default": false,
+   "rule_hash": "42f7284c062d2213",
+   "sample_tag": "post_v9_sharp_shrink_pp100",
+   "hold_pnl_net": null,
+   "exit_vs_hold_diff": null,
+   "pick_hash": null,
+   "pick_logged_at": null,
+   "fill_ts": "2026-12-19T17:08:34.328887Z",
+   "close_ref_ts": null,
+   "fill_price_basis": "venue_avg_fill",
+   "owner": "bot",
+   "pos_ref": "204414818b27",
+   "n_ledger_rows": 5
+  },
+  {
+   "date": "2026-12-19",
    "game": "Iowa Hawkeyes @ Tennessee Volunteers",
    "event": "Iowa Hawkeyes @ Tennessee Volunteers",
    "event_id": "d94a023332980f94da087d07618884ff",
@@ -5912,6 +6040,44 @@
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
    "pos_ref": "6e820a56c1a9",
+   "n_ledger_rows": 5
+  },
+  {
+   "date": "2026-12-19",
+   "game": "Seton Hall Pirates @ Georgetown Hoyas",
+   "event": "Seton Hall Pirates @ Georgetown Hoyas",
+   "event_id": "78868b5e71e58e68c662ab9dc52d42b2",
+   "sport": "basketball_ncaab",
+   "market": "h2h",
+   "market_id": "KXNCAAMBGAME-26DEC19HALLGTWN-GTWN",
+   "side": "Seton Hall Pirates",
+   "point": null,
+   "venue": "kalshi",
+   "leg": 1,
+   "entry_price": 0.37,
+   "stake": 1.9316,
+   "exit_settle_price": 0.16,
+   "exit_price": 0.16,
+   "settle_price": null,
+   "settle_price_basis": null,
+   "close_kind": "exit",
+   "pnl_net_fees": -1.1311,
+   "fees": 0.0,
+   "clv_pp": null,
+   "reference_book": null,
+   "close_ref_source": null,
+   "clv_ref_default": false,
+   "rule_hash": "42f7284c062d2213",
+   "sample_tag": "post_v9_sharp_shrink_pp100",
+   "hold_pnl_net": null,
+   "exit_vs_hold_diff": null,
+   "pick_hash": null,
+   "pick_logged_at": null,
+   "fill_ts": "2026-12-19T17:31:57.393263Z",
+   "close_ref_ts": null,
+   "fill_price_basis": "venue_avg_fill",
+   "owner": "bot",
+   "pos_ref": "10bda49c17cc",
    "n_ledger_rows": 5
   }
  ],
@@ -5971,10 +6137,10 @@
     "prophetx": 4
    },
    "2026-12-19": {
-    "kalshi": 1
+    "kalshi": 3
    }
   },
-  "n": 86,
+  "n": 88,
   "excluded_counts": {
    "not_bot_live_trade": 2,
    "not_filled": 2
