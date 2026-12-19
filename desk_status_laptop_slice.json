@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-19T17:06:56.433686Z",
+ "generated_at": "2026-12-19T17:16:56.461587Z",
  "pt_date": "2026-12-19",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -40,13 +40,13 @@
    "venue": "kalshi",
    "stale": false,
    "status": "ok",
-   "cash_balance_usd": 17.1661,
+   "cash_balance_usd": 15.3591,
    "cash_detail": {
     "shards_usd": {
      "0": 0.0,
      "1": 0.01,
      "2": 0.0,
-     "3": 17.1561
+     "3": 15.3491
     },
     "shard_note": "an order spends only its own shard's cash; the bot auto-transfers between shards of this account"
    },
@@ -77,14 +77,41 @@
      "evidence": "live_trades.jsonl + live_order_recon.jsonl",
      "closed_fraction": 0.0,
      "at_risk_usd": 1.9134
+    },
+    {
+     "event_id": "411ac03cf57638e8",
+     "side_id": "8f251441fd98616b",
+     "market_type": "h2h",
+     "event_id_fallback": false,
+     "mode_kind": "entry",
+     "venue": "kalshi",
+     "position_id": "laptop:kalshi:2a50496bd01d33c4",
+     "order_id": "01a28f46-de20-712b-adbc-fa0431d230f5",
+     "market": "Chicago St Cougars @ South Dakota Coyotes - h2h",
+     "side": "Chicago St.",
+     "game": "Chicago St Cougars @ South Dakota Coyotes",
+     "pre_event": false,
+     "commence_time": "2026-12-19T17:00:00Z",
+     "sport": "NCAAB",
+     "stake_usd": 1.807,
+     "stake_basis": "all_in_incl_fee",
+     "entry_price": 0.19,
+     "fee_usd": 0.097,
+     "fee_est_usd": null,
+     "fill_state": "FILLED",
+     "opened_at": "2026-12-19T17:08:34.328887+00:00",
+     "cost_logged_usd": 1.81,
+     "evidence": "live_trades.jsonl + live_order_recon.jsonl",
+     "closed_fraction": 0.0,
+     "at_risk_usd": 1.807
     }
    ],
-   "open_positions_count": 1,
-   "open_stake_at_risk_usd": 1.9134,
-   "realized_pnl_today_usd": 0,
+   "open_positions_count": 2,
+   "open_stake_at_risk_usd": 3.7204,
+   "realized_pnl_today_usd": null,
    "realized_pnl_booked_usd": 0,
    "loss_cap_usd": 10.0,
-   "loss_budget_left_usd": 8.0866,
+   "loss_budget_left_usd": 6.2796,
    "halted_by_daily_stop": false,
    "fills_today": [
     {
@@ -111,15 +138,40 @@
      "opened_at": "2026-12-19T15:03:51.625346+00:00",
      "cost_logged_usd": 1.92,
      "evidence": "live_trades.jsonl + live_order_recon.jsonl"
+    },
+    {
+     "event_id": "411ac03cf57638e8",
+     "side_id": "8f251441fd98616b",
+     "market_type": "h2h",
+     "event_id_fallback": false,
+     "mode_kind": "entry",
+     "venue": "kalshi",
+     "position_id": "laptop:kalshi:2a50496bd01d33c4",
+     "order_id": "01a28f46-de20-712b-adbc-fa0431d230f5",
+     "market": "Chicago St Cougars @ South Dakota Coyotes - h2h",
+     "side": "Chicago St.",
+     "game": "Chicago St Cougars @ South Dakota Coyotes",
+     "pre_event": false,
+     "commence_time": "2026-12-19T17:00:00Z",
+     "sport": "NCAAB",
+     "stake_usd": 1.807,
+     "stake_basis": "all_in_incl_fee",
+     "entry_price": 0.19,
+     "fee_usd": 0.097,
+     "fee_est_usd": null,
+     "fill_state": "FILLED",
+     "opened_at": "2026-12-19T17:08:34.328887+00:00",
+     "cost_logged_usd": 1.81,
+     "evidence": "live_trades.jsonl + live_order_recon.jsonl"
     }
    ],
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {
-    "FILLED": 1
+    "FILLED": 2
    },
-   "last_successful_scan_at": "2026-12-19T17:06:34.336625Z",
-   "daemon_heartbeat_age_s": 22.1,
+   "last_successful_scan_at": "2026-12-19T17:16:45.792230Z",
+   "daemon_heartbeat_age_s": 10.7,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -138,7 +190,7 @@
     "exits_today": "live_exits.jsonl (dry-run rows excluded)",
     "settlements_today": "live_settlements.jsonl",
     "orders_today_by_state": "live_trades.jsonl via cap_status",
-    "realized_pnl_today_usd": "same as realized_pnl_booked_usd (settlement booking verified, or no unsettled filled position)",
+    "realized_pnl_today_usd": "null: this venue's settlements are not booked by the live layer, so unsettled filled positions may be missing",
     "cash_balance_usd": "GET api.elections.kalshi.com/trade-api/v2/portfolio/balance balance_breakdown (read-only); sum of exchange shards",
     "last_successful_scan_at": "daemon_heartbeat.json last_cycle (backoff 0) else newest cycle/idle event in daemon.log",
     "armed": "LIVE_ARMED file (empty under KILL_STALE)",
@@ -146,12 +198,14 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-19T17:06:56.433686Z"
+    "cash_balance_usd": "2026-12-19T17:16:56.461587Z"
    },
-   "notes": [],
+   "notes": [
+    "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
+   ],
    "cap_reset_active": false,
    "cap_reset_at_pt": null,
-   "open_at_risk_usd": 1.9134,
+   "open_at_risk_usd": 3.7204,
    "daemon_backoff_s": 0.0
   },
   "novig": {
@@ -397,8 +451,8 @@
    "orders_today_by_state": {
     "FILLED": 2
    },
-   "last_successful_scan_at": "2026-12-19T17:06:34.336625Z",
-   "daemon_heartbeat_age_s": 22.1,
+   "last_successful_scan_at": "2026-12-19T17:16:45.792230Z",
+   "daemon_heartbeat_age_s": 10.7,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -425,7 +479,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-19T17:06:56.433686Z"
+    "cash_balance_usd": "2026-12-19T17:16:56.461587Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -454,13 +508,14 @@
    "fair_unverified_rows": 5
   },
   "inplay": {
-   "flag_rows": 7,
-   "unique_flag_ids": 7,
-   "game_sides": 5,
-   "games": 5,
-   "game_sides_entered": 0,
+   "flag_rows": 19,
+   "unique_flag_ids": 19,
+   "game_sides": 7,
+   "games": 7,
+   "game_sides_entered": 1,
    "game_sides_by_best_status": {
-    "no_qualifying_ask": 5
+    "no_qualifying_ask": 6,
+    "order_sent": 1
    },
    "fair_unverified_rows": 0
   }
