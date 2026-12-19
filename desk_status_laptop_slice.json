@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-19T02:22:19.805386Z",
+ "generated_at": "2026-12-19T02:26:20.297549Z",
  "pt_date": "2026-12-18",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -143,33 +143,6 @@
      "at_risk_usd": 3.6225
     },
     {
-     "event_id": "3d8160bbfea44149",
-     "side_id": "333fdba2d3333e43",
-     "market_type": "h2h",
-     "event_id_fallback": false,
-     "mode_kind": "entry",
-     "venue": "kalshi",
-     "position_id": "laptop:kalshi:ecb41766e0bcd681",
-     "order_id": "01a28bed-4b10-7e2b-bcf2-3c3e8b89bafc",
-     "market": "Oklahoma City Thunder @ Charlotte Hornets - h2h",
-     "side": "Oklahoma City",
-     "game": "Oklahoma City Thunder @ Charlotte Hornets",
-     "pre_event": false,
-     "commence_time": "2026-12-19T00:10:00Z",
-     "sport": "NBA",
-     "stake_usd": 1.7887,
-     "stake_basis": "all_in_incl_fee",
-     "entry_price": 0.43,
-     "fee_usd": 0.0687,
-     "fee_est_usd": null,
-     "fill_state": "FILLED",
-     "opened_at": "2026-12-19T01:31:52.538174+00:00",
-     "cost_logged_usd": 1.79,
-     "evidence": "live_trades.jsonl + live_order_recon.jsonl",
-     "closed_fraction": 0.0,
-     "at_risk_usd": 1.7887
-    },
-    {
      "event_id": "fd76cc1b798ea122",
      "side_id": "e3b0deddbf7dcde0",
      "market_type": "h2h",
@@ -278,10 +251,10 @@
      "at_risk_usd": 4.18
     }
    ],
-   "open_positions_count": 6,
-   "open_stake_at_risk_usd": 14.1608,
+   "open_positions_count": 5,
+   "open_stake_at_risk_usd": 12.3721,
    "realized_pnl_today_usd": null,
-   "realized_pnl_booked_usd": 0,
+   "realized_pnl_booked_usd": -1.7874,
    "loss_cap_usd": 10.0,
    "loss_budget_left_usd": 0.0,
    "halted_by_daily_stop": false,
@@ -627,15 +600,78 @@
      "side": "San Antonio",
      "pre_event": false,
      "evidence": "live_exits.jsonl"
+    },
+    {
+     "venue": "kalshi",
+     "exit_id": "0b6c8c6b97dc3262",
+     "position_id": "laptop:kalshi:71c0a701e3ed8a66",
+     "at": "2026-12-19T02:24:11.343688+00:00",
+     "mode": "swing",
+     "kind": "swing_exit",
+     "tier": "gt50",
+     "result": "exit_blocked",
+     "state": "blocked",
+     "filled_units": null,
+     "net_proceeds_usd": null,
+     "realized_pnl_usd": null,
+     "mechanism": "v2_reduce_only_sell",
+     "market": "Chicago Bulls @ San Antonio Spurs - h2h",
+     "side": "San Antonio",
+     "pre_event": false,
+     "evidence": "live_exits.jsonl"
+    },
+    {
+     "venue": "kalshi",
+     "exit_id": "9dc4886f55bf7683",
+     "position_id": "laptop:kalshi:71c0a701e3ed8a66",
+     "at": "2026-12-19T02:26:12.161517+00:00",
+     "mode": "swing",
+     "kind": "swing_exit",
+     "tier": "gt50",
+     "result": "exit_blocked",
+     "state": "blocked",
+     "filled_units": null,
+     "net_proceeds_usd": null,
+     "realized_pnl_usd": null,
+     "mechanism": "v2_reduce_only_sell",
+     "market": "Chicago Bulls @ San Antonio Spurs - h2h",
+     "side": "San Antonio",
+     "pre_event": false,
+     "evidence": "live_exits.jsonl"
     }
    ],
-   "settlements_today": [],
+   "settlements_today": [
+    {
+     "venue": "kalshi",
+     "position_id": "laptop:kalshi:ecb41766e0bcd681",
+     "kind": "settlement",
+     "pnl_usd": -1.7887,
+     "fee_usd": null,
+     "result": null,
+     "settled_at": "2026-12-19T02:23:48.823730+00:00",
+     "market": "Oklahoma City Thunder @ Charlotte Hornets - h2h",
+     "side": "Oklahoma City",
+     "evidence": "live_settlements.jsonl"
+    },
+    {
+     "venue": "kalshi",
+     "position_id": "laptop:kalshi:ecb41766e0bcd681",
+     "kind": "kalshi_fill_trueup",
+     "pnl_usd": 0.0013,
+     "fee_usd": null,
+     "result": null,
+     "settled_at": null,
+     "market": "Oklahoma City Thunder @ Charlotte Hornets - h2h",
+     "side": "Oklahoma City",
+     "evidence": "live_settlements.jsonl"
+    }
+   ],
    "orders_today_by_state": {
     "FILLED": 5,
     "PENDING": 1
    },
-   "last_successful_scan_at": "2026-12-19T02:21:12.679967Z",
-   "daemon_heartbeat_age_s": 67.1,
+   "last_successful_scan_at": "2026-12-19T02:25:14.009279Z",
+   "daemon_heartbeat_age_s": 66.3,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -662,14 +698,14 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-19T02:22:19.805386Z"
+    "cash_balance_usd": "2026-12-19T02:26:20.297549Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
    ],
    "cap_reset_active": true,
    "cap_reset_at_pt": "2026-12-18T15:50:40.096009-08:00",
-   "open_at_risk_usd": 14.1608,
+   "open_at_risk_usd": 12.3721,
    "daemon_backoff_s": 0.0
   },
   "novig": {
@@ -886,8 +922,8 @@
    "orders_today_by_state": {
     "FILLED": 2
    },
-   "last_successful_scan_at": "2026-12-19T02:21:12.679967Z",
-   "daemon_heartbeat_age_s": 67.1,
+   "last_successful_scan_at": "2026-12-19T02:25:14.009279Z",
+   "daemon_heartbeat_age_s": 66.3,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -914,7 +950,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-19T02:22:19.805386Z"
+    "cash_balance_usd": "2026-12-19T02:26:20.297549Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
@@ -943,8 +979,8 @@
    "fair_unverified_rows": 14
   },
   "inplay": {
-   "flag_rows": 1058,
-   "unique_flag_ids": 1058,
+   "flag_rows": 1126,
+   "unique_flag_ids": 1126,
    "game_sides": 62,
    "games": 31,
    "game_sides_entered": 4,
