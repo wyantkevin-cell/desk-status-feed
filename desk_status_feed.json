@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "feed_id": "desk_status_feed",
- "generated_at": "2026-12-19T19:10:30.858549Z",
+ "generated_at": "2026-12-19T19:16:56.595347Z",
  "pt_date": "2026-12-19",
  "public_url": "https://raw.githubusercontent.com/wyantkevin-cell/desk-status-feed/main/desk_status_feed.json",
  "read_only": true,
@@ -14,19 +14,19 @@
  },
  "sources": {
   "box": {
-   "generated_at": "2026-12-19T17:11:55.030691Z",
-   "age_s": 7115.8,
-   "stale": true,
+   "generated_at": "2026-12-19T19:11:30.701214Z",
+   "age_s": 325.9,
+   "stale": false,
    "via": "desk_status_box_slice.json"
   },
   "laptop": {
-   "generated_at": "2026-12-19T19:10:30.858549Z",
+   "generated_at": "2026-12-19T19:16:56.595347Z",
    "age_s": 0.0,
    "stale": false
   },
   "laptop_boxhost": {
-   "generated_at": "2026-12-19T19:10:37.290659Z",
-   "age_s": -6.4,
+   "generated_at": "2026-12-19T19:17:08.397106Z",
+   "age_s": -11.8,
    "stale": false,
    "via": "stale_desk_boxhost/stale_line/data/desk_status_box_slice.json"
   }
@@ -36,13 +36,13 @@
    "venue": "kalshi",
    "stale": false,
    "status": "ok",
-   "cash_balance_usd": 14.6931,
+   "cash_balance_usd": 14.7868,
    "cash_detail": {
     "shards_usd": {
      "0": 3.5279,
      "1": 0.01,
      "2": 0.0,
-     "3": 11.1552
+     "3": 11.2489
     },
     "shard_note": "an order spends only its own shard's cash; the bot auto-transfers between shards of this account"
    },
@@ -73,41 +73,14 @@
      "evidence": "live_trades.jsonl + live_order_recon.jsonl",
      "closed_fraction": 0.0,
      "at_risk_usd": 1.9134
-    },
-    {
-     "event_id": "aafe6a2591180119",
-     "side_id": "efcfd55d8a7b5bbf",
-     "market_type": "h2h",
-     "event_id_fallback": false,
-     "mode_kind": "entry",
-     "venue": "kalshi",
-     "position_id": "laptop:kalshi:9b7928b64d0d2a5d",
-     "order_id": "01a28f8a-4fc0-767c-94f3-f4b56a967435",
-     "market": "Rhode Island Rams @ Northeastern Huskies - h2h",
-     "side": "Northeastern",
-     "game": "Rhode Island Rams @ Northeastern Huskies",
-     "pre_event": false,
-     "commence_time": "2026-12-19T18:00:00Z",
-     "sport": "NCAAB",
-     "stake_usd": 1.5525,
-     "stake_basis": "all_in_incl_fee",
-     "entry_price": 0.5,
-     "fee_usd": 0.0525,
-     "fee_est_usd": null,
-     "fill_state": "FILLED",
-     "opened_at": "2026-12-19T18:22:15.144495+00:00",
-     "cost_logged_usd": 1.56,
-     "evidence": "live_trades.jsonl + live_order_recon.jsonl",
-     "closed_fraction": 0.6699,
-     "at_risk_usd": 0.5125
     }
    ],
-   "open_positions_count": 2,
-   "open_stake_at_risk_usd": 2.4259,
-   "realized_pnl_today_usd": null,
-   "realized_pnl_booked_usd": -1.9679,
+   "open_positions_count": 1,
+   "open_stake_at_risk_usd": 1.9134,
+   "realized_pnl_today_usd": -2.3793,
+   "realized_pnl_booked_usd": -2.3793,
    "loss_cap_usd": 10.0,
-   "loss_budget_left_usd": 5.6062,
+   "loss_budget_left_usd": 5.7073,
    "halted_by_daily_stop": false,
    "fills_today": [
     {
@@ -540,6 +513,25 @@
      "side": "Northeastern",
      "pre_event": false,
      "evidence": "live_exits.jsonl"
+    },
+    {
+     "venue": "kalshi",
+     "exit_id": "55f6f8032075da47",
+     "position_id": "laptop:kalshi:9b7928b64d0d2a5d",
+     "at": "2026-12-19T19:12:18.275328+00:00",
+     "mode": "swing",
+     "kind": "swing_exit",
+     "tier": "25to50",
+     "result": "exit_sent",
+     "state": "filled",
+     "filled_units": 1.0,
+     "net_proceeds_usd": 0.09,
+     "realized_pnl_usd": -0.43,
+     "mechanism": "v2_reduce_only_sell",
+     "market": "Rhode Island Rams @ Northeastern Huskies - h2h",
+     "side": "Northeastern",
+     "pre_event": false,
+     "evidence": "live_exits.jsonl"
     }
    ],
    "settlements_today": [
@@ -734,13 +726,61 @@
      "market": "Rhode Island Rams @ Northeastern Huskies - h2h",
      "side": "Northeastern",
      "evidence": "live_settlements.jsonl"
+    },
+    {
+     "venue": "kalshi",
+     "position_id": "laptop:kalshi:9b7928b64d0d2a5d",
+     "kind": "kalshi_fill_trueup",
+     "pnl_usd": 0.0074,
+     "fee_usd": null,
+     "result": null,
+     "settled_at": null,
+     "market": "Rhode Island Rams @ Northeastern Huskies - h2h",
+     "side": "Northeastern",
+     "evidence": "live_settlements.jsonl"
+    },
+    {
+     "venue": "kalshi",
+     "position_id": "laptop:kalshi:9b7928b64d0d2a5d",
+     "kind": "exit",
+     "pnl_usd": -0.43,
+     "fee_usd": null,
+     "result": null,
+     "settled_at": null,
+     "market": "Rhode Island Rams @ Northeastern Huskies - h2h",
+     "side": "Northeastern",
+     "evidence": "live_settlements.jsonl"
+    },
+    {
+     "venue": "kalshi",
+     "position_id": "laptop:kalshi:9b7928b64d0d2a5d",
+     "kind": "kalshi_fill_trueup",
+     "pnl_usd": 0.0075,
+     "fee_usd": null,
+     "result": null,
+     "settled_at": null,
+     "market": "Rhode Island Rams @ Northeastern Huskies - h2h",
+     "side": "Northeastern",
+     "evidence": "live_settlements.jsonl"
+    },
+    {
+     "venue": "kalshi",
+     "position_id": "laptop:kalshi:9b7928b64d0d2a5d",
+     "kind": "kalshi_fill_trueup",
+     "pnl_usd": 0.0037,
+     "fee_usd": null,
+     "result": null,
+     "settled_at": null,
+     "market": "Rhode Island Rams @ Northeastern Huskies - h2h",
+     "side": "Northeastern",
+     "evidence": "live_settlements.jsonl"
     }
    ],
    "orders_today_by_state": {
     "FILLED": 5
    },
-   "last_successful_scan_at": "2026-12-19T19:09:15.217162Z",
-   "daemon_heartbeat_age_s": 75.6,
+   "last_successful_scan_at": "2026-12-19T19:16:37.039800Z",
+   "daemon_heartbeat_age_s": 19.6,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -759,7 +799,7 @@
     "exits_today": "live_exits.jsonl (dry-run rows excluded)",
     "settlements_today": "live_settlements.jsonl",
     "orders_today_by_state": "live_trades.jsonl via cap_status",
-    "realized_pnl_today_usd": "null: this venue's settlements are not booked by the live layer, so unsettled filled positions may be missing",
+    "realized_pnl_today_usd": "same as realized_pnl_booked_usd (settlement booking verified, or no unsettled filled position)",
     "cash_balance_usd": "GET api.elections.kalshi.com/trade-api/v2/portfolio/balance balance_breakdown (read-only); sum of exchange shards",
     "last_successful_scan_at": "daemon_heartbeat.json last_cycle (backoff 0) else newest cycle/idle event in daemon.log",
     "armed": "LIVE_ARMED file (empty under KILL_STALE)",
@@ -767,17 +807,15 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-19T19:10:30.858549Z"
+    "cash_balance_usd": "2026-12-19T19:16:56.595347Z"
    },
-   "notes": [
-    "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
-   ],
+   "notes": [],
    "cap_reset_active": false,
    "cap_reset_at_pt": null,
-   "open_at_risk_usd": 2.4259,
+   "open_at_risk_usd": 1.9134,
    "daemon_backoff_s": 0.0,
    "slice_age_s": 0.0,
-   "slice_generated_at": "2026-12-19T19:10:30.858549Z"
+   "slice_generated_at": "2026-12-19T19:16:56.595347Z"
   },
   "polymarket_us": {
    "venue": "polymarket_us",
@@ -1063,13 +1101,13 @@
    "orders_today_by_state": {
     "PARTIAL": 3
    },
-   "last_successful_scan_at": "2026-12-19T19:10:28.242663Z",
-   "daemon_heartbeat_age_s": 0.9,
+   "last_successful_scan_at": "2026-12-19T19:14:14.098363Z",
+   "daemon_heartbeat_age_s": 1.9,
    "daemon_alive": true,
-   "daemon_phase": "cycle",
-   "daemon_iteration_age_s": 3.0,
+   "daemon_phase": "monitor",
+   "daemon_iteration_age_s": 168.3,
    "daemon_loop_stalled": false,
-   "last_loop_completed_at": "2026-12-19T19:10:28.242663+00:00",
+   "last_loop_completed_at": "2026-12-19T19:14:14.098363+00:00",
    "kill_switch_active": false,
    "armed": true,
    "armed_configured": true,
@@ -1097,15 +1135,15 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-19T19:10:37.290659Z"
+    "cash_balance_usd": "2026-12-19T19:17:08.397106Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
    ],
    "open_at_risk_usd": 5.7435,
    "daemon_backoff_s": 0.0,
-   "slice_age_s": -6.4,
-   "slice_generated_at": "2026-12-19T19:10:37.290659Z",
+   "slice_age_s": -11.8,
+   "slice_generated_at": "2026-12-19T19:17:08.397106Z",
    "source": "laptop_boxhost",
    "writer": "laptop"
   },
@@ -1265,13 +1303,13 @@
    "orders_today_by_state": {
     "FILLED": 2
    },
-   "last_successful_scan_at": "2026-12-19T19:10:28.242663Z",
-   "daemon_heartbeat_age_s": 0.9,
+   "last_successful_scan_at": "2026-12-19T19:14:14.098363Z",
+   "daemon_heartbeat_age_s": 1.9,
    "daemon_alive": true,
-   "daemon_phase": "cycle",
-   "daemon_iteration_age_s": 3.0,
+   "daemon_phase": "monitor",
+   "daemon_iteration_age_s": 168.3,
    "daemon_loop_stalled": false,
-   "last_loop_completed_at": "2026-12-19T19:10:28.242663+00:00",
+   "last_loop_completed_at": "2026-12-19T19:14:14.098363+00:00",
    "kill_switch_active": false,
    "armed": true,
    "armed_configured": true,
@@ -1299,13 +1337,13 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-19T19:10:37.290659Z"
+    "cash_balance_usd": "2026-12-19T19:17:08.397106Z"
    },
    "notes": [],
    "open_at_risk_usd": 6.1202,
    "daemon_backoff_s": 0.0,
-   "slice_age_s": -6.4,
-   "slice_generated_at": "2026-12-19T19:10:37.290659Z",
+   "slice_age_s": -11.8,
+   "slice_generated_at": "2026-12-19T19:17:08.397106Z",
    "source": "laptop_boxhost",
    "writer": "laptop"
   },
@@ -1552,8 +1590,8 @@
    "orders_today_by_state": {
     "FILLED": 2
    },
-   "last_successful_scan_at": "2026-12-19T19:09:15.217162Z",
-   "daemon_heartbeat_age_s": 75.6,
+   "last_successful_scan_at": "2026-12-19T19:16:37.039800Z",
+   "daemon_heartbeat_age_s": 19.6,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -1580,7 +1618,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-19T19:10:30.858549Z"
+    "cash_balance_usd": "2026-12-19T19:16:56.595347Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
@@ -1590,53 +1628,25 @@
    "open_at_risk_usd": 9.9999,
    "daemon_backoff_s": 0.0,
    "slice_age_s": 0.0,
-   "slice_generated_at": "2026-12-19T19:10:30.858549Z"
+   "slice_generated_at": "2026-12-19T19:16:56.595347Z"
   },
   "gemini": {
    "venue": "gemini",
    "stale": false,
    "status": "ok",
-   "cash_balance_usd": 7.5964,
+   "cash_balance_usd": 11.1364,
    "cash_detail": {
-    "usd_available_usd": 7.5964,
+    "usd_available_usd": 11.1364,
     "promo_counted_usd": 0.0,
     "promo_note": "Predict Cash / promo is app-only and never counted for sizing"
    },
-   "open_positions": [
-    {
-     "event_id": "0448c70f5ccc8229",
-     "side_id": "3efe1668f0a5062d",
-     "market_type": "h2h",
-     "event_id_fallback": false,
-     "mode_kind": "entry",
-     "venue": "gemini",
-     "position_id": "laptop:gemini:8b045966f4700811",
-     "order_id": null,
-     "market": "Maryland-Eastern Shore Hawks @ Hampton Pirates - h2h",
-     "side": "Maryland Eastern Shore",
-     "game": "Maryland-Eastern Shore Hawks @ Hampton Pirates",
-     "pre_event": false,
-     "commence_time": "2026-12-19T19:00:00Z",
-     "sport": "NCAAB",
-     "stake_usd": 2.0,
-     "stake_basis": "all_in_incl_fee",
-     "entry_price": 0.1,
-     "fee_usd": null,
-     "fee_est_usd": null,
-     "fill_state": "FILLED",
-     "opened_at": "2026-12-19T14:19:14.104566+00:00",
-     "cost_logged_usd": 2.0,
-     "evidence": "live_trades.jsonl + live_order_recon.jsonl",
-     "closed_fraction": 0.0,
-     "at_risk_usd": 2.0
-    }
-   ],
-   "open_positions_count": 1,
-   "open_stake_at_risk_usd": 2.0,
-   "realized_pnl_today_usd": null,
-   "realized_pnl_booked_usd": -1.5724,
+   "open_positions": [],
+   "open_positions_count": 0,
+   "open_stake_at_risk_usd": 0.0,
+   "realized_pnl_today_usd": -0.0324,
+   "realized_pnl_booked_usd": -0.0324,
    "loss_cap_usd": 10.0,
-   "loss_budget_left_usd": 6.4276,
+   "loss_budget_left_usd": 9.9676,
    "halted_by_daily_stop": false,
    "fills_today": [
     {
@@ -1709,6 +1719,25 @@
      "side": "Providence",
      "pre_event": false,
      "evidence": "live_exits.jsonl"
+    },
+    {
+     "venue": "gemini",
+     "exit_id": "3d3ece4daae283ef",
+     "position_id": "laptop:gemini:8b045966f4700811",
+     "at": "2026-12-19T19:14:24.163591+00:00",
+     "mode": "swing",
+     "kind": "swing_exit",
+     "tier": "lt25",
+     "result": "exit_sent",
+     "state": "filled",
+     "filled_units": 18.8,
+     "net_proceeds_usd": 3.54,
+     "realized_pnl_usd": 1.54,
+     "mechanism": "sell_yes",
+     "market": "Maryland-Eastern Shore Hawks @ Hampton Pirates - h2h",
+     "side": "Maryland Eastern Shore",
+     "pre_event": false,
+     "evidence": "live_exits.jsonl"
     }
    ],
    "settlements_today": [
@@ -1723,18 +1752,30 @@
      "market": "Syracuse Orange @ Providence Friars - h2h",
      "side": "Providence",
      "evidence": "live_settlements.jsonl"
+    },
+    {
+     "venue": "gemini",
+     "position_id": "laptop:gemini:8b045966f4700811",
+     "kind": "exit",
+     "pnl_usd": 1.54,
+     "fee_usd": null,
+     "result": null,
+     "settled_at": null,
+     "market": "Maryland-Eastern Shore Hawks @ Hampton Pirates - h2h",
+     "side": "Maryland Eastern Shore",
+     "evidence": "live_settlements.jsonl"
     }
    ],
    "orders_today_by_state": {
     "FILLED": 2
    },
-   "last_successful_scan_at": "2026-12-19T19:10:28.242663Z",
-   "daemon_heartbeat_age_s": 0.9,
+   "last_successful_scan_at": "2026-12-19T19:14:14.098363Z",
+   "daemon_heartbeat_age_s": 1.9,
    "daemon_alive": true,
-   "daemon_phase": "cycle",
-   "daemon_iteration_age_s": 3.0,
+   "daemon_phase": "monitor",
+   "daemon_iteration_age_s": 168.3,
    "daemon_loop_stalled": false,
-   "last_loop_completed_at": "2026-12-19T19:10:28.242663+00:00",
+   "last_loop_completed_at": "2026-12-19T19:14:14.098363+00:00",
    "kill_switch_active": false,
    "armed": true,
    "armed_configured": true,
@@ -1754,7 +1795,7 @@
     "exits_today": "live_exits.jsonl (dry-run rows excluded)",
     "settlements_today": "live_settlements.jsonl",
     "orders_today_by_state": "live_trades.jsonl via cap_status",
-    "realized_pnl_today_usd": "null: this venue's settlements are not booked by the live layer, so unsettled filled positions may be missing",
+    "realized_pnl_today_usd": "same as realized_pnl_booked_usd (settlement booking verified, or no unsettled filled position)",
     "cash_balance_usd": "signed read POST api.gemini.com/v1/balances USD available (read-only); USD only, promo/Predict Cash excluded",
     "last_successful_scan_at": "daemon_heartbeat.json last_cycle (backoff 0) else newest cycle/idle event in daemon.log",
     "armed": "armed = LIVE_ARMED file lists the venue AND no kill switch AND daemon pid alive AND heartbeat < 180s old; armed_configured = the LIVE_ARMED file alone; armed_state names the failing condition",
@@ -1762,33 +1803,31 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-19T19:10:37.290659Z"
+    "cash_balance_usd": "2026-12-19T19:17:08.397106Z"
    },
-   "notes": [
-    "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
-   ],
-   "open_at_risk_usd": 2.0,
+   "notes": [],
+   "open_at_risk_usd": 0.0,
    "daemon_backoff_s": 0.0,
-   "slice_age_s": -6.4,
-   "slice_generated_at": "2026-12-19T19:10:37.290659Z",
+   "slice_age_s": -11.8,
+   "slice_generated_at": "2026-12-19T19:17:08.397106Z",
    "source": "laptop_boxhost",
    "writer": "laptop"
   }
  },
  "totals": {
-  "cash_balance_usd": 174.6552,
-  "cash_balance_usd_known_venues_only": 174.6552,
-  "open_stake_at_risk_usd": 26.2895,
-  "open_stake_at_risk_usd_known_venues_only": 26.2895,
+  "cash_balance_usd": 178.2889,
+  "cash_balance_usd_known_venues_only": 178.2889,
+  "open_stake_at_risk_usd": 23.777,
+  "open_stake_at_risk_usd_known_venues_only": 23.777,
   "realized_pnl_today_usd": null,
-  "realized_pnl_today_usd_known_venues_only": 0,
-  "open_positions": 16,
-  "open_positions_known_venues_only": 16,
+  "realized_pnl_today_usd_known_venues_only": -2.4117,
+  "open_positions": 14,
+  "open_positions_known_venues_only": 14,
   "fills_today": 14,
   "fills_today_known_venues_only": 14,
-  "exits_today": 20,
-  "exits_today_known_venues_only": 20,
-  "loss_budget_left_usd_sum": 18.4412,
+  "exits_today": 22,
+  "exits_today_known_venues_only": 22,
+  "loss_budget_left_usd_sum": 22.0823,
   "loss_budget_left_usd_min": 0.0001,
   "venues_reporting": [
    "kalshi",
@@ -1808,7 +1847,7 @@
   "published by the LAPTOP to wyantkevin-cell/desk-status-feed (no Pages): built every 5 min (Task Scheduler, hidden) and right after a fill/exit; published on change at most once per 5 min (forced: 2 min) and at least every 30 min. Box venues come from the box's own slice file and carry its age; stale beyond 900 s -> null"
  ],
  "gemini_predict_cash": {
-  "as_of": "2026-12-19T19:10:34.993662+00:00",
+  "as_of": "2026-12-19T19:14:20.864730+00:00",
   "cash_amount_usd": 7.5964,
   "usd_available_usd": 7.5964,
   "available_usd": 7.5964,
@@ -1840,8 +1879,8 @@
     "fair_unverified_rows": 13
    },
    "inplay": {
-    "flag_rows": 100,
-    "unique_flag_ids": 100,
+    "flag_rows": 103,
+    "unique_flag_ids": 103,
     "game_sides": 24,
     "games": 18,
     "game_sides_entered": 4,
@@ -1876,8 +1915,8 @@
     "fair_unverified_rows": 5
    },
    "inplay": {
-    "flag_rows": 219,
-    "unique_flag_ids": 219,
+    "flag_rows": 227,
+    "unique_flag_ids": 227,
     "game_sides": 28,
     "games": 21,
     "game_sides_entered": 4,
@@ -1897,7 +1936,7 @@
   "box": {
    "pause_entries_active": false,
    "pause_entries_note": "new entries blocked; exits and hedges stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-   "last_check_at": "2026-12-19T19:06:52.785900+00:00",
+   "last_check_at": "2026-12-19T19:14:20.102748+00:00",
    "last_check_ok": true,
    "checks": {
     "positions:gemini": "ok",
@@ -1988,7 +2027,7 @@
      "pause_entries_written": true
     }
    ],
-   "slice_age_s": -6.4,
+   "slice_age_s": -11.8,
    "stale": false,
    "source": "laptop_boxhost"
   },
@@ -2576,12 +2615,12 @@
    "pt_date": "2026-12-19",
    "venues": {
     "kalshi": {
-     "realized_pnl_usd": -1.9605,
+     "realized_pnl_usd": -2.3793,
      "fees_usd": 0.0,
-     "bot_pnl_usd": -1.9605,
+     "bot_pnl_usd": -2.3793,
      "manual_pnl_usd": 0.0,
      "unknown_pnl_usd": 0.0,
-     "n_rows": 17,
+     "n_rows": 20,
      "venue_recon": "unverified"
     },
     "novig": null,
@@ -2596,19 +2635,19 @@
     },
     "prophetx": null,
     "gemini": {
-     "realized_pnl_usd": -1.5724,
+     "realized_pnl_usd": -0.0324,
      "fees_usd": 0.0,
-     "bot_pnl_usd": -1.5724,
+     "bot_pnl_usd": -0.0324,
      "manual_pnl_usd": 0.0,
      "unknown_pnl_usd": 0.0,
-     "n_rows": 1,
+     "n_rows": 2,
      "venue_recon": "unverified"
     }
    },
    "totals": {
-    "realized_pnl_usd": -5.2619,
+    "realized_pnl_usd": -4.1407,
     "fees_usd": 0.0,
-    "bot_pnl_usd": -5.2619,
+    "bot_pnl_usd": -4.1407,
     "manual_pnl_usd": 0.0,
     "unknown_pnl_usd": 0.0
    },
@@ -2808,10 +2847,10 @@
    }
   },
   "exit_cost_5": {
-   "n_exits": 34,
+   "n_exits": 36,
    "weekly_fee_drag_by_venue": {
     "kalshi": {
-     "gross_usd": 27.84,
+     "gross_usd": 27.93,
      "fees_usd": 0.0,
      "fee_drag_pct": 0.0
     },
@@ -2826,7 +2865,7 @@
      "fee_drag_pct": 1.151
     },
     "gemini": {
-     "gross_usd": 2.4846,
+     "gross_usd": 6.0246,
      "fees_usd": 0.0,
      "fee_drag_pct": 0.0
     }
@@ -3022,9 +3061,9 @@
   "cash_drag_11": {
    "by_venue": {
     "kalshi": {
-     "cash_usd": 14.6931,
-     "open_at_risk_usd": 2.4259,
-     "utilization_pct": 14.17
+     "cash_usd": 14.7868,
+     "open_at_risk_usd": 1.9134,
+     "utilization_pct": 11.46
     },
     "polymarket_us": {
      "cash_usd": 51.4305,
@@ -3042,9 +3081,9 @@
      "utilization_pct": 9.45
     },
     "gemini": {
-     "cash_usd": 7.5964,
-     "open_at_risk_usd": 2.0,
-     "utilization_pct": 20.84
+     "cash_usd": 11.1364,
+     "open_at_risk_usd": 0,
+     "utilization_pct": 0.0
     }
    },
    "note": "rebalance suggestions only; Kevin approves any move"
@@ -6624,6 +6663,48 @@
   },
   {
    "date": "2026-12-19",
+   "game": "Maryland-Eastern Shore Hawks @ Hampton Pirates",
+   "event": "Maryland-Eastern Shore Hawks @ Hampton Pirates",
+   "event_id": "fca830eba87c2a47efc590b5c3eb47cd",
+   "sport": "basketball_ncaab",
+   "market": "h2h",
+   "market_id": "GEMI-NCAAM-2612191900-UMES-HAMP-M-UMES",
+   "side": "Maryland-Eastern Shore Hawks",
+   "point": null,
+   "venue": "gemini",
+   "leg": 1,
+   "entry_price": 0.1,
+   "stake": 2.0,
+   "exit_settle_price": 0.188298,
+   "exit_price": 0.188298,
+   "settle_price": null,
+   "settle_price_basis": null,
+   "close_kind": "exit",
+   "pnl_net_fees": 1.54,
+   "fees": 0.0,
+   "clv_pp": 1.0908,
+   "reference_book": "pinnacle",
+   "close_ref_source": "close_snapshot",
+   "clv_ref_default": false,
+   "rule_hash": "42f7284c062d2213",
+   "sample_tag": "post_v9_sharp_shrink_pp100",
+   "fair_at_entry": 0.1185,
+   "edge_pp": 0.012117,
+   "gate_tag": null,
+   "clv_kind": "post_v9_sharp_shrink_pp100",
+   "hold_pnl_net": null,
+   "exit_vs_hold_diff": null,
+   "pick_hash": "ac69be333717c1a32c66c5521ccc22ef2e8b561e3ebce0a44bc60ef2b5b88c03",
+   "pick_logged_at": "2026-12-19T14:18:57.939556Z",
+   "fill_ts": "2026-12-19T14:19:14.104566Z",
+   "close_ref_ts": "2026-12-19T18:58:58.119161Z",
+   "fill_price_basis": "venue_avg_fill",
+   "owner": "bot",
+   "pos_ref": "cb72a48fef07",
+   "n_ledger_rows": 1
+  },
+  {
+   "date": "2026-12-19",
    "game": "Syracuse Orange @ Providence Friars",
    "event": "Syracuse Orange @ Providence Friars",
    "event_id": "a503b7c827881d85703090a3fb671f05",
@@ -6789,6 +6870,48 @@
    "owner": "bot",
    "pos_ref": "10bda49c17cc",
    "n_ledger_rows": 5
+  },
+  {
+   "date": "2026-12-19",
+   "game": "Rhode Island Rams @ Northeastern Huskies",
+   "event": "Rhode Island Rams @ Northeastern Huskies",
+   "event_id": "196a7ef8299d841014dbdbc938adbffa",
+   "sport": "basketball_ncaab",
+   "market": "h2h",
+   "market_id": "KXNCAAMBGAME-26DEC19URINE-URI",
+   "side": "Northeastern Huskies",
+   "point": null,
+   "venue": "kalshi",
+   "leg": 1,
+   "entry_price": 0.5,
+   "stake": 1.5525,
+   "exit_settle_price": 0.09,
+   "exit_price": 0.09,
+   "settle_price": null,
+   "settle_price_basis": null,
+   "close_kind": "exit",
+   "pnl_net_fees": -1.2714,
+   "fees": 0.0,
+   "clv_pp": null,
+   "reference_book": null,
+   "close_ref_source": null,
+   "clv_ref_default": false,
+   "rule_hash": "42f7284c062d2213",
+   "sample_tag": "post_v9_sharp_shrink_pp100",
+   "fair_at_entry": 0.547899,
+   "edge_pp": 0.030399,
+   "gate_tag": null,
+   "clv_kind": "post_v9_sharp_shrink_pp100",
+   "hold_pnl_net": null,
+   "exit_vs_hold_diff": null,
+   "pick_hash": null,
+   "pick_logged_at": null,
+   "fill_ts": "2026-12-19T18:22:15.144495Z",
+   "close_ref_ts": null,
+   "fill_price_basis": "venue_avg_fill",
+   "owner": "bot",
+   "pos_ref": "8109ee2990e8",
+   "n_ledger_rows": 5
   }
  ],
  "settled_trades_meta": {
@@ -6847,15 +6970,15 @@
     "prophetx": 4
    },
    "2026-12-19": {
-    "gemini": 1,
-    "kalshi": 3
+    "gemini": 2,
+    "kalshi": 4
    }
   },
-  "n": 89,
+  "n": 91,
   "excluded_counts": {
    "not_bot_live_trade": 2,
-   "open_or_partial": 2,
-   "not_filled": 2
+   "not_filled": 2,
+   "open_or_partial": 1
   }
  },
  "feed_host": "laptop",
