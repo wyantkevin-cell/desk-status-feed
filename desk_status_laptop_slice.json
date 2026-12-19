@@ -1,8 +1,104 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-19T01:02:50.570983Z",
+ "generated_at": "2026-12-19T01:03:51.054199Z",
  "pt_date": "2026-12-18",
+ "core_strategies": {
+  "version": "core_strategies_v9",
+  "core_strategies_hash": "81b31d84d58ace02",
+  "core_strategies_hash_full": "81b31d84d58ace02e3a37b4bf4adaa59e2d742730491c6c4c8004fe5968e0c74",
+  "rule_hash": "e0ce519a0db7ff7c",
+  "enforcement": "paper_only_outside_core3",
+  "live_strategies": [
+   "core1_longshot_scalp",
+   "core2_midfav_pp_edge",
+   "core3_seq_leg_arb_50c"
+  ],
+  "core1_longshot_scalp": {
+   "ask_lt": 0.25,
+   "tiers": [
+    "2x",
+    "3x",
+    "50c"
+   ]
+  },
+  "core2_midfav_pp_edge": {
+   "ask_gte": 0.25,
+   "rule_hash": "e0ce519a0db7ff7c",
+   "shrinkage_w": 0.5,
+   "min_pp_edge_net": 0.02
+  },
+  "core3_seq_leg_arb_50c": {
+   "max_combined_cost": 0.5,
+   "micro_cap_usd": 2.0
+  }
+ },
+ "cap_reset": {
+  "reset_date_pt": "2026-12-18",
+  "reset_at_pt": "2026-12-18T15:50:40.096009-08:00",
+  "reset_at_utc": "2026-12-18T23:50:40.096009+00:00",
+  "approved_by": "kevin_t897s3679",
+  "pre_reset_worst_case_by_venue": {
+   "kalshi": {
+    "realized_usd": 0,
+    "open_at_risk_usd": 0.0,
+    "worst_case_usd": 0.0
+   },
+   "novig": {
+    "realized_usd": -1.9985,
+    "open_at_risk_usd": 9.994,
+    "worst_case_usd": -11.9925
+   },
+   "polymarket_us": {
+    "realized_usd": 0,
+    "open_at_risk_usd": 1.8925,
+    "worst_case_usd": -1.8925
+   },
+   "prophetx": {
+    "realized_usd": -2.04,
+    "open_at_risk_usd": 7.9542,
+    "worst_case_usd": -9.9942
+   },
+   "gemini": {
+    "realized_usd": 0,
+    "open_at_risk_usd": 0.0,
+    "worst_case_usd": 0.0
+   }
+  }
+ },
+ "daily_cap_reset": {
+  "reset_date_pt": "2026-12-18",
+  "reset_at_pt": "2026-12-18T15:50:40.096009-08:00",
+  "reset_at_utc": "2026-12-18T23:50:40.096009+00:00",
+  "approved_by": "kevin_t897s3679",
+  "pre_reset_worst_case_by_venue": {
+   "kalshi": {
+    "realized_usd": 0,
+    "open_at_risk_usd": 0.0,
+    "worst_case_usd": 0.0
+   },
+   "novig": {
+    "realized_usd": -1.9985,
+    "open_at_risk_usd": 9.994,
+    "worst_case_usd": -11.9925
+   },
+   "polymarket_us": {
+    "realized_usd": 0,
+    "open_at_risk_usd": 1.8925,
+    "worst_case_usd": -1.8925
+   },
+   "prophetx": {
+    "realized_usd": -2.04,
+    "open_at_risk_usd": 7.9542,
+    "worst_case_usd": -9.9942
+   },
+   "gemini": {
+    "realized_usd": 0,
+    "open_at_risk_usd": 0.0,
+    "worst_case_usd": 0.0
+   }
+  }
+ },
  "venues": {
   "kalshi": {
    "venue": "kalshi",
@@ -87,7 +183,7 @@
     "FILLED": 1
    },
    "last_successful_scan_at": "2026-12-19T01:02:48.689570Z",
-   "daemon_heartbeat_age_s": 1.9,
+   "daemon_heartbeat_age_s": 62.4,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -114,11 +210,13 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-19T01:02:50.570983Z"
+    "cash_balance_usd": "2026-12-19T01:03:51.054199Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
    ],
+   "cap_reset_active": true,
+   "cap_reset_at_pt": "2026-12-18T15:50:40.096009-08:00",
    "open_at_risk_usd": 3.6225,
    "daemon_backoff_s": 0.0
   },
@@ -248,11 +346,11 @@
     }
    ],
    "open_positions_count": 4,
-   "open_stake_at_risk_usd": 7.9958,
+   "open_stake_at_risk_usd": 0.0,
    "realized_pnl_today_usd": null,
-   "realized_pnl_booked_usd": -3.9967,
+   "realized_pnl_booked_usd": 0,
    "loss_cap_usd": 10.0,
-   "loss_budget_left_usd": 0.0,
+   "loss_budget_left_usd": 10.0,
    "halted_by_daily_stop": false,
    "fills_today": [
     {
@@ -337,7 +435,7 @@
     "FILLED": 2
    },
    "last_successful_scan_at": "2026-12-19T01:02:48.689570Z",
-   "daemon_heartbeat_age_s": 1.9,
+   "daemon_heartbeat_age_s": 62.4,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -364,12 +462,14 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-19T01:02:50.570983Z"
+    "cash_balance_usd": "2026-12-19T01:03:51.054199Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
    ],
-   "open_at_risk_usd": 7.9958,
+   "cap_reset_active": true,
+   "cap_reset_at_pt": "2026-12-18T15:50:40.096009-08:00",
+   "open_at_risk_usd": 0.0,
    "daemon_backoff_s": 0.0
   }
  },
@@ -377,18 +477,18 @@
   "pt_date": "2026-12-18",
   "dedupe": "distinct game-sides (sport|game|market|side|point) per PT day; a game-side counts once under its best outcome; flag_rows/unique_flag_ids are raw (each fair refresh is a new flag id)",
   "pregame": {
-   "flag_rows": 142,
-   "unique_flag_ids": 142,
-   "game_sides": 41,
-   "games": 40,
+   "flag_rows": 145,
+   "unique_flag_ids": 145,
+   "game_sides": 42,
+   "games": 41,
    "game_sides_entered": 2,
    "game_sides_by_best_status": {
     "duplicate_side_locked": 3,
     "no_qualifying_ask": 34,
     "order_sent": 2,
-    "skipped_stale_reference": 2
+    "skipped_stale_reference": 3
    },
-   "fair_unverified_rows": 11
+   "fair_unverified_rows": 14
   },
   "inplay": null
  },
