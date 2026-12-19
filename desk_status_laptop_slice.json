@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-19T20:51:56.719330Z",
+ "generated_at": "2026-12-19T20:54:13.944527Z",
  "pt_date": "2026-12-19",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -40,13 +40,13 @@
    "venue": "kalshi",
    "stale": false,
    "status": "ok",
-   "cash_balance_usd": 9.1808,
+   "cash_balance_usd": 9.4139,
    "cash_detail": {
     "shards_usd": {
      "0": 3.5279,
      "1": 0.01,
      "2": 0.0,
-     "3": 5.6429
+     "3": 5.876
     },
     "shard_note": "an order spends only its own shard's cash; the bot auto-transfers between shards of this account"
    },
@@ -77,33 +77,6 @@
      "evidence": "live_trades.jsonl + live_order_recon.jsonl",
      "closed_fraction": 0.0,
      "at_risk_usd": 1.9134
-    },
-    {
-     "event_id": "8d83993239db6558",
-     "side_id": "b9c8a2bdba851fa0",
-     "market_type": "h2h",
-     "event_id_fallback": false,
-     "mode_kind": "entry",
-     "venue": "kalshi",
-     "position_id": "laptop:kalshi:b29fd6f46c1d78e9",
-     "order_id": "01a28fc3-4d98-7218-a382-318929a84989",
-     "market": "Buffalo Bulls @ Ohio Bobcats - h2h",
-     "side": "Buffalo",
-     "game": "Buffalo Bulls @ Ohio Bobcats",
-     "pre_event": false,
-     "commence_time": "2026-12-19T19:00:00Z",
-     "sport": "NCAAB",
-     "stake_usd": 1.8882,
-     "stake_basis": "all_in_incl_fee",
-     "entry_price": 0.3,
-     "fee_usd": 0.0882,
-     "fee_est_usd": null,
-     "fill_state": "FILLED",
-     "opened_at": "2026-12-19T19:24:29.726568+00:00",
-     "cost_logged_usd": 1.89,
-     "evidence": "live_trades.jsonl + live_order_recon.jsonl",
-     "closed_fraction": 0.0,
-     "at_risk_usd": 1.8882
     },
     {
      "event_id": "061d0f1873e1def5",
@@ -156,16 +129,16 @@
      "opened_at": "2026-12-19T19:43:01.790579+00:00",
      "cost_logged_usd": 1.78,
      "evidence": "live_trades.jsonl + live_order_recon.jsonl",
-     "closed_fraction": 0.0,
-     "at_risk_usd": 1.7786
+     "closed_fraction": 0.8006,
+     "at_risk_usd": 0.3546
     }
    ],
-   "open_positions_count": 4,
-   "open_stake_at_risk_usd": 7.5194,
+   "open_positions_count": 3,
+   "open_stake_at_risk_usd": 4.2072,
    "realized_pnl_today_usd": null,
-   "realized_pnl_booked_usd": -2.3793,
+   "realized_pnl_booked_usd": -5.2868,
    "loss_cap_usd": 10.0,
-   "loss_budget_left_usd": 0.1013,
+   "loss_budget_left_usd": 0.506,
    "halted_by_daily_stop": false,
    "fills_today": [
     {
@@ -692,6 +665,63 @@
      "side": "Northeastern",
      "pre_event": false,
      "evidence": "live_exits.jsonl"
+    },
+    {
+     "venue": "kalshi",
+     "exit_id": "151cc4cb40f49a12",
+     "position_id": "laptop:kalshi:b29fd6f46c1d78e9",
+     "at": "2026-12-19T20:51:58.886393+00:00",
+     "mode": "swing",
+     "kind": "swing_exit",
+     "tier": "25to50",
+     "result": "exit_sent",
+     "state": "partial",
+     "filled_units": 5.0,
+     "net_proceeds_usd": 0.18,
+     "realized_pnl_usd": -1.395,
+     "mechanism": "v2_reduce_only_sell",
+     "market": "Buffalo Bulls @ Ohio Bobcats - h2h",
+     "side": "Buffalo",
+     "pre_event": false,
+     "evidence": "live_exits.jsonl"
+    },
+    {
+     "venue": "kalshi",
+     "exit_id": "7db4c1af1681ef09",
+     "position_id": "laptop:kalshi:b29fd6f46c1d78e9",
+     "at": "2026-12-19T20:54:00.820005+00:00",
+     "mode": "swing",
+     "kind": "swing_exit",
+     "tier": "25to50",
+     "result": "exit_sent",
+     "state": "filled",
+     "filled_units": 1.0,
+     "net_proceeds_usd": 0.04,
+     "realized_pnl_usd": -0.275,
+     "mechanism": "v2_reduce_only_sell",
+     "market": "Buffalo Bulls @ Ohio Bobcats - h2h",
+     "side": "Buffalo",
+     "pre_event": false,
+     "evidence": "live_exits.jsonl"
+    },
+    {
+     "venue": "kalshi",
+     "exit_id": "98d4a3747f405a0a",
+     "position_id": "laptop:kalshi:72a36bd25b1946c0",
+     "at": "2026-12-19T20:54:00.820005+00:00",
+     "mode": "swing",
+     "kind": "swing_exit",
+     "tier": "25to50",
+     "result": "exit_sent",
+     "state": "partial",
+     "filled_units": 4.0,
+     "net_proceeds_usd": 0.18,
+     "realized_pnl_usd": -1.244,
+     "mechanism": "v2_reduce_only_sell",
+     "market": "Wright St Raiders @ Temple Owls - h2h",
+     "side": "Wright St.",
+     "pre_event": false,
+     "evidence": "live_exits.jsonl"
     }
    ],
    "settlements_today": [
@@ -934,13 +964,61 @@
      "market": "Rhode Island Rams @ Northeastern Huskies - h2h",
      "side": "Northeastern",
      "evidence": "live_settlements.jsonl"
+    },
+    {
+     "venue": "kalshi",
+     "position_id": "laptop:kalshi:b29fd6f46c1d78e9",
+     "kind": "exit",
+     "pnl_usd": -1.395,
+     "fee_usd": null,
+     "result": null,
+     "settled_at": null,
+     "market": "Buffalo Bulls @ Ohio Bobcats - h2h",
+     "side": "Buffalo",
+     "evidence": "live_settlements.jsonl"
+    },
+    {
+     "venue": "kalshi",
+     "position_id": "laptop:kalshi:b29fd6f46c1d78e9",
+     "kind": "kalshi_fill_trueup",
+     "pnl_usd": 0.0065,
+     "fee_usd": null,
+     "result": null,
+     "settled_at": null,
+     "market": "Buffalo Bulls @ Ohio Bobcats - h2h",
+     "side": "Buffalo",
+     "evidence": "live_settlements.jsonl"
+    },
+    {
+     "venue": "kalshi",
+     "position_id": "laptop:kalshi:b29fd6f46c1d78e9",
+     "kind": "exit",
+     "pnl_usd": -0.275,
+     "fee_usd": null,
+     "result": null,
+     "settled_at": null,
+     "market": "Buffalo Bulls @ Ohio Bobcats - h2h",
+     "side": "Buffalo",
+     "evidence": "live_settlements.jsonl"
+    },
+    {
+     "venue": "kalshi",
+     "position_id": "laptop:kalshi:72a36bd25b1946c0",
+     "kind": "exit",
+     "pnl_usd": -1.244,
+     "fee_usd": null,
+     "result": null,
+     "settled_at": null,
+     "market": "Wright St Raiders @ Temple Owls - h2h",
+     "side": "Wright St.",
+     "evidence": "live_settlements.jsonl"
     }
    ],
    "orders_today_by_state": {
     "FILLED": 8
    },
-   "last_successful_scan_at": "2026-12-19T20:51:00.652683Z",
-   "daemon_heartbeat_age_s": 56.1,
+   "last_successful_scan_at": "2026-12-19T20:53:02.616797Z",
+   "daemon_heartbeat_age_s": 71.3,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -967,14 +1045,14 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-19T20:51:56.719330Z"
+    "cash_balance_usd": "2026-12-19T20:54:13.944527Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
    ],
    "cap_reset_active": false,
    "cap_reset_at_pt": null,
-   "open_at_risk_usd": 7.5194,
+   "open_at_risk_usd": 4.2072,
    "daemon_backoff_s": 0.0
   },
   "novig": {
@@ -1191,8 +1269,8 @@
    "orders_today_by_state": {
     "FILLED": 2
    },
-   "last_successful_scan_at": "2026-12-19T20:51:00.652683Z",
-   "daemon_heartbeat_age_s": 56.1,
+   "last_successful_scan_at": "2026-12-19T20:53:02.616797Z",
+   "daemon_heartbeat_age_s": 71.3,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -1219,7 +1297,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-19T20:51:56.719330Z"
+    "cash_balance_usd": "2026-12-19T20:54:13.944527Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
@@ -1250,15 +1328,15 @@
    "fair_unverified_rows": 5
   },
   "inplay": {
-   "flag_rows": 401,
-   "unique_flag_ids": 401,
-   "game_sides": 42,
-   "games": 31,
+   "flag_rows": 404,
+   "unique_flag_ids": 404,
+   "game_sides": 44,
+   "games": 32,
    "game_sides_entered": 7,
    "game_sides_by_best_status": {
     "cross_venue_blocked": 1,
     "duplicate_side_locked": 2,
-    "no_qualifying_ask": 23,
+    "no_qualifying_ask": 25,
     "opposite_side_game_locked": 2,
     "order_sent": 7,
     "qualified_but_blocked": 7
