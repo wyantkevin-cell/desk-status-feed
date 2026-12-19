@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-19T02:32:24.912322Z",
+ "generated_at": "2026-12-19T02:41:56.467080Z",
  "pt_date": "2026-12-18",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -116,33 +116,6 @@
    },
    "open_positions": [
     {
-     "event_id": "b21dcd76f2b41b8e",
-     "side_id": "40898bb99b25d4a6",
-     "market_type": "h2h",
-     "event_id_fallback": true,
-     "mode_kind": "hedge_exit",
-     "venue": "kalshi",
-     "position_id": "3099d6060cb28131",
-     "order_id": "01a28bc2-eb68-728d-bce4-88add2ad7b53",
-     "market": "New York Knicks @ Washington Wizards - h2h",
-     "side": "New York",
-     "game": "New York Knicks @ Washington Wizards",
-     "pre_event": false,
-     "commence_time": "2026-12-19T00:10:00Z",
-     "sport": "NBA",
-     "stake_usd": 3.6225,
-     "stake_basis": "all_in_incl_fee",
-     "entry_price": 0.5,
-     "fee_usd": 0.1225,
-     "fee_est_usd": null,
-     "fill_state": "FILLED",
-     "opened_at": "2026-12-19T00:45:27.970889+00:00",
-     "cost_logged_usd": 3.63,
-     "evidence": "live_trades.jsonl + live_order_recon.jsonl",
-     "closed_fraction": 0.0,
-     "at_risk_usd": 3.6225
-    },
-    {
      "event_id": "fd76cc1b798ea122",
      "side_id": "e3b0deddbf7dcde0",
      "market_type": "h2h",
@@ -251,10 +224,10 @@
      "at_risk_usd": 4.18
     }
    ],
-   "open_positions_count": 5,
-   "open_stake_at_risk_usd": 12.3721,
+   "open_positions_count": 4,
+   "open_stake_at_risk_usd": 8.7496,
    "realized_pnl_today_usd": null,
-   "realized_pnl_booked_usd": -1.7874,
+   "realized_pnl_booked_usd": -5.4099,
    "loss_cap_usd": 10.0,
    "loss_budget_left_usd": 0.0,
    "halted_by_daily_stop": false,
@@ -721,14 +694,26 @@
      "market": "Oklahoma City Thunder @ Charlotte Hornets - h2h",
      "side": "Oklahoma City",
      "evidence": "live_settlements.jsonl"
+    },
+    {
+     "venue": "kalshi",
+     "position_id": "3099d6060cb28131",
+     "kind": "settlement",
+     "pnl_usd": -3.6225,
+     "fee_usd": null,
+     "result": null,
+     "settled_at": "2026-12-19T02:32:38.845881+00:00",
+     "market": "New York Knicks @ Washington Wizards - h2h",
+     "side": "New York",
+     "evidence": "live_settlements.jsonl"
     }
    ],
    "orders_today_by_state": {
     "FILLED": 5,
     "PENDING": 1
    },
-   "last_successful_scan_at": "2026-12-19T02:31:18.583791Z",
-   "daemon_heartbeat_age_s": 66.3,
+   "last_successful_scan_at": "2026-12-19T02:41:03.399870Z",
+   "daemon_heartbeat_age_s": 53.1,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -755,23 +740,23 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-19T02:32:24.912322Z"
+    "cash_balance_usd": "2026-12-19T02:41:56.467080Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
    ],
    "cap_reset_active": true,
    "cap_reset_at_pt": "2026-12-18T15:50:40.096009-08:00",
-   "open_at_risk_usd": 12.3721,
+   "open_at_risk_usd": 8.7496,
    "daemon_backoff_s": 0.0
   },
   "novig": {
    "venue": "novig",
    "stale": false,
    "status": "ok",
-   "cash_balance_usd": 86.9166,
+   "cash_balance_usd": 94.2966,
    "cash_detail": {
-    "bot_usable_cash_usd": 86.9166,
+    "bot_usable_cash_usd": 94.2966,
     "bot_usable_note": "trading-key subaccount cash; the bot sizes from this (all main-wallet cash was swept into it Dec 15 2026 2:41 PM PT; trade credits are excluded)",
     "main_cash_wallet_usd": 0.0,
     "main_cash_wallet_note": "swept into the bot subaccount (counted in bot_usable_cash_usd)",
@@ -861,36 +846,9 @@
      "evidence": "live_trades.jsonl + live_order_recon.jsonl",
      "closed_fraction": 0.0,
      "at_risk_usd": 1.9986
-    },
-    {
-     "event_id": "87217c59769037d5",
-     "side_id": "3933530e327beec7",
-     "market_type": "h2h",
-     "event_id_fallback": false,
-     "mode_kind": "entry",
-     "venue": "novig",
-     "position_id": "laptop:novig:2f0784467df7cd44",
-     "order_id": "01a28b58-5adc-7553-9924-8911093cb07d",
-     "market": "New York Knicks @ Washington Wizards - h2h",
-     "side": "Washington Wizards",
-     "game": "New York Knicks @ Washington Wizards",
-     "pre_event": false,
-     "commence_time": "2026-12-19T00:10:00Z",
-     "sport": "NBA",
-     "stake_usd": 1.9988,
-     "stake_basis": "all_in_incl_fee",
-     "entry_price": 0.265,
-     "fee_usd": 0.04313,
-     "fee_est_usd": null,
-     "fill_state": "FILLED",
-     "opened_at": "2026-12-18T22:49:06.811611+00:00",
-     "cost_logged_usd": 1.9988,
-     "evidence": "live_trades.jsonl + live_order_recon.jsonl",
-     "closed_fraction": 0.0,
-     "at_risk_usd": 1.9988
     }
    ],
-   "open_positions_count": 4,
+   "open_positions_count": 3,
    "open_stake_at_risk_usd": 0.0,
    "realized_pnl_today_usd": null,
    "realized_pnl_booked_usd": 0,
@@ -946,7 +904,7 @@
      "fill_state": "FILLED",
      "opened_at": "2026-12-18T22:49:06.811611+00:00",
      "cost_logged_usd": 1.9988,
-     "evidence": "live_trades.jsonl + live_order_recon.jsonl"
+     "evidence": "live_trades.jsonl + live_order_recon.jsonl + live_settlements.jsonl"
     }
    ],
    "exits_today": [],
@@ -974,13 +932,25 @@
      "market": "Missouri Tigers @ Indiana Hoosiers - h2h",
      "side": "Missouri",
      "evidence": "live_settlements.jsonl"
+    },
+    {
+     "venue": "novig",
+     "position_id": "laptop:novig:2f0784467df7cd44",
+     "kind": "settlement",
+     "pnl_usd": 5.3812,
+     "fee_usd": 0.0431,
+     "result": "profit",
+     "settled_at": "2026-12-19T02:34:47.666000+00:00",
+     "market": "New York Knicks @ Washington Wizards - h2h",
+     "side": "Washington Wizards",
+     "evidence": "live_settlements.jsonl"
     }
    ],
    "orders_today_by_state": {
     "FILLED": 2
    },
-   "last_successful_scan_at": "2026-12-19T02:31:18.583791Z",
-   "daemon_heartbeat_age_s": 66.3,
+   "last_successful_scan_at": "2026-12-19T02:41:03.399870Z",
+   "daemon_heartbeat_age_s": 53.1,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -1007,7 +977,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-19T02:32:24.912322Z"
+    "cash_balance_usd": "2026-12-19T02:41:56.467080Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
@@ -1022,31 +992,31 @@
   "pt_date": "2026-12-18",
   "dedupe": "distinct game-sides (sport|game|market|side|point) per PT day; a game-side counts once under its best outcome; flag_rows/unique_flag_ids are raw (each fair refresh is a new flag id)",
   "pregame": {
-   "flag_rows": 147,
-   "unique_flag_ids": 147,
-   "game_sides": 43,
-   "games": 42,
+   "flag_rows": 157,
+   "unique_flag_ids": 157,
+   "game_sides": 48,
+   "games": 47,
    "game_sides_entered": 2,
    "game_sides_by_best_status": {
     "duplicate_side_locked": 3,
-    "no_qualifying_ask": 35,
+    "no_qualifying_ask": 40,
     "order_sent": 2,
     "skipped_stale_reference": 3
    },
    "fair_unverified_rows": 14
   },
   "inplay": {
-   "flag_rows": 1246,
-   "unique_flag_ids": 1246,
+   "flag_rows": 1432,
+   "unique_flag_ids": 1432,
    "game_sides": 64,
    "games": 32,
    "game_sides_entered": 4,
    "game_sides_by_best_status": {
     "duplicate_side_locked": 4,
-    "no_qualifying_ask": 19,
+    "no_qualifying_ask": 17,
     "opposite_side_game_locked": 4,
     "order_sent": 4,
-    "qualified_but_blocked": 33
+    "qualified_but_blocked": 35
    },
    "fair_unverified_rows": 0
   }

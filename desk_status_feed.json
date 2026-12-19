@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "feed_id": "desk_status_feed",
- "generated_at": "2026-12-19T02:32:24.912322Z",
+ "generated_at": "2026-12-19T02:41:56.466080Z",
  "pt_date": "2026-12-18",
  "public_url": "https://raw.githubusercontent.com/wyantkevin-cell/desk-status-feed/main/desk_status_feed.json",
  "read_only": true,
@@ -15,18 +15,18 @@
  "sources": {
   "box": {
    "generated_at": "2026-12-19T01:39:42.069471Z",
-   "age_s": 3162.8,
+   "age_s": 3734.4,
    "stale": true,
    "via": "desk_status_box_slice.json"
   },
   "laptop": {
-   "generated_at": "2026-12-19T02:32:24.912322Z",
-   "age_s": 0.0,
+   "generated_at": "2026-12-19T02:41:56.467080Z",
+   "age_s": -0.0,
    "stale": false
   },
   "laptop_boxhost": {
-   "generated_at": "2026-12-19T02:32:26.994379Z",
-   "age_s": -2.1,
+   "generated_at": "2026-12-19T02:41:58.684255Z",
+   "age_s": -2.2,
    "stale": false,
    "via": "stale_desk_boxhost/stale_line/data/desk_status_box_slice.json"
   }
@@ -47,33 +47,6 @@
     "shard_note": "an order spends only its own shard's cash; the bot auto-transfers between shards of this account"
    },
    "open_positions": [
-    {
-     "event_id": "b21dcd76f2b41b8e",
-     "side_id": "40898bb99b25d4a6",
-     "market_type": "h2h",
-     "event_id_fallback": true,
-     "mode_kind": "hedge_exit",
-     "venue": "kalshi",
-     "position_id": "3099d6060cb28131",
-     "order_id": "01a28bc2-eb68-728d-bce4-88add2ad7b53",
-     "market": "New York Knicks @ Washington Wizards - h2h",
-     "side": "New York",
-     "game": "New York Knicks @ Washington Wizards",
-     "pre_event": false,
-     "commence_time": "2026-12-19T00:10:00Z",
-     "sport": "NBA",
-     "stake_usd": 3.6225,
-     "stake_basis": "all_in_incl_fee",
-     "entry_price": 0.5,
-     "fee_usd": 0.1225,
-     "fee_est_usd": null,
-     "fill_state": "FILLED",
-     "opened_at": "2026-12-19T00:45:27.970889+00:00",
-     "cost_logged_usd": 3.63,
-     "evidence": "live_trades.jsonl + live_order_recon.jsonl",
-     "closed_fraction": 0.0,
-     "at_risk_usd": 3.6225
-    },
     {
      "event_id": "fd76cc1b798ea122",
      "side_id": "e3b0deddbf7dcde0",
@@ -183,10 +156,10 @@
      "at_risk_usd": 4.18
     }
    ],
-   "open_positions_count": 5,
-   "open_stake_at_risk_usd": 12.3721,
+   "open_positions_count": 4,
+   "open_stake_at_risk_usd": 8.7496,
    "realized_pnl_today_usd": null,
-   "realized_pnl_booked_usd": -1.7874,
+   "realized_pnl_booked_usd": -5.4099,
    "loss_cap_usd": 10.0,
    "loss_budget_left_usd": 0.0,
    "halted_by_daily_stop": false,
@@ -653,14 +626,26 @@
      "market": "Oklahoma City Thunder @ Charlotte Hornets - h2h",
      "side": "Oklahoma City",
      "evidence": "live_settlements.jsonl"
+    },
+    {
+     "venue": "kalshi",
+     "position_id": "3099d6060cb28131",
+     "kind": "settlement",
+     "pnl_usd": -3.6225,
+     "fee_usd": null,
+     "result": null,
+     "settled_at": "2026-12-19T02:32:38.845881+00:00",
+     "market": "New York Knicks @ Washington Wizards - h2h",
+     "side": "New York",
+     "evidence": "live_settlements.jsonl"
     }
    ],
    "orders_today_by_state": {
     "FILLED": 5,
     "PENDING": 1
    },
-   "last_successful_scan_at": "2026-12-19T02:31:18.583791Z",
-   "daemon_heartbeat_age_s": 66.3,
+   "last_successful_scan_at": "2026-12-19T02:41:03.399870Z",
+   "daemon_heartbeat_age_s": 53.1,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -687,17 +672,17 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-19T02:32:24.912322Z"
+    "cash_balance_usd": "2026-12-19T02:41:56.467080Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
    ],
    "cap_reset_active": true,
    "cap_reset_at_pt": "2026-12-18T15:50:40.096009-08:00",
-   "open_at_risk_usd": 12.3721,
+   "open_at_risk_usd": 8.7496,
    "daemon_backoff_s": 0.0,
-   "slice_age_s": 0.0,
-   "slice_generated_at": "2026-12-19T02:32:24.912322Z"
+   "slice_age_s": -0.0,
+   "slice_generated_at": "2026-12-19T02:41:56.467080Z"
   },
   "polymarket_us": {
    "venue": "polymarket_us",
@@ -753,13 +738,13 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-19T02:32:22.748337Z",
-   "daemon_heartbeat_age_s": 1.0,
+   "last_successful_scan_at": "2026-12-19T02:41:42.144818Z",
+   "daemon_heartbeat_age_s": 2.6,
    "daemon_alive": true,
-   "daemon_phase": "sleep",
-   "daemon_iteration_age_s": null,
+   "daemon_phase": "monitor",
+   "daemon_iteration_age_s": 10.6,
    "daemon_loop_stalled": false,
-   "last_loop_completed_at": "2026-12-19T02:32:22.748337+00:00",
+   "last_loop_completed_at": "2026-12-19T02:41:42.144818+00:00",
    "kill_switch_active": false,
    "armed": true,
    "armed_configured": true,
@@ -787,7 +772,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-19T02:32:26.994379Z"
+    "cash_balance_usd": "2026-12-19T02:41:58.684255Z"
    },
    "notes": [],
    "open_at_risk_usd": 0.0,
@@ -802,8 +787,8 @@
     "worst_case_usd": -1.8925
    },
    "daemon_backoff_s": 0.0,
-   "slice_age_s": -2.1,
-   "slice_generated_at": "2026-12-19T02:32:26.994379Z",
+   "slice_age_s": -2.2,
+   "slice_generated_at": "2026-12-19T02:41:58.684255Z",
    "source": "laptop_boxhost",
    "writer": "laptop"
   },
@@ -950,13 +935,13 @@
     }
    ],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-19T02:32:22.748337Z",
-   "daemon_heartbeat_age_s": 1.0,
+   "last_successful_scan_at": "2026-12-19T02:41:42.144818Z",
+   "daemon_heartbeat_age_s": 2.6,
    "daemon_alive": true,
-   "daemon_phase": "sleep",
-   "daemon_iteration_age_s": null,
+   "daemon_phase": "monitor",
+   "daemon_iteration_age_s": 10.6,
    "daemon_loop_stalled": false,
-   "last_loop_completed_at": "2026-12-19T02:32:22.748337+00:00",
+   "last_loop_completed_at": "2026-12-19T02:41:42.144818+00:00",
    "kill_switch_active": false,
    "armed": true,
    "armed_configured": true,
@@ -984,7 +969,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-19T02:32:26.994379Z"
+    "cash_balance_usd": "2026-12-19T02:41:58.684255Z"
    },
    "notes": [],
    "open_at_risk_usd": 0.0,
@@ -999,8 +984,8 @@
     "worst_case_usd": -9.9942
    },
    "daemon_backoff_s": 0.0,
-   "slice_age_s": -2.1,
-   "slice_generated_at": "2026-12-19T02:32:26.994379Z",
+   "slice_age_s": -2.2,
+   "slice_generated_at": "2026-12-19T02:41:58.684255Z",
    "source": "laptop_boxhost",
    "writer": "laptop"
   },
@@ -1008,9 +993,9 @@
    "venue": "novig",
    "stale": false,
    "status": "ok",
-   "cash_balance_usd": 86.9166,
+   "cash_balance_usd": 94.2966,
    "cash_detail": {
-    "bot_usable_cash_usd": 86.9166,
+    "bot_usable_cash_usd": 94.2966,
     "bot_usable_note": "trading-key subaccount cash; the bot sizes from this (all main-wallet cash was swept into it Dec 15 2026 2:41 PM PT; trade credits are excluded)",
     "main_cash_wallet_usd": 0.0,
     "main_cash_wallet_note": "swept into the bot subaccount (counted in bot_usable_cash_usd)",
@@ -1100,36 +1085,9 @@
      "evidence": "live_trades.jsonl + live_order_recon.jsonl",
      "closed_fraction": 0.0,
      "at_risk_usd": 1.9986
-    },
-    {
-     "event_id": "87217c59769037d5",
-     "side_id": "3933530e327beec7",
-     "market_type": "h2h",
-     "event_id_fallback": false,
-     "mode_kind": "entry",
-     "venue": "novig",
-     "position_id": "laptop:novig:2f0784467df7cd44",
-     "order_id": "01a28b58-5adc-7553-9924-8911093cb07d",
-     "market": "New York Knicks @ Washington Wizards - h2h",
-     "side": "Washington Wizards",
-     "game": "New York Knicks @ Washington Wizards",
-     "pre_event": false,
-     "commence_time": "2026-12-19T00:10:00Z",
-     "sport": "NBA",
-     "stake_usd": 1.9988,
-     "stake_basis": "all_in_incl_fee",
-     "entry_price": 0.265,
-     "fee_usd": 0.04313,
-     "fee_est_usd": null,
-     "fill_state": "FILLED",
-     "opened_at": "2026-12-18T22:49:06.811611+00:00",
-     "cost_logged_usd": 1.9988,
-     "evidence": "live_trades.jsonl + live_order_recon.jsonl",
-     "closed_fraction": 0.0,
-     "at_risk_usd": 1.9988
     }
    ],
-   "open_positions_count": 4,
+   "open_positions_count": 3,
    "open_stake_at_risk_usd": 0.0,
    "realized_pnl_today_usd": null,
    "realized_pnl_booked_usd": 0,
@@ -1185,7 +1143,7 @@
      "fill_state": "FILLED",
      "opened_at": "2026-12-18T22:49:06.811611+00:00",
      "cost_logged_usd": 1.9988,
-     "evidence": "live_trades.jsonl + live_order_recon.jsonl"
+     "evidence": "live_trades.jsonl + live_order_recon.jsonl + live_settlements.jsonl"
     }
    ],
    "exits_today": [],
@@ -1213,13 +1171,25 @@
      "market": "Missouri Tigers @ Indiana Hoosiers - h2h",
      "side": "Missouri",
      "evidence": "live_settlements.jsonl"
+    },
+    {
+     "venue": "novig",
+     "position_id": "laptop:novig:2f0784467df7cd44",
+     "kind": "settlement",
+     "pnl_usd": 5.3812,
+     "fee_usd": 0.0431,
+     "result": "profit",
+     "settled_at": "2026-12-19T02:34:47.666000+00:00",
+     "market": "New York Knicks @ Washington Wizards - h2h",
+     "side": "Washington Wizards",
+     "evidence": "live_settlements.jsonl"
     }
    ],
    "orders_today_by_state": {
     "FILLED": 2
    },
-   "last_successful_scan_at": "2026-12-19T02:31:18.583791Z",
-   "daemon_heartbeat_age_s": 66.3,
+   "last_successful_scan_at": "2026-12-19T02:41:03.399870Z",
+   "daemon_heartbeat_age_s": 53.1,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -1246,7 +1216,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-19T02:32:24.912322Z"
+    "cash_balance_usd": "2026-12-19T02:41:56.467080Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
@@ -1255,8 +1225,8 @@
    "cap_reset_at_pt": "2026-12-18T15:50:40.096009-08:00",
    "open_at_risk_usd": 0.0,
    "daemon_backoff_s": 0.0,
-   "slice_age_s": 0.0,
-   "slice_generated_at": "2026-12-19T02:32:24.912322Z"
+   "slice_age_s": -0.0,
+   "slice_generated_at": "2026-12-19T02:41:56.467080Z"
   },
   "gemini": {
    "venue": "gemini",
@@ -1280,13 +1250,13 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-19T02:32:22.748337Z",
-   "daemon_heartbeat_age_s": 1.0,
+   "last_successful_scan_at": "2026-12-19T02:41:42.144818Z",
+   "daemon_heartbeat_age_s": 2.6,
    "daemon_alive": true,
-   "daemon_phase": "sleep",
-   "daemon_iteration_age_s": null,
+   "daemon_phase": "monitor",
+   "daemon_iteration_age_s": 10.6,
    "daemon_loop_stalled": false,
-   "last_loop_completed_at": "2026-12-19T02:32:22.748337+00:00",
+   "last_loop_completed_at": "2026-12-19T02:41:42.144818+00:00",
    "kill_switch_active": false,
    "armed": true,
    "armed_configured": true,
@@ -1314,26 +1284,26 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-19T02:32:26.994379Z"
+    "cash_balance_usd": "2026-12-19T02:41:58.684255Z"
    },
    "notes": [],
    "open_at_risk_usd": 0.0,
    "daemon_backoff_s": 0.0,
-   "slice_age_s": -2.1,
-   "slice_generated_at": "2026-12-19T02:32:26.994379Z",
+   "slice_age_s": -2.2,
+   "slice_generated_at": "2026-12-19T02:41:58.684255Z",
    "source": "laptop_boxhost",
    "writer": "laptop"
   }
  },
  "totals": {
-  "cash_balance_usd": 179.7688,
-  "cash_balance_usd_known_venues_only": 179.7688,
-  "open_stake_at_risk_usd": 12.3721,
-  "open_stake_at_risk_usd_known_venues_only": 12.3721,
+  "cash_balance_usd": 187.1488,
+  "cash_balance_usd_known_venues_only": 187.1488,
+  "open_stake_at_risk_usd": 8.7496,
+  "open_stake_at_risk_usd_known_venues_only": 8.7496,
   "realized_pnl_today_usd": null,
   "realized_pnl_today_usd_known_venues_only": 0,
-  "open_positions": 14,
-  "open_positions_known_venues_only": 14,
+  "open_positions": 12,
+  "open_positions_known_venues_only": 12,
   "fills_today": 8,
   "fills_today_known_venues_only": 8,
   "exits_today": 15,
@@ -1358,7 +1328,7 @@
   "published by the LAPTOP to wyantkevin-cell/desk-status-feed (no Pages): built every 5 min (Task Scheduler, hidden) and right after a fill/exit; published on change at most once per 5 min (forced: 2 min) and at least every 30 min. Box venues come from the box's own slice file and carry its age; stale beyond 900 s -> null"
  ],
  "gemini_predict_cash": {
-  "as_of": "2026-12-19T02:31:14.421669+00:00",
+  "as_of": "2026-12-19T02:41:48.912615+00:00",
   "cash_amount_usd": 16.3848,
   "usd_available_usd": 16.3848,
   "available_usd": 16.3848,
@@ -1375,22 +1345,22 @@
    "pt_date": "2026-12-18",
    "dedupe": "distinct game-sides (sport|game|market|side|point) per PT day; a game-side counts once under its best outcome; flag_rows/unique_flag_ids are raw (each fair refresh is a new flag id)",
    "pregame": {
-    "flag_rows": 147,
-    "unique_flag_ids": 147,
-    "game_sides": 43,
-    "games": 42,
+    "flag_rows": 157,
+    "unique_flag_ids": 157,
+    "game_sides": 48,
+    "games": 47,
     "game_sides_entered": 0,
     "game_sides_by_best_status": {
      "duplicate_side_locked": 6,
-     "no_qualifying_ask": 30,
+     "no_qualifying_ask": 35,
      "qualified_but_blocked": 4,
      "skipped_stale_reference": 3
     },
     "fair_unverified_rows": 14
    },
    "inplay": {
-    "flag_rows": 1172,
-    "unique_flag_ids": 1172,
+    "flag_rows": 1306,
+    "unique_flag_ids": 1306,
     "game_sides": 62,
     "games": 31,
     "game_sides_entered": 0,
@@ -1404,31 +1374,31 @@
    "pt_date": "2026-12-18",
    "dedupe": "distinct game-sides (sport|game|market|side|point) per PT day; a game-side counts once under its best outcome; flag_rows/unique_flag_ids are raw (each fair refresh is a new flag id)",
    "pregame": {
-    "flag_rows": 147,
-    "unique_flag_ids": 147,
-    "game_sides": 43,
-    "games": 42,
+    "flag_rows": 157,
+    "unique_flag_ids": 157,
+    "game_sides": 48,
+    "games": 47,
     "game_sides_entered": 2,
     "game_sides_by_best_status": {
      "duplicate_side_locked": 3,
-     "no_qualifying_ask": 35,
+     "no_qualifying_ask": 40,
      "order_sent": 2,
      "skipped_stale_reference": 3
     },
     "fair_unverified_rows": 14
    },
    "inplay": {
-    "flag_rows": 1246,
-    "unique_flag_ids": 1246,
+    "flag_rows": 1432,
+    "unique_flag_ids": 1432,
     "game_sides": 64,
     "games": 32,
     "game_sides_entered": 4,
     "game_sides_by_best_status": {
      "duplicate_side_locked": 4,
-     "no_qualifying_ask": 19,
+     "no_qualifying_ask": 17,
      "opposite_side_game_locked": 4,
      "order_sent": 4,
-     "qualified_but_blocked": 33
+     "qualified_but_blocked": 35
     },
     "fair_unverified_rows": 0
    }
@@ -1438,7 +1408,7 @@
   "box": {
    "pause_entries_active": false,
    "pause_entries_note": "new entries blocked; exits and hedges stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-   "last_check_at": "2026-12-19T02:31:13.700919+00:00",
+   "last_check_at": "2026-12-19T02:41:48.148368+00:00",
    "last_check_ok": true,
    "checks": {
     "positions:gemini": "ok",
@@ -1521,7 +1491,7 @@
      "pause_entries_written": true
     }
    ],
-   "slice_age_s": -2.1,
+   "slice_age_s": -2.2,
    "stale": false,
    "source": "laptop_boxhost"
   },
@@ -2045,21 +2015,21 @@
    "pt_date": "2026-12-18",
    "venues": {
     "kalshi": {
-     "realized_pnl_usd": -1.7874,
+     "realized_pnl_usd": -5.4099,
      "fees_usd": 0.0,
-     "bot_pnl_usd": -1.7874,
+     "bot_pnl_usd": -5.4099,
      "manual_pnl_usd": 0.0,
      "unknown_pnl_usd": 0.0,
-     "n_rows": 2,
+     "n_rows": 3,
      "venue_recon": "unverified"
     },
     "novig": {
-     "realized_pnl_usd": -3.9967,
-     "fees_usd": 0.0951,
-     "bot_pnl_usd": -3.9967,
+     "realized_pnl_usd": 1.3845,
+     "fees_usd": 0.1382,
+     "bot_pnl_usd": 1.3845,
      "manual_pnl_usd": 0.0,
      "unknown_pnl_usd": 0.0,
-     "n_rows": 2,
+     "n_rows": 3,
      "venue_recon": "unverified"
     },
     "polymarket_us": null,
@@ -2075,9 +2045,9 @@
     "gemini": null
    },
    "totals": {
-    "realized_pnl_usd": -7.8241,
-    "fees_usd": 0.1351,
-    "bot_pnl_usd": -7.8241,
+    "realized_pnl_usd": -6.0654,
+    "fees_usd": 0.1782,
+    "bot_pnl_usd": -6.0654,
     "manual_pnl_usd": 0.0,
     "unknown_pnl_usd": 0.0
    },
@@ -2392,8 +2362,8 @@
    "by_venue": {
     "kalshi": {
      "cash_usd": 18.2069,
-     "open_at_risk_usd": 12.3721,
-     "utilization_pct": 40.46
+     "open_at_risk_usd": 8.7496,
+     "utilization_pct": 32.46
     },
     "polymarket_us": {
      "cash_usd": 55.8305,
@@ -2406,7 +2376,7 @@
      "utilization_pct": 0.0
     },
     "novig": {
-     "cash_usd": 86.9166,
+     "cash_usd": 94.2966,
      "open_at_risk_usd": 0,
      "utilization_pct": 0.0
     },
@@ -4817,6 +4787,44 @@
   },
   {
    "date": "2026-12-18",
+   "game": "New York Knicks @ Washington Wizards",
+   "event": "New York Knicks @ Washington Wizards",
+   "event_id": null,
+   "sport": "basketball_nba",
+   "market": "h2h",
+   "market_id": "KXNBAGAME-26DEC18NYKWAS-WAS",
+   "side": "New York Knicks",
+   "point": null,
+   "venue": "kalshi",
+   "leg": 2,
+   "entry_price": 0.5,
+   "stake": 3.6225,
+   "exit_settle_price": 0.0,
+   "exit_price": null,
+   "settle_price": 0.0,
+   "settle_price_basis": "kalshi_revenue",
+   "close_kind": "settlement",
+   "pnl_net_fees": -3.6225,
+   "fees": 0.0,
+   "clv_pp": null,
+   "reference_book": null,
+   "close_ref_source": null,
+   "clv_ref_default": false,
+   "rule_hash": null,
+   "sample_tag": null,
+   "hold_pnl_net": null,
+   "exit_vs_hold_diff": null,
+   "pick_hash": "df363309735b86e41da2118889480c3a071e9fa9eb27da72199b880f15ac5a11",
+   "pick_logged_at": "2026-12-18T22:49:16.156664Z",
+   "fill_ts": "2026-12-19T00:45:27.970889Z",
+   "close_ref_ts": null,
+   "fill_price_basis": "venue_avg_fill",
+   "owner": "bot",
+   "pos_ref": "adecd96a11fc",
+   "n_ledger_rows": 1
+  },
+  {
+   "date": "2026-12-18",
    "game": "Oklahoma City Thunder @ Charlotte Hornets",
    "event": "Oklahoma City Thunder @ Charlotte Hornets",
    "event_id": "a62f407f6e1208dcff81d624346911e9",
@@ -4931,6 +4939,44 @@
   },
   {
    "date": "2026-12-18",
+   "game": "New York Knicks @ Washington Wizards",
+   "event": "New York Knicks @ Washington Wizards",
+   "event_id": "ce2e98943ea5c6540da03670737b9fd1",
+   "sport": "basketball_nba",
+   "market": "h2h",
+   "market_id": "01a27c45-c42e-7b23-ac8f-3fd0daeff27f",
+   "side": "Washington Wizards",
+   "point": null,
+   "venue": "novig",
+   "leg": 1,
+   "entry_price": 0.265,
+   "stake": 1.99883,
+   "exit_settle_price": 1.0,
+   "exit_price": null,
+   "settle_price": 1.0,
+   "settle_price_basis": "venue_winning_status",
+   "close_kind": "settlement",
+   "pnl_net_fees": 5.3812,
+   "fees": 0.04313,
+   "clv_pp": -1.1075,
+   "reference_book": "pinnacle",
+   "close_ref_source": "close_snapshot",
+   "clv_ref_default": false,
+   "rule_hash": null,
+   "sample_tag": null,
+   "hold_pnl_net": null,
+   "exit_vs_hold_diff": null,
+   "pick_hash": null,
+   "pick_logged_at": null,
+   "fill_ts": "2026-12-18T22:49:06.811611Z",
+   "close_ref_ts": "2026-12-19T00:07:01.748040Z",
+   "fill_price_basis": "real_ask",
+   "owner": "bot",
+   "pos_ref": "7ef8de4dcb8d",
+   "n_ledger_rows": 1
+  },
+  {
+   "date": "2026-12-18",
    "game": "Cincinnati Bearcats @ Alabama Crimson Tide",
    "event": "Cincinnati Bearcats @ Alabama Crimson Tide",
    "event_id": "8e52a80ab735764d2b74aa0eeeac9978",
@@ -5017,12 +5063,12 @@
     "polymarket_us": 1
    },
    "2026-12-18": {
-    "kalshi": 1,
-    "novig": 2,
+    "kalshi": 2,
+    "novig": 3,
     "prophetx": 1
    }
   },
-  "n": 67,
+  "n": 69,
   "excluded_counts": {
    "not_bot_live_trade": 2,
    "not_filled": 2
