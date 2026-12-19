@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-19T23:06:56.905750Z",
+ "generated_at": "2026-12-19T23:10:11.190028Z",
  "pt_date": "2026-12-19",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -40,44 +40,17 @@
    "venue": "kalshi",
    "stale": false,
    "status": "ok",
-   "cash_balance_usd": 5.5814,
+   "cash_balance_usd": 5.6,
    "cash_detail": {
     "shards_usd": {
      "0": 0.0155,
      "1": 0.01,
      "2": 0.0,
-     "3": 5.5559
+     "3": 5.5745
     },
     "shard_note": "an order spends only its own shard's cash; the bot auto-transfers between shards of this account"
    },
    "open_positions": [
-    {
-     "event_id": "a25c912929ac8001",
-     "side_id": "e9c283bf9bccda1a",
-     "market_type": "h2h",
-     "event_id_fallback": false,
-     "mode_kind": "entry",
-     "venue": "kalshi",
-     "position_id": "laptop:kalshi:1211c22bdc16c02b",
-     "order_id": "01a29041-0918-7c39-b659-e7a40e6477c3",
-     "market": "Marshall Thundering Herd @ Louisiana Ragin' Cajuns - h2h",
-     "side": "Marshall",
-     "game": "Marshall Thundering Herd @ Louisiana Ragin' Cajuns",
-     "pre_event": false,
-     "commence_time": "2026-12-19T21:00:00Z",
-     "sport": "NCAAB",
-     "stake_usd": 1.586,
-     "stake_basis": "all_in_incl_fee",
-     "entry_price": 0.38,
-     "fee_usd": 0.066,
-     "fee_est_usd": null,
-     "fill_state": "FILLED",
-     "opened_at": "2026-12-19T21:41:49.198788+00:00",
-     "cost_logged_usd": 1.59,
-     "evidence": "live_trades.jsonl + live_order_recon.jsonl",
-     "closed_fraction": 0.7519,
-     "at_risk_usd": 0.3935
-    },
     {
      "event_id": "eefef297a8c81d55",
      "side_id": "c48cd2cb310a16b9",
@@ -133,10 +106,10 @@
      "at_risk_usd": 6.9524
     }
    ],
-   "open_positions_count": 3,
-   "open_stake_at_risk_usd": 9.2152,
+   "open_positions_count": 2,
+   "open_stake_at_risk_usd": 8.8217,
    "realized_pnl_today_usd": null,
-   "realized_pnl_booked_usd": -4.1513,
+   "realized_pnl_booked_usd": -4.5388,
    "loss_cap_usd": 10.0,
    "loss_budget_left_usd": 0.0,
    "halted_by_daily_stop": false,
@@ -1062,6 +1035,25 @@
      "side": "Marshall",
      "pre_event": false,
      "evidence": "live_exits.jsonl"
+    },
+    {
+     "venue": "kalshi",
+     "exit_id": "48f9213e5b4acb8e",
+     "position_id": "laptop:kalshi:1211c22bdc16c02b",
+     "at": "2026-12-19T23:10:02.875896+00:00",
+     "mode": "swing",
+     "kind": "swing_exit",
+     "tier": "25to50",
+     "result": "exit_sent",
+     "state": "filled",
+     "filled_units": 1.0,
+     "net_proceeds_usd": 0.01,
+     "realized_pnl_usd": -0.3875,
+     "mechanism": "v2_reduce_only_sell",
+     "market": "Marshall Thundering Herd @ Louisiana Ragin' Cajuns - h2h",
+     "side": "Marshall",
+     "pre_event": false,
+     "evidence": "live_exits.jsonl"
     }
    ],
    "settlements_today": [
@@ -1691,6 +1683,18 @@
     },
     {
      "venue": "kalshi",
+     "position_id": "laptop:kalshi:1211c22bdc16c02b",
+     "kind": "exit",
+     "pnl_usd": -0.3875,
+     "fee_usd": null,
+     "result": null,
+     "settled_at": null,
+     "market": "Marshall Thundering Herd @ Louisiana Ragin' Cajuns - h2h",
+     "side": "Marshall",
+     "evidence": "live_settlements.jsonl"
+    },
+    {
+     "venue": "kalshi",
      "position_id": "laptop:kalshi:72a36bd25b1946c0",
      "kind": "provisional_worst_case",
      "pnl_usd": -0.3546,
@@ -1705,8 +1709,8 @@
    "orders_today_by_state": {
     "FILLED": 14
    },
-   "last_successful_scan_at": "2026-12-19T23:06:15.490375Z",
-   "daemon_heartbeat_age_s": 41.4,
+   "last_successful_scan_at": "2026-12-19T23:09:04.778871Z",
+   "daemon_heartbeat_age_s": 66.4,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -1733,14 +1737,14 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-19T23:06:56.905750Z"
+    "cash_balance_usd": "2026-12-19T23:10:11.190028Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
    ],
    "cap_reset_active": false,
    "cap_reset_at_pt": null,
-   "open_at_risk_usd": 9.2152,
+   "open_at_risk_usd": 8.8217,
    "daemon_backoff_s": 0.0
   },
   "novig": {
@@ -1942,8 +1946,8 @@
    "orders_today_by_state": {
     "FILLED": 2
    },
-   "last_successful_scan_at": "2026-12-19T23:06:15.490375Z",
-   "daemon_heartbeat_age_s": 41.4,
+   "last_successful_scan_at": "2026-12-19T23:09:04.778871Z",
+   "daemon_heartbeat_age_s": 66.4,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -1970,7 +1974,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-19T23:06:56.905750Z"
+    "cash_balance_usd": "2026-12-19T23:10:11.190028Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
@@ -2001,18 +2005,18 @@
    "fair_unverified_rows": 5
   },
   "inplay": {
-   "flag_rows": 706,
-   "unique_flag_ids": 706,
+   "flag_rows": 708,
+   "unique_flag_ids": 708,
    "game_sides": 73,
    "games": 52,
    "game_sides_entered": 12,
    "game_sides_by_best_status": {
     "cross_venue_blocked": 1,
     "duplicate_side_locked": 3,
-    "no_qualifying_ask": 42,
+    "no_qualifying_ask": 41,
     "opposite_side_game_locked": 5,
     "order_sent": 12,
-    "qualified_but_blocked": 10
+    "qualified_but_blocked": 11
    },
    "fair_unverified_rows": 0
   }
