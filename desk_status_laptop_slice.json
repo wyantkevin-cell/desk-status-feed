@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-19T19:41:56.671914Z",
+ "generated_at": "2026-12-19T19:43:03.457281Z",
  "pt_date": "2026-12-19",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -40,16 +40,8 @@
    "venue": "kalshi",
    "stale": false,
    "status": "ok",
-   "cash_balance_usd": 10.9594,
-   "cash_detail": {
-    "shards_usd": {
-     "0": 3.5279,
-     "1": 0.01,
-     "2": 0.0,
-     "3": 7.4215
-    },
-    "shard_note": "an order spends only its own shard's cash; the bot auto-transfers between shards of this account"
-   },
+   "cash_balance_usd": null,
+   "cash_detail": null,
    "open_positions": [
     {
      "event_id": "24d44272a3a312ca",
@@ -131,14 +123,41 @@
      "evidence": "live_trades.jsonl + live_order_recon.jsonl",
      "closed_fraction": 0.0,
      "at_risk_usd": 1.9392
+    },
+    {
+     "event_id": "dd173d267c30cc1e",
+     "side_id": "e9409ac3d6f411ab",
+     "market_type": "h2h",
+     "event_id_fallback": false,
+     "mode_kind": "entry",
+     "venue": "kalshi",
+     "position_id": "laptop:kalshi:72a36bd25b1946c0",
+     "order_id": "01a28fd4-4558-799a-a937-a507afcb0142",
+     "market": "Wright St Raiders @ Temple Owls - h2h",
+     "side": "Wright St.",
+     "game": "Wright St Raiders @ Temple Owls",
+     "pre_event": false,
+     "commence_time": "2026-12-19T19:00:00Z",
+     "sport": "NCAAB",
+     "stake_usd": 1.78,
+     "stake_basis": "all_in_incl_fee",
+     "entry_price": 0.34,
+     "fee_usd": null,
+     "fee_est_usd": 0.0785,
+     "fill_state": "FILLED",
+     "opened_at": "2026-12-19T19:43:01.790579+00:00",
+     "cost_logged_usd": 1.78,
+     "evidence": "live_trades.jsonl + live_order_recon.jsonl",
+     "closed_fraction": 0.0,
+     "at_risk_usd": 1.78
     }
    ],
-   "open_positions_count": 3,
-   "open_stake_at_risk_usd": 5.7408,
+   "open_positions_count": 4,
+   "open_stake_at_risk_usd": 7.5208,
    "realized_pnl_today_usd": null,
    "realized_pnl_booked_usd": -2.3793,
    "loss_cap_usd": 10.0,
-   "loss_budget_left_usd": 1.8799,
+   "loss_budget_left_usd": 0.0999,
    "halted_by_daily_stop": false,
    "fills_today": [
     {
@@ -314,6 +333,31 @@
      "fill_state": "FILLED",
      "opened_at": "2026-12-19T19:28:32.028358+00:00",
      "cost_logged_usd": 1.94,
+     "evidence": "live_trades.jsonl + live_order_recon.jsonl"
+    },
+    {
+     "event_id": "dd173d267c30cc1e",
+     "side_id": "e9409ac3d6f411ab",
+     "market_type": "h2h",
+     "event_id_fallback": false,
+     "mode_kind": "entry",
+     "venue": "kalshi",
+     "position_id": "laptop:kalshi:72a36bd25b1946c0",
+     "order_id": "01a28fd4-4558-799a-a937-a507afcb0142",
+     "market": "Wright St Raiders @ Temple Owls - h2h",
+     "side": "Wright St.",
+     "game": "Wright St Raiders @ Temple Owls",
+     "pre_event": false,
+     "commence_time": "2026-12-19T19:00:00Z",
+     "sport": "NCAAB",
+     "stake_usd": 1.78,
+     "stake_basis": "all_in_incl_fee",
+     "entry_price": 0.34,
+     "fee_usd": null,
+     "fee_est_usd": 0.0785,
+     "fill_state": "FILLED",
+     "opened_at": "2026-12-19T19:43:01.790579+00:00",
+     "cost_logged_usd": 1.78,
      "evidence": "live_trades.jsonl + live_order_recon.jsonl"
     }
    ],
@@ -885,10 +929,10 @@
     }
    ],
    "orders_today_by_state": {
-    "FILLED": 7
+    "FILLED": 8
    },
    "last_successful_scan_at": "2026-12-19T19:41:45.783107Z",
-   "daemon_heartbeat_age_s": 10.9,
+   "daemon_heartbeat_age_s": 77.7,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -908,21 +952,19 @@
     "settlements_today": "live_settlements.jsonl",
     "orders_today_by_state": "live_trades.jsonl via cap_status",
     "realized_pnl_today_usd": "null: this venue's settlements are not booked by the live layer, so unsettled filled positions may be missing",
-    "cash_balance_usd": "GET api.elections.kalshi.com/trade-api/v2/portfolio/balance balance_breakdown (read-only); sum of exchange shards",
+    "cash_balance_usd": "null: balance read failed or not attempted (HTTP 429)",
     "last_successful_scan_at": "daemon_heartbeat.json last_cycle (backoff 0) else newest cycle/idle event in daemon.log",
     "armed": "LIVE_ARMED file (empty under KILL_STALE)",
     "kill_switch_active": "KILL_STALE file present",
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
-   "as_of": {
-    "cash_balance_usd": "2026-12-19T19:41:56.671914Z"
-   },
+   "as_of": {},
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
    ],
    "cap_reset_active": false,
    "cap_reset_at_pt": null,
-   "open_at_risk_usd": 5.7408,
+   "open_at_risk_usd": 7.5208,
    "daemon_backoff_s": 0.0
   },
   "novig": {
@@ -1169,7 +1211,7 @@
     "FILLED": 2
    },
    "last_successful_scan_at": "2026-12-19T19:41:45.783107Z",
-   "daemon_heartbeat_age_s": 10.9,
+   "daemon_heartbeat_age_s": 77.7,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -1196,7 +1238,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-19T19:41:56.671914Z"
+    "cash_balance_usd": "2026-12-19T19:43:03.457281Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
@@ -1227,17 +1269,17 @@
    "fair_unverified_rows": 5
   },
   "inplay": {
-   "flag_rows": 268,
-   "unique_flag_ids": 268,
+   "flag_rows": 271,
+   "unique_flag_ids": 271,
    "game_sides": 31,
    "games": 23,
-   "game_sides_entered": 6,
+   "game_sides_entered": 7,
    "game_sides_by_best_status": {
     "cross_venue_blocked": 1,
     "duplicate_side_locked": 2,
-    "no_qualifying_ask": 19,
+    "no_qualifying_ask": 18,
     "opposite_side_game_locked": 2,
-    "order_sent": 6,
+    "order_sent": 7,
     "qualified_but_blocked": 1
    },
    "fair_unverified_rows": 0
