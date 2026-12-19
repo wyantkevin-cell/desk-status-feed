@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-19T21:56:57.024666Z",
+ "generated_at": "2026-12-19T22:01:56.982274Z",
  "pt_date": "2026-12-19",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -1213,8 +1213,8 @@
    "orders_today_by_state": {
     "FILLED": 10
    },
-   "last_successful_scan_at": "2026-12-19T21:56:05.874050Z",
-   "daemon_heartbeat_age_s": 51.2,
+   "last_successful_scan_at": "2026-12-19T22:01:25.237721Z",
+   "daemon_heartbeat_age_s": 31.7,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -1241,7 +1241,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-19T21:56:57.024666Z"
+    "cash_balance_usd": "2026-12-19T22:01:56.982274Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
@@ -1303,11 +1303,11 @@
      "venue": "novig",
      "position_id": "babc787d36797e64",
      "order_id": "01a2760c-1cd0-7ed0-8df0-6148dc573f01",
-     "market": "NFL h2h #2fddc1 (pre-event)",
-     "side": "pre-event",
-     "game": null,
-     "pre_event": true,
-     "commence_time": null,
+     "market": "Seattle Seahawks @ Philadelphia Eagles - h2h",
+     "side": "Philadelphia Eagles",
+     "game": "Seattle Seahawks @ Philadelphia Eagles",
+     "pre_event": false,
+     "commence_time": "2026-12-19T22:00:00Z",
      "sport": "NFL",
      "stake_usd": 1.9992,
      "stake_basis": "all_in_incl_fee",
@@ -1347,39 +1347,12 @@
      "evidence": "live_trades.jsonl + live_order_recon.jsonl",
      "closed_fraction": 0.0,
      "at_risk_usd": 1.9995
-    },
-    {
-     "event_id": "4b0860dde2d9a45d",
-     "side_id": "9905c41689db8d8f",
-     "market_type": "h2h",
-     "event_id_fallback": false,
-     "mode_kind": "entry",
-     "venue": "novig",
-     "position_id": "laptop:novig:684167dc1100a57c",
-     "order_id": "01a28c6b-0101-7652-8fbc-ef5bc6d15a4f",
-     "market": "Eastern Illinois Panthers @ Northern Illinois Huskies - h2h",
-     "side": "Eastern Illinois",
-     "game": "Eastern Illinois Panthers @ Northern Illinois Huskies",
-     "pre_event": false,
-     "commence_time": "2026-12-19T20:00:00Z",
-     "sport": "NCAAB",
-     "stake_usd": 1.9996,
-     "stake_basis": "all_in_incl_fee",
-     "entry_price": 0.1,
-     "fee_usd": 0.05257,
-     "fee_est_usd": null,
-     "fill_state": "FILLED",
-     "opened_at": "2026-12-19T03:49:06.643774+00:00",
-     "cost_logged_usd": 1.9996,
-     "evidence": "live_trades.jsonl + live_order_recon.jsonl",
-     "closed_fraction": 0.0,
-     "at_risk_usd": 1.9996
     }
    ],
-   "open_positions_count": 4,
-   "open_stake_at_risk_usd": 7.9975,
+   "open_positions_count": 3,
+   "open_stake_at_risk_usd": 5.9979,
    "realized_pnl_today_usd": null,
-   "realized_pnl_booked_usd": -2.0024,
+   "realized_pnl_booked_usd": -4.002,
    "loss_cap_usd": 10.0,
    "loss_budget_left_usd": 0.0001,
    "halted_by_daily_stop": false,
@@ -1460,13 +1433,25 @@
      "market": "Tennessee Tech Golden Eagles @ The Citadel Bulldogs - h2h",
      "side": "The Citadel",
      "evidence": "live_settlements.jsonl"
+    },
+    {
+     "venue": "novig",
+     "position_id": "laptop:novig:684167dc1100a57c",
+     "kind": "settlement",
+     "pnl_usd": -1.9996,
+     "fee_usd": 0.0526,
+     "result": "loss",
+     "settled_at": "2026-12-19T21:56:47.082000+00:00",
+     "market": "Eastern Illinois Panthers @ Northern Illinois Huskies - h2h",
+     "side": "Eastern Illinois",
+     "evidence": "live_settlements.jsonl"
     }
    ],
    "orders_today_by_state": {
     "FILLED": 2
    },
-   "last_successful_scan_at": "2026-12-19T21:56:05.874050Z",
-   "daemon_heartbeat_age_s": 51.2,
+   "last_successful_scan_at": "2026-12-19T22:01:25.237721Z",
+   "daemon_heartbeat_age_s": 31.7,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -1493,14 +1478,14 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-19T21:56:57.024666Z"
+    "cash_balance_usd": "2026-12-19T22:01:56.982274Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
    ],
    "cap_reset_active": false,
    "cap_reset_at_pt": null,
-   "open_at_risk_usd": 7.9975,
+   "open_at_risk_usd": 5.9979,
    "daemon_backoff_s": 0.0
   }
  },
@@ -1524,8 +1509,8 @@
    "fair_unverified_rows": 5
   },
   "inplay": {
-   "flag_rows": 541,
-   "unique_flag_ids": 541,
+   "flag_rows": 554,
+   "unique_flag_ids": 554,
    "game_sides": 56,
    "games": 42,
    "game_sides_entered": 9,
