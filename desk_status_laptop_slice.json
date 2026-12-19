@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-19T17:31:58.481122Z",
+ "generated_at": "2026-12-19T17:39:04.493498Z",
  "pt_date": "2026-12-19",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -40,8 +40,16 @@
    "venue": "kalshi",
    "stale": false,
    "status": "ok",
-   "cash_balance_usd": null,
-   "cash_detail": null,
+   "cash_balance_usd": 11.4959,
+   "cash_detail": {
+    "shards_usd": {
+     "0": 0.0084,
+     "1": 0.01,
+     "2": 0.0,
+     "3": 11.4775
+    },
+    "shard_note": "an order spends only its own shard's cash; the bot auto-transfers between shards of this account"
+   },
    "open_positions": [
     {
      "event_id": "24d44272a3a312ca",
@@ -139,25 +147,25 @@
      "pre_event": false,
      "commence_time": "2026-12-19T17:00:00Z",
      "sport": "NCAAB",
-     "stake_usd": 1.94,
+     "stake_usd": 1.9316,
      "stake_basis": "all_in_incl_fee",
      "entry_price": 0.37,
-     "fee_usd": null,
-     "fee_est_usd": 0.0816,
+     "fee_usd": 0.0816,
+     "fee_est_usd": null,
      "fill_state": "FILLED",
      "opened_at": "2026-12-19T17:31:57.393263+00:00",
      "cost_logged_usd": 1.94,
      "evidence": "live_trades.jsonl + live_order_recon.jsonl",
      "closed_fraction": 0.0,
-     "at_risk_usd": 1.94
+     "at_risk_usd": 1.9316
     }
    ],
    "open_positions_count": 4,
-   "open_stake_at_risk_usd": 7.592,
+   "open_stake_at_risk_usd": 7.5836,
    "realized_pnl_today_usd": null,
    "realized_pnl_booked_usd": 0,
    "loss_cap_usd": 10.0,
-   "loss_budget_left_usd": 2.408,
+   "loss_budget_left_usd": 2.4164,
    "halted_by_daily_stop": false,
    "fills_today": [
     {
@@ -250,24 +258,44 @@
      "pre_event": false,
      "commence_time": "2026-12-19T17:00:00Z",
      "sport": "NCAAB",
-     "stake_usd": 1.94,
+     "stake_usd": 1.9316,
      "stake_basis": "all_in_incl_fee",
      "entry_price": 0.37,
-     "fee_usd": null,
-     "fee_est_usd": 0.0816,
+     "fee_usd": 0.0816,
+     "fee_est_usd": null,
      "fill_state": "FILLED",
      "opened_at": "2026-12-19T17:31:57.393263+00:00",
      "cost_logged_usd": 1.94,
      "evidence": "live_trades.jsonl + live_order_recon.jsonl"
     }
    ],
-   "exits_today": [],
+   "exits_today": [
+    {
+     "venue": "kalshi",
+     "exit_id": "f4ed18a4feb374ed",
+     "position_id": "laptop:kalshi:c3108226d6834957",
+     "at": "2026-12-19T17:38:48.217361+00:00",
+     "mode": "swing",
+     "kind": "swing_exit",
+     "tier": "25to50",
+     "result": "exit_blocked",
+     "state": "blocked",
+     "filled_units": null,
+     "net_proceeds_usd": null,
+     "realized_pnl_usd": null,
+     "mechanism": "v2_reduce_only_sell",
+     "market": "Iowa Hawkeyes @ Tennessee Volunteers - h2h",
+     "side": "Iowa",
+     "pre_event": false,
+     "evidence": "live_exits.jsonl"
+    }
+   ],
    "settlements_today": [],
    "orders_today_by_state": {
     "FILLED": 4
    },
-   "last_successful_scan_at": "2026-12-19T17:30:42.162250Z",
-   "daemon_heartbeat_age_s": 76.3,
+   "last_successful_scan_at": "2026-12-19T17:37:50.084058Z",
+   "daemon_heartbeat_age_s": 74.4,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -287,19 +315,21 @@
     "settlements_today": "live_settlements.jsonl",
     "orders_today_by_state": "live_trades.jsonl via cap_status",
     "realized_pnl_today_usd": "null: this venue's settlements are not booked by the live layer, so unsettled filled positions may be missing",
-    "cash_balance_usd": "null: balance read failed or not attempted (HTTP 429)",
+    "cash_balance_usd": "GET api.elections.kalshi.com/trade-api/v2/portfolio/balance balance_breakdown (read-only); sum of exchange shards",
     "last_successful_scan_at": "daemon_heartbeat.json last_cycle (backoff 0) else newest cycle/idle event in daemon.log",
     "armed": "LIVE_ARMED file (empty under KILL_STALE)",
     "kill_switch_active": "KILL_STALE file present",
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
-   "as_of": {},
+   "as_of": {
+    "cash_balance_usd": "2026-12-19T17:39:04.493498Z"
+   },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
    ],
    "cap_reset_active": false,
    "cap_reset_at_pt": null,
-   "open_at_risk_usd": 7.592,
+   "open_at_risk_usd": 7.5836,
    "daemon_backoff_s": 0.0
   },
   "novig": {
@@ -545,8 +575,8 @@
    "orders_today_by_state": {
     "FILLED": 2
    },
-   "last_successful_scan_at": "2026-12-19T17:30:42.162250Z",
-   "daemon_heartbeat_age_s": 76.3,
+   "last_successful_scan_at": "2026-12-19T17:37:50.084058Z",
+   "daemon_heartbeat_age_s": 74.4,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -573,7 +603,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-19T17:31:58.481122Z"
+    "cash_balance_usd": "2026-12-19T17:39:04.493498Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -586,8 +616,8 @@
   "pt_date": "2026-12-19",
   "dedupe": "distinct game-sides (sport|game|market|side|point) per PT day; a game-side counts once under its best outcome; flag_rows/unique_flag_ids are raw (each fair refresh is a new flag id)",
   "pregame": {
-   "flag_rows": 182,
-   "unique_flag_ids": 182,
+   "flag_rows": 193,
+   "unique_flag_ids": 193,
    "game_sides": 48,
    "games": 48,
    "game_sides_entered": 3,
@@ -602,13 +632,13 @@
    "fair_unverified_rows": 5
   },
   "inplay": {
-   "flag_rows": 49,
-   "unique_flag_ids": 49,
-   "game_sides": 7,
+   "flag_rows": 62,
+   "unique_flag_ids": 62,
+   "game_sides": 8,
    "games": 7,
    "game_sides_entered": 3,
    "game_sides_by_best_status": {
-    "no_qualifying_ask": 4,
+    "no_qualifying_ask": 5,
     "order_sent": 3
    },
    "fair_unverified_rows": 0
