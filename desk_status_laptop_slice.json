@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-20T02:41:57.166783Z",
+ "generated_at": "2026-12-20T02:45:52.058597Z",
  "pt_date": "2026-12-19",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -40,44 +40,17 @@
    "venue": "kalshi",
    "stale": false,
    "status": "ok",
-   "cash_balance_usd": 8.0079,
+   "cash_balance_usd": 8.6895,
    "cash_detail": {
     "shards_usd": {
      "0": 7.8531,
      "1": 0.01,
      "2": 0.0,
-     "3": 0.1448
+     "3": 0.8264
     },
     "shard_note": "an order spends only its own shard's cash; the bot auto-transfers between shards of this account"
    },
    "open_positions": [
-    {
-     "event_id": "da9f6cf776a07cd7",
-     "side_id": "a13c987cf4b6f638",
-     "market_type": "h2h",
-     "event_id_fallback": false,
-     "mode_kind": "entry",
-     "venue": "kalshi",
-     "position_id": "laptop:kalshi:2a5d7894d9f1f1de",
-     "order_id": "01a29103-8a10-7dc1-9596-aec430d976b4",
-     "market": "Villanova Wildcats @ Creighton Bluejays - h2h",
-     "side": "Villanova",
-     "game": "Villanova Wildcats @ Creighton Bluejays",
-     "pre_event": false,
-     "commence_time": "2026-12-20T01:00:00Z",
-     "sport": "NCAAB",
-     "stake_usd": 1.8419,
-     "stake_basis": "all_in_incl_fee",
-     "entry_price": 0.25,
-     "fee_usd": 0.0919,
-     "fee_est_usd": null,
-     "fill_state": "FILLED",
-     "opened_at": "2026-12-20T01:14:17.108428+00:00",
-     "cost_logged_usd": 1.85,
-     "evidence": "live_trades.jsonl + live_order_recon.jsonl",
-     "closed_fraction": 0.4305,
-     "at_risk_usd": 1.049
-    },
     {
      "event_id": "742f977e5294d33c",
      "side_id": "42d3bf7d84ed58da",
@@ -160,10 +133,10 @@
      "at_risk_usd": 6.9524
     }
    ],
-   "open_positions_count": 4,
-   "open_stake_at_risk_usd": 8.2122,
+   "open_positions_count": 3,
+   "open_stake_at_risk_usd": 7.1632,
    "realized_pnl_today_usd": null,
-   "realized_pnl_booked_usd": -3.255,
+   "realized_pnl_booked_usd": -3.3679,
    "loss_cap_usd": 10.0,
    "loss_budget_left_usd": 0.0,
    "halted_by_daily_stop": false,
@@ -1486,6 +1459,25 @@
      "side": "Columbus",
      "pre_event": false,
      "evidence": "live_exits.jsonl"
+    },
+    {
+     "venue": "kalshi",
+     "exit_id": "184284c0c4e4fbb9",
+     "position_id": "laptop:kalshi:2a5d7894d9f1f1de",
+     "at": "2026-12-20T02:45:45.588001+00:00",
+     "mode": "swing",
+     "kind": "swing_exit",
+     "tier": "25to50",
+     "result": "exit_sent",
+     "state": "partial",
+     "filled_units": 3.0,
+     "net_proceeds_usd": 0.68,
+     "realized_pnl_usd": -0.1129,
+     "mechanism": "v2_reduce_only_sell",
+     "market": "Villanova Wildcats @ Creighton Bluejays - h2h",
+     "side": "Villanova",
+     "pre_event": false,
+     "evidence": "live_exits.jsonl"
     }
    ],
    "settlements_today": [
@@ -2355,6 +2347,18 @@
     },
     {
      "venue": "kalshi",
+     "position_id": "laptop:kalshi:2a5d7894d9f1f1de",
+     "kind": "exit",
+     "pnl_usd": -0.1129,
+     "fee_usd": null,
+     "result": null,
+     "settled_at": null,
+     "market": "Villanova Wildcats @ Creighton Bluejays - h2h",
+     "side": "Villanova",
+     "evidence": "live_settlements.jsonl"
+    },
+    {
+     "venue": "kalshi",
      "position_id": "laptop:kalshi:72a36bd25b1946c0",
      "kind": "provisional_worst_case",
      "pnl_usd": -0.3546,
@@ -2382,8 +2386,8 @@
     "FILLED": 18,
     "PARTIAL": 2
    },
-   "last_successful_scan_at": "2026-12-20T02:41:50.868870Z",
-   "daemon_heartbeat_age_s": 6.3,
+   "last_successful_scan_at": "2026-12-20T02:44:47.395132Z",
+   "daemon_heartbeat_age_s": 64.7,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -2410,14 +2414,14 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-20T02:41:57.166783Z"
+    "cash_balance_usd": "2026-12-20T02:45:52.058597Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
    ],
    "cap_reset_active": false,
    "cap_reset_at_pt": null,
-   "open_at_risk_usd": 8.2122,
+   "open_at_risk_usd": 7.1632,
    "daemon_backoff_s": 0.0
   },
   "novig": {
@@ -2604,8 +2608,8 @@
    "orders_today_by_state": {
     "FILLED": 2
    },
-   "last_successful_scan_at": "2026-12-20T02:41:50.868870Z",
-   "daemon_heartbeat_age_s": 6.3,
+   "last_successful_scan_at": "2026-12-20T02:44:47.395132Z",
+   "daemon_heartbeat_age_s": 64.7,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -2632,7 +2636,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-20T02:41:57.166783Z"
+    "cash_balance_usd": "2026-12-20T02:45:52.058597Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
@@ -2663,8 +2667,8 @@
    "fair_unverified_rows": 7
   },
   "inplay": {
-   "flag_rows": 1082,
-   "unique_flag_ids": 1082,
+   "flag_rows": 1088,
+   "unique_flag_ids": 1088,
    "game_sides": 105,
    "games": 74,
    "game_sides_entered": 15,
