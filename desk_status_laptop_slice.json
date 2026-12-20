@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-20T00:11:56.981556Z",
+ "generated_at": "2026-12-20T00:16:16.739279Z",
  "pt_date": "2026-12-19",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -40,13 +40,13 @@
    "venue": "kalshi",
    "stale": false,
    "status": "ok",
-   "cash_balance_usd": 6.493,
+   "cash_balance_usd": 8.2382,
    "cash_detail": {
     "shards_usd": {
      "0": 0.0155,
      "1": 0.01,
      "2": 0.0,
-     "3": 6.4675
+     "3": 8.2127
     },
     "shard_note": "an order spends only its own shard's cash; the bot auto-transfers between shards of this account"
    },
@@ -75,8 +75,8 @@
      "opened_at": "2026-12-19T22:23:37.012648+00:00",
      "cost_logged_usd": 1.87,
      "evidence": "live_trades.jsonl + live_order_recon.jsonl",
-     "closed_fraction": 0.2501,
-     "at_risk_usd": 1.4018
+     "closed_fraction": 0.9171,
+     "at_risk_usd": 0.155
     },
     {
      "event_id": "283c805fd86aabf8",
@@ -107,9 +107,9 @@
     }
    ],
    "open_positions_count": 2,
-   "open_stake_at_risk_usd": 8.3542,
+   "open_stake_at_risk_usd": 7.1074,
    "realized_pnl_today_usd": null,
-   "realized_pnl_booked_usd": -4.6007,
+   "realized_pnl_booked_usd": -3.7957,
    "loss_cap_usd": 10.0,
    "loss_budget_left_usd": 0.0,
    "halted_by_daily_stop": false,
@@ -1073,6 +1073,25 @@
      "side": "Michigan St.",
      "pre_event": false,
      "evidence": "live_exits.jsonl"
+    },
+    {
+     "venue": "kalshi",
+     "exit_id": "e370be6e5a271f2c",
+     "position_id": "laptop:kalshi:b08ca6c2bfea6921",
+     "at": "2026-12-20T00:16:08.255800+00:00",
+     "mode": "swing",
+     "kind": "swing_exit",
+     "tier": "25to50",
+     "result": "exit_sent",
+     "state": "partial",
+     "filled_units": 2.0,
+     "net_proceeds_usd": 1.74,
+     "realized_pnl_usd": 0.805,
+     "mechanism": "v2_reduce_only_sell",
+     "market": "Gonzaga Bulldogs @ Michigan St Spartans - h2h",
+     "side": "Michigan St.",
+     "pre_event": false,
+     "evidence": "live_exits.jsonl"
     }
    ],
    "settlements_today": [
@@ -1762,6 +1781,18 @@
     },
     {
      "venue": "kalshi",
+     "position_id": "laptop:kalshi:b08ca6c2bfea6921",
+     "kind": "exit",
+     "pnl_usd": 0.805,
+     "fee_usd": null,
+     "result": null,
+     "settled_at": null,
+     "market": "Gonzaga Bulldogs @ Michigan St Spartans - h2h",
+     "side": "Michigan St.",
+     "evidence": "live_settlements.jsonl"
+    },
+    {
+     "venue": "kalshi",
      "position_id": "laptop:kalshi:72a36bd25b1946c0",
      "kind": "provisional_worst_case",
      "pnl_usd": -0.3546,
@@ -1776,8 +1807,8 @@
    "orders_today_by_state": {
     "FILLED": 14
    },
-   "last_successful_scan_at": "2026-12-20T00:11:06.253051Z",
-   "daemon_heartbeat_age_s": 50.7,
+   "last_successful_scan_at": "2026-12-20T00:15:10.021189Z",
+   "daemon_heartbeat_age_s": 66.7,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -1804,14 +1835,14 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-20T00:11:56.981556Z"
+    "cash_balance_usd": "2026-12-20T00:16:16.739279Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
    ],
    "cap_reset_active": false,
    "cap_reset_at_pt": null,
-   "open_at_risk_usd": 8.3542,
+   "open_at_risk_usd": 7.1074,
    "daemon_backoff_s": 0.0
   },
   "novig": {
@@ -2013,8 +2044,8 @@
    "orders_today_by_state": {
     "FILLED": 2
    },
-   "last_successful_scan_at": "2026-12-20T00:11:06.253051Z",
-   "daemon_heartbeat_age_s": 50.7,
+   "last_successful_scan_at": "2026-12-20T00:15:10.021189Z",
+   "daemon_heartbeat_age_s": 66.7,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -2041,7 +2072,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-20T00:11:56.981556Z"
+    "cash_balance_usd": "2026-12-20T00:16:16.739279Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
@@ -2072,15 +2103,15 @@
    "fair_unverified_rows": 7
   },
   "inplay": {
-   "flag_rows": 798,
-   "unique_flag_ids": 798,
-   "game_sides": 81,
-   "games": 59,
+   "flag_rows": 806,
+   "unique_flag_ids": 806,
+   "game_sides": 83,
+   "games": 61,
    "game_sides_entered": 12,
    "game_sides_by_best_status": {
     "cross_venue_blocked": 1,
     "duplicate_side_locked": 3,
-    "no_qualifying_ask": 47,
+    "no_qualifying_ask": 49,
     "opposite_side_game_locked": 5,
     "order_sent": 12,
     "qualified_but_blocked": 13
