@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-20T02:00:10.674817Z",
+ "generated_at": "2026-12-20T02:06:57.135053Z",
  "pt_date": "2026-12-19",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -136,9 +136,9 @@
    "open_positions_count": 3,
    "open_stake_at_risk_usd": 3.3426,
    "realized_pnl_today_usd": null,
-   "realized_pnl_booked_usd": -2.1256,
+   "realized_pnl_booked_usd": -2.1194,
    "loss_cap_usd": 10.0,
-   "loss_budget_left_usd": 4.5318,
+   "loss_budget_left_usd": 4.538,
    "halted_by_daily_stop": false,
    "fills_today": [
     {
@@ -2131,6 +2131,18 @@
     },
     {
      "venue": "kalshi",
+     "position_id": "laptop:kalshi:2a5d7894d9f1f1de",
+     "kind": "kalshi_fill_trueup",
+     "pnl_usd": 0.0062,
+     "fee_usd": null,
+     "result": null,
+     "settled_at": null,
+     "market": "Villanova Wildcats @ Creighton Bluejays - h2h",
+     "side": "Villanova",
+     "evidence": "live_settlements.jsonl"
+    },
+    {
+     "venue": "kalshi",
      "position_id": "laptop:kalshi:72a36bd25b1946c0",
      "kind": "provisional_worst_case",
      "pnl_usd": -0.3546,
@@ -2157,8 +2169,8 @@
    "orders_today_by_state": {
     "FILLED": 17
    },
-   "last_successful_scan_at": "2026-12-20T01:59:02.200461Z",
-   "daemon_heartbeat_age_s": 68.5,
+   "last_successful_scan_at": "2026-12-20T02:06:09.428165Z",
+   "daemon_heartbeat_age_s": 47.7,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -2185,7 +2197,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-20T02:00:10.674817Z"
+    "cash_balance_usd": "2026-12-20T02:06:57.135053Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
@@ -2379,8 +2391,8 @@
    "orders_today_by_state": {
     "FILLED": 2
    },
-   "last_successful_scan_at": "2026-12-20T01:59:02.200461Z",
-   "daemon_heartbeat_age_s": 68.5,
+   "last_successful_scan_at": "2026-12-20T02:06:09.428165Z",
+   "daemon_heartbeat_age_s": 47.7,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -2407,7 +2419,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-20T02:00:10.674817Z"
+    "cash_balance_usd": "2026-12-20T02:06:57.135053Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
@@ -2422,15 +2434,15 @@
   "pt_date": "2026-12-19",
   "dedupe": "distinct game-sides (sport|game|market|side|point) per PT day; a game-side counts once under its best outcome; flag_rows/unique_flag_ids are raw (each fair refresh is a new flag id)",
   "pregame": {
-   "flag_rows": 287,
-   "unique_flag_ids": 287,
-   "game_sides": 59,
-   "games": 59,
+   "flag_rows": 290,
+   "unique_flag_ids": 290,
+   "game_sides": 60,
+   "games": 60,
    "game_sides_entered": 3,
    "game_sides_by_best_status": {
     "cross_venue_blocked": 1,
     "duplicate_side_locked": 3,
-    "no_qualifying_ask": 46,
+    "no_qualifying_ask": 47,
     "order_sent": 3,
     "qualified_but_blocked": 4,
     "skipped_stale_age_day": 2
@@ -2438,15 +2450,15 @@
    "fair_unverified_rows": 7
   },
   "inplay": {
-   "flag_rows": 1006,
-   "unique_flag_ids": 1006,
-   "game_sides": 100,
-   "games": 71,
+   "flag_rows": 1014,
+   "unique_flag_ids": 1014,
+   "game_sides": 102,
+   "games": 73,
    "game_sides_entered": 15,
    "game_sides_by_best_status": {
     "cross_venue_blocked": 1,
     "duplicate_side_locked": 4,
-    "no_qualifying_ask": 60,
+    "no_qualifying_ask": 62,
     "opposite_side_game_locked": 5,
     "order_sent": 15,
     "qualified_but_blocked": 15
