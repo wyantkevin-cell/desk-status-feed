@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-20T02:21:57.136185Z",
+ "generated_at": "2026-12-20T02:23:28.130124Z",
  "pt_date": "2026-12-19",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -40,44 +40,17 @@
    "venue": "kalshi",
    "stale": false,
    "status": "ok",
-   "cash_balance_usd": 7.5109,
+   "cash_balance_usd": 7.6417,
    "cash_detail": {
     "shards_usd": {
      "0": 7.4869,
      "1": 0.01,
      "2": 0.0,
-     "3": 0.014
+     "3": 0.1448
     },
     "shard_note": "an order spends only its own shard's cash; the bot auto-transfers between shards of this account"
    },
    "open_positions": [
-    {
-     "event_id": "86372ed64d20e2fa",
-     "side_id": "fffd01028b76eb9c",
-     "market_type": "h2h",
-     "event_id_fallback": false,
-     "mode_kind": "entry",
-     "venue": "kalshi",
-     "position_id": "laptop:kalshi:1efdc4a22f513001",
-     "order_id": "01a290f9-50e0-78ad-9e23-adbc9dec78fb",
-     "market": "Orlando Magic @ Atlanta Hawks - h2h",
-     "side": "Orlando",
-     "game": "Orlando Magic @ Atlanta Hawks",
-     "pre_event": false,
-     "commence_time": "2026-12-20T00:11:00Z",
-     "sport": "NBA",
-     "stake_usd": 1.7274,
-     "stake_basis": "all_in_incl_fee",
-     "entry_price": 0.33,
-     "fee_usd": 0.0774,
-     "fee_est_usd": null,
-     "fill_state": "FILLED",
-     "opened_at": "2026-12-20T01:03:06.078769+00:00",
-     "cost_logged_usd": 1.73,
-     "evidence": "live_trades.jsonl + live_order_recon.jsonl",
-     "closed_fraction": 0.4006,
-     "at_risk_usd": 1.0354
-    },
     {
      "event_id": "21cc7337950efa1f",
      "side_id": "fc1ec87dae0d8d9d",
@@ -214,10 +187,10 @@
      "at_risk_usd": 6.9524
     }
    ],
-   "open_positions_count": 6,
-   "open_stake_at_risk_usd": 10.5058,
+   "open_positions_count": 5,
+   "open_stake_at_risk_usd": 9.4704,
    "realized_pnl_today_usd": null,
-   "realized_pnl_booked_usd": -2.1194,
+   "realized_pnl_booked_usd": -2.6814,
    "loss_cap_usd": 10.0,
    "loss_budget_left_usd": 0.0,
    "halted_by_daily_stop": false,
@@ -1502,6 +1475,25 @@
      "side": "Villanova",
      "pre_event": false,
      "evidence": "live_exits.jsonl"
+    },
+    {
+     "venue": "kalshi",
+     "exit_id": "9caac1bdecea4b17",
+     "position_id": "laptop:kalshi:1efdc4a22f513001",
+     "at": "2026-12-20T02:23:23.288100+00:00",
+     "mode": "swing",
+     "kind": "swing_exit",
+     "tier": "25to50",
+     "result": "exit_sent",
+     "state": "partial",
+     "filled_units": 2.0,
+     "net_proceeds_usd": 0.13,
+     "realized_pnl_usd": -0.562,
+     "mechanism": "v2_reduce_only_sell",
+     "market": "Orlando Magic @ Atlanta Hawks - h2h",
+     "side": "Orlando",
+     "pre_event": false,
+     "evidence": "live_exits.jsonl"
     }
    ],
    "settlements_today": [
@@ -2299,6 +2291,18 @@
     },
     {
      "venue": "kalshi",
+     "position_id": "laptop:kalshi:1efdc4a22f513001",
+     "kind": "exit",
+     "pnl_usd": -0.562,
+     "fee_usd": null,
+     "result": null,
+     "settled_at": null,
+     "market": "Orlando Magic @ Atlanta Hawks - h2h",
+     "side": "Orlando",
+     "evidence": "live_settlements.jsonl"
+    },
+    {
+     "venue": "kalshi",
      "position_id": "laptop:kalshi:72a36bd25b1946c0",
      "kind": "provisional_worst_case",
      "pnl_usd": -0.3546,
@@ -2326,8 +2330,8 @@
     "FILLED": 18,
     "PARTIAL": 2
    },
-   "last_successful_scan_at": "2026-12-20T02:21:33.343933Z",
-   "daemon_heartbeat_age_s": 23.8,
+   "last_successful_scan_at": "2026-12-20T02:22:27.090474Z",
+   "daemon_heartbeat_age_s": 61.0,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -2354,14 +2358,14 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-20T02:21:57.136185Z"
+    "cash_balance_usd": "2026-12-20T02:23:28.130124Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
    ],
    "cap_reset_active": false,
    "cap_reset_at_pt": null,
-   "open_at_risk_usd": 10.5058,
+   "open_at_risk_usd": 9.4704,
    "daemon_backoff_s": 0.0
   },
   "novig": {
@@ -2548,8 +2552,8 @@
    "orders_today_by_state": {
     "FILLED": 2
    },
-   "last_successful_scan_at": "2026-12-20T02:21:33.343933Z",
-   "daemon_heartbeat_age_s": 23.8,
+   "last_successful_scan_at": "2026-12-20T02:22:27.090474Z",
+   "daemon_heartbeat_age_s": 61.0,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -2576,7 +2580,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-20T02:21:57.136185Z"
+    "cash_balance_usd": "2026-12-20T02:23:28.130124Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
@@ -2607,8 +2611,8 @@
    "fair_unverified_rows": 7
   },
   "inplay": {
-   "flag_rows": 1048,
-   "unique_flag_ids": 1048,
+   "flag_rows": 1050,
+   "unique_flag_ids": 1050,
    "game_sides": 103,
    "games": 74,
    "game_sides_entered": 15,
