@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-20T04:16:56.319591Z",
+ "generated_at": "2026-12-20T04:19:10.405816Z",
  "pt_date": "2026-12-19",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -40,51 +40,23 @@
    "venue": "kalshi",
    "stale": false,
    "status": "ok",
-   "cash_balance_usd": 18.397,
+   "cash_balance_usd": 20.2075,
    "cash_detail": {
     "shards_usd": {
      "0": 8.8531,
      "1": 0.01,
      "2": 0.0,
-     "3": 9.5339
+     "3": 11.3444
     },
     "shard_note": "an order spends only its own shard's cash; the bot auto-transfers between shards of this account"
    },
-   "open_positions": [
-    {
-     "event_id": "985d95ed6ad4d809",
-     "side_id": "32a4ba7a86d80e36",
-     "market_type": "h2h",
-     "event_id_fallback": false,
-     "mode_kind": "entry",
-     "venue": "kalshi",
-     "position_id": "laptop:kalshi:35b9fa74ec9dba93",
-     "order_id": "01a29192-c220-7dce-bf34-cd11500beba9",
-     "market": "BYU Cougars @ San Diego St Aztecs - h2h",
-     "side": "BYU",
-     "game": "BYU Cougars @ San Diego St Aztecs",
-     "pre_event": false,
-     "commence_time": "2026-12-20T03:00:00Z",
-     "sport": "NCAAB",
-     "stake_usd": 1.6125,
-     "stake_basis": "all_in_incl_fee",
-     "entry_price": 0.52,
-     "fee_usd": 0.0525,
-     "fee_est_usd": null,
-     "fill_state": "FILLED",
-     "opened_at": "2026-12-20T03:50:41.616910+00:00",
-     "cost_logged_usd": 1.62,
-     "evidence": "live_trades.jsonl + live_order_recon.jsonl",
-     "closed_fraction": 0.0,
-     "at_risk_usd": 1.6125
-    }
-   ],
-   "open_positions_count": 1,
-   "open_stake_at_risk_usd": 1.6125,
-   "realized_pnl_today_usd": null,
-   "realized_pnl_booked_usd": 20.4386,
+   "open_positions": [],
+   "open_positions_count": 0,
+   "open_stake_at_risk_usd": 0.0,
+   "realized_pnl_today_usd": 20.6361,
+   "realized_pnl_booked_usd": 20.6361,
    "loss_cap_usd": 10.0,
-   "loss_budget_left_usd": 8.3875,
+   "loss_budget_left_usd": 10.0,
    "halted_by_daily_stop": false,
    "fills_today": [
     {
@@ -1449,6 +1421,25 @@
      "side": "Villanova",
      "pre_event": false,
      "evidence": "live_exits.jsonl"
+    },
+    {
+     "venue": "kalshi",
+     "exit_id": "41d99242cdd38715",
+     "position_id": "laptop:kalshi:35b9fa74ec9dba93",
+     "at": "2026-12-20T04:19:03.974624+00:00",
+     "mode": "swing",
+     "kind": "swing_exit",
+     "tier": "gt50",
+     "result": "exit_sent",
+     "state": "filled",
+     "filled_units": 3.0,
+     "net_proceeds_usd": 1.81,
+     "realized_pnl_usd": 0.1975,
+     "mechanism": "v2_reduce_only_sell",
+     "market": "BYU Cougars @ San Diego St Aztecs - h2h",
+     "side": "BYU",
+     "pre_event": false,
+     "evidence": "live_exits.jsonl"
     }
    ],
    "settlements_today": [
@@ -2390,6 +2381,18 @@
     },
     {
      "venue": "kalshi",
+     "position_id": "laptop:kalshi:35b9fa74ec9dba93",
+     "kind": "exit",
+     "pnl_usd": 0.1975,
+     "fee_usd": null,
+     "result": null,
+     "settled_at": null,
+     "market": "BYU Cougars @ San Diego St Aztecs - h2h",
+     "side": "BYU",
+     "evidence": "live_settlements.jsonl"
+    },
+    {
+     "venue": "kalshi",
      "position_id": "laptop:kalshi:72a36bd25b1946c0",
      "kind": "provisional_worst_case",
      "pnl_usd": -0.3546,
@@ -2417,8 +2420,8 @@
     "FILLED": 19,
     "PARTIAL": 2
    },
-   "last_successful_scan_at": "2026-12-20T04:16:10.763146Z",
-   "daemon_heartbeat_age_s": 45.6,
+   "last_successful_scan_at": "2026-12-20T04:17:15.744324Z",
+   "daemon_heartbeat_age_s": 114.7,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -2437,7 +2440,7 @@
     "exits_today": "live_exits.jsonl (dry-run rows excluded)",
     "settlements_today": "live_settlements.jsonl",
     "orders_today_by_state": "live_trades.jsonl via cap_status",
-    "realized_pnl_today_usd": "null: this venue's settlements are not booked by the live layer, so unsettled filled positions may be missing",
+    "realized_pnl_today_usd": "same as realized_pnl_booked_usd (settlement booking verified, or no unsettled filled position)",
     "cash_balance_usd": "GET api.elections.kalshi.com/trade-api/v2/portfolio/balance balance_breakdown (read-only); sum of exchange shards",
     "last_successful_scan_at": "daemon_heartbeat.json last_cycle (backoff 0) else newest cycle/idle event in daemon.log",
     "armed": "LIVE_ARMED file (empty under KILL_STALE)",
@@ -2445,14 +2448,12 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-20T04:16:56.319591Z"
+    "cash_balance_usd": "2026-12-20T04:19:10.405816Z"
    },
-   "notes": [
-    "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
-   ],
+   "notes": [],
    "cap_reset_active": false,
    "cap_reset_at_pt": null,
-   "open_at_risk_usd": 1.6125,
+   "open_at_risk_usd": 0.0,
    "daemon_backoff_s": 0.0
   },
   "novig": {
@@ -2624,8 +2625,8 @@
    "orders_today_by_state": {
     "FILLED": 2
    },
-   "last_successful_scan_at": "2026-12-20T04:16:10.763146Z",
-   "daemon_heartbeat_age_s": 45.6,
+   "last_successful_scan_at": "2026-12-20T04:17:15.744324Z",
+   "daemon_heartbeat_age_s": 114.7,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -2652,7 +2653,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-20T04:16:56.319591Z"
+    "cash_balance_usd": "2026-12-20T04:19:10.405816Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -2700,7 +2701,7 @@
  "invariants": {
   "pause_entries_active": false,
   "pause_entries_note": "new entries blocked; exits and hedges stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-  "last_check_at": "2026-12-20T04:16:07.208028+00:00",
+  "last_check_at": "2026-12-20T04:17:14.344766+00:00",
   "last_check_ok": true,
   "checks": {
    "positions:kalshi": "ok",
