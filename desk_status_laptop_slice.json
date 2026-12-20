@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-20T04:56:56.381355Z",
+ "generated_at": "2026-12-20T05:01:56.394912Z",
  "pt_date": "2026-12-19",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -40,13 +40,13 @@
    "venue": "kalshi",
    "stale": false,
    "status": "ok",
-   "cash_balance_usd": 18.4316,
+   "cash_balance_usd": 18.6664,
    "cash_detail": {
     "shards_usd": {
      "0": 8.7468,
      "1": 0.01,
      "2": 0.0,
-     "3": 9.6748
+     "3": 9.9096
     },
     "shard_note": "an order spends only its own shard's cash; the bot auto-transfers between shards of this account"
    },
@@ -2524,8 +2524,8 @@
     "FILLED": 20,
     "PARTIAL": 2
    },
-   "last_successful_scan_at": "2026-12-20T04:56:13.358613Z",
-   "daemon_heartbeat_age_s": 43.0,
+   "last_successful_scan_at": "2026-12-20T05:01:11.541491Z",
+   "daemon_heartbeat_age_s": 44.9,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -2552,7 +2552,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-20T04:56:56.381355Z"
+    "cash_balance_usd": "2026-12-20T05:01:56.394912Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -2729,8 +2729,8 @@
    "orders_today_by_state": {
     "FILLED": 2
    },
-   "last_successful_scan_at": "2026-12-20T04:56:13.358613Z",
-   "daemon_heartbeat_age_s": 43.0,
+   "last_successful_scan_at": "2026-12-20T05:01:11.541491Z",
+   "daemon_heartbeat_age_s": 44.9,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -2757,7 +2757,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-20T04:56:56.381355Z"
+    "cash_balance_usd": "2026-12-20T05:01:56.394912Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -2805,7 +2805,7 @@
  "invariants": {
   "pause_entries_active": false,
   "pause_entries_note": "new entries blocked; exits and hedges stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-  "last_check_at": "2026-12-20T04:56:12.046620+00:00",
+  "last_check_at": "2026-12-20T05:01:09.676431+00:00",
   "last_check_ok": true,
   "checks": {
    "positions:kalshi": "ok",
@@ -2819,18 +2819,25 @@
   "mismatches": [],
   "last_alerts": [
    {
+    "at": "2026-12-18T23:51:56.431349+00:00",
+    "event": "pause_webhook",
+    "host": "laptop",
+    "sent": "cleared",
+    "status": 200
+   },
+   {
     "action": "verify venue vs ledger, then clear stale_line/PAUSE_ENTRIES by hand",
-    "at": "2026-12-18T23:25:42.567526+00:00",
+    "at": "2026-12-20T04:59:09.032558+00:00",
     "event": "pause_entries_alert",
     "host": "laptop",
     "mismatches": [
      {
-      "check": "worst_case",
-      "kind": "worst_case_below_cap",
+      "check": "history",
+      "kind": "venue_fill_not_in_log",
       "ledger_units": null,
       "market": null,
-      "order": null,
-      "venue": "novig",
+      "order": "dffc709fa827",
+      "venue": "kalshi",
       "venue_units": null
      }
     ],
@@ -2840,57 +2847,29 @@
     "wake": "chief_of_staff"
    },
    {
-    "at": "2026-12-18T23:25:43.198730+00:00",
+    "at": "2026-12-20T04:59:09.736262+00:00",
     "event": "pause_webhook",
     "host": "laptop",
     "sent": "tripped",
     "status": 200
    },
    {
-    "at": "2026-12-18T23:25:42.567526+00:00",
+    "at": "2026-12-20T04:59:09.032558+00:00",
     "event": "invariant_mismatch",
     "mismatches": [
      {
-      "cap_usd": 10.0,
-      "check": "worst_case",
-      "kind": "worst_case_below_cap",
-      "open_at_risk_entries": 9.994,
-      "realized_today": -1.9985,
-      "venue": "novig",
-      "worst_case": -11.9925
+      "at": "2026-12-20T04:58:00.398376Z",
+      "check": "history",
+      "kind": "venue_fill_not_in_log",
+      "order": "dffc709fa827",
+      "venue": "kalshi"
      }
     ],
     "n": 1,
     "pause_entries_written": true
    },
    {
-    "at": "2026-12-18T23:51:55.878430+00:00",
-    "event": "invariant_unreadable",
-    "unreadable": [
-     {
-      "check": "positions",
-      "error": "AttributeError",
-      "venue": "kalshi"
-     },
-     {
-      "check": "history",
-      "error": "AttributeError",
-      "venue": "kalshi"
-     },
-     {
-      "check": "positions",
-      "error": "AttributeError",
-      "venue": "novig"
-     },
-     {
-      "check": "history",
-      "error": "AttributeError",
-      "venue": "novig"
-     }
-    ]
-   },
-   {
-    "at": "2026-12-18T23:51:56.431349+00:00",
+    "at": "2026-12-20T05:01:10.710254+00:00",
     "event": "pause_webhook",
     "host": "laptop",
     "sent": "cleared",
