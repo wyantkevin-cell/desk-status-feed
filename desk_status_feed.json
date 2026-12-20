@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "feed_id": "desk_status_feed",
- "generated_at": "2026-12-20T23:11:57.161049Z",
+ "generated_at": "2026-12-20T23:21:57.168520Z",
  "pt_date": "2026-12-20",
  "public_url": "https://raw.githubusercontent.com/wyantkevin-cell/desk-status-feed/main/desk_status_feed.json",
  "read_only": true,
@@ -15,18 +15,18 @@
  "sources": {
   "box": {
    "generated_at": "2026-12-20T23:10:24.983333Z",
-   "age_s": 92.2,
+   "age_s": 692.2,
    "stale": false,
    "via": "desk_status_box_slice.json"
   },
   "laptop": {
-   "generated_at": "2026-12-20T23:11:57.161049Z",
+   "generated_at": "2026-12-20T23:21:57.168520Z",
    "age_s": 0.0,
    "stale": false
   },
   "laptop_boxhost": {
-   "generated_at": "2026-12-20T23:12:11.856440Z",
-   "age_s": -14.7,
+   "generated_at": "2026-12-20T23:22:10.739389Z",
+   "age_s": -13.6,
    "stale": false,
    "via": "stale_desk_boxhost/stale_line/data/desk_status_box_slice.json"
   }
@@ -746,8 +746,8 @@
    "orders_today_by_state": {
     "FILLED": 8
    },
-   "last_successful_scan_at": "2026-12-20T23:11:40.287100Z",
-   "daemon_heartbeat_age_s": 16.9,
+   "last_successful_scan_at": "2026-12-20T23:21:26.820059Z",
+   "daemon_heartbeat_age_s": 30.3,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -774,15 +774,16 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-20T23:11:57.161049Z"
+    "cash_balance_usd": "2026-12-20T23:21:57.168520Z"
    },
    "notes": [],
    "cap_reset_active": false,
    "cap_reset_at_pt": null,
    "open_at_risk_usd": 0.0,
    "daemon_backoff_s": 0.0,
+   "entries": "on",
    "slice_age_s": 0.0,
-   "slice_generated_at": "2026-12-20T23:11:57.161049Z"
+   "slice_generated_at": "2026-12-20T23:21:57.168520Z"
   },
   "polymarket_us": {
    "venue": "polymarket_us",
@@ -872,13 +873,13 @@
     "PARTIAL": 1,
     "UNFILLED": 1
    },
-   "last_successful_scan_at": "2026-12-20T23:11:42.383209Z",
-   "daemon_heartbeat_age_s": 14.9,
+   "last_successful_scan_at": "2026-12-20T23:21:29.252358Z",
+   "daemon_heartbeat_age_s": 13.7,
    "daemon_alive": true,
    "daemon_phase": "sleep",
    "daemon_iteration_age_s": null,
    "daemon_loop_stalled": false,
-   "last_loop_completed_at": "2026-12-20T23:11:42.383209+00:00",
+   "last_loop_completed_at": "2026-12-20T23:21:29.252358+00:00",
    "kill_switch_active": false,
    "armed": true,
    "armed_configured": true,
@@ -906,13 +907,14 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-20T23:12:11.856440Z"
+    "cash_balance_usd": "2026-12-20T23:22:10.739389Z"
    },
    "notes": [],
    "open_at_risk_usd": 0.0,
    "daemon_backoff_s": 0.0,
-   "slice_age_s": -14.7,
-   "slice_generated_at": "2026-12-20T23:12:11.856440Z",
+   "entries": "on",
+   "slice_age_s": -13.6,
+   "slice_generated_at": "2026-12-20T23:22:10.739389Z",
    "source": "laptop_boxhost",
    "writer": "laptop"
   },
@@ -950,21 +952,18 @@
     }
    ],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-20T23:11:42.383209Z",
-   "daemon_heartbeat_age_s": 14.9,
+   "last_successful_scan_at": "2026-12-20T23:21:29.252358Z",
+   "daemon_heartbeat_age_s": 13.7,
    "daemon_alive": true,
    "daemon_phase": "sleep",
    "daemon_iteration_age_s": null,
    "daemon_loop_stalled": false,
-   "last_loop_completed_at": "2026-12-20T23:11:42.383209+00:00",
+   "last_loop_completed_at": "2026-12-20T23:21:29.252358+00:00",
    "kill_switch_active": false,
-   "armed": true,
-   "armed_configured": true,
-   "armed_state": "armed",
-   "modes_armed": [
-    "seq_leg",
-    "swing"
-   ],
+   "armed": false,
+   "armed_configured": false,
+   "armed_state": "disarmed",
+   "modes_armed": [],
    "exit_mechanism_verified": true,
    "evidence": {
     "open_positions": "live_trades.jsonl + live_order_recon.jsonl + live_settlements.jsonl via live_guardrails.cap_status",
@@ -984,13 +983,20 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-20T23:12:11.856440Z"
+    "cash_balance_usd": "2026-12-20T23:22:10.739389Z"
    },
    "notes": [],
    "open_at_risk_usd": 0.0,
    "daemon_backoff_s": 0.0,
-   "slice_age_s": -14.7,
-   "slice_generated_at": "2026-12-20T23:12:11.856440Z",
+   "entries": "off_retired_dec19",
+   "exits": "on_until_last_position_closes",
+   "armed_file_lists_venue": true,
+   "modes_armed_file": [
+    "seq_leg",
+    "swing"
+   ],
+   "slice_age_s": -13.6,
+   "slice_generated_at": "2026-12-20T23:22:10.739389Z",
    "source": "laptop_boxhost",
    "writer": "laptop"
   },
@@ -1049,15 +1055,12 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-20T23:11:40.287100Z",
-   "daemon_heartbeat_age_s": 16.9,
+   "last_successful_scan_at": "2026-12-20T23:21:26.820059Z",
+   "daemon_heartbeat_age_s": 30.3,
    "daemon_alive": true,
    "kill_switch_active": false,
-   "armed": true,
-   "modes_armed": [
-    "seq_leg",
-    "swing"
-   ],
+   "armed": false,
+   "modes_armed": [],
    "exit_mechanism_verified": false,
    "evidence": {
     "open_positions": "live_trades.jsonl + live_order_recon.jsonl + live_settlements.jsonl via live_guardrails.cap_status",
@@ -1077,15 +1080,22 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-20T23:11:57.161049Z"
+    "cash_balance_usd": "2026-12-20T23:21:57.168520Z"
    },
    "notes": [],
    "cap_reset_active": false,
    "cap_reset_at_pt": null,
    "open_at_risk_usd": 1.9992,
    "daemon_backoff_s": 0.0,
+   "entries": "off_retired_dec19",
+   "exits": "on_until_last_position_closes",
+   "armed_file_lists_venue": true,
+   "modes_armed_file": [
+    "seq_leg",
+    "swing"
+   ],
    "slice_age_s": 0.0,
-   "slice_generated_at": "2026-12-20T23:11:57.161049Z"
+   "slice_generated_at": "2026-12-20T23:21:57.168520Z"
   },
   "gemini": {
    "venue": "gemini",
@@ -1109,21 +1119,18 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-20T23:11:42.383209Z",
-   "daemon_heartbeat_age_s": 14.9,
+   "last_successful_scan_at": "2026-12-20T23:21:29.252358Z",
+   "daemon_heartbeat_age_s": 13.7,
    "daemon_alive": true,
    "daemon_phase": "sleep",
    "daemon_iteration_age_s": null,
    "daemon_loop_stalled": false,
-   "last_loop_completed_at": "2026-12-20T23:11:42.383209+00:00",
+   "last_loop_completed_at": "2026-12-20T23:21:29.252358+00:00",
    "kill_switch_active": false,
-   "armed": true,
-   "armed_configured": true,
-   "armed_state": "armed",
-   "modes_armed": [
-    "seq_leg",
-    "swing"
-   ],
+   "armed": false,
+   "armed_configured": false,
+   "armed_state": "disarmed",
+   "modes_armed": [],
    "exit_mechanism_verified": true,
    "evidence": {
     "open_positions": "live_trades.jsonl + live_order_recon.jsonl + live_settlements.jsonl via live_guardrails.cap_status",
@@ -1143,13 +1150,20 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-20T23:12:11.856440Z"
+    "cash_balance_usd": "2026-12-20T23:22:10.739389Z"
    },
    "notes": [],
    "open_at_risk_usd": 0.0,
    "daemon_backoff_s": 0.0,
-   "slice_age_s": -14.7,
-   "slice_generated_at": "2026-12-20T23:12:11.856440Z",
+   "entries": "off_retired_dec19",
+   "exits": "on_until_last_position_closes",
+   "armed_file_lists_venue": true,
+   "modes_armed_file": [
+    "seq_leg",
+    "swing"
+   ],
+   "slice_age_s": -13.6,
+   "slice_generated_at": "2026-12-20T23:22:10.739389Z",
    "source": "laptop_boxhost",
    "writer": "laptop"
   }
@@ -1204,27 +1218,27 @@
    "pt_date": "2026-12-20",
    "dedupe": "distinct game-sides (sport|game|market|side|point) per PT day; a game-side counts once under its best outcome; flag_rows/unique_flag_ids are raw (each fair refresh is a new flag id)",
    "pregame": {
-    "flag_rows": 43,
-    "unique_flag_ids": 43,
-    "game_sides": 21,
-    "games": 21,
+    "flag_rows": 48,
+    "unique_flag_ids": 48,
+    "game_sides": 22,
+    "games": 22,
     "game_sides_entered": 0,
     "game_sides_by_best_status": {
      "duplicate_side_locked": 1,
-     "no_qualifying_ask": 20
+     "no_qualifying_ask": 21
     },
     "fair_unverified_rows": 2
    },
    "inplay": {
-    "flag_rows": 232,
-    "unique_flag_ids": 232,
-    "game_sides": 46,
-    "games": 23,
+    "flag_rows": 246,
+    "unique_flag_ids": 246,
+    "game_sides": 48,
+    "games": 24,
     "game_sides_entered": 2,
     "game_sides_by_best_status": {
      "cross_venue_blocked": 1,
      "duplicate_side_locked": 1,
-     "no_qualifying_ask": 40,
+     "no_qualifying_ask": 42,
      "opposite_side_game_locked": 1,
      "order_sent": 2,
      "qualified_but_blocked": 1
@@ -1236,24 +1250,24 @@
    "pt_date": "2026-12-20",
    "dedupe": "distinct game-sides (sport|game|market|side|point) per PT day; a game-side counts once under its best outcome; flag_rows/unique_flag_ids are raw (each fair refresh is a new flag id)",
    "pregame": {
-    "flag_rows": 43,
-    "unique_flag_ids": 43,
-    "game_sides": 21,
-    "games": 21,
+    "flag_rows": 48,
+    "unique_flag_ids": 48,
+    "game_sides": 22,
+    "games": 22,
     "game_sides_entered": 0,
     "game_sides_by_best_status": {
-     "no_qualifying_ask": 21
+     "no_qualifying_ask": 22
     },
     "fair_unverified_rows": 2
    },
    "inplay": {
-    "flag_rows": 538,
-    "unique_flag_ids": 538,
-    "game_sides": 48,
-    "games": 24,
+    "flag_rows": 554,
+    "unique_flag_ids": 554,
+    "game_sides": 50,
+    "games": 25,
     "game_sides_entered": 8,
     "game_sides_by_best_status": {
-     "no_qualifying_ask": 33,
+     "no_qualifying_ask": 35,
      "opposite_side_game_locked": 6,
      "order_sent": 8,
      "qualified_but_blocked": 1
@@ -1266,7 +1280,7 @@
   "box": {
    "pause_entries_active": false,
    "pause_entries_note": "new entries blocked; exits and hedges stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-   "last_check_at": "2026-12-20T23:11:41.143887+00:00",
+   "last_check_at": "2026-12-20T23:21:27.945565+00:00",
    "last_check_ok": true,
    "checks": {
     "positions:polymarket_us": "ok",
@@ -1367,14 +1381,14 @@
      "pause_entries_written": true
     }
    ],
-   "slice_age_s": -14.7,
+   "slice_age_s": -13.6,
    "stale": false,
    "source": "laptop_boxhost"
   },
   "laptop": {
    "pause_entries_active": false,
    "pause_entries_note": "new entries blocked; exits and hedges stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-   "last_check_at": "2026-12-20T23:11:39.318534+00:00",
+   "last_check_at": "2026-12-20T23:21:25.853482+00:00",
    "last_check_ok": true,
    "checks": {
     "positions:kalshi": "ok",
@@ -1464,7 +1478,9 @@
      "bot_ledger_pnl_usd": 0,
      "venue_recon": "reconciled",
      "gap_bot_ledger_minus_venue": 0,
-     "n_gap_rows": 0
+     "n_gap_rows": 0,
+     "fees_usd": 0.0,
+     "fees_basis": "no_activity"
     },
     "novig": {
      "realized_pnl_usd": 0,
@@ -1484,7 +1500,9 @@
      "bot_ledger_pnl_usd": 0,
      "venue_recon": "reconciled",
      "gap_bot_ledger_minus_venue": 0,
-     "n_gap_rows": 0
+     "n_gap_rows": 0,
+     "fees_usd": 0.0,
+     "fees_basis": "no_activity"
     },
     "prophetx": {
      "realized_pnl_usd": 4.18,
@@ -1513,7 +1531,8 @@
     "bot_pnl_usd": 4.18,
     "manual_pnl_usd": 0.0,
     "unknown_pnl_usd": 0.0,
-    "bot_ledger_pnl_usd": 4.18
+    "bot_ledger_pnl_usd": 4.18,
+    "fees_usd": null
    },
    "manual_source": "venue_reconciled_v3_20261217 (record-only ownership + Kevin t878u; novig/gemini unverified ledger-only)",
    "owner_citations": {
@@ -1533,7 +1552,9 @@
      "bot_ledger_pnl_usd": 0,
      "venue_recon": "reconciled",
      "gap_bot_ledger_minus_venue": 0,
-     "n_gap_rows": 0
+     "n_gap_rows": 0,
+     "fees_usd": 0.0,
+     "fees_basis": "no_activity"
     },
     "novig": {
      "realized_pnl_usd": 2.4224,
@@ -1553,7 +1574,9 @@
      "bot_ledger_pnl_usd": 0,
      "venue_recon": "reconciled",
      "gap_bot_ledger_minus_venue": 0,
-     "n_gap_rows": 0
+     "n_gap_rows": 0,
+     "fees_usd": 0.0,
+     "fees_basis": "no_activity"
     },
     "prophetx": {
      "realized_pnl_usd": 2.42,
@@ -1587,7 +1610,8 @@
     "bot_pnl_usd": 4.8424,
     "manual_pnl_usd": 20.0119,
     "unknown_pnl_usd": 0.0,
-    "bot_ledger_pnl_usd": 4.8424
+    "bot_ledger_pnl_usd": 4.8424,
+    "fees_usd": null
    },
    "manual_source": "venue_reconciled_v3_20261217 (record-only ownership + Kevin t878u; novig/gemini unverified ledger-only)",
    "owner_citations": {
@@ -1607,7 +1631,11 @@
      "bot_ledger_pnl_usd": 2.0711,
      "venue_recon": "gap",
      "gap_bot_ledger_minus_venue": 0.0,
-     "n_gap_rows": 0
+     "n_gap_rows": 0,
+     "fees_usd": 0.4089,
+     "fees_basis": "settled_trades positions closed this PT day (entry + exit fees)",
+     "fees_unknown_n": 0,
+     "fees_positions_n": 1
     },
     "novig": {
      "realized_pnl_usd": -1.9971,
@@ -1627,7 +1655,11 @@
      "bot_ledger_pnl_usd": 7.17,
      "venue_recon": "gap",
      "gap_bot_ledger_minus_venue": 0.0,
-     "n_gap_rows": 0
+     "n_gap_rows": 0,
+     "fees_usd": null,
+     "fees_basis": "settled_trades positions closed this PT day (entry + exit fees)",
+     "fees_unknown_n": 13,
+     "fees_positions_n": 26
     },
     "prophetx": {
      "realized_pnl_usd": -31.5,
@@ -1665,7 +1697,8 @@
     "bot_pnl_usd": 5.2441,
     "manual_pnl_usd": -31.5,
     "unknown_pnl_usd": 0.0,
-    "bot_ledger_pnl_usd": 5.2441
+    "bot_ledger_pnl_usd": 5.2441,
+    "fees_usd": null
    },
    "manual_source": "venue_reconciled_v3_20261217 (record-only ownership + Kevin t878u; novig/gemini unverified ledger-only)",
    "owner_citations": {
@@ -1685,7 +1718,11 @@
      "bot_ledger_pnl_usd": 8.2465,
      "venue_recon": "reconciled",
      "gap_bot_ledger_minus_venue": 0.0,
-     "n_gap_rows": 0
+     "n_gap_rows": 0,
+     "fees_usd": 1.6435,
+     "fees_basis": "settled_trades positions closed this PT day (entry + exit fees)",
+     "fees_unknown_n": 0,
+     "fees_positions_n": 6
     },
     "novig": {
      "realized_pnl_usd": -2.0029,
@@ -1705,7 +1742,11 @@
      "bot_ledger_pnl_usd": 0.3312,
      "venue_recon": "reconciled",
      "gap_bot_ledger_minus_venue": 0.0,
-     "n_gap_rows": 0
+     "n_gap_rows": 0,
+     "fees_usd": 0.6,
+     "fees_basis": "settled_trades positions closed this PT day (entry + exit fees)",
+     "fees_unknown_n": 0,
+     "fees_positions_n": 5
     },
     "prophetx": {
      "realized_pnl_usd": -6.15,
@@ -1743,7 +1784,8 @@
     "bot_pnl_usd": -1.5744,
     "manual_pnl_usd": -15.0778,
     "unknown_pnl_usd": 0.0,
-    "bot_ledger_pnl_usd": -1.5744
+    "bot_ledger_pnl_usd": -1.5744,
+    "fees_usd": null
    },
    "manual_source": "venue_reconciled_v3_20261217 (record-only ownership + Kevin t878u; novig/gemini unverified ledger-only)",
    "owner_citations": {
@@ -1763,7 +1805,11 @@
      "bot_ledger_pnl_usd": 2.0502,
      "venue_recon": "reconciled",
      "gap_bot_ledger_minus_venue": 0.0,
-     "n_gap_rows": 0
+     "n_gap_rows": 0,
+     "fees_usd": 0.0698,
+     "fees_basis": "settled_trades positions closed this PT day (entry + exit fees)",
+     "fees_unknown_n": 0,
+     "fees_positions_n": 1
     },
     "novig": {
      "realized_pnl_usd": -5.9966,
@@ -1783,7 +1829,9 @@
      "bot_ledger_pnl_usd": 0,
      "venue_recon": "reconciled",
      "gap_bot_ledger_minus_venue": 0,
-     "n_gap_rows": 0
+     "n_gap_rows": 0,
+     "fees_usd": 0.0,
+     "fees_basis": "no_activity"
     },
     "prophetx": {
      "realized_pnl_usd": -1.52,
@@ -1817,7 +1865,8 @@
     "bot_pnl_usd": -5.4664,
     "manual_pnl_usd": -1.4375,
     "unknown_pnl_usd": 0.0,
-    "bot_ledger_pnl_usd": -5.4785
+    "bot_ledger_pnl_usd": -5.4785,
+    "fees_usd": null
    },
    "manual_source": "venue_reconciled_v3_20261217 (record-only ownership + Kevin t878u; novig/gemini unverified ledger-only)",
    "owner_citations": {
@@ -1829,7 +1878,16 @@
   {
    "pt_date": "2026-12-17",
    "venues": {
-    "kalshi": null,
+    "kalshi": {
+     "realized_pnl_usd": 0.0,
+     "bot_pnl_usd": 0.0,
+     "manual_pnl_usd": 0.0,
+     "unknown_pnl_usd": 0.0,
+     "n_rows": 0,
+     "no_activity": true,
+     "fees_usd": 0.0,
+     "fees_basis": "no_activity"
+    },
     "novig": {
      "realized_pnl_usd": -3.9994,
      "fees_usd": 0.0851,
@@ -1841,19 +1899,22 @@
     },
     "polymarket_us": {
      "realized_pnl_usd": -2.0,
-     "fees_usd": 0.0,
+     "fees_usd": 0.17,
      "bot_pnl_usd": -2.0,
      "manual_pnl_usd": 0.0,
      "unknown_pnl_usd": 0.0,
      "n_rows": 1,
-     "venue_recon": "unverified"
+     "venue_recon": "unverified",
+     "fees_basis": "settled_trades positions closed this PT day (entry + exit fees)",
+     "fees_unknown_n": 0,
+     "fees_positions_n": 1
     },
     "prophetx": null,
     "gemini": null
    },
    "totals": {
     "realized_pnl_usd": -5.9994,
-    "fees_usd": 0.0851,
+    "fees_usd": 0.2551,
     "bot_pnl_usd": -5.9994,
     "manual_pnl_usd": 0.0,
     "unknown_pnl_usd": 0.0
@@ -1871,12 +1932,15 @@
    "venues": {
     "kalshi": {
      "realized_pnl_usd": -9.1041,
-     "fees_usd": 0.0,
+     "fees_usd": 0.3682,
      "bot_pnl_usd": -9.1041,
      "manual_pnl_usd": 0.0,
      "unknown_pnl_usd": 0.0,
      "n_rows": 9,
-     "venue_recon": "unverified"
+     "venue_recon": "unverified",
+     "fees_basis": "settled_trades positions closed this PT day (entry + exit fees)",
+     "fees_unknown_n": 0,
+     "fees_positions_n": 5
     },
     "novig": {
      "realized_pnl_usd": 6.9059,
@@ -1889,12 +1953,15 @@
     },
     "polymarket_us": {
      "realized_pnl_usd": 1.18,
-     "fees_usd": 0.0,
+     "fees_usd": 0.53,
      "bot_pnl_usd": 1.18,
      "manual_pnl_usd": 0.0,
      "unknown_pnl_usd": 0.0,
      "n_rows": 12,
-     "venue_recon": "unverified"
+     "venue_recon": "unverified",
+     "fees_basis": "settled_trades positions closed this PT day (entry + exit fees)",
+     "fees_unknown_n": 0,
+     "fees_positions_n": 7
     },
     "prophetx": {
      "realized_pnl_usd": -1.2319,
@@ -1917,7 +1984,7 @@
    },
    "totals": {
     "realized_pnl_usd": -4.1909,
-    "fees_usd": 0.3417,
+    "fees_usd": 1.2399,
     "bot_pnl_usd": -4.1909,
     "manual_pnl_usd": 0.0,
     "unknown_pnl_usd": 0.0
@@ -1935,12 +2002,15 @@
    "venues": {
     "kalshi": {
      "realized_pnl_usd": -0.2062,
-     "fees_usd": 0.0,
+     "fees_usd": 2.5455,
      "bot_pnl_usd": -0.2062,
      "manual_pnl_usd": 0.0,
      "unknown_pnl_usd": 0.0,
      "n_rows": 96,
-     "venue_recon": "unverified"
+     "venue_recon": "unverified",
+     "fees_basis": "settled_trades positions closed this PT day (entry + exit fees)",
+     "fees_unknown_n": 0,
+     "fees_positions_n": 22
     },
     "novig": {
      "realized_pnl_usd": -8.0007,
@@ -1953,12 +2023,15 @@
     },
     "polymarket_us": {
      "realized_pnl_usd": -5.9247,
-     "fees_usd": 0.0,
+     "fees_usd": 1.4,
      "bot_pnl_usd": -5.9247,
      "manual_pnl_usd": 0.0,
      "unknown_pnl_usd": 0.0,
      "n_rows": 20,
-     "venue_recon": "unverified"
+     "venue_recon": "unverified",
+     "fees_basis": "settled_trades positions closed this PT day (entry + exit fees)",
+     "fees_unknown_n": 0,
+     "fees_positions_n": 10
     },
     "prophetx": {
      "realized_pnl_usd": -4.08,
@@ -1981,7 +2054,7 @@
    },
    "totals": {
     "realized_pnl_usd": -22.5379,
-    "fees_usd": 0.2707,
+    "fees_usd": 4.2162,
     "bot_pnl_usd": -22.5379,
     "manual_pnl_usd": 0.0,
     "unknown_pnl_usd": 0.0
@@ -1999,22 +2072,28 @@
    "venues": {
     "kalshi": {
      "realized_pnl_usd": -1.3133,
-     "fees_usd": 0.0,
+     "fees_usd": 1.1659,
      "bot_pnl_usd": -1.3133,
      "manual_pnl_usd": 0.0,
      "unknown_pnl_usd": 0.0,
      "n_rows": 26,
-     "venue_recon": "unverified"
+     "venue_recon": "unverified",
+     "fees_basis": "settled_trades positions closed this PT day (entry + exit fees)",
+     "fees_unknown_n": 0,
+     "fees_positions_n": 8
     },
     "novig": null,
     "polymarket_us": {
      "realized_pnl_usd": 0.26,
-     "fees_usd": 0.0,
+     "fees_usd": 0.14,
      "bot_pnl_usd": 0.26,
      "manual_pnl_usd": 0.0,
      "unknown_pnl_usd": 0.0,
      "n_rows": 1,
-     "venue_recon": "unverified"
+     "venue_recon": "unverified",
+     "fees_basis": "settled_trades positions closed this PT day (entry + exit fees)",
+     "fees_unknown_n": 0,
+     "fees_positions_n": 1
     },
     "prophetx": {
      "realized_pnl_usd": -0.04,
@@ -2029,7 +2108,7 @@
    },
    "totals": {
     "realized_pnl_usd": -1.0933,
-    "fees_usd": 0.04,
+    "fees_usd": 1.3459,
     "bot_pnl_usd": -1.0933,
     "manual_pnl_usd": 0.0,
     "unknown_pnl_usd": 0.0
@@ -2658,6 +2737,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "real_ask",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "ee62fa78e48b",
    "n_ledger_rows": 1
   },
@@ -2715,6 +2795,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "real_ask",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "0e26e76c2f9f",
    "n_ledger_rows": 1
   },
@@ -2772,6 +2853,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "real_ask",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "7b3ad97c33eb",
    "n_ledger_rows": 1
   },
@@ -2829,6 +2911,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "real_ask",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "67d6bc696b4d",
    "n_ledger_rows": 1
   },
@@ -2886,6 +2969,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "real_ask",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "64506b630bce",
    "n_ledger_rows": 1
   },
@@ -2943,6 +3027,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "real_ask",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "79fc4a79e876",
    "n_ledger_rows": 1
   },
@@ -2999,6 +3084,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "232eef617084",
    "n_ledger_rows": 1
   },
@@ -3022,21 +3108,21 @@
    "settle_price_basis": null,
    "close_kind": "exit",
    "pnl_net_fees": 2.0711,
-   "fees": 0.4163,
+   "fees": 0.4089,
    "fees_legacy_sum": 0.0,
    "entry_fee": 0.1263,
-   "exit_fees": 0.29,
+   "exit_fees": 0.2826,
    "fee_sources": [
-    "kalshi_exit_fee_derived_from_net_proceeds",
+    "kalshi_exit_fee_from_fills_trueup",
     "kalshi_fills_fee_cost"
    ],
    "clv_pp": null,
    "exit_ts": "2026-12-15T02:20:21.389291Z",
    "exit_price_basis": "kalshi_derived_from_net_proceeds",
    "entry_fee_pp": 0.204,
-   "exit_fee_pp": 0.468,
+   "exit_fee_pp": 0.456,
    "fee_pp_missing_reason": null,
-   "fees_pct_stake": 20.96,
+   "fees_pct_stake": 20.59,
    "close_ref_missing_reason": "no_close_captured",
    "reference_book": null,
    "close_ref_source": null,
@@ -3056,6 +3142,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "a53749cf996f",
    "n_ledger_rows": 3
   },
@@ -3113,6 +3200,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "real_ask",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "061c37c20371",
    "n_ledger_rows": 1
   },
@@ -3169,6 +3257,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "37f7382afce7",
    "n_ledger_rows": 3
   },
@@ -3225,6 +3314,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "6deec3c81037",
    "n_ledger_rows": 1
   },
@@ -3281,6 +3371,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "7691f3b67062",
    "n_ledger_rows": 1
   },
@@ -3337,6 +3428,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "5fad8c32af81",
    "n_ledger_rows": 4
   },
@@ -3393,6 +3485,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "9d4ba3338482",
    "n_ledger_rows": 1
   },
@@ -3449,6 +3542,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "6b4be122d9c0",
    "n_ledger_rows": 1
   },
@@ -3505,6 +3599,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "77fff07ec4d1",
    "n_ledger_rows": 4
   },
@@ -3561,6 +3656,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "06609474d78f",
    "n_ledger_rows": 1
   },
@@ -3617,6 +3713,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "31722b408428",
    "n_ledger_rows": 2
   },
@@ -3673,6 +3770,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "c6b139910e14",
    "n_ledger_rows": 1
   },
@@ -3727,6 +3825,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "da5a4ee46d64",
    "n_ledger_rows": 3
   },
@@ -3781,6 +3880,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "52077d4c700a",
    "n_ledger_rows": 1
   },
@@ -3835,6 +3935,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "e1e4413a19c2",
    "n_ledger_rows": 1
   },
@@ -3889,6 +3990,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "e245d950b2a0",
    "n_ledger_rows": 3
   },
@@ -3945,6 +4047,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "5c7f0ca85900",
    "n_ledger_rows": 1
   },
@@ -3999,6 +4102,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "ee6af73053b9",
    "n_ledger_rows": 2
   },
@@ -4053,6 +4157,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "92a8d8ce82e5",
    "n_ledger_rows": 1
   },
@@ -4107,6 +4212,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "daeb282dced4",
    "n_ledger_rows": 1
   },
@@ -4161,6 +4267,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "ef23a5c45671",
    "n_ledger_rows": 2
   },
@@ -4215,6 +4322,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "ff1e969bdd2f",
    "n_ledger_rows": 1
   },
@@ -4271,6 +4379,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "a978d9299814",
    "n_ledger_rows": 1
   },
@@ -4328,6 +4437,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "c7c01cd32f32",
    "n_ledger_rows": 2
   },
@@ -4384,6 +4494,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "442b70f55747",
    "n_ledger_rows": 1
   },
@@ -4440,6 +4551,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "8348cb289745",
    "n_ledger_rows": 1
   },
@@ -4496,6 +4608,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "d7f30ea5452e",
    "n_ledger_rows": 1
   },
@@ -4553,6 +4666,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "e29861ec8b28",
    "n_ledger_rows": 2
   },
@@ -4609,6 +4723,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "141fd4de9931",
    "n_ledger_rows": 1
   },
@@ -4665,6 +4780,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "831220de8e8b",
    "n_ledger_rows": 2
   },
@@ -4688,21 +4804,21 @@
    "settle_price_basis": null,
    "close_kind": "exit",
    "pnl_net_fees": 2.0711,
-   "fees": 0.4163,
+   "fees": 0.4089,
    "fees_legacy_sum": 0.0,
    "entry_fee": 0.1263,
-   "exit_fees": 0.29,
+   "exit_fees": 0.2826,
    "fee_sources": [
-    "kalshi_exit_fee_derived_from_net_proceeds",
+    "kalshi_exit_fee_from_fills_trueup",
     "kalshi_fills_fee_cost"
    ],
    "clv_pp": null,
    "exit_ts": "2026-12-16T02:57:55.798689Z",
    "exit_price_basis": "kalshi_derived_from_net_proceeds",
    "entry_fee_pp": 0.204,
-   "exit_fee_pp": 0.468,
+   "exit_fee_pp": 0.456,
    "fee_pp_missing_reason": null,
-   "fees_pct_stake": 20.96,
+   "fees_pct_stake": 20.59,
    "close_ref_missing_reason": "no_close_captured",
    "reference_book": null,
    "close_ref_source": null,
@@ -4722,6 +4838,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "a154168c8495",
    "n_ledger_rows": 3
   },
@@ -4745,21 +4862,21 @@
    "settle_price_basis": null,
    "close_kind": "exit",
    "pnl_net_fees": 2.1767,
-   "fees": 0.3434,
+   "fees": 0.3433,
    "fees_legacy_sum": 0.0,
    "entry_fee": 0.1134,
-   "exit_fees": 0.23,
+   "exit_fees": 0.2299,
    "fee_sources": [
-    "kalshi_exit_fee_derived_from_net_proceeds",
+    "kalshi_exit_fee_from_fills_trueup",
     "kalshi_fills_fee_cost"
    ],
    "clv_pp": 1.9741,
    "exit_ts": "2026-12-16T01:35:23.153398Z",
    "exit_price_basis": "kalshi_derived_from_net_proceeds",
    "entry_fee_pp": 0.63,
-   "exit_fee_pp": 1.278,
+   "exit_fee_pp": 1.277,
    "fee_pp_missing_reason": null,
-   "fees_pct_stake": 17.95,
+   "fees_pct_stake": 17.94,
    "close_ref_missing_reason": null,
    "reference_book": "pinnacle",
    "close_ref_source": "close_snapshot",
@@ -4779,6 +4896,7 @@
    "close_ref_ts": "2026-12-15T23:52:01.374601Z",
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "ae88720b6b3e",
    "n_ledger_rows": 3
   },
@@ -4802,21 +4920,21 @@
    "settle_price_basis": null,
    "close_kind": "exit",
    "pnl_net_fees": 3.8231,
-   "fees": 0.5263,
+   "fees": 0.5169,
    "fees_legacy_sum": 0.0,
    "entry_fee": 0.1263,
-   "exit_fees": 0.4,
+   "exit_fees": 0.3906,
    "fee_sources": [
-    "kalshi_exit_fee_derived_from_net_proceeds",
+    "kalshi_exit_fee_from_fills_trueup",
     "kalshi_fills_fee_cost"
    ],
    "clv_pp": null,
    "exit_ts": "2026-12-16T00:39:20.400664Z",
    "exit_price_basis": "kalshi_derived_from_net_proceeds",
    "entry_fee_pp": 0.204,
-   "exit_fee_pp": 0.645,
+   "exit_fee_pp": 0.63,
    "fee_pp_missing_reason": null,
-   "fees_pct_stake": 26.5,
+   "fees_pct_stake": 26.02,
    "close_ref_missing_reason": "no_close_captured",
    "reference_book": null,
    "close_ref_source": null,
@@ -4836,6 +4954,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "b337247eef44",
    "n_ledger_rows": 3
   },
@@ -4859,21 +4978,21 @@
    "settle_price_basis": null,
    "close_kind": "exit",
    "pnl_net_fees": 2.3221,
-   "fees": 0.2392,
+   "fees": 0.2379,
    "fees_legacy_sum": 0.0,
    "entry_fee": 0.0992,
-   "exit_fees": 0.14,
+   "exit_fees": 0.1387,
    "fee_sources": [
-    "kalshi_exit_fee_derived_from_net_proceeds",
+    "kalshi_exit_fee_from_fills_trueup",
     "kalshi_fills_fee_cost"
    ],
    "clv_pp": -0.1018,
    "exit_ts": "2026-12-16T01:21:06.769532Z",
    "exit_price_basis": "kalshi_derived_from_net_proceeds",
    "entry_fee_pp": 1.24,
-   "exit_fee_pp": 1.75,
+   "exit_fee_pp": 1.734,
    "fee_pp_missing_reason": null,
-   "fees_pct_stake": 12.33,
+   "fees_pct_stake": 12.27,
    "close_ref_missing_reason": null,
    "reference_book": "pinnacle",
    "close_ref_source": "close_snapshot",
@@ -4893,6 +5012,7 @@
    "close_ref_ts": "2026-12-15T23:52:01.374601Z",
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "fb6880c6f2b4",
    "n_ledger_rows": 3
   },
@@ -4949,6 +5069,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "5f766cd3e55b",
    "n_ledger_rows": 2
   },
@@ -5006,6 +5127,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "real_ask",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "e173b0731bd5",
    "n_ledger_rows": 1
   },
@@ -5063,6 +5185,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "real_ask",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "e8c2a31b205d",
    "n_ledger_rows": 1
   },
@@ -5120,6 +5243,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "real_ask",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "05ed2f0baf6f",
    "n_ledger_rows": 1
   },
@@ -5176,6 +5300,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "d3bd55778d25",
    "n_ledger_rows": 1
   },
@@ -5232,6 +5357,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "0bbe2534a887",
    "n_ledger_rows": 1
   },
@@ -5288,6 +5414,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "3abf76f74ca9",
    "n_ledger_rows": 1
   },
@@ -5344,6 +5471,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "525afb62354c",
    "n_ledger_rows": 1
   },
@@ -5401,6 +5529,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "7e6e64cdb11f",
    "n_ledger_rows": 2
   },
@@ -5457,6 +5586,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "7adb75c6ace4",
    "n_ledger_rows": 1
   },
@@ -5514,6 +5644,7 @@
    "close_ref_ts": "2026-12-17T00:07:01.498166Z",
    "fill_price_basis": "real_ask",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "a5c480212402",
    "n_ledger_rows": 1
   },
@@ -5571,6 +5702,7 @@
    "close_ref_ts": "2026-12-16T23:57:01.502387Z",
    "fill_price_basis": "real_ask",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "4803dbd5df4f",
    "n_ledger_rows": 1
   },
@@ -5628,6 +5760,7 @@
    "close_ref_ts": "2026-12-17T00:37:01.545120Z",
    "fill_price_basis": "real_ask",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "d413794a63b7",
    "n_ledger_rows": 1
   },
@@ -5685,6 +5818,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "real_ask",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "f878d94acd7d",
    "n_ledger_rows": 2
   },
@@ -5742,6 +5876,7 @@
    "close_ref_ts": "2026-12-17T01:38:57.927803Z",
    "fill_price_basis": "real_ask",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "889dd3175f2e",
    "n_ledger_rows": 1
   },
@@ -5799,6 +5934,7 @@
    "close_ref_ts": "2026-12-17T00:07:01.498166Z",
    "fill_price_basis": "real_ask",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "304d4048abe8",
    "n_ledger_rows": 1
   },
@@ -5856,6 +5992,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "real_ask",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "21825aa604de",
    "n_ledger_rows": 1
   },
@@ -5913,6 +6050,7 @@
    "close_ref_ts": "2026-12-17T00:37:01.545120Z",
    "fill_price_basis": "real_ask",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "49e1ea793062",
    "n_ledger_rows": 1
   },
@@ -5970,6 +6108,7 @@
    "close_ref_ts": "2026-12-17T01:28:57.912321Z",
    "fill_price_basis": "real_ask",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "7c379a8de249",
    "n_ledger_rows": 1
   },
@@ -6027,6 +6166,7 @@
    "close_ref_ts": "2026-12-18T01:12:01.695942Z",
    "fill_price_basis": "real_ask",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "8a1611a8cea7",
    "n_ledger_rows": 1
   },
@@ -6084,6 +6224,7 @@
    "close_ref_ts": "2026-12-18T00:07:01.596858Z",
    "fill_price_basis": "real_ask",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "d54210fe00bf",
    "n_ledger_rows": 1
   },
@@ -6140,6 +6281,7 @@
    "close_ref_ts": "2026-12-18T01:13:57.788223Z",
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "a1c5520c31c2",
    "n_ledger_rows": 3
   },
@@ -6196,6 +6338,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "74c8f67a4203",
    "n_ledger_rows": 1
   },
@@ -6252,6 +6395,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "dadb51d47b52",
    "n_ledger_rows": 1
   },
@@ -6308,6 +6452,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "adecd96a11fc",
    "n_ledger_rows": 1
   },
@@ -6364,6 +6509,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "0327a680409d",
    "n_ledger_rows": 1
   },
@@ -6387,21 +6533,21 @@
    "settle_price_basis": null,
    "close_kind": "exit",
    "pnl_net_fees": 0.0902,
-   "fees": 0.0224,
+   "fees": 0.0198,
    "fees_legacy_sum": 0.0,
    "entry_fee": 0.0124,
-   "exit_fees": 0.01,
+   "exit_fees": 0.0074,
    "fee_sources": [
-    "kalshi_exit_fee_derived_from_net_proceeds",
+    "kalshi_exit_fee_from_fills_trueup",
     "kalshi_fills_fee_cost"
    ],
    "clv_pp": null,
    "exit_ts": "2026-12-19T02:51:52.888704Z",
    "exit_price_basis": "kalshi_derived_from_net_proceeds",
    "entry_fee_pp": 1.24,
-   "exit_fee_pp": 1.0,
+   "exit_fee_pp": 0.74,
    "fee_pp_missing_reason": null,
-   "fees_pct_stake": 2.86,
+   "fees_pct_stake": 2.53,
    "close_ref_missing_reason": "inplay_entry_no_pregame_close",
    "reference_book": null,
    "close_ref_source": null,
@@ -6421,6 +6567,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "05cde3bba8d0",
    "n_ledger_rows": 3
   },
@@ -6477,6 +6624,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "7fb8990c4b53",
    "n_ledger_rows": 2
   },
@@ -6533,6 +6681,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "eafeb8aa0737",
    "n_ledger_rows": 2
   },
@@ -6590,6 +6739,7 @@
    "close_ref_ts": "2026-12-18T19:27:01.360192Z",
    "fill_price_basis": "real_ask",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "711fd296a87b",
    "n_ledger_rows": 1
   },
@@ -6647,6 +6797,7 @@
    "close_ref_ts": "2026-12-19T01:07:01.797071Z",
    "fill_price_basis": "real_ask",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "d6775de6c47d",
    "n_ledger_rows": 1
   },
@@ -6704,6 +6855,7 @@
    "close_ref_ts": "2026-12-18T22:27:01.588143Z",
    "fill_price_basis": "real_ask",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "0dde38baf2ae",
    "n_ledger_rows": 1
   },
@@ -6761,6 +6913,7 @@
    "close_ref_ts": "2026-12-19T00:07:01.748040Z",
    "fill_price_basis": "real_ask",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "7ef8de4dcb8d",
    "n_ledger_rows": 1
   },
@@ -6818,6 +6971,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "b17ea2aaa6d2",
    "n_ledger_rows": 2
   },
@@ -6875,6 +7029,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "c7c19b079396",
    "n_ledger_rows": 2
   },
@@ -6931,6 +7086,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "e94767386c10",
    "n_ledger_rows": 1
   },
@@ -6988,6 +7144,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "3ce3a9e746a8",
    "n_ledger_rows": 2
   },
@@ -7044,6 +7201,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "caa73ffa07cc",
    "n_ledger_rows": 1
   },
@@ -7101,6 +7259,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "4aa0cb5227b1",
    "n_ledger_rows": 2
   },
@@ -7158,6 +7317,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "42cbfb0f5c36",
    "n_ledger_rows": 2
   },
@@ -7215,6 +7375,7 @@
    "close_ref_ts": "2026-12-18T19:28:57.422595Z",
    "fill_price_basis": "real_ask",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "0b64a91217f2",
    "n_ledger_rows": 1
   },
@@ -7272,6 +7433,7 @@
    "close_ref_ts": "2026-12-19T00:38:57.833201Z",
    "fill_price_basis": "real_ask",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "09019f878275",
    "n_ledger_rows": 1
   },
@@ -7329,6 +7491,7 @@
    "close_ref_ts": "2026-12-19T01:08:57.894335Z",
    "fill_price_basis": "real_ask",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "dc460210225f",
    "n_ledger_rows": 2
   },
@@ -7386,6 +7549,7 @@
    "close_ref_ts": "2026-12-18T23:43:57.703459Z",
    "fill_price_basis": "real_ask",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "80113ae75b84",
    "n_ledger_rows": 1
   },
@@ -7442,6 +7606,7 @@
    "close_ref_ts": "2026-12-19T18:58:58.119161Z",
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "cb72a48fef07",
    "n_ledger_rows": 1
   },
@@ -7498,6 +7663,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "fa258692e8fd",
    "n_ledger_rows": 1
   },
@@ -7554,6 +7720,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "3ef69dd62e26",
    "n_ledger_rows": 1
   },
@@ -7610,6 +7777,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "1fbf4bae385b",
    "n_ledger_rows": 1
   },
@@ -7666,6 +7834,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "5692014d1a7f",
    "n_ledger_rows": 1
   },
@@ -7722,6 +7891,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "08f04178d33b",
    "n_ledger_rows": 1
   },
@@ -7745,21 +7915,21 @@
    "settle_price_basis": null,
    "close_kind": "exit",
    "pnl_net_fees": -1.5782,
-   "fees": 0.1534,
+   "fees": 0.1382,
    "fees_legacy_sum": 0.0,
    "entry_fee": 0.1134,
-   "exit_fees": 0.04,
+   "exit_fees": 0.0248,
    "fee_sources": [
-    "kalshi_exit_fee_derived_from_net_proceeds",
+    "kalshi_exit_fee_from_fills_trueup",
     "kalshi_fills_fee_cost"
    ],
    "clv_pp": 1.4972,
    "exit_ts": "2026-12-19T22:09:17.101005Z",
    "exit_price_basis": "kalshi_derived_from_net_proceeds",
    "entry_fee_pp": 0.63,
-   "exit_fee_pp": 0.222,
+   "exit_fee_pp": 0.138,
    "fee_pp_missing_reason": null,
-   "fees_pct_stake": 8.02,
+   "fees_pct_stake": 7.22,
    "close_ref_missing_reason": null,
    "reference_book": "pinnacle",
    "close_ref_source": "close_snapshot",
@@ -7779,6 +7949,7 @@
    "close_ref_ts": "2026-12-19T20:32:01.151168Z",
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "a2ee86b27384",
    "n_ledger_rows": 5
   },
@@ -7802,21 +7973,21 @@
    "settle_price_basis": null,
    "close_kind": "exit",
    "pnl_net_fees": -1.5647,
-   "fees": 0.127,
+   "fees": 0.1147,
    "fees_legacy_sum": 0.0,
    "entry_fee": 0.097,
-   "exit_fees": 0.03,
+   "exit_fees": 0.0177,
    "fee_sources": [
-    "kalshi_exit_fee_derived_from_net_proceeds",
+    "kalshi_exit_fee_from_fills_trueup",
     "kalshi_fills_fee_cost"
    ],
    "clv_pp": null,
    "exit_ts": "2026-12-19T18:09:58.179735Z",
    "exit_price_basis": "kalshi_derived_from_net_proceeds",
    "entry_fee_pp": 1.078,
-   "exit_fee_pp": 0.333,
+   "exit_fee_pp": 0.197,
    "fee_pp_missing_reason": null,
-   "fees_pct_stake": 7.03,
+   "fees_pct_stake": 6.35,
    "close_ref_missing_reason": "inplay_entry_no_pregame_close",
    "reference_book": null,
    "close_ref_source": null,
@@ -7836,6 +8007,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "204414818b27",
    "n_ledger_rows": 5
   },
@@ -7859,21 +8031,21 @@
    "settle_price_basis": null,
    "close_kind": "exit",
    "pnl_net_fees": 1.5879,
-   "fees": 0.1616,
+   "fees": 0.1521,
    "fees_legacy_sum": 0.0,
    "entry_fee": 0.0816,
-   "exit_fees": 0.08,
+   "exit_fees": 0.0705,
    "fee_sources": [
-    "kalshi_exit_fee_derived_from_net_proceeds",
+    "kalshi_exit_fee_from_fills_trueup",
     "kalshi_fills_fee_cost"
    ],
    "clv_pp": null,
    "exit_ts": "2026-12-19T18:00:55.529883Z",
    "exit_price_basis": "kalshi_derived_from_net_proceeds",
    "entry_fee_pp": 1.632,
-   "exit_fee_pp": 1.6,
+   "exit_fee_pp": 1.41,
    "fee_pp_missing_reason": null,
-   "fees_pct_stake": 8.37,
+   "fees_pct_stake": 7.87,
    "close_ref_missing_reason": "inplay_entry_no_pregame_close",
    "reference_book": null,
    "close_ref_source": null,
@@ -7893,6 +8065,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "6e820a56c1a9",
    "n_ledger_rows": 5
   },
@@ -7916,21 +8089,21 @@
    "settle_price_basis": null,
    "close_kind": "exit",
    "pnl_net_fees": -1.1311,
-   "fees": null,
+   "fees": 0.1311,
    "fees_legacy_sum": 0.0,
    "entry_fee": 0.0816,
-   "exit_fees": 0.04,
+   "exit_fees": 0.0495,
    "fee_sources": [
-    "kalshi_exit_fee_derived_from_net_proceeds",
+    "kalshi_exit_fee_from_fills_trueup",
     "kalshi_fills_fee_cost"
    ],
    "clv_pp": null,
    "exit_ts": "2026-12-19T18:09:58.179735Z",
    "exit_price_basis": null,
    "entry_fee_pp": 1.632,
-   "exit_fee_pp": 0.8,
+   "exit_fee_pp": 0.99,
    "fee_pp_missing_reason": null,
-   "fees_pct_stake": null,
+   "fees_pct_stake": 6.79,
    "close_ref_missing_reason": "inplay_entry_no_pregame_close",
    "reference_book": null,
    "close_ref_source": null,
@@ -7950,6 +8123,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "10bda49c17cc",
    "n_ledger_rows": 5
   },
@@ -7973,21 +8147,21 @@
    "settle_price_basis": null,
    "close_kind": "exit",
    "pnl_net_fees": -1.2714,
-   "fees": 0.0825,
+   "fees": 0.0714,
    "fees_legacy_sum": 0.0,
    "entry_fee": 0.0525,
-   "exit_fees": 0.03,
+   "exit_fees": 0.0189,
    "fee_sources": [
-    "kalshi_exit_fee_derived_from_net_proceeds",
+    "kalshi_exit_fee_from_fills_trueup",
     "kalshi_fills_fee_cost"
    ],
    "clv_pp": null,
    "exit_ts": "2026-12-19T19:12:18.275328Z",
    "exit_price_basis": "kalshi_derived_from_net_proceeds",
    "entry_fee_pp": 1.75,
-   "exit_fee_pp": 1.0,
+   "exit_fee_pp": 0.63,
    "fee_pp_missing_reason": null,
-   "fees_pct_stake": 5.31,
+   "fees_pct_stake": 4.6,
    "close_ref_missing_reason": "inplay_entry_no_pregame_close",
    "reference_book": null,
    "close_ref_source": null,
@@ -8007,6 +8181,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "8109ee2990e8",
    "n_ledger_rows": 5
   },
@@ -8030,21 +8205,21 @@
    "settle_price_basis": null,
    "close_kind": "exit",
    "pnl_net_fees": -1.6551,
-   "fees": 0.1182,
+   "fees": 0.1051,
    "fees_legacy_sum": 0.0,
    "entry_fee": 0.0882,
-   "exit_fees": 0.03,
+   "exit_fees": 0.0169,
    "fee_sources": [
-    "kalshi_exit_fee_derived_from_net_proceeds",
+    "kalshi_exit_fee_from_fills_trueup",
     "kalshi_fills_fee_cost"
    ],
    "clv_pp": null,
    "exit_ts": "2026-12-19T20:54:00.820005Z",
    "exit_price_basis": "kalshi_derived_from_net_proceeds",
    "entry_fee_pp": 1.47,
-   "exit_fee_pp": 0.5,
+   "exit_fee_pp": 0.282,
    "fee_pp_missing_reason": null,
-   "fees_pct_stake": 6.26,
+   "fees_pct_stake": 5.57,
    "close_ref_missing_reason": "inplay_entry_no_pregame_close",
    "reference_book": null,
    "close_ref_source": null,
@@ -8064,6 +8239,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "43769ceaf9b3",
    "n_ledger_rows": 5
   },
@@ -8087,21 +8263,21 @@
    "settle_price_basis": null,
    "close_kind": "exit",
    "pnl_net_fees": 1.3147,
-   "fees": 0.2392,
+   "fees": 0.2353,
    "fees_legacy_sum": 0.0,
    "entry_fee": 0.0992,
-   "exit_fees": 0.14,
+   "exit_fees": 0.1361,
    "fee_sources": [
-    "kalshi_exit_fee_derived_from_net_proceeds",
+    "kalshi_exit_fee_from_fills_trueup",
     "kalshi_fills_fee_cost"
    ],
    "clv_pp": null,
    "exit_ts": "2026-12-19T21:04:11.447575Z",
    "exit_price_basis": "kalshi_derived_from_net_proceeds",
    "entry_fee_pp": 1.24,
-   "exit_fee_pp": 1.75,
+   "exit_fee_pp": 1.701,
    "fee_pp_missing_reason": null,
-   "fees_pct_stake": 12.33,
+   "fees_pct_stake": 12.13,
    "close_ref_missing_reason": "inplay_entry_no_pregame_close",
    "reference_book": null,
    "close_ref_source": null,
@@ -8121,6 +8297,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "e51123b9a8b6",
    "n_ledger_rows": 5
   },
@@ -8144,21 +8321,21 @@
    "settle_price_basis": "kalshi_revenue",
    "close_kind": "settlement",
    "pnl_net_fees": -1.5905,
-   "fees": 0.0986,
+   "fees": 0.0919,
    "fees_legacy_sum": 0.0,
    "entry_fee": 0.0786,
-   "exit_fees": 0.02,
+   "exit_fees": 0.0133,
    "fee_sources": [
-    "kalshi_exit_fee_derived_from_net_proceeds",
+    "kalshi_exit_fee_from_fills_trueup",
     "kalshi_fills_fee_cost"
    ],
    "clv_pp": null,
    "exit_ts": "2026-12-19T21:10:04.155490Z",
    "exit_price_basis": "kalshi_derived_from_net_proceeds",
    "entry_fee_pp": 1.572,
-   "exit_fee_pp": 0.5,
+   "exit_fee_pp": 0.332,
    "fee_pp_missing_reason": null,
-   "fees_pct_stake": 5.54,
+   "fees_pct_stake": 5.17,
    "close_ref_missing_reason": "inplay_entry_no_pregame_close",
    "reference_book": null,
    "close_ref_source": null,
@@ -8178,6 +8355,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "1fb1209879df",
    "n_ledger_rows": 4
   },
@@ -8201,21 +8379,21 @@
    "settle_price_basis": null,
    "close_kind": "exit",
    "pnl_net_fees": 1.371,
-   "fees": 0.2266,
+   "fees": 0.219,
    "fees_legacy_sum": 0.0,
    "entry_fee": 0.0966,
-   "exit_fees": 0.13,
+   "exit_fees": 0.1224,
    "fee_sources": [
-    "kalshi_exit_fee_derived_from_net_proceeds",
+    "kalshi_exit_fee_from_fills_trueup",
     "kalshi_fills_fee_cost"
    ],
    "clv_pp": null,
    "exit_ts": "2026-12-19T22:23:25.150018Z",
    "exit_price_basis": "kalshi_derived_from_net_proceeds",
    "entry_fee_pp": 1.38,
-   "exit_fee_pp": 1.857,
+   "exit_fee_pp": 1.749,
    "fee_pp_missing_reason": null,
-   "fees_pct_stake": 11.41,
+   "fees_pct_stake": 11.02,
    "close_ref_missing_reason": "inplay_entry_no_pregame_close",
    "reference_book": null,
    "close_ref_source": null,
@@ -8235,6 +8413,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "38b4a864b23b",
    "n_ledger_rows": 5
   },
@@ -8258,21 +8437,21 @@
    "settle_price_basis": null,
    "close_kind": "exit",
    "pnl_net_fees": -1.3711,
-   "fees": 0.096,
+   "fees": 0.0811,
    "fees_legacy_sum": 0.0,
    "entry_fee": 0.066,
-   "exit_fees": 0.03,
+   "exit_fees": 0.0151,
    "fee_sources": [
-    "kalshi_exit_fee_derived_from_net_proceeds",
+    "kalshi_exit_fee_from_fills_trueup",
     "kalshi_fills_fee_cost"
    ],
    "clv_pp": null,
    "exit_ts": "2026-12-19T23:10:02.875896Z",
    "exit_price_basis": "kalshi_derived_from_net_proceeds",
    "entry_fee_pp": 1.65,
-   "exit_fee_pp": 0.75,
+   "exit_fee_pp": 0.378,
    "fee_pp_missing_reason": null,
-   "fees_pct_stake": 6.05,
+   "fees_pct_stake": 5.11,
    "close_ref_missing_reason": "inplay_entry_no_pregame_close",
    "reference_book": null,
    "close_ref_source": null,
@@ -8292,6 +8471,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "5c6e64b8dd8e",
    "n_ledger_rows": 5
   },
@@ -8315,21 +8495,21 @@
    "settle_price_basis": null,
    "close_kind": "exit",
    "pnl_net_fees": 0.2172,
-   "fees": 0.0368,
+   "fees": 0.0328,
    "fees_legacy_sum": 0.0,
    "entry_fee": 0.0168,
-   "exit_fees": 0.02,
+   "exit_fees": 0.016,
    "fee_sources": [
-    "kalshi_exit_fee_derived_from_net_proceeds",
+    "kalshi_exit_fee_from_fills_trueup",
     "kalshi_fills_fee_cost"
    ],
    "clv_pp": null,
    "exit_ts": "2026-12-19T22:37:37.300051Z",
    "exit_price_basis": "kalshi_derived_from_net_proceeds",
    "entry_fee_pp": 1.68,
-   "exit_fee_pp": 2.0,
+   "exit_fee_pp": 1.6,
    "fee_pp_missing_reason": null,
-   "fees_pct_stake": 8.83,
+   "fees_pct_stake": 7.87,
    "close_ref_missing_reason": "inplay_entry_no_pregame_close",
    "reference_book": null,
    "close_ref_source": null,
@@ -8349,6 +8529,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "36d09aea4839",
    "n_ledger_rows": 3
   },
@@ -8372,21 +8553,21 @@
    "settle_price_basis": "kalshi_revenue",
    "close_kind": "settlement",
    "pnl_net_fees": 1.2691,
-   "fees": 0.1093,
+   "fees": 0.1011,
    "fees_legacy_sum": 0.0,
    "entry_fee": 0.0693,
-   "exit_fees": 0.04,
+   "exit_fees": 0.0318,
    "fee_sources": [
-    "kalshi_exit_fee_derived_from_net_proceeds",
+    "kalshi_exit_fee_from_fills_trueup",
     "kalshi_fills_fee_cost"
    ],
    "clv_pp": null,
    "exit_ts": "2026-12-20T00:32:33.799424Z",
    "exit_price_basis": "kalshi_derived_from_net_proceeds",
    "entry_fee_pp": 1.732,
-   "exit_fee_pp": 1.333,
+   "exit_fee_pp": 1.06,
    "fee_pp_missing_reason": null,
-   "fees_pct_stake": 5.85,
+   "fees_pct_stake": 5.41,
    "close_ref_missing_reason": "inplay_entry_no_pregame_close",
    "reference_book": null,
    "close_ref_source": null,
@@ -8406,6 +8587,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "a70b4133a71b",
    "n_ledger_rows": 7
   },
@@ -8429,21 +8611,21 @@
    "settle_price_basis": "kalshi_revenue",
    "close_kind": "settlement",
    "pnl_net_fees": 1.5149,
-   "fees": null,
+   "fees": 0.1751,
    "fees_legacy_sum": 0.0,
    "entry_fee": 0.0788,
-   "exit_fees": 0.09,
+   "exit_fees": 0.0963,
    "fee_sources": [
-    "kalshi_exit_fee_derived_from_net_proceeds",
+    "kalshi_exit_fee_from_fills_trueup",
     "kalshi_fills_fee_cost"
    ],
    "clv_pp": null,
    "exit_ts": "2026-12-19T23:48:28.902251Z",
    "exit_price_basis": null,
    "entry_fee_pp": 1.313,
-   "exit_fee_pp": 1.636,
+   "exit_fee_pp": 1.751,
    "fee_pp_missing_reason": null,
-   "fees_pct_stake": null,
+   "fees_pct_stake": 11.09,
    "close_ref_missing_reason": "inplay_entry_no_pregame_close",
    "reference_book": null,
    "close_ref_source": null,
@@ -8463,6 +8645,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "0107384f6464",
    "n_ledger_rows": 6
   },
@@ -8519,6 +8702,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "da83ffcb2a98",
    "n_ledger_rows": 1
   },
@@ -8542,21 +8726,21 @@
    "settle_price_basis": "kalshi_revenue",
    "close_kind": "settlement",
    "pnl_net_fees": -1.2185,
-   "fees": 0.1174,
+   "fees": 0.109,
    "fees_legacy_sum": 0.0,
    "entry_fee": 0.0774,
-   "exit_fees": 0.04,
+   "exit_fees": 0.0316,
    "fee_sources": [
-    "kalshi_exit_fee_derived_from_net_proceeds",
+    "kalshi_exit_fee_from_fills_trueup",
     "kalshi_fills_fee_cost"
    ],
    "clv_pp": null,
    "exit_ts": "2026-12-20T02:35:43.796646Z",
    "exit_price_basis": "kalshi_derived_from_net_proceeds",
    "entry_fee_pp": 1.548,
-   "exit_fee_pp": 1.0,
+   "exit_fee_pp": 0.79,
    "fee_pp_missing_reason": null,
-   "fees_pct_stake": 6.8,
+   "fees_pct_stake": 6.31,
    "close_ref_missing_reason": "inplay_entry_no_pregame_close",
    "reference_book": null,
    "close_ref_source": null,
@@ -8576,6 +8760,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "8dbe5f02e02c",
    "n_ledger_rows": 6
   },
@@ -8599,21 +8784,21 @@
    "settle_price_basis": "kalshi_revenue",
    "close_kind": "settlement",
    "pnl_net_fees": -0.3721,
-   "fees": 0.1382,
+   "fees": 0.1224,
    "fees_legacy_sum": 0.0,
    "entry_fee": 0.0882,
-   "exit_fees": 0.05,
+   "exit_fees": 0.0342,
    "fee_sources": [
-    "kalshi_exit_fee_derived_from_net_proceeds",
+    "kalshi_exit_fee_from_fills_trueup",
     "kalshi_fills_fee_cost"
    ],
    "clv_pp": null,
    "exit_ts": "2026-12-20T03:09:18.808676Z",
    "exit_price_basis": "kalshi_derived_from_net_proceeds",
    "entry_fee_pp": 1.47,
-   "exit_fee_pp": 1.0,
+   "exit_fee_pp": 0.684,
    "fee_pp_missing_reason": null,
-   "fees_pct_stake": 7.32,
+   "fees_pct_stake": 6.48,
    "close_ref_missing_reason": "inplay_entry_no_pregame_close",
    "reference_book": null,
    "close_ref_source": null,
@@ -8633,6 +8818,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "4c8956abd9cd",
    "n_ledger_rows": 6
   },
@@ -8656,21 +8842,21 @@
    "settle_price_basis": "kalshi_revenue",
    "close_kind": "settlement",
    "pnl_net_fees": -0.793,
-   "fees": 0.1619,
+   "fees": 0.1541,
    "fees_legacy_sum": 0.0,
    "entry_fee": 0.0919,
-   "exit_fees": 0.07,
+   "exit_fees": 0.0622,
    "fee_sources": [
-    "kalshi_exit_fee_derived_from_net_proceeds",
+    "kalshi_exit_fee_from_fills_trueup",
     "kalshi_fills_fee_cost"
    ],
    "clv_pp": null,
    "exit_ts": "2026-12-20T03:19:33.811179Z",
    "exit_price_basis": "kalshi_derived_from_net_proceeds",
    "entry_fee_pp": 1.313,
-   "exit_fee_pp": 1.167,
+   "exit_fee_pp": 1.037,
    "fee_pp_missing_reason": null,
-   "fees_pct_stake": 8.79,
+   "fees_pct_stake": 8.37,
    "close_ref_missing_reason": "inplay_entry_no_pregame_close",
    "reference_book": null,
    "close_ref_source": null,
@@ -8690,6 +8876,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "5b22305af7a1",
    "n_ledger_rows": 6
   },
@@ -8746,6 +8933,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "6b9682310a3e",
    "n_ledger_rows": 2
   },
@@ -8802,6 +8990,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "8aa853180afa",
    "n_ledger_rows": 2
   },
@@ -8858,6 +9047,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "f58feb8870c5",
    "n_ledger_rows": 2
   },
@@ -8881,21 +9071,21 @@
    "settle_price_basis": null,
    "close_kind": "exit",
    "pnl_net_fees": 0.2055,
-   "fees": 0.1025,
+   "fees": 0.102,
    "fees_legacy_sum": 0.0,
    "entry_fee": 0.0525,
-   "exit_fees": 0.05,
+   "exit_fees": 0.0495,
    "fee_sources": [
-    "kalshi_exit_fee_derived_from_net_proceeds",
+    "kalshi_exit_fee_from_fills_trueup",
     "kalshi_fills_fee_cost"
    ],
    "clv_pp": null,
    "exit_ts": "2026-12-20T04:19:03.974624Z",
    "exit_price_basis": "kalshi_derived_from_net_proceeds",
    "entry_fee_pp": 1.75,
-   "exit_fee_pp": 1.667,
+   "exit_fee_pp": 1.65,
    "fee_pp_missing_reason": null,
-   "fees_pct_stake": 6.36,
+   "fees_pct_stake": 6.33,
    "close_ref_missing_reason": "inplay_entry_no_pregame_close",
    "reference_book": null,
    "close_ref_source": null,
@@ -8915,7 +9105,66 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "d9233c68222b",
+   "n_ledger_rows": 3
+  },
+  {
+   "date": "2026-12-19",
+   "game": "Baylor Bears @ Washington Huskies",
+   "event": "Baylor Bears @ Washington Huskies",
+   "event_id": "1361e6368dd031f64992a6d73986af66",
+   "sport": "basketball_ncaab",
+   "market": "h2h",
+   "market_id": "KXNCAAMBGAME-26DEC19BAYWASH-BAY",
+   "side": "Washington Huskies",
+   "point": null,
+   "venue": "kalshi",
+   "leg": 1,
+   "entry_price": 0.32,
+   "stake": 1.6762,
+   "exit_settle_price": 0.07,
+   "exit_price": 0.07,
+   "settle_price": null,
+   "settle_price_basis": null,
+   "close_kind": "exit",
+   "pnl_net_fees": -1.3452,
+   "fees": 0.099,
+   "fees_legacy_sum": 0.0,
+   "entry_fee": 0.0762,
+   "exit_fees": 0.0228,
+   "fee_sources": [
+    "kalshi_exit_fee_from_fills_trueup",
+    "kalshi_fills_fee_cost"
+   ],
+   "clv_pp": null,
+   "exit_ts": "2026-12-20T04:51:27.717733Z",
+   "exit_price_basis": "kalshi_derived_from_net_proceeds",
+   "entry_fee_pp": 1.524,
+   "exit_fee_pp": 0.456,
+   "fee_pp_missing_reason": null,
+   "fees_pct_stake": 5.91,
+   "close_ref_missing_reason": "inplay_entry_no_pregame_close",
+   "reference_book": null,
+   "close_ref_source": null,
+   "clv_ref_default": false,
+   "rule_hash": "42f7284c062d2213",
+   "sample_tag": "post_v9_sharp_shrink_pp100",
+   "fair_at_entry": 0.374336,
+   "edge_pp": 3.9104,
+   "edge_frac": 0.039104,
+   "gate_tag": null,
+   "clv_kind": "post_v9_sharp_shrink_pp100",
+   "hold_pnl_net": null,
+   "exit_vs_hold_diff": null,
+   "pick_hash": null,
+   "pick_logged_at": null,
+   "fill_ts": "2026-12-20T04:21:10.531937Z",
+   "close_ref_ts": null,
+   "fill_price_basis": "venue_avg_fill",
+   "owner": "bot",
+   "manual_touch": true,
+   "pos_ref": "eed7fed973a1",
    "n_ledger_rows": 3
   },
   {
@@ -8972,6 +9221,7 @@
    "close_ref_ts": "2026-12-19T21:57:01.546762Z",
    "fill_price_basis": "real_ask",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "2cf419a94126",
    "n_ledger_rows": 1
   },
@@ -9029,6 +9279,7 @@
    "close_ref_ts": "2026-12-20T00:57:01.498872Z",
    "fill_price_basis": "real_ask",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "2f41e6b77534",
    "n_ledger_rows": 1
   },
@@ -9086,6 +9337,7 @@
    "close_ref_ts": "2026-12-19T19:57:02.135638Z",
    "fill_price_basis": "real_ask",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "eb6664b5dc72",
    "n_ledger_rows": 1
   },
@@ -9143,6 +9395,7 @@
    "close_ref_ts": "2026-12-19T17:57:02.109669Z",
    "fill_price_basis": "real_ask",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "86de1f6c5453",
    "n_ledger_rows": 1
   },
@@ -9200,6 +9453,7 @@
    "close_ref_ts": "2026-12-19T17:57:02.109669Z",
    "fill_price_basis": "real_ask",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "8617ca1fcd4f",
    "n_ledger_rows": 1
   },
@@ -9257,6 +9511,7 @@
    "close_ref_ts": "2026-12-19T21:58:57.492572Z",
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "6abba5528b63",
    "n_ledger_rows": 1
   },
@@ -9314,6 +9569,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "05db39e3afa1",
    "n_ledger_rows": 2
   },
@@ -9371,6 +9627,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "339fed2f2ac1",
    "n_ledger_rows": 2
   },
@@ -9428,6 +9685,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "4c4a57bf6392",
    "n_ledger_rows": 2
   },
@@ -9485,6 +9743,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "7948fa302acf",
    "n_ledger_rows": 2
   },
@@ -9542,6 +9801,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "0237b631c4db",
    "n_ledger_rows": 2
   },
@@ -9599,6 +9859,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "01554598d04b",
    "n_ledger_rows": 2
   },
@@ -9656,6 +9917,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "601a7c988954",
    "n_ledger_rows": 2
   },
@@ -9713,6 +9975,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "2811b364017f",
    "n_ledger_rows": 3
   },
@@ -9770,6 +10033,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "9026f7d52101",
    "n_ledger_rows": 2
   },
@@ -9827,6 +10091,7 @@
    "close_ref_ts": "2026-12-19T20:28:57.254994Z",
    "fill_price_basis": "real_ask",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "63df02bd0086",
    "n_ledger_rows": 1
   },
@@ -9884,6 +10149,7 @@
    "close_ref_ts": "2026-12-19T18:58:58.119161Z",
    "fill_price_basis": "real_ask",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "5e212f00a4e7",
    "n_ledger_rows": 1
   },
@@ -9907,21 +10173,21 @@
    "settle_price_basis": null,
    "close_kind": "exit",
    "pnl_net_fees": 0.2699,
-   "fees": 0.1825,
+   "fees": 0.1676,
    "fees_legacy_sum": 0.0,
    "entry_fee": 0.0825,
-   "exit_fees": 0.1,
+   "exit_fees": 0.0851,
    "fee_sources": [
-    "kalshi_exit_fee_derived_from_net_proceeds",
+    "kalshi_exit_fee_from_fills_trueup",
     "kalshi_fills_fee_cost"
    ],
    "clv_pp": null,
    "exit_ts": "2026-12-20T19:13:00.063945Z",
    "exit_price_basis": "kalshi_derived_from_net_proceeds",
    "entry_fee_pp": 1.65,
-   "exit_fee_pp": 2.0,
+   "exit_fee_pp": 1.702,
    "fee_pp_missing_reason": null,
-   "fees_pct_stake": 9.21,
+   "fees_pct_stake": 8.45,
    "close_ref_missing_reason": "inplay_entry_no_pregame_close",
    "reference_book": null,
    "close_ref_source": null,
@@ -9941,6 +10207,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "802907702779",
    "n_ledger_rows": 5
   },
@@ -9964,21 +10231,21 @@
    "settle_price_basis": null,
    "close_kind": "exit",
    "pnl_net_fees": -0.8974,
-   "fees": 0.1012,
+   "fees": 0.0962,
    "fees_legacy_sum": 0.0,
    "entry_fee": 0.0512,
-   "exit_fees": 0.05,
+   "exit_fees": 0.045,
    "fee_sources": [
-    "kalshi_exit_fee_derived_from_net_proceeds",
+    "kalshi_exit_fee_from_fills_trueup",
     "kalshi_fills_fee_cost"
    ],
    "clv_pp": null,
    "exit_ts": "2026-12-20T19:13:00.063945Z",
    "exit_price_basis": "kalshi_derived_from_net_proceeds",
    "entry_fee_pp": 1.707,
-   "exit_fee_pp": 1.667,
+   "exit_fee_pp": 1.5,
    "fee_pp_missing_reason": null,
-   "fees_pct_stake": 5.65,
+   "fees_pct_stake": 5.37,
    "close_ref_missing_reason": "inplay_entry_no_pregame_close",
    "reference_book": null,
    "close_ref_source": null,
@@ -9998,6 +10265,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "9aafd6991081",
    "n_ledger_rows": 3
   },
@@ -10021,21 +10289,21 @@
    "settle_price_basis": null,
    "close_kind": "exit",
    "pnl_net_fees": -0.2853,
-   "fees": 0.0624,
+   "fees": 0.0529,
    "fees_legacy_sum": 0.0,
    "entry_fee": 0.0224,
-   "exit_fees": 0.04,
+   "exit_fees": 0.0305,
    "fee_sources": [
-    "kalshi_exit_fee_derived_from_net_proceeds",
+    "kalshi_exit_fee_from_fills_trueup",
     "kalshi_fills_fee_cost"
    ],
    "clv_pp": null,
    "exit_ts": "2026-12-20T19:51:41.642359Z",
    "exit_price_basis": "kalshi_derived_from_net_proceeds",
    "entry_fee_pp": 1.12,
-   "exit_fee_pp": 2.0,
+   "exit_fee_pp": 1.525,
    "fee_pp_missing_reason": null,
-   "fees_pct_stake": 3.85,
+   "fees_pct_stake": 3.26,
    "close_ref_missing_reason": "inplay_entry_no_pregame_close",
    "reference_book": null,
    "close_ref_source": null,
@@ -10055,6 +10323,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "b44728c802b4",
    "n_ledger_rows": 3
   },
@@ -10078,21 +10347,21 @@
    "settle_price_basis": null,
    "close_kind": "exit",
    "pnl_net_fees": -0.29,
-   "fees": 0.2146,
+   "fees": 0.2054,
    "fees_legacy_sum": 0.0,
    "entry_fee": 0.1046,
-   "exit_fees": 0.11,
+   "exit_fees": 0.1008,
    "fee_sources": [
-    "kalshi_exit_fee_derived_from_net_proceeds",
+    "kalshi_exit_fee_from_fills_trueup",
     "kalshi_fills_fee_cost"
    ],
    "clv_pp": null,
    "exit_ts": "2026-12-20T19:59:49.341571Z",
    "exit_price_basis": "kalshi_derived_from_net_proceeds",
    "entry_fee_pp": 1.162,
-   "exit_fee_pp": 1.222,
+   "exit_fee_pp": 1.12,
    "fee_pp_missing_reason": null,
-   "fees_pct_stake": 10.76,
+   "fees_pct_stake": 10.3,
    "close_ref_missing_reason": "inplay_entry_no_pregame_close",
    "reference_book": null,
    "close_ref_source": null,
@@ -10112,6 +10381,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "0c7a6117fcea",
    "n_ledger_rows": 3
   },
@@ -10135,21 +10405,21 @@
    "settle_price_basis": null,
    "close_kind": "exit",
    "pnl_net_fees": 0.1445,
-   "fees": 0.1378,
+   "fees": 0.1377,
    "fees_legacy_sum": 0.0,
    "entry_fee": 0.0678,
-   "exit_fees": 0.07,
+   "exit_fees": 0.0699,
    "fee_sources": [
-    "kalshi_exit_fee_derived_from_net_proceeds",
+    "kalshi_exit_fee_from_fills_trueup",
     "kalshi_fills_fee_cost"
    ],
    "clv_pp": null,
    "exit_ts": "2026-12-20T20:29:28.363866Z",
    "exit_price_basis": "kalshi_derived_from_net_proceeds",
    "entry_fee_pp": 1.695,
-   "exit_fee_pp": 1.75,
+   "exit_fee_pp": 1.748,
    "fee_pp_missing_reason": null,
-   "fees_pct_stake": 8.07,
+   "fees_pct_stake": 8.06,
    "close_ref_missing_reason": "inplay_entry_no_pregame_close",
    "reference_book": null,
    "close_ref_source": null,
@@ -10169,6 +10439,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "f32a6c3ab124",
    "n_ledger_rows": 3
   },
@@ -10192,21 +10463,21 @@
    "settle_price_basis": null,
    "close_kind": "exit",
    "pnl_net_fees": 0.1597,
-   "fees": 0.1994,
+   "fees": 0.1903,
    "fees_legacy_sum": 0.0,
    "entry_fee": 0.0894,
-   "exit_fees": 0.11,
+   "exit_fees": 0.1009,
    "fee_sources": [
-    "kalshi_exit_fee_derived_from_net_proceeds",
+    "kalshi_exit_fee_from_fills_trueup",
     "kalshi_fills_fee_cost"
    ],
    "clv_pp": null,
    "exit_ts": "2026-12-20T20:44:33.722868Z",
    "exit_price_basis": "kalshi_derived_from_net_proceeds",
    "entry_fee_pp": 1.277,
-   "exit_fee_pp": 1.571,
+   "exit_fee_pp": 1.441,
    "fee_pp_missing_reason": null,
-   "fees_pct_stake": 11.27,
+   "fees_pct_stake": 10.76,
    "close_ref_missing_reason": "inplay_entry_no_pregame_close",
    "reference_book": null,
    "close_ref_source": null,
@@ -10226,6 +10497,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "5ebf2129ebb5",
    "n_ledger_rows": 3
   },
@@ -10249,21 +10521,21 @@
    "settle_price_basis": null,
    "close_kind": "exit",
    "pnl_net_fees": -0.1767,
-   "fees": 0.139,
+   "fees": 0.1377,
    "fees_legacy_sum": 0.0,
    "entry_fee": 0.069,
-   "exit_fees": 0.07,
+   "exit_fees": 0.0687,
    "fee_sources": [
-    "kalshi_exit_fee_derived_from_net_proceeds",
+    "kalshi_exit_fee_from_fills_trueup",
     "kalshi_fills_fee_cost"
    ],
    "clv_pp": null,
    "exit_ts": "2026-12-20T21:12:35.530323Z",
    "exit_price_basis": "kalshi_derived_from_net_proceeds",
    "entry_fee_pp": 1.725,
-   "exit_fee_pp": 1.75,
+   "exit_fee_pp": 1.718,
    "fee_pp_missing_reason": null,
-   "fees_pct_stake": 7.6,
+   "fees_pct_stake": 7.53,
    "close_ref_missing_reason": "inplay_entry_no_pregame_close",
    "reference_book": null,
    "close_ref_source": null,
@@ -10283,6 +10555,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "a539f56da219",
    "n_ledger_rows": 3
   },
@@ -10306,21 +10579,21 @@
    "settle_price_basis": null,
    "close_kind": "exit",
    "pnl_net_fees": -0.238,
-   "fees": 0.1799,
+   "fees": 0.1781,
    "fees_legacy_sum": 0.0,
    "entry_fee": 0.0899,
-   "exit_fees": 0.09,
+   "exit_fees": 0.0882,
    "fee_sources": [
-    "kalshi_exit_fee_derived_from_net_proceeds",
+    "kalshi_exit_fee_from_fills_trueup",
     "kalshi_fills_fee_cost"
    ],
    "clv_pp": null,
    "exit_ts": "2026-12-20T21:43:06.345992Z",
    "exit_price_basis": "kalshi_derived_from_net_proceeds",
    "entry_fee_pp": 1.498,
-   "exit_fee_pp": 1.5,
+   "exit_fee_pp": 1.47,
    "fee_pp_missing_reason": null,
-   "fees_pct_stake": 9.23,
+   "fees_pct_stake": 9.13,
    "close_ref_missing_reason": "inplay_entry_no_pregame_close",
    "reference_book": null,
    "close_ref_source": null,
@@ -10340,6 +10613,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "cdc9c08d4e32",
    "n_ledger_rows": 3
   },
@@ -10397,6 +10671,7 @@
    "close_ref_ts": null,
    "fill_price_basis": "venue_avg_fill",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "4e757313fa04",
    "n_ledger_rows": 1
   },
@@ -10454,6 +10729,7 @@
    "close_ref_ts": "2026-12-20T17:58:57.208915Z",
    "fill_price_basis": "real_ask",
    "owner": "bot",
+   "manual_touch": false,
    "pos_ref": "7b2e5aef22ac",
    "n_ledger_rows": 2
   }
@@ -10520,7 +10796,7 @@
    },
    "2026-12-19": {
     "gemini": 6,
-    "kalshi": 21,
+    "kalshi": 22,
     "novig": 5,
     "polymarket_us": 10,
     "prophetx": 2
@@ -10531,11 +10807,40 @@
     "prophetx": 1
    }
   },
-  "n": 139,
+  "n": 140,
   "excluded_counts": {
    "not_bot_live_trade": 2,
-   "manual_tagged": 1,
    "not_filled": 2
+  },
+  "unlisted_bot_ledger_pnl": [
+   {
+    "venue": "polymarket_us",
+    "pt_date": "2026-12-14",
+    "pnl_usd": 0.0187,
+    "reason": "not_filled"
+   }
+  ]
+ },
+ "pnl_reconciliation": {
+  "cum_basis": "bot_pnl_usd summed over daily_pnl from START_PT through today, settlement PT date; bot-owned only (daily_pnl.owner_of); manual and unknown (incl. the Dec 14 Kalshi exit-mechanics test round trip) excluded",
+  "start_pt": "2026-12-12",
+  "by_venue": {
+   "kalshi": {
+    "cum_bot_pnl_daily": 1.7442,
+    "cum_settled_trades": 1.7442,
+    "unlisted_not_filled_ledger_pnl": 0,
+    "diff": 0.0,
+    "ties": true,
+    "unknown_pnl_excluded": 0.0
+   },
+   "polymarket_us": {
+    "cum_bot_pnl_daily": 1.0165,
+    "cum_settled_trades": 0.9978,
+    "unlisted_not_filled_ledger_pnl": 0.0187,
+    "diff": -0.0,
+    "ties": true,
+    "unknown_pnl_excluded": 0.0
+   }
   }
  },
  "feed_host": "laptop",
