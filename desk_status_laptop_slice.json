@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-20T04:46:56.346545Z",
+ "generated_at": "2026-12-20T04:51:34.002346Z",
  "pt_date": "2026-12-19",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -40,51 +40,23 @@
    "venue": "kalshi",
    "stale": false,
    "status": "ok",
-   "cash_balance_usd": 18.4796,
+   "cash_balance_usd": 18.4855,
    "cash_detail": {
     "shards_usd": {
      "0": 8.8007,
      "1": 0.01,
      "2": 0.0,
-     "3": 9.6689
+     "3": 9.6748
     },
     "shard_note": "an order spends only its own shard's cash; the bot auto-transfers between shards of this account"
    },
-   "open_positions": [
-    {
-     "event_id": "3d465b518c86291a",
-     "side_id": "c9b050c06557b251",
-     "market_type": "h2h",
-     "event_id_fallback": false,
-     "mode_kind": "entry",
-     "venue": "kalshi",
-     "position_id": "laptop:kalshi:de91e428043fd81e",
-     "order_id": "01a291ae-ae90-7522-a94c-98af3399c1ab",
-     "market": "Baylor Bears @ Washington Huskies - h2h",
-     "side": "Washington",
-     "game": "Baylor Bears @ Washington Huskies",
-     "pre_event": false,
-     "commence_time": "2026-12-20T03:00:00Z",
-     "sport": "NCAAB",
-     "stake_usd": 1.6762,
-     "stake_basis": "all_in_incl_fee",
-     "entry_price": 0.32,
-     "fee_usd": 0.0762,
-     "fee_est_usd": null,
-     "fill_state": "FILLED",
-     "opened_at": "2026-12-20T04:21:10.531937+00:00",
-     "cost_logged_usd": 1.68,
-     "evidence": "live_trades.jsonl + live_order_recon.jsonl",
-     "closed_fraction": 0.0,
-     "at_risk_usd": 1.6762
-    }
-   ],
-   "open_positions_count": 1,
-   "open_stake_at_risk_usd": 1.6762,
-   "realized_pnl_today_usd": null,
-   "realized_pnl_booked_usd": 20.6441,
+   "open_positions": [],
+   "open_positions_count": 0,
+   "open_stake_at_risk_usd": 0.0,
+   "realized_pnl_today_usd": 19.2879,
+   "realized_pnl_booked_usd": 19.2879,
    "loss_cap_usd": 10.0,
-   "loss_budget_left_usd": 8.3238,
+   "loss_budget_left_usd": 10.0,
    "halted_by_daily_stop": false,
    "fills_today": [
     {
@@ -1493,6 +1465,25 @@
      "side": "BYU",
      "pre_event": false,
      "evidence": "live_exits.jsonl"
+    },
+    {
+     "venue": "kalshi",
+     "exit_id": "42aca9eb3c42c475",
+     "position_id": "laptop:kalshi:de91e428043fd81e",
+     "at": "2026-12-20T04:51:27.717733+00:00",
+     "mode": "swing",
+     "kind": "swing_exit",
+     "tier": "25to50",
+     "result": "exit_sent",
+     "state": "filled",
+     "filled_units": 5.0,
+     "net_proceeds_usd": 0.32,
+     "realized_pnl_usd": -1.3562,
+     "mechanism": "v2_reduce_only_sell",
+     "market": "Baylor Bears @ Washington Huskies - h2h",
+     "side": "Washington",
+     "pre_event": false,
+     "evidence": "live_exits.jsonl"
     }
    ],
    "settlements_today": [
@@ -2470,6 +2461,18 @@
     },
     {
      "venue": "kalshi",
+     "position_id": "laptop:kalshi:de91e428043fd81e",
+     "kind": "exit",
+     "pnl_usd": -1.3562,
+     "fee_usd": null,
+     "result": null,
+     "settled_at": null,
+     "market": "Baylor Bears @ Washington Huskies - h2h",
+     "side": "Washington",
+     "evidence": "live_settlements.jsonl"
+    },
+    {
+     "venue": "kalshi",
      "position_id": "laptop:kalshi:72a36bd25b1946c0",
      "kind": "provisional_worst_case",
      "pnl_usd": -0.3546,
@@ -2497,8 +2500,8 @@
     "FILLED": 20,
     "PARTIAL": 2
    },
-   "last_successful_scan_at": "2026-12-20T04:46:25.782807Z",
-   "daemon_heartbeat_age_s": 30.6,
+   "last_successful_scan_at": "2026-12-20T04:51:07.711204Z",
+   "daemon_heartbeat_age_s": 26.3,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -2517,7 +2520,7 @@
     "exits_today": "live_exits.jsonl (dry-run rows excluded)",
     "settlements_today": "live_settlements.jsonl",
     "orders_today_by_state": "live_trades.jsonl via cap_status",
-    "realized_pnl_today_usd": "null: this venue's settlements are not booked by the live layer, so unsettled filled positions may be missing",
+    "realized_pnl_today_usd": "same as realized_pnl_booked_usd (settlement booking verified, or no unsettled filled position)",
     "cash_balance_usd": "GET api.elections.kalshi.com/trade-api/v2/portfolio/balance balance_breakdown (read-only); sum of exchange shards",
     "last_successful_scan_at": "daemon_heartbeat.json last_cycle (backoff 0) else newest cycle/idle event in daemon.log",
     "armed": "LIVE_ARMED file (empty under KILL_STALE)",
@@ -2525,14 +2528,12 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-20T04:46:56.346545Z"
+    "cash_balance_usd": "2026-12-20T04:51:34.002346Z"
    },
-   "notes": [
-    "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
-   ],
+   "notes": [],
    "cap_reset_active": false,
    "cap_reset_at_pt": null,
-   "open_at_risk_usd": 1.6762,
+   "open_at_risk_usd": 0.0,
    "daemon_backoff_s": 0.0
   },
   "novig": {
@@ -2704,8 +2705,8 @@
    "orders_today_by_state": {
     "FILLED": 2
    },
-   "last_successful_scan_at": "2026-12-20T04:46:25.782807Z",
-   "daemon_heartbeat_age_s": 30.6,
+   "last_successful_scan_at": "2026-12-20T04:51:07.711204Z",
+   "daemon_heartbeat_age_s": 26.3,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -2732,7 +2733,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-20T04:46:56.346545Z"
+    "cash_balance_usd": "2026-12-20T04:51:34.002346Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -2761,8 +2762,8 @@
    "fair_unverified_rows": 7
   },
   "inplay": {
-   "flag_rows": 1232,
-   "unique_flag_ids": 1232,
+   "flag_rows": 1234,
+   "unique_flag_ids": 1234,
    "game_sides": 113,
    "games": 77,
    "game_sides_entered": 17,
@@ -2780,7 +2781,7 @@
  "invariants": {
   "pause_entries_active": false,
   "pause_entries_note": "new entries blocked; exits and hedges stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-  "last_check_at": "2026-12-20T04:46:21.814640+00:00",
+  "last_check_at": "2026-12-20T04:51:06.244886+00:00",
   "last_check_ok": true,
   "checks": {
    "positions:kalshi": "ok",
