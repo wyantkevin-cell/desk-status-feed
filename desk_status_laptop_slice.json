@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-20T21:11:37.302616Z",
+ "generated_at": "2026-12-20T21:16:56.967424Z",
  "pt_date": "2026-12-20",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -40,43 +40,23 @@
    "venue": "kalshi",
    "stale": false,
    "status": "ok",
-   "cash_balance_usd": null,
-   "cash_detail": null,
-   "open_positions": [
-    {
-     "event_id": "b614eb769e047ddf",
-     "side_id": "3933530e327beec7",
-     "market_type": "h2h",
-     "event_id_fallback": false,
-     "mode_kind": "entry",
-     "venue": "kalshi",
-     "position_id": "laptop:kalshi:1f826166f24f328d",
-     "order_id": "01a2954b-b728-784e-a70b-70b793587a1b",
-     "market": "Washington Wizards @ Brooklyn Nets - h2h",
-     "side": "Washington",
-     "game": "Washington Wizards @ Brooklyn Nets",
-     "pre_event": false,
-     "commence_time": "2026-12-20T20:11:00Z",
-     "sport": "NBA",
-     "stake_usd": 1.83,
-     "stake_basis": "all_in_incl_fee",
-     "entry_price": 0.44,
-     "fee_usd": null,
-     "fee_est_usd": 0.069,
-     "fill_state": "FILLED",
-     "opened_at": "2026-12-20T21:11:34.508626+00:00",
-     "cost_logged_usd": 1.83,
-     "evidence": "live_trades.jsonl + live_order_recon.jsonl",
-     "closed_fraction": 0.0,
-     "at_risk_usd": 1.83
-    }
-   ],
-   "open_positions_count": 1,
-   "open_stake_at_risk_usd": 1.83,
-   "realized_pnl_today_usd": null,
-   "realized_pnl_booked_usd": -1.4082,
+   "cash_balance_usd": 66.5586,
+   "cash_detail": {
+    "shards_usd": {
+     "0": 56.6744,
+     "1": 0.01,
+     "2": 0.0,
+     "3": 9.8742
+    },
+    "shard_note": "an order spends only its own shard's cash; the bot auto-transfers between shards of this account"
+   },
+   "open_positions": [],
+   "open_positions_count": 0,
+   "open_stake_at_risk_usd": 0.0,
+   "realized_pnl_today_usd": -1.5849,
+   "realized_pnl_booked_usd": -1.5849,
    "loss_cap_usd": 10.0,
-   "loss_budget_left_usd": 6.7618,
+   "loss_budget_left_usd": 8.4151,
    "halted_by_daily_stop": false,
    "fills_today": [
     {
@@ -244,11 +224,11 @@
      "pre_event": false,
      "commence_time": "2026-12-20T20:11:00Z",
      "sport": "NBA",
-     "stake_usd": 1.83,
+     "stake_usd": 1.829,
      "stake_basis": "all_in_incl_fee",
      "entry_price": 0.44,
-     "fee_usd": null,
-     "fee_est_usd": 0.069,
+     "fee_usd": 0.069,
+     "fee_est_usd": null,
      "fill_state": "FILLED",
      "opened_at": "2026-12-20T21:11:34.508626+00:00",
      "cost_logged_usd": 1.83,
@@ -386,6 +366,25 @@
      "mechanism": "v2_reduce_only_sell",
      "market": "Indianapolis Colts @ Tennessee Titans - h2h",
      "side": "Indianapolis",
+     "pre_event": false,
+     "evidence": "live_exits.jsonl"
+    },
+    {
+     "venue": "kalshi",
+     "exit_id": "6d260be9161b356c",
+     "position_id": "laptop:kalshi:1f826166f24f328d",
+     "at": "2026-12-20T21:12:35.530323+00:00",
+     "mode": "swing",
+     "kind": "swing_exit",
+     "tier": "25to50",
+     "result": "exit_sent",
+     "state": "filled",
+     "filled_units": 4.0,
+     "net_proceeds_usd": 1.65,
+     "realized_pnl_usd": -0.179,
+     "mechanism": "v2_reduce_only_sell",
+     "market": "Washington Wizards @ Brooklyn Nets - h2h",
+     "side": "Washington",
      "pre_event": false,
      "evidence": "live_exits.jsonl"
     }
@@ -633,6 +632,42 @@
     },
     {
      "venue": "kalshi",
+     "position_id": "laptop:kalshi:1f826166f24f328d",
+     "kind": "exit",
+     "pnl_usd": -0.179,
+     "fee_usd": null,
+     "result": null,
+     "settled_at": null,
+     "market": "Washington Wizards @ Brooklyn Nets - h2h",
+     "side": "Washington",
+     "evidence": "live_settlements.jsonl"
+    },
+    {
+     "venue": "kalshi",
+     "position_id": "laptop:kalshi:1f826166f24f328d",
+     "kind": "kalshi_fill_trueup",
+     "pnl_usd": 0.001,
+     "fee_usd": null,
+     "result": null,
+     "settled_at": null,
+     "market": "Washington Wizards @ Brooklyn Nets - h2h",
+     "side": "Washington",
+     "evidence": "live_settlements.jsonl"
+    },
+    {
+     "venue": "kalshi",
+     "position_id": "laptop:kalshi:1f826166f24f328d",
+     "kind": "kalshi_fill_trueup",
+     "pnl_usd": 0.0013,
+     "fee_usd": null,
+     "result": null,
+     "settled_at": null,
+     "market": "Washington Wizards @ Brooklyn Nets - h2h",
+     "side": "Washington",
+     "evidence": "live_settlements.jsonl"
+    },
+    {
+     "venue": "kalshi",
      "position_id": "laptop:kalshi:72a36bd25b1946c0",
      "kind": "provisional_worst_case",
      "pnl_usd": -0.3546,
@@ -659,8 +694,8 @@
    "orders_today_by_state": {
     "FILLED": 7
    },
-   "last_successful_scan_at": "2026-12-20T21:11:10.688366Z",
-   "daemon_heartbeat_age_s": 26.6,
+   "last_successful_scan_at": "2026-12-20T21:16:19.563042Z",
+   "daemon_heartbeat_age_s": 37.4,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -679,20 +714,20 @@
     "exits_today": "live_exits.jsonl (dry-run rows excluded)",
     "settlements_today": "live_settlements.jsonl",
     "orders_today_by_state": "live_trades.jsonl via cap_status",
-    "realized_pnl_today_usd": "null: this venue's settlements are not booked by the live layer, so unsettled filled positions may be missing",
-    "cash_balance_usd": "null: balance read failed or not attempted (HTTP 429)",
+    "realized_pnl_today_usd": "same as realized_pnl_booked_usd (settlement booking verified, or no unsettled filled position)",
+    "cash_balance_usd": "GET api.elections.kalshi.com/trade-api/v2/portfolio/balance balance_breakdown (read-only); sum of exchange shards",
     "last_successful_scan_at": "daemon_heartbeat.json last_cycle (backoff 0) else newest cycle/idle event in daemon.log",
     "armed": "LIVE_ARMED file (empty under KILL_STALE)",
     "kill_switch_active": "KILL_STALE file present",
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
-   "as_of": {},
-   "notes": [
-    "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
-   ],
+   "as_of": {
+    "cash_balance_usd": "2026-12-20T21:16:56.967424Z"
+   },
+   "notes": [],
    "cap_reset_active": false,
    "cap_reset_at_pt": null,
-   "open_at_risk_usd": 1.83,
+   "open_at_risk_usd": 0.0,
    "daemon_backoff_s": 0.0
   },
   "novig": {
@@ -750,8 +785,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-20T21:11:10.688366Z",
-   "daemon_heartbeat_age_s": 26.6,
+   "last_successful_scan_at": "2026-12-20T21:16:19.563042Z",
+   "daemon_heartbeat_age_s": 37.4,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -778,7 +813,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-20T21:11:37.302616Z"
+    "cash_balance_usd": "2026-12-20T21:16:56.967424Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -802,13 +837,13 @@
    "fair_unverified_rows": 2
   },
   "inplay": {
-   "flag_rows": 346,
-   "unique_flag_ids": 346,
-   "game_sides": 32,
-   "games": 16,
+   "flag_rows": 360,
+   "unique_flag_ids": 360,
+   "game_sides": 34,
+   "games": 17,
    "game_sides_entered": 7,
    "game_sides_by_best_status": {
-    "no_qualifying_ask": 20,
+    "no_qualifying_ask": 22,
     "opposite_side_game_locked": 5,
     "order_sent": 7
    },
@@ -818,7 +853,7 @@
  "invariants": {
   "pause_entries_active": false,
   "pause_entries_note": "new entries blocked; exits and hedges stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-  "last_check_at": "2026-12-20T21:11:09.130429+00:00",
+  "last_check_at": "2026-12-20T21:16:16.930202+00:00",
   "last_check_ok": true,
   "checks": {
    "positions:kalshi": "ok",
