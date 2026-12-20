@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-20T03:01:57.213257Z",
+ "generated_at": "2026-12-20T03:06:57.207996Z",
  "pt_date": "2026-12-19",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -2410,8 +2410,8 @@
     "FILLED": 18,
     "PARTIAL": 2
    },
-   "last_successful_scan_at": "2026-12-20T03:00:58.120773Z",
-   "daemon_heartbeat_age_s": 59.1,
+   "last_successful_scan_at": "2026-12-20T03:06:05.753575Z",
+   "daemon_heartbeat_age_s": 51.5,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -2438,7 +2438,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-20T03:01:57.213257Z"
+    "cash_balance_usd": "2026-12-20T03:06:57.207996Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
@@ -2490,39 +2490,12 @@
      "evidence": "live_trades.jsonl + live_order_recon.jsonl",
      "closed_fraction": 0.0,
      "at_risk_usd": 1.9992
-    },
-    {
-     "event_id": "26eebb31e0e9a896",
-     "side_id": "eb46292e40b89374",
-     "market_type": "h2h",
-     "event_id_fallback": false,
-     "mode_kind": "entry",
-     "venue": "novig",
-     "position_id": "laptop:novig:ad5459123e9fa3a2",
-     "order_id": "01a28c33-d861-7bc2-a352-e89e58d77ca2",
-     "market": "Wyoming Cowboys @ Portland Pilots - h2h",
-     "side": "Portland",
-     "game": "Wyoming Cowboys @ Portland Pilots",
-     "pre_event": false,
-     "commence_time": "2026-12-20T01:00:00Z",
-     "sport": "NCAAB",
-     "stake_usd": 1.9995,
-     "stake_basis": "all_in_incl_fee",
-     "entry_price": 0.185,
-     "fee_usd": 0.04773,
-     "fee_est_usd": null,
-     "fill_state": "FILLED",
-     "opened_at": "2026-12-19T02:48:51.830220+00:00",
-     "cost_logged_usd": 1.9995,
-     "evidence": "live_trades.jsonl + live_order_recon.jsonl",
-     "closed_fraction": 0.0,
-     "at_risk_usd": 1.9995
     }
    ],
-   "open_positions_count": 2,
-   "open_stake_at_risk_usd": 3.9987,
-   "realized_pnl_today_usd": null,
-   "realized_pnl_booked_usd": -6.0012,
+   "open_positions_count": 1,
+   "open_stake_at_risk_usd": 1.9992,
+   "realized_pnl_today_usd": -8.0007,
+   "realized_pnl_booked_usd": -8.0007,
    "loss_cap_usd": 10.0,
    "loss_budget_left_usd": 0.0001,
    "halted_by_daily_stop": false,
@@ -2627,13 +2600,25 @@
      "market": "Seattle Seahawks @ Philadelphia Eagles - h2h",
      "side": "Philadelphia Eagles",
      "evidence": "live_settlements.jsonl"
+    },
+    {
+     "venue": "novig",
+     "position_id": "laptop:novig:ad5459123e9fa3a2",
+     "kind": "settlement",
+     "pnl_usd": -1.9995,
+     "fee_usd": 0.0477,
+     "result": "loss",
+     "settled_at": "2026-12-20T03:04:25.094000+00:00",
+     "market": "Wyoming Cowboys @ Portland Pilots - h2h",
+     "side": "Portland",
+     "evidence": "live_settlements.jsonl"
     }
    ],
    "orders_today_by_state": {
     "FILLED": 2
    },
-   "last_successful_scan_at": "2026-12-20T03:00:58.120773Z",
-   "daemon_heartbeat_age_s": 59.1,
+   "last_successful_scan_at": "2026-12-20T03:06:05.753575Z",
+   "daemon_heartbeat_age_s": 51.5,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -2652,7 +2637,7 @@
     "exits_today": "live_exits.jsonl (dry-run rows excluded)",
     "settlements_today": "live_settlements.jsonl",
     "orders_today_by_state": "live_trades.jsonl via cap_status",
-    "realized_pnl_today_usd": "null: this venue's settlements are not booked by the live layer, so unsettled filled positions may be missing",
+    "realized_pnl_today_usd": "same as realized_pnl_booked_usd (settlement booking verified, or no unsettled filled position)",
     "cash_balance_usd": "GET api.novig.com/v3/account/subaccounts/<key>/balance (read-only, signed, laptop only) = the bot subaccount's cash; the ONLY cash the trading key can spend",
     "last_successful_scan_at": "daemon_heartbeat.json last_cycle (backoff 0) else newest cycle/idle event in daemon.log",
     "armed": "LIVE_ARMED file (empty under KILL_STALE)",
@@ -2660,14 +2645,12 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-20T03:01:57.213257Z"
+    "cash_balance_usd": "2026-12-20T03:06:57.207996Z"
    },
-   "notes": [
-    "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
-   ],
+   "notes": [],
    "cap_reset_active": false,
    "cap_reset_at_pt": null,
-   "open_at_risk_usd": 3.9987,
+   "open_at_risk_usd": 1.9992,
    "daemon_backoff_s": 0.0
   }
  },
@@ -2691,15 +2674,15 @@
    "fair_unverified_rows": 7
   },
   "inplay": {
-   "flag_rows": 1110,
-   "unique_flag_ids": 1110,
-   "game_sides": 106,
-   "games": 75,
+   "flag_rows": 1114,
+   "unique_flag_ids": 1114,
+   "game_sides": 107,
+   "games": 76,
    "game_sides_entered": 15,
    "game_sides_by_best_status": {
     "cross_venue_blocked": 1,
     "duplicate_side_locked": 4,
-    "no_qualifying_ask": 64,
+    "no_qualifying_ask": 65,
     "opposite_side_game_locked": 5,
     "order_sent": 15,
     "qualified_but_blocked": 17
