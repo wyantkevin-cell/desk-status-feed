@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-20T23:11:57.161049Z",
+ "generated_at": "2026-12-20T23:16:57.143808Z",
  "pt_date": "2026-12-20",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -750,8 +750,8 @@
    "orders_today_by_state": {
     "FILLED": 8
    },
-   "last_successful_scan_at": "2026-12-20T23:11:40.287100Z",
-   "daemon_heartbeat_age_s": 16.9,
+   "last_successful_scan_at": "2026-12-20T23:16:18.856738Z",
+   "daemon_heartbeat_age_s": 38.3,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -778,13 +778,14 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-20T23:11:57.161049Z"
+    "cash_balance_usd": "2026-12-20T23:16:57.143808Z"
    },
    "notes": [],
    "cap_reset_active": false,
    "cap_reset_at_pt": null,
    "open_at_risk_usd": 0.0,
-   "daemon_backoff_s": 0.0
+   "daemon_backoff_s": 0.0,
+   "entries": "on"
   },
   "novig": {
    "venue": "novig",
@@ -841,15 +842,12 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-20T23:11:40.287100Z",
-   "daemon_heartbeat_age_s": 16.9,
+   "last_successful_scan_at": "2026-12-20T23:16:18.856738Z",
+   "daemon_heartbeat_age_s": 38.3,
    "daemon_alive": true,
    "kill_switch_active": false,
-   "armed": true,
-   "modes_armed": [
-    "seq_leg",
-    "swing"
-   ],
+   "armed": false,
+   "modes_armed": [],
    "exit_mechanism_verified": false,
    "evidence": {
     "open_positions": "live_trades.jsonl + live_order_recon.jsonl + live_settlements.jsonl via live_guardrails.cap_status",
@@ -869,13 +867,20 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-20T23:11:57.161049Z"
+    "cash_balance_usd": "2026-12-20T23:16:57.143808Z"
    },
    "notes": [],
    "cap_reset_active": false,
    "cap_reset_at_pt": null,
    "open_at_risk_usd": 1.9992,
-   "daemon_backoff_s": 0.0
+   "daemon_backoff_s": 0.0,
+   "entries": "off_retired_dec19",
+   "exits": "on_until_last_position_closes",
+   "armed_file_lists_venue": true,
+   "modes_armed_file": [
+    "seq_leg",
+    "swing"
+   ]
   }
  },
  "signals": {
@@ -893,8 +898,8 @@
    "fair_unverified_rows": 2
   },
   "inplay": {
-   "flag_rows": 538,
-   "unique_flag_ids": 538,
+   "flag_rows": 544,
+   "unique_flag_ids": 544,
    "game_sides": 48,
    "games": 24,
    "game_sides_entered": 8,
@@ -910,7 +915,7 @@
  "invariants": {
   "pause_entries_active": false,
   "pause_entries_note": "new entries blocked; exits and hedges stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-  "last_check_at": "2026-12-20T23:11:39.318534+00:00",
+  "last_check_at": "2026-12-20T23:16:17.749393+00:00",
   "last_check_ok": true,
   "checks": {
    "positions:kalshi": "ok",
