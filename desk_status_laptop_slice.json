@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-20T01:46:57.094326Z",
+ "generated_at": "2026-12-20T01:52:01.507383Z",
  "pt_date": "2026-12-19",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -40,10 +40,10 @@
    "venue": "kalshi",
    "stale": false,
    "status": "ok",
-   "cash_balance_usd": 14.1583,
+   "cash_balance_usd": 14.3079,
    "cash_detail": {
     "shards_usd": {
-     "0": 8.1273,
+     "0": 8.2769,
      "1": 0.01,
      "2": 0.0,
      "3": 6.021
@@ -102,8 +102,8 @@
      "opened_at": "2026-12-20T01:04:18.803361+00:00",
      "cost_logged_usd": 1.89,
      "evidence": "live_trades.jsonl + live_order_recon.jsonl",
-     "closed_fraction": 0.0,
-     "at_risk_usd": 1.8882
+     "closed_fraction": 0.3337,
+     "at_risk_usd": 1.2582
     },
     {
      "event_id": "da9f6cf776a07cd7",
@@ -134,11 +134,11 @@
     }
    ],
    "open_positions_count": 3,
-   "open_stake_at_risk_usd": 4.7655,
+   "open_stake_at_risk_usd": 4.1355,
    "realized_pnl_today_usd": null,
-   "realized_pnl_booked_usd": -1.2123,
+   "realized_pnl_booked_usd": -1.7023,
    "loss_cap_usd": 10.0,
-   "loss_budget_left_usd": 4.0222,
+   "loss_budget_left_usd": 4.1622,
    "halted_by_daily_stop": false,
    "fills_today": [
     {
@@ -1308,6 +1308,25 @@
      "side": "Orlando",
      "pre_event": false,
      "evidence": "live_exits.jsonl"
+    },
+    {
+     "venue": "kalshi",
+     "exit_id": "cd7ee206cd3cfebf",
+     "position_id": "laptop:kalshi:4288a1ae2e1579d4",
+     "at": "2026-12-20T01:51:51.584545+00:00",
+     "mode": "swing",
+     "kind": "swing_exit",
+     "tier": "25to50",
+     "result": "exit_sent",
+     "state": "partial",
+     "filled_units": 2.0,
+     "net_proceeds_usd": 0.14,
+     "realized_pnl_usd": -0.49,
+     "mechanism": "v2_reduce_only_sell",
+     "market": "Los Angeles Kings @ Columbus Blue Jackets - h2h",
+     "side": "Columbus",
+     "pre_event": false,
+     "evidence": "live_exits.jsonl"
     }
    ],
    "settlements_today": [
@@ -2057,6 +2076,18 @@
     },
     {
      "venue": "kalshi",
+     "position_id": "laptop:kalshi:4288a1ae2e1579d4",
+     "kind": "exit",
+     "pnl_usd": -0.49,
+     "fee_usd": null,
+     "result": null,
+     "settled_at": null,
+     "market": "Los Angeles Kings @ Columbus Blue Jackets - h2h",
+     "side": "Columbus",
+     "evidence": "live_settlements.jsonl"
+    },
+    {
+     "venue": "kalshi",
      "position_id": "laptop:kalshi:72a36bd25b1946c0",
      "kind": "provisional_worst_case",
      "pnl_usd": -0.3546,
@@ -2083,8 +2114,8 @@
    "orders_today_by_state": {
     "FILLED": 17
    },
-   "last_successful_scan_at": "2026-12-20T01:45:49.258362Z",
-   "daemon_heartbeat_age_s": 67.8,
+   "last_successful_scan_at": "2026-12-20T01:50:53.376852Z",
+   "daemon_heartbeat_age_s": 68.1,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -2111,14 +2142,14 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-20T01:46:57.094326Z"
+    "cash_balance_usd": "2026-12-20T01:52:01.507383Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
    ],
    "cap_reset_active": false,
    "cap_reset_at_pt": null,
-   "open_at_risk_usd": 4.7655,
+   "open_at_risk_usd": 4.1355,
    "daemon_backoff_s": 0.0
   },
   "novig": {
@@ -2305,8 +2336,8 @@
    "orders_today_by_state": {
     "FILLED": 2
    },
-   "last_successful_scan_at": "2026-12-20T01:45:49.258362Z",
-   "daemon_heartbeat_age_s": 67.8,
+   "last_successful_scan_at": "2026-12-20T01:50:53.376852Z",
+   "daemon_heartbeat_age_s": 68.1,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -2333,7 +2364,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-20T01:46:57.094326Z"
+    "cash_balance_usd": "2026-12-20T01:52:01.507383Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
@@ -2348,8 +2379,8 @@
   "pt_date": "2026-12-19",
   "dedupe": "distinct game-sides (sport|game|market|side|point) per PT day; a game-side counts once under its best outcome; flag_rows/unique_flag_ids are raw (each fair refresh is a new flag id)",
   "pregame": {
-   "flag_rows": 285,
-   "unique_flag_ids": 285,
+   "flag_rows": 287,
+   "unique_flag_ids": 287,
    "game_sides": 59,
    "games": 59,
    "game_sides_entered": 3,
@@ -2364,8 +2395,8 @@
    "fair_unverified_rows": 7
   },
   "inplay": {
-   "flag_rows": 998,
-   "unique_flag_ids": 998,
+   "flag_rows": 1000,
+   "unique_flag_ids": 1000,
    "game_sides": 99,
    "games": 70,
    "game_sides_entered": 15,
