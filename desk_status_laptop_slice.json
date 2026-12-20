@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-20T19:59:54.627721Z",
+ "generated_at": "2026-12-20T20:06:56.816483Z",
  "pt_date": "2026-12-20",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -53,10 +53,10 @@
    "open_positions": [],
    "open_positions_count": 0,
    "open_stake_at_risk_usd": 0.0,
-   "realized_pnl_today_usd": -1.727,
-   "realized_pnl_booked_usd": -1.727,
+   "realized_pnl_today_usd": -1.7124,
+   "realized_pnl_booked_usd": -1.7124,
    "loss_cap_usd": 10.0,
-   "loss_budget_left_usd": 8.273,
+   "loss_budget_left_usd": 8.2876,
    "halted_by_daily_stop": false,
    "fills_today": [
     {
@@ -404,6 +404,30 @@
     },
     {
      "venue": "kalshi",
+     "position_id": "laptop:kalshi:d56aa18361d5a284",
+     "kind": "kalshi_fill_trueup",
+     "pnl_usd": 0.0054,
+     "fee_usd": null,
+     "result": null,
+     "settled_at": null,
+     "market": "Jacksonville Jaguars @ Houston Texans - h2h",
+     "side": "Houston",
+     "evidence": "live_settlements.jsonl"
+    },
+    {
+     "venue": "kalshi",
+     "position_id": "laptop:kalshi:d56aa18361d5a284",
+     "kind": "kalshi_fill_trueup",
+     "pnl_usd": 0.0092,
+     "fee_usd": null,
+     "result": null,
+     "settled_at": null,
+     "market": "Jacksonville Jaguars @ Houston Texans - h2h",
+     "side": "Houston",
+     "evidence": "live_settlements.jsonl"
+    },
+    {
+     "venue": "kalshi",
      "position_id": "laptop:kalshi:72a36bd25b1946c0",
      "kind": "provisional_worst_case",
      "pnl_usd": -0.3546,
@@ -430,8 +454,8 @@
    "orders_today_by_state": {
     "FILLED": 4
    },
-   "last_successful_scan_at": "2026-12-20T19:58:55.062570Z",
-   "daemon_heartbeat_age_s": 59.6,
+   "last_successful_scan_at": "2026-12-20T20:05:55.015138Z",
+   "daemon_heartbeat_age_s": 61.8,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -458,7 +482,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-20T19:59:54.627721Z"
+    "cash_balance_usd": "2026-12-20T20:06:56.816483Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -521,8 +545,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-20T19:58:55.062570Z",
-   "daemon_heartbeat_age_s": 59.6,
+   "last_successful_scan_at": "2026-12-20T20:05:55.015138Z",
+   "daemon_heartbeat_age_s": 61.8,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -549,7 +573,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-20T19:59:54.627721Z"
+    "cash_balance_usd": "2026-12-20T20:06:56.816483Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -562,13 +586,13 @@
   "pt_date": "2026-12-20",
   "dedupe": "distinct game-sides (sport|game|market|side|point) per PT day; a game-side counts once under its best outcome; flag_rows/unique_flag_ids are raw (each fair refresh is a new flag id)",
   "pregame": {
-   "flag_rows": 40,
-   "unique_flag_ids": 40,
-   "game_sides": 18,
-   "games": 18,
+   "flag_rows": 41,
+   "unique_flag_ids": 41,
+   "game_sides": 19,
+   "games": 19,
    "game_sides_entered": 0,
    "game_sides_by_best_status": {
-    "no_qualifying_ask": 18
+    "no_qualifying_ask": 19
    },
    "fair_unverified_rows": 2
   },
@@ -589,7 +613,7 @@
  "invariants": {
   "pause_entries_active": false,
   "pause_entries_note": "new entries blocked; exits and hedges stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-  "last_check_at": "2026-12-20T19:58:53.449193+00:00",
+  "last_check_at": "2026-12-20T20:05:53.518888+00:00",
   "last_check_ok": true,
   "checks": {
    "positions:kalshi": "ok",
