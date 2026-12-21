@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-21T04:06:56.525871Z",
+ "generated_at": "2026-12-21T04:11:56.531314Z",
  "pt_date": "2026-12-20",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -40,13 +40,13 @@
    "venue": "kalshi",
    "stale": false,
    "status": "ok",
-   "cash_balance_usd": 66.3205,
+   "cash_balance_usd": 61.3222,
    "cash_detail": {
     "shards_usd": {
-     "0": 56.6744,
+     "0": 45.8724,
      "1": 0.01,
      "2": 0.0,
-     "3": 9.6361
+     "3": 15.4398
     },
     "shard_note": "an order spends only its own shard's cash; the bot auto-transfers between shards of this account"
    },
@@ -750,8 +750,8 @@
    "orders_today_by_state": {
     "FILLED": 8
    },
-   "last_successful_scan_at": "2026-12-21T04:06:10.618341Z",
-   "daemon_heartbeat_age_s": 45.9,
+   "last_successful_scan_at": "2026-12-21T04:11:13.951100Z",
+   "daemon_heartbeat_age_s": 42.6,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -778,7 +778,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-21T04:06:56.525871Z"
+    "cash_balance_usd": "2026-12-21T04:11:56.531314Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -842,8 +842,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-21T04:06:10.618341Z",
-   "daemon_heartbeat_age_s": 45.9,
+   "last_successful_scan_at": "2026-12-21T04:11:13.951100Z",
+   "daemon_heartbeat_age_s": 42.6,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -867,7 +867,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-21T04:06:56.525871Z"
+    "cash_balance_usd": "2026-12-21T04:11:56.531314Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -916,11 +916,11 @@
  "invariants": {
   "pause_entries_active": false,
   "pause_entries_note": "new entries blocked; exits and hedges stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-  "last_check_at": "2026-12-21T04:06:09.555874+00:00",
-  "last_check_ok": true,
+  "last_check_at": "2026-12-21T04:11:12.820245+00:00",
+  "last_check_ok": null,
   "checks": {
-   "positions:kalshi": "ok",
-   "history:kalshi": "ok",
+   "positions:kalshi": "mismatch",
+   "history:kalshi": "mismatch",
    "positions:novig": "ok",
    "history:novig": "ok",
    "opposite_sides": "ok",
