@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-21T18:01:56.820848Z",
+ "generated_at": "2026-12-21T18:06:56.794882Z",
  "pt_date": "2026-12-21",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -62,8 +62,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-21T18:01:19.099623Z",
-   "daemon_heartbeat_age_s": 37.7,
+   "last_successful_scan_at": "2026-12-21T18:06:25.650799Z",
+   "daemon_heartbeat_age_s": 31.1,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -90,7 +90,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-21T18:01:56.820848Z"
+    "cash_balance_usd": "2026-12-21T18:06:56.794882Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -154,8 +154,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-21T18:01:19.099623Z",
-   "daemon_heartbeat_age_s": 37.7,
+   "last_successful_scan_at": "2026-12-21T18:06:25.650799Z",
+   "daemon_heartbeat_age_s": 31.1,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -179,7 +179,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-21T18:01:56.820848Z"
+    "cash_balance_usd": "2026-12-21T18:06:56.794882Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -199,13 +199,13 @@
   "pt_date": "2026-12-21",
   "dedupe": "distinct game-sides (sport|game|market|side|point) per PT day; a game-side counts once under its best outcome; flag_rows/unique_flag_ids are raw (each fair refresh is a new flag id)",
   "pregame": {
-   "flag_rows": 32,
-   "unique_flag_ids": 32,
-   "game_sides": 14,
-   "games": 14,
+   "flag_rows": 33,
+   "unique_flag_ids": 33,
+   "game_sides": 15,
+   "games": 15,
    "game_sides_entered": 0,
    "game_sides_by_best_status": {
-    "no_qualifying_ask": 14
+    "no_qualifying_ask": 15
    },
    "fair_unverified_rows": 0
   },
@@ -222,9 +222,9 @@
   }
  },
  "invariants": {
-  "pause_entries_active": true,
+  "pause_entries_active": false,
   "pause_entries_note": "new entries and hedge legs blocked (Kevin Dec 21); plain exits stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-  "last_check_at": "2026-12-21T18:01:18.131223+00:00",
+  "last_check_at": "2026-12-21T18:06:24.810826+00:00",
   "last_check_ok": true,
   "checks": {
    "positions:kalshi": "ok",
@@ -237,30 +237,6 @@
   },
   "mismatches": [],
   "last_alerts": [
-   {
-    "at": "2026-12-21T04:12:17.390741+00:00",
-    "event": "invariant_mismatch",
-    "mismatches": [
-     {
-      "check": "positions",
-      "kind": "untracked_venue_position",
-      "ledger_units": 0.0,
-      "market": "151540d36585",
-      "positions": [],
-      "venue": "kalshi",
-      "venue_units": 20.62
-     },
-     {
-      "at": "2026-12-21T04:10:57.130434Z",
-      "check": "history",
-      "kind": "venue_fill_not_in_log",
-      "order": "7c3eeaf752a7",
-      "venue": "kalshi"
-     }
-    ],
-    "n": 2,
-    "pause_entries_written": true
-   },
    {
     "at": "2026-12-21T04:45:59.051125+00:00",
     "event": "pause_webhook",
@@ -328,6 +304,13 @@
     ],
     "n": 2,
     "pause_entries_written": true
+   },
+   {
+    "at": "2026-12-21T18:04:25.338970+00:00",
+    "event": "pause_webhook",
+    "host": "laptop",
+    "sent": "cleared",
+    "status": 200
    }
   ]
  }
