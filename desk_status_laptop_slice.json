@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-21T05:06:56.616379Z",
+ "generated_at": "2026-12-21T05:11:56.600534Z",
  "pt_date": "2026-12-20",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -40,23 +40,51 @@
    "venue": "kalshi",
    "stale": false,
    "status": "ok",
-   "cash_balance_usd": 61.3222,
+   "cash_balance_usd": 60.4823,
    "cash_detail": {
     "shards_usd": {
      "0": 45.8724,
      "1": 0.01,
      "2": 0.0,
-     "3": 15.4398
+     "3": 14.5999
     },
     "shard_note": "an order spends only its own shard's cash; the bot auto-transfers between shards of this account"
    },
-   "open_positions": [],
-   "open_positions_count": 0,
-   "open_stake_at_risk_usd": 0.0,
-   "realized_pnl_today_usd": -1.3133,
+   "open_positions": [
+    {
+     "event_id": "5ef35d71735dd24c",
+     "side_id": "42bc34fce1228454",
+     "market_type": "h2h",
+     "event_id_fallback": true,
+     "mode_kind": "entry",
+     "venue": "kalshi",
+     "position_id": "laptop:kalshi:ed99f1fe637acccf",
+     "order_id": "01a29700-1a00-75bf-8c15-02e6f194213c",
+     "market": "Indiana Pacers @ Los Angeles Clippers - h2h",
+     "side": "IND",
+     "game": "Indiana Pacers @ Los Angeles Clippers",
+     "pre_event": false,
+     "commence_time": "2026-12-21T03:30:00+00:00",
+     "sport": "NBA",
+     "stake_usd": 0.8399,
+     "stake_basis": "all_in_incl_fee",
+     "entry_price": 0.83,
+     "fee_usd": 0.0099,
+     "fee_est_usd": null,
+     "fill_state": "FILLED",
+     "opened_at": "2026-12-21T05:08:14.353975+00:00",
+     "cost_logged_usd": 0.84,
+     "evidence": "live_trades.jsonl + live_order_recon.jsonl",
+     "closed_fraction": 0.0,
+     "at_risk_usd": 0.8399
+    }
+   ],
+   "open_positions_count": 1,
+   "open_stake_at_risk_usd": 0.8399,
+   "realized_pnl_today_usd": null,
    "realized_pnl_booked_usd": -1.3133,
    "loss_cap_usd": 10.0,
-   "loss_budget_left_usd": 8.6867,
+   "loss_budget_left_usd": 7.8468,
    "halted_by_daily_stop": false,
    "fills_today": [
     {
@@ -257,6 +285,31 @@
      "fill_state": "FILLED",
      "opened_at": "2026-12-20T21:41:12.047162+00:00",
      "cost_logged_usd": 1.95,
+     "evidence": "live_trades.jsonl + live_order_recon.jsonl"
+    },
+    {
+     "event_id": "5ef35d71735dd24c",
+     "side_id": "42bc34fce1228454",
+     "market_type": "h2h",
+     "event_id_fallback": true,
+     "mode_kind": "entry",
+     "venue": "kalshi",
+     "position_id": "laptop:kalshi:ed99f1fe637acccf",
+     "order_id": "01a29700-1a00-75bf-8c15-02e6f194213c",
+     "market": "Indiana Pacers @ Los Angeles Clippers - h2h",
+     "side": "IND",
+     "game": "Indiana Pacers @ Los Angeles Clippers",
+     "pre_event": false,
+     "commence_time": "2026-12-21T03:30:00+00:00",
+     "sport": "NBA",
+     "stake_usd": 0.8399,
+     "stake_basis": "all_in_incl_fee",
+     "entry_price": 0.83,
+     "fee_usd": 0.0099,
+     "fee_est_usd": null,
+     "fill_state": "FILLED",
+     "opened_at": "2026-12-21T05:08:14.353975+00:00",
+     "cost_logged_usd": 0.84,
      "evidence": "live_trades.jsonl + live_order_recon.jsonl"
     }
    ],
@@ -748,10 +801,10 @@
     }
    ],
    "orders_today_by_state": {
-    "FILLED": 8
+    "FILLED": 9
    },
-   "last_successful_scan_at": "2026-12-21T05:06:28.679773Z",
-   "daemon_heartbeat_age_s": 27.9,
+   "last_successful_scan_at": "2026-12-21T05:11:26.372510Z",
+   "daemon_heartbeat_age_s": 30.2,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -770,7 +823,7 @@
     "exits_today": "live_exits.jsonl (dry-run rows excluded)",
     "settlements_today": "live_settlements.jsonl",
     "orders_today_by_state": "live_trades.jsonl via cap_status",
-    "realized_pnl_today_usd": "same as realized_pnl_booked_usd (settlement booking verified, or no unsettled filled position)",
+    "realized_pnl_today_usd": "null: this venue's settlements are not booked by the live layer, so unsettled filled positions may be missing",
     "cash_balance_usd": "GET api.elections.kalshi.com/trade-api/v2/portfolio/balance balance_breakdown (read-only); sum of exchange shards",
     "last_successful_scan_at": "daemon_heartbeat.json last_cycle (backoff 0) else newest cycle/idle event in daemon.log",
     "armed": "LIVE_ARMED file (empty under KILL_STALE)",
@@ -778,12 +831,14 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-21T05:06:56.616379Z"
+    "cash_balance_usd": "2026-12-21T05:11:56.600534Z"
    },
-   "notes": [],
+   "notes": [
+    "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
+   ],
    "cap_reset_active": false,
    "cap_reset_at_pt": null,
-   "open_at_risk_usd": 0.0,
+   "open_at_risk_usd": 0.8399,
    "daemon_backoff_s": 0.0,
    "entries": "on"
   },
@@ -842,8 +897,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-21T05:06:28.679773Z",
-   "daemon_heartbeat_age_s": 27.9,
+   "last_successful_scan_at": "2026-12-21T05:11:26.372510Z",
+   "daemon_heartbeat_age_s": 30.2,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -867,7 +922,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-21T05:06:56.616379Z"
+    "cash_balance_usd": "2026-12-21T05:11:56.600534Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -916,7 +971,7 @@
  "invariants": {
   "pause_entries_active": false,
   "pause_entries_note": "new entries blocked; exits and hedges stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-  "last_check_at": "2026-12-21T05:06:27.743656+00:00",
+  "last_check_at": "2026-12-21T05:11:25.394593+00:00",
   "last_check_ok": true,
   "checks": {
    "positions:kalshi": "ok",
