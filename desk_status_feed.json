@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "feed_id": "desk_status_feed",
- "generated_at": "2026-12-22T23:40:57.081335Z",
+ "generated_at": "2026-12-22T23:41:44.958963Z",
  "pt_date": "2026-12-22",
  "public_url": "https://raw.githubusercontent.com/wyantkevin-cell/desk-status-feed/main/desk_status_feed.json",
  "read_only": true,
@@ -15,7 +15,7 @@
  "sources": {
   "box": {
    "generated_at": "2026-12-22T22:03:48.670019Z",
-   "age_s": 5828.4,
+   "age_s": 5876.3,
    "stale": true,
    "via": "desk_status_box_slice.json",
    "used_for": [],
@@ -24,12 +24,12 @@
    "note": "not read: every box venue is laptop-written (venue_writers); its age/stale flag cannot change any venue, signal or invariant field"
   },
   "laptop": {
-   "generated_at": "2026-12-22T23:40:57.081335Z",
+   "generated_at": "2026-12-22T23:41:44.958963Z",
    "age_s": 0.0,
    "stale": false
   },
   "laptop_boxhost": {
-   "generated_at": "2026-12-22T23:41:08.537513Z",
+   "generated_at": "2026-12-22T23:41:56.033494Z",
    "age_s": 0.0,
    "stale": false,
    "via": "stale_desk_boxhost/stale_line/data/desk_status_box_slice.json",
@@ -41,13 +41,13 @@
    "venue": "kalshi",
    "stale": false,
    "status": "ok",
-   "cash_balance_usd": 54.8784,
+   "cash_balance_usd": 55.2056,
    "cash_detail": {
     "shards_usd": {
      "0": 0.5868,
      "1": 3.8358,
      "2": 0.0,
-     "3": 50.4558
+     "3": 50.783
     },
     "shard_note": "an order spends only its own shard's cash; the bot auto-transfers between shards of this account"
    },
@@ -107,33 +107,6 @@
      "at_risk_usd": 0.9349
     },
     {
-     "event_id": "49877e4c45c1d05d",
-     "side_id": "efcfd55d8a7b5bbf",
-     "market_type": "h2h",
-     "event_id_fallback": true,
-     "mode_kind": "entry",
-     "venue": "kalshi",
-     "position_id": "laptop:kalshi:f8e4bb76ad62a816",
-     "order_id": "01a2a006-4458-790b-b454-be18897c23e6",
-     "market": "Northeastern Huskies vs California Golden Bears - h2h",
-     "side": "Northeastern Huskies",
-     "game": "Northeastern Huskies vs California Golden Bears",
-     "pre_event": false,
-     "commence_time": "2026-12-22T22:11:12.198016+00:00",
-     "sport": "NCAAB",
-     "stake_usd": 1.014,
-     "stake_basis": "all_in_incl_fee",
-     "entry_price": 0.2,
-     "fee_usd": 0.014,
-     "fee_est_usd": null,
-     "fill_state": "FILLED",
-     "opened_at": "2026-12-22T23:11:12.198016+00:00",
-     "cost_logged_usd": 1.06,
-     "evidence": "live_trades.jsonl + live_order_recon.jsonl",
-     "closed_fraction": 0.0,
-     "at_risk_usd": 1.014
-    },
-    {
      "event_id": "b9d2df419c7f249e",
      "side_id": "b9c8a2bdba851fa0",
      "market_type": "h2h",
@@ -161,10 +134,10 @@
      "at_risk_usd": 0.7902
     }
    ],
-   "open_positions_count": 4,
-   "open_stake_at_risk_usd": 3.5727,
+   "open_positions_count": 3,
+   "open_stake_at_risk_usd": 2.5587,
    "realized_pnl_today_usd": null,
-   "realized_pnl_booked_usd": -0.4239,
+   "realized_pnl_booked_usd": -1.1564,
    "loss_cap_usd": null,
    "loss_budget_left_usd": null,
    "halted_by_daily_stop": false,
@@ -774,6 +747,25 @@
      "side": "Rice Owls",
      "pre_event": false,
      "evidence": "live_exits.jsonl"
+    },
+    {
+     "venue": "kalshi",
+     "exit_id": "693881cbc25db87f",
+     "position_id": "laptop:kalshi:f8e4bb76ad62a816",
+     "at": "2026-12-22T23:41:43.949922+00:00",
+     "mode": "swing",
+     "kind": "swing_exit",
+     "tier": "forced_swing_v2_dec21",
+     "result": "exit_sent",
+     "state": "filled",
+     "filled_units": 5.0,
+     "net_proceeds_usd": 0.3275,
+     "realized_pnl_usd": -0.7325,
+     "mechanism": "v2_reduce_only_sell",
+     "market": "Northeastern Huskies vs California Golden Bears - h2h",
+     "side": "Northeastern Huskies",
+     "pre_event": false,
+     "evidence": "live_exits.jsonl"
     }
    ],
    "settlements_today": [
@@ -1088,14 +1080,26 @@
      "market": "Rice Owls vs Texas Southern Tigers - h2h",
      "side": "Rice Owls",
      "evidence": "live_settlements.jsonl"
+    },
+    {
+     "venue": "kalshi",
+     "position_id": "laptop:kalshi:f8e4bb76ad62a816",
+     "kind": "exit",
+     "pnl_usd": -0.7325,
+     "fee_usd": null,
+     "result": null,
+     "settled_at": null,
+     "market": "Northeastern Huskies vs California Golden Bears - h2h",
+     "side": "Northeastern Huskies",
+     "evidence": "live_settlements.jsonl"
     }
    ],
    "orders_today_by_state": {
     "FILLED": 12,
     "UNFILLED": 4
    },
-   "last_successful_scan_at": "2026-12-22T23:40:10.738764Z",
-   "daemon_heartbeat_age_s": 46.3,
+   "last_successful_scan_at": "2026-12-22T23:41:17.419614Z",
+   "daemon_heartbeat_age_s": 27.5,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -1122,18 +1126,18 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-22T23:40:57.081335Z"
+    "cash_balance_usd": "2026-12-22T23:41:44.958963Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
    ],
    "cap_reset_active": false,
    "cap_reset_at_pt": null,
-   "open_at_risk_usd": 3.5727,
+   "open_at_risk_usd": 2.5587,
    "daemon_backoff_s": 0.0,
    "entries": "on",
    "slice_age_s": 0.0,
-   "slice_generated_at": "2026-12-22T23:40:57.081335Z"
+   "slice_generated_at": "2026-12-22T23:41:44.958963Z"
   },
   "polymarket_us": {
    "venue": "polymarket_us",
@@ -1504,10 +1508,10 @@
     "UNFILLED": 1
    },
    "last_successful_scan_at": "2026-12-22T23:40:31.944207Z",
-   "daemon_heartbeat_age_s": 3.9,
+   "daemon_heartbeat_age_s": 21.4,
    "daemon_alive": true,
    "daemon_phase": "monitor",
-   "daemon_iteration_age_s": 30.4,
+   "daemon_iteration_age_s": 77.9,
    "daemon_loop_stalled": false,
    "last_loop_completed_at": "2026-12-22T23:40:31.944207+00:00",
    "kill_switch_active": false,
@@ -1537,7 +1541,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-22T23:41:08.537513Z"
+    "cash_balance_usd": "2026-12-22T23:41:56.033494Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
@@ -1546,7 +1550,7 @@
    "daemon_backoff_s": 0.0,
    "entries": "on",
    "slice_age_s": 0.0,
-   "slice_generated_at": "2026-12-22T23:41:08.537513Z",
+   "slice_generated_at": "2026-12-22T23:41:56.033494Z",
    "source": "laptop_boxhost",
    "writer": "laptop"
   },
@@ -1600,10 +1604,10 @@
    "settlements_today": [],
    "orders_today_by_state": {},
    "last_successful_scan_at": "2026-12-22T23:40:31.944207Z",
-   "daemon_heartbeat_age_s": 3.9,
+   "daemon_heartbeat_age_s": 21.4,
    "daemon_alive": true,
    "daemon_phase": "monitor",
-   "daemon_iteration_age_s": 30.4,
+   "daemon_iteration_age_s": 77.9,
    "daemon_loop_stalled": false,
    "last_loop_completed_at": "2026-12-22T23:40:31.944207+00:00",
    "kill_switch_active": false,
@@ -1630,7 +1634,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-22T23:41:08.537513Z"
+    "cash_balance_usd": "2026-12-22T23:41:56.033494Z"
    },
    "notes": [],
    "open_at_risk_usd": 2.0464,
@@ -1643,7 +1647,7 @@
     "swing"
    ],
    "slice_age_s": 0.0,
-   "slice_generated_at": "2026-12-22T23:41:08.537513Z",
+   "slice_generated_at": "2026-12-22T23:41:56.033494Z",
    "source": "laptop_boxhost",
    "writer": "laptop"
   },
@@ -1702,8 +1706,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-22T23:40:10.738764Z",
-   "daemon_heartbeat_age_s": 46.3,
+   "last_successful_scan_at": "2026-12-22T23:41:17.419614Z",
+   "daemon_heartbeat_age_s": 27.5,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -1727,7 +1731,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-22T23:40:57.081335Z"
+    "cash_balance_usd": "2026-12-22T23:41:44.958963Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -1742,7 +1746,7 @@
     "swing"
    ],
    "slice_age_s": 0.0,
-   "slice_generated_at": "2026-12-22T23:40:57.081335Z"
+   "slice_generated_at": "2026-12-22T23:41:44.958963Z"
   },
   "gemini": {
    "venue": "gemini",
@@ -1767,10 +1771,10 @@
    "settlements_today": [],
    "orders_today_by_state": {},
    "last_successful_scan_at": "2026-12-22T23:40:31.944207Z",
-   "daemon_heartbeat_age_s": 3.9,
+   "daemon_heartbeat_age_s": 21.4,
    "daemon_alive": true,
    "daemon_phase": "monitor",
-   "daemon_iteration_age_s": 30.4,
+   "daemon_iteration_age_s": 77.9,
    "daemon_loop_stalled": false,
    "last_loop_completed_at": "2026-12-22T23:40:31.944207+00:00",
    "kill_switch_active": false,
@@ -1797,7 +1801,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-22T23:41:08.537513Z"
+    "cash_balance_usd": "2026-12-22T23:41:56.033494Z"
    },
    "notes": [],
    "open_at_risk_usd": 0.0,
@@ -1810,24 +1814,24 @@
     "swing"
    ],
    "slice_age_s": 0.0,
-   "slice_generated_at": "2026-12-22T23:41:08.537513Z",
+   "slice_generated_at": "2026-12-22T23:41:56.033494Z",
    "source": "laptop_boxhost",
    "writer": "laptop"
   }
  },
  "totals": {
-  "cash_balance_usd": 194.3608,
-  "cash_balance_usd_known_venues_only": 194.3608,
-  "open_stake_at_risk_usd": 8.685,
-  "open_stake_at_risk_usd_known_venues_only": 8.685,
+  "cash_balance_usd": 194.688,
+  "cash_balance_usd_known_venues_only": 194.688,
+  "open_stake_at_risk_usd": 7.671,
+  "open_stake_at_risk_usd_known_venues_only": 7.671,
   "realized_pnl_today_usd": null,
   "realized_pnl_today_usd_known_venues_only": 0,
-  "open_positions": 8,
-  "open_positions_known_venues_only": 8,
+  "open_positions": 7,
+  "open_positions_known_venues_only": 7,
   "fills_today": 16,
   "fills_today_known_venues_only": 16,
-  "exits_today": 23,
-  "exits_today_known_venues_only": 23,
+  "exits_today": 24,
+  "exits_today_known_venues_only": 24,
   "loss_budget_left_usd_sum": null,
   "loss_budget_left_usd_min": null,
   "venues_reporting": [
@@ -2051,7 +2055,7 @@
   "laptop": {
    "pause_entries_active": false,
    "pause_entries_note": "new entries and hedge legs blocked (Kevin Dec 21); plain exits stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-   "last_check_at": "2026-12-22T23:40:09.353483+00:00",
+   "last_check_at": "2026-12-22T23:41:16.288067+00:00",
    "last_check_ok": true,
    "checks": {
     "positions:kalshi": "ok",
@@ -2840,16 +2844,16 @@
    "pt_date": "2026-12-22",
    "venues": {
     "kalshi": {
-     "realized_pnl_usd": -0.4239,
+     "realized_pnl_usd": -1.1564,
      "fees_usd": null,
-     "bot_pnl_usd": -0.4239,
+     "bot_pnl_usd": -1.1564,
      "manual_pnl_usd": 0.0,
      "unknown_pnl_usd": 0.0,
-     "n_rows": 26,
+     "n_rows": 27,
      "venue_recon": "unverified",
      "fees_basis": "settled_trades positions closed this PT day (entry + exit fees)",
-     "fees_unknown_n": 3,
-     "fees_positions_n": 8
+     "fees_unknown_n": 4,
+     "fees_positions_n": 9
     },
     "novig": null,
     "polymarket_us": {
@@ -2868,9 +2872,9 @@
     "gemini": null
    },
    "totals": {
-    "realized_pnl_usd": 0.3228,
+    "realized_pnl_usd": -0.4097,
     "fees_usd": null,
-    "bot_pnl_usd": 0.3228,
+    "bot_pnl_usd": -0.4097,
     "manual_pnl_usd": 0.0,
     "unknown_pnl_usd": 0.0
    },
@@ -2978,10 +2982,10 @@
    }
   },
   "exit_cost_5": {
-   "n_exits": 104,
+   "n_exits": 105,
    "weekly_fee_drag_by_venue": {
     "kalshi": {
-     "gross_usd": 62.3341,
+     "gross_usd": 62.6616,
      "fees_usd": 0.0,
      "fee_drag_pct": 0.0
     },
@@ -3210,9 +3214,9 @@
   "cash_drag_11": {
    "by_venue": {
     "kalshi": {
-     "cash_usd": 54.8784,
-     "open_at_risk_usd": 3.5727,
-     "utilization_pct": 6.11
+     "cash_usd": 55.2056,
+     "open_at_risk_usd": 2.5587,
+     "utilization_pct": 4.43
     },
     "polymarket_us": {
      "cash_usd": 90.0347,
@@ -12113,6 +12117,63 @@
   },
   {
    "date": "2026-12-22",
+   "game": "Northeastern Huskies vs California Golden Bears",
+   "event": "Northeastern Huskies vs California Golden Bears",
+   "event_id": null,
+   "sport": "basketball_ncaab",
+   "market": "h2h",
+   "market_id": "KXNCAAMBGAME-26DEC22NECAL-NE",
+   "side": "Northeastern Huskies",
+   "point": null,
+   "venue": "kalshi",
+   "leg": 1,
+   "entry_price": 0.2,
+   "stake": 1.014,
+   "exit_settle_price": null,
+   "exit_price": null,
+   "settle_price": null,
+   "settle_price_basis": null,
+   "close_kind": "exit",
+   "pnl_net_fees": -0.7325,
+   "fees": null,
+   "fees_legacy_sum": 0.0,
+   "entry_fee": 0.014,
+   "exit_fees": 0.0,
+   "fee_sources": [
+    "kalshi_fills_fee_cost"
+   ],
+   "clv_pp": null,
+   "exit_ts": "2026-12-22T23:41:43.949922Z",
+   "exit_price_basis": null,
+   "entry_fee_pp": 0.28,
+   "exit_fee_pp": 0.0,
+   "fee_pp_missing_reason": "a_fee_component_unknown_total_null",
+   "fees_pct_stake": null,
+   "close_ref_missing_reason": "inplay_entry_no_pregame_close",
+   "reference_book": null,
+   "close_ref_source": null,
+   "clv_ref_default": false,
+   "rule_hash": null,
+   "sample_tag": null,
+   "fair_at_entry": 0.0668,
+   "edge_pp": null,
+   "edge_frac": null,
+   "gate_tag": null,
+   "clv_kind": "pregame_close",
+   "hold_pnl_net": null,
+   "exit_vs_hold_diff": null,
+   "pick_hash": null,
+   "pick_logged_at": null,
+   "fill_ts": "2026-12-22T23:11:12.198016Z",
+   "close_ref_ts": null,
+   "fill_price_basis": "venue_avg_fill",
+   "owner": "bot",
+   "manual_touch": false,
+   "pos_ref": "f7f70c8dae68",
+   "n_ledger_rows": 1
+  },
+  {
+   "date": "2026-12-22",
    "game": "Coastal Carolina Chanticleers @ William & Mary Tribe",
    "event": "Coastal Carolina Chanticleers @ William & Mary Tribe",
    "event_id": "0a055cc3d38959534684e761e8ca917c",
@@ -12304,11 +12365,11 @@
     "kalshi": 5
    },
    "2026-12-22": {
-    "kalshi": 8,
+    "kalshi": 9,
     "polymarket_us": 2
    }
   },
-  "n": 156,
+  "n": 157,
   "excluded_counts": {
    "not_bot_live_trade": 2,
    "not_filled": 2,
@@ -12321,8 +12382,8 @@
   "start_pt": "2026-12-12",
   "by_venue": {
    "kalshi": {
-    "cum_bot_pnl_daily": 0.4225,
-    "cum_settled_trades": 0.4225,
+    "cum_bot_pnl_daily": -0.31,
+    "cum_settled_trades": -0.31,
     "unlisted_not_filled_ledger_pnl": 0,
     "diff": 0.0,
     "ties": true,
