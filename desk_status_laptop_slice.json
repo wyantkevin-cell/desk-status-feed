@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-22T17:13:57.163449Z",
+ "generated_at": "2026-12-22T17:14:03.803730Z",
  "pt_date": "2026-12-22",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -40,13 +40,13 @@
    "venue": "kalshi",
    "stale": false,
    "status": "ok",
-   "cash_balance_usd": 56.6731,
+   "cash_balance_usd": 57.5782,
    "cash_detail": {
     "shards_usd": {
      "0": 0.5868,
      "1": 3.8358,
      "2": 0.0,
-     "3": 52.2505
+     "3": 53.1556
     },
     "shard_note": "an order spends only its own shard's cash; the bot auto-transfers between shards of this account"
    },
@@ -79,33 +79,6 @@
      "at_risk_usd": 0.8336
     },
     {
-     "event_id": "7c88d5fa4e6ee17b",
-     "side_id": "5cfb8ebbdb398b29",
-     "market_type": "h2h",
-     "event_id_fallback": false,
-     "mode_kind": "entry",
-     "venue": "kalshi",
-     "position_id": "laptop:kalshi:d43ea34978f1bc1a",
-     "order_id": "01a29e11-6998-7c74-a32d-c24f38b16324",
-     "market": "Coastal Carolina Chanticleers @ William & Mary Tribe - h2h",
-     "side": "Coastal Carolina",
-     "game": "Coastal Carolina Chanticleers @ William & Mary Tribe",
-     "pre_event": false,
-     "commence_time": "2026-12-22T17:00:00Z",
-     "sport": "NCAAB",
-     "stake_usd": 0.8205,
-     "stake_basis": "all_in_incl_fee",
-     "entry_price": 0.26,
-     "fee_usd": 0.0405,
-     "fee_est_usd": null,
-     "fill_state": "FILLED",
-     "opened_at": "2026-12-22T14:04:25.192948+00:00",
-     "cost_logged_usd": 0.83,
-     "evidence": "live_trades.jsonl + live_order_recon.jsonl",
-     "closed_fraction": 0.3333,
-     "at_risk_usd": 0.547
-    },
-    {
      "event_id": "8301cf48f65a2013",
      "side_id": "34aa757d4fedb453",
      "market_type": "h2h",
@@ -133,10 +106,10 @@
      "at_risk_usd": 0.8399
     }
    ],
-   "open_positions_count": 3,
-   "open_stake_at_risk_usd": 2.2205,
+   "open_positions_count": 2,
+   "open_stake_at_risk_usd": 1.6735,
    "realized_pnl_today_usd": null,
-   "realized_pnl_booked_usd": 0.0165,
+   "realized_pnl_booked_usd": 0.3695,
    "loss_cap_usd": null,
    "loss_budget_left_usd": null,
    "halted_by_daily_stop": false,
@@ -236,6 +209,25 @@
      "side": "Coastal Carolina",
      "pre_event": false,
      "evidence": "live_exits.jsonl"
+    },
+    {
+     "venue": "kalshi",
+     "exit_id": "7d2d732e405455fc",
+     "position_id": "laptop:kalshi:d43ea34978f1bc1a",
+     "at": "2026-12-22T17:13:56.667013+00:00",
+     "mode": "swing",
+     "kind": "swing_exit",
+     "tier": "25to50",
+     "result": "exit_sent",
+     "state": "filled",
+     "filled_units": 2.0,
+     "net_proceeds_usd": 0.9,
+     "realized_pnl_usd": 0.353,
+     "mechanism": "v2_reduce_only_sell",
+     "market": "Coastal Carolina Chanticleers @ William & Mary Tribe - h2h",
+     "side": "Coastal Carolina",
+     "pre_event": false,
+     "evidence": "live_exits.jsonl"
     }
    ],
    "settlements_today": [
@@ -250,13 +242,25 @@
      "market": "Coastal Carolina Chanticleers @ William & Mary Tribe - h2h",
      "side": "Coastal Carolina",
      "evidence": "live_settlements.jsonl"
+    },
+    {
+     "venue": "kalshi",
+     "position_id": "laptop:kalshi:d43ea34978f1bc1a",
+     "kind": "exit",
+     "pnl_usd": 0.353,
+     "fee_usd": null,
+     "result": null,
+     "settled_at": null,
+     "market": "Coastal Carolina Chanticleers @ William & Mary Tribe - h2h",
+     "side": "Coastal Carolina",
+     "evidence": "live_settlements.jsonl"
     }
    ],
    "orders_today_by_state": {
     "FILLED": 3
    },
    "last_successful_scan_at": "2026-12-22T17:12:57.290782Z",
-   "daemon_heartbeat_age_s": 59.9,
+   "daemon_heartbeat_age_s": 66.5,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -283,14 +287,14 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-22T17:13:57.163449Z"
+    "cash_balance_usd": "2026-12-22T17:14:03.803730Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
    ],
    "cap_reset_active": false,
    "cap_reset_at_pt": null,
-   "open_at_risk_usd": 2.2205,
+   "open_at_risk_usd": 1.6735,
    "daemon_backoff_s": 0.0,
    "entries": "on"
   },
@@ -350,7 +354,7 @@
    "settlements_today": [],
    "orders_today_by_state": {},
    "last_successful_scan_at": "2026-12-22T17:12:57.290782Z",
-   "daemon_heartbeat_age_s": 59.9,
+   "daemon_heartbeat_age_s": 66.5,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -374,7 +378,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-22T17:13:57.163449Z"
+    "cash_balance_usd": "2026-12-22T17:14:03.803730Z"
    },
    "notes": [],
    "cap_reset_active": false,
