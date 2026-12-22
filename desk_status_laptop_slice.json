@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-22T04:38:56.517495Z",
+ "generated_at": "2026-12-22T04:39:56.522976Z",
  "pt_date": "2026-12-21",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -394,8 +394,8 @@
     "FILLED": 5,
     "UNFILLED": 2
    },
-   "last_successful_scan_at": "2026-12-22T04:38:26.380284Z",
-   "daemon_heartbeat_age_s": 30.1,
+   "last_successful_scan_at": "2026-12-22T04:39:30.086446Z",
+   "daemon_heartbeat_age_s": 26.4,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -422,7 +422,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-22T04:38:56.517495Z"
+    "cash_balance_usd": "2026-12-22T04:39:56.522976Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -486,8 +486,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-22T04:38:26.380284Z",
-   "daemon_heartbeat_age_s": 30.1,
+   "last_successful_scan_at": "2026-12-22T04:39:30.086446Z",
+   "daemon_heartbeat_age_s": 26.4,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -511,7 +511,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-22T04:38:56.517495Z"
+    "cash_balance_usd": "2026-12-22T04:39:56.522976Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -557,10 +557,10 @@
   }
  },
  "invariants": {
-  "pause_entries_active": false,
+  "pause_entries_active": true,
   "pause_entries_note": "new entries and hedge legs blocked (Kevin Dec 21); plain exits stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-  "last_check_at": "2026-12-22T04:38:25.529892+00:00",
-  "last_check_ok": null,
+  "last_check_at": "2026-12-22T04:39:28.644859+00:00",
+  "last_check_ok": false,
   "checks": {
    "positions:kalshi": "mismatch",
    "history:kalshi": "mismatch",
@@ -570,69 +570,25 @@
    "stakes": "ok",
    "worst_case": "ok"
   },
-  "mismatches": [],
+  "mismatches": [
+   {
+    "check": "positions",
+    "venue": "kalshi",
+    "market": "97bc6e456066",
+    "ledger_units": 0.0,
+    "venue_units": 52.08,
+    "positions": [],
+    "kind": "untracked_venue_position"
+   },
+   {
+    "check": "history",
+    "venue": "kalshi",
+    "kind": "venue_fill_not_in_log",
+    "order": "54a8b6725a40",
+    "at": "2026-12-22T04:37:58.147962Z"
+   }
+  ],
   "last_alerts": [
-   {
-    "action": "verify venue vs ledger, then clear stale_line/PAUSE_ENTRIES by hand",
-    "at": "2026-12-21T19:21:43.151972+00:00",
-    "event": "pause_entries_alert",
-    "host": "laptop",
-    "mismatches": [
-     {
-      "check": "positions",
-      "kind": "untracked_venue_position",
-      "ledger_units": 0.0,
-      "market": "dd677dd15a9c",
-      "order": null,
-      "venue": "kalshi",
-      "venue_units": 20.0
-     },
-     {
-      "check": "history",
-      "kind": "venue_fill_not_in_log",
-      "ledger_units": null,
-      "market": null,
-      "order": "2e663bee45e0",
-      "venue": "kalshi",
-      "venue_units": null
-     }
-    ],
-    "n": 2,
-    "notify": "kevin",
-    "priority": true,
-    "wake": "chief_of_staff"
-   },
-   {
-    "at": "2026-12-21T19:21:43.706733+00:00",
-    "event": "pause_webhook",
-    "host": "laptop",
-    "sent": "tripped",
-    "status": 200
-   },
-   {
-    "at": "2026-12-21T19:21:43.151972+00:00",
-    "event": "invariant_mismatch",
-    "mismatches": [
-     {
-      "check": "positions",
-      "kind": "untracked_venue_position",
-      "ledger_units": 0.0,
-      "market": "dd677dd15a9c",
-      "positions": [],
-      "venue": "kalshi",
-      "venue_units": 20.0
-     },
-     {
-      "at": "2026-12-21T19:20:39.758582Z",
-      "check": "history",
-      "kind": "venue_fill_not_in_log",
-      "order": "2e663bee45e0",
-      "venue": "kalshi"
-     }
-    ],
-    "n": 2,
-    "pause_entries_written": true
-   },
    {
     "at": "2026-12-21T19:22:42.069216+00:00",
     "event": "invariant_mismatch",
@@ -700,6 +656,67 @@
     "host": "laptop",
     "sent": "cleared",
     "status": 200
+   },
+   {
+    "action": "verify venue vs ledger, then clear stale_line/PAUSE_ENTRIES by hand",
+    "at": "2026-12-22T04:39:28.644859+00:00",
+    "event": "pause_entries_alert",
+    "host": "laptop",
+    "mismatches": [
+     {
+      "check": "positions",
+      "kind": "untracked_venue_position",
+      "ledger_units": 0.0,
+      "market": "97bc6e456066",
+      "order": null,
+      "venue": "kalshi",
+      "venue_units": 52.08
+     },
+     {
+      "check": "history",
+      "kind": "venue_fill_not_in_log",
+      "ledger_units": null,
+      "market": null,
+      "order": "54a8b6725a40",
+      "venue": "kalshi",
+      "venue_units": null
+     }
+    ],
+    "n": 2,
+    "notify": "kevin",
+    "priority": true,
+    "wake": "chief_of_staff"
+   },
+   {
+    "at": "2026-12-22T04:39:29.177896+00:00",
+    "event": "pause_webhook",
+    "host": "laptop",
+    "sent": "tripped",
+    "status": 200
+   },
+   {
+    "at": "2026-12-22T04:39:28.644859+00:00",
+    "event": "invariant_mismatch",
+    "mismatches": [
+     {
+      "check": "positions",
+      "kind": "untracked_venue_position",
+      "ledger_units": 0.0,
+      "market": "97bc6e456066",
+      "positions": [],
+      "venue": "kalshi",
+      "venue_units": 52.08
+     },
+     {
+      "at": "2026-12-22T04:37:58.147962Z",
+      "check": "history",
+      "kind": "venue_fill_not_in_log",
+      "order": "54a8b6725a40",
+      "venue": "kalshi"
+     }
+    ],
+    "n": 2,
+    "pause_entries_written": true
    }
   ]
  }
