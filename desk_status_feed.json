@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "feed_id": "desk_status_feed",
- "generated_at": "2026-12-22T16:59:56.957699Z",
+ "generated_at": "2026-12-22T17:01:56.956963Z",
  "pt_date": "2026-12-22",
  "public_url": "https://raw.githubusercontent.com/wyantkevin-cell/desk-status-feed/main/desk_status_feed.json",
  "read_only": true,
@@ -15,7 +15,7 @@
  "sources": {
   "box": {
    "generated_at": "2026-12-22T16:56:19.853282Z",
-   "age_s": 217.1,
+   "age_s": 337.1,
    "stale": false,
    "via": "desk_status_box_slice.json",
    "used_for": [],
@@ -24,12 +24,12 @@
    "note": "not read: every box venue is laptop-written (venue_writers); its age/stale flag cannot change any venue, signal or invariant field"
   },
   "laptop": {
-   "generated_at": "2026-12-22T16:59:56.957699Z",
+   "generated_at": "2026-12-22T17:01:56.956963Z",
    "age_s": 0.0,
    "stale": false
   },
   "laptop_boxhost": {
-   "generated_at": "2026-12-22T17:00:08.280455Z",
+   "generated_at": "2026-12-22T17:02:07.329602Z",
    "age_s": 0.0,
    "stale": false,
    "via": "stale_desk_boxhost/stale_line/data/desk_status_box_slice.json",
@@ -88,11 +88,11 @@
      "venue": "kalshi",
      "position_id": "laptop:kalshi:d43ea34978f1bc1a",
      "order_id": "01a29e11-6998-7c74-a32d-c24f38b16324",
-     "market": "NCAAB h2h #650dad (pre-event)",
-     "side": "pre-event",
-     "game": null,
-     "pre_event": true,
-     "commence_time": null,
+     "market": "Coastal Carolina Chanticleers @ William & Mary Tribe - h2h",
+     "side": "Coastal Carolina",
+     "game": "Coastal Carolina Chanticleers @ William & Mary Tribe",
+     "pre_event": false,
+     "commence_time": "2026-12-22T17:00:00Z",
      "sport": "NCAAB",
      "stake_usd": 0.8205,
      "stake_basis": "all_in_incl_fee",
@@ -109,7 +109,7 @@
    ],
    "open_positions_count": 2,
    "open_stake_at_risk_usd": 1.6541,
-   "realized_pnl_today_usd": 0,
+   "realized_pnl_today_usd": null,
    "realized_pnl_booked_usd": 0,
    "loss_cap_usd": null,
    "loss_budget_left_usd": null,
@@ -149,11 +149,11 @@
      "venue": "kalshi",
      "position_id": "laptop:kalshi:d43ea34978f1bc1a",
      "order_id": "01a29e11-6998-7c74-a32d-c24f38b16324",
-     "market": "NCAAB h2h #650dad (pre-event)",
-     "side": "pre-event",
-     "game": null,
-     "pre_event": true,
-     "commence_time": null,
+     "market": "Coastal Carolina Chanticleers @ William & Mary Tribe - h2h",
+     "side": "Coastal Carolina",
+     "game": "Coastal Carolina Chanticleers @ William & Mary Tribe",
+     "pre_event": false,
+     "commence_time": "2026-12-22T17:00:00Z",
      "sport": "NCAAB",
      "stake_usd": 0.8205,
      "stake_basis": "all_in_incl_fee",
@@ -171,8 +171,8 @@
    "orders_today_by_state": {
     "FILLED": 2
    },
-   "last_successful_scan_at": "2026-12-22T16:59:49.841967Z",
-   "daemon_heartbeat_age_s": 7.1,
+   "last_successful_scan_at": "2026-12-22T17:01:51.928372Z",
+   "daemon_heartbeat_age_s": 5.0,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -191,7 +191,7 @@
     "exits_today": "live_exits.jsonl (dry-run rows excluded)",
     "settlements_today": "live_settlements.jsonl",
     "orders_today_by_state": "live_trades.jsonl via cap_status",
-    "realized_pnl_today_usd": "same as realized_pnl_booked_usd (settlement booking verified, or no unsettled filled position)",
+    "realized_pnl_today_usd": "null: this venue's settlements are not booked by the live layer, so unsettled filled positions may be missing",
     "cash_balance_usd": "GET api.elections.kalshi.com/trade-api/v2/portfolio/balance balance_breakdown (read-only); sum of exchange shards",
     "last_successful_scan_at": "daemon_heartbeat.json last_cycle (backoff 0) else newest cycle/idle event in daemon.log",
     "armed": "LIVE_ARMED file (empty under KILL_STALE)",
@@ -199,16 +199,18 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-22T16:59:56.957699Z"
+    "cash_balance_usd": "2026-12-22T17:01:56.956963Z"
    },
-   "notes": [],
+   "notes": [
+    "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
+   ],
    "cap_reset_active": false,
    "cap_reset_at_pt": null,
    "open_at_risk_usd": 1.6541,
    "daemon_backoff_s": 0.0,
    "entries": "on",
    "slice_age_s": 0.0,
-   "slice_generated_at": "2026-12-22T16:59:56.957699Z"
+   "slice_generated_at": "2026-12-22T17:01:56.956963Z"
   },
   "polymarket_us": {
    "venue": "polymarket_us",
@@ -396,13 +398,13 @@
    "orders_today_by_state": {
     "PARTIAL": 3
    },
-   "last_successful_scan_at": "2026-12-22T16:58:22.355203Z",
-   "daemon_heartbeat_age_s": 10.2,
+   "last_successful_scan_at": "2026-12-22T17:00:22.448039Z",
+   "daemon_heartbeat_age_s": 9.2,
    "daemon_alive": true,
    "daemon_phase": "monitor",
-   "daemon_iteration_age_s": 99.6,
+   "daemon_iteration_age_s": 98.4,
    "daemon_loop_stalled": false,
-   "last_loop_completed_at": "2026-12-22T16:58:22.355203+00:00",
+   "last_loop_completed_at": "2026-12-22T17:00:22.448039+00:00",
    "kill_switch_active": false,
    "armed": true,
    "armed_configured": true,
@@ -430,7 +432,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-22T17:00:08.280455Z"
+    "cash_balance_usd": "2026-12-22T17:02:07.329602Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
@@ -439,7 +441,7 @@
    "daemon_backoff_s": 0.0,
    "entries": "on",
    "slice_age_s": 0.0,
-   "slice_generated_at": "2026-12-22T17:00:08.280455Z",
+   "slice_generated_at": "2026-12-22T17:02:07.329602Z",
    "source": "laptop_boxhost",
    "writer": "laptop"
   },
@@ -492,13 +494,13 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-22T16:58:22.355203Z",
-   "daemon_heartbeat_age_s": 10.2,
+   "last_successful_scan_at": "2026-12-22T17:00:22.448039Z",
+   "daemon_heartbeat_age_s": 9.2,
    "daemon_alive": true,
    "daemon_phase": "monitor",
-   "daemon_iteration_age_s": 99.6,
+   "daemon_iteration_age_s": 98.4,
    "daemon_loop_stalled": false,
-   "last_loop_completed_at": "2026-12-22T16:58:22.355203+00:00",
+   "last_loop_completed_at": "2026-12-22T17:00:22.448039+00:00",
    "kill_switch_active": false,
    "armed": false,
    "armed_configured": false,
@@ -523,7 +525,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-22T17:00:08.280455Z"
+    "cash_balance_usd": "2026-12-22T17:02:07.329602Z"
    },
    "notes": [],
    "open_at_risk_usd": 2.0464,
@@ -536,7 +538,7 @@
     "swing"
    ],
    "slice_age_s": 0.0,
-   "slice_generated_at": "2026-12-22T17:00:08.280455Z",
+   "slice_generated_at": "2026-12-22T17:02:07.329602Z",
    "source": "laptop_boxhost",
    "writer": "laptop"
   },
@@ -595,8 +597,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-22T16:59:49.841967Z",
-   "daemon_heartbeat_age_s": 7.1,
+   "last_successful_scan_at": "2026-12-22T17:01:51.928372Z",
+   "daemon_heartbeat_age_s": 5.0,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -620,7 +622,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-22T16:59:56.957699Z"
+    "cash_balance_usd": "2026-12-22T17:01:56.956963Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -635,7 +637,7 @@
     "swing"
    ],
    "slice_age_s": 0.0,
-   "slice_generated_at": "2026-12-22T16:59:56.957699Z"
+   "slice_generated_at": "2026-12-22T17:01:56.956963Z"
   },
   "gemini": {
    "venue": "gemini",
@@ -659,13 +661,13 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-22T16:58:22.355203Z",
-   "daemon_heartbeat_age_s": 10.2,
+   "last_successful_scan_at": "2026-12-22T17:00:22.448039Z",
+   "daemon_heartbeat_age_s": 9.2,
    "daemon_alive": true,
    "daemon_phase": "monitor",
-   "daemon_iteration_age_s": 99.6,
+   "daemon_iteration_age_s": 98.4,
    "daemon_loop_stalled": false,
-   "last_loop_completed_at": "2026-12-22T16:58:22.355203+00:00",
+   "last_loop_completed_at": "2026-12-22T17:00:22.448039+00:00",
    "kill_switch_active": false,
    "armed": false,
    "armed_configured": false,
@@ -690,7 +692,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-22T17:00:08.280455Z"
+    "cash_balance_usd": "2026-12-22T17:02:07.329602Z"
    },
    "notes": [],
    "open_at_risk_usd": 0.0,
@@ -703,7 +705,7 @@
     "swing"
    ],
    "slice_age_s": 0.0,
-   "slice_generated_at": "2026-12-22T17:00:08.280455Z",
+   "slice_generated_at": "2026-12-22T17:02:07.329602Z",
    "source": "laptop_boxhost",
    "writer": "laptop"
   }
@@ -813,7 +815,7 @@
   "box": {
    "pause_entries_active": false,
    "pause_entries_note": "new entries and hedge legs blocked (Kevin Dec 21); plain exits stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-   "last_check_at": "2026-12-22T16:58:28.630849+00:00",
+   "last_check_at": "2026-12-22T17:00:28.938378+00:00",
    "last_check_ok": true,
    "checks": {
     "positions:polymarket_us": "ok",
@@ -935,7 +937,7 @@
   "laptop": {
    "pause_entries_active": false,
    "pause_entries_note": "new entries and hedge legs blocked (Kevin Dec 21); plain exits stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-   "last_check_at": "2026-12-22T16:59:48.868020+00:00",
+   "last_check_at": "2026-12-22T17:01:50.993926+00:00",
    "last_check_ok": true,
    "checks": {
     "positions:kalshi": "ok",
@@ -1855,8 +1857,8 @@
     "bucket": "0-60m"
    },
    {
-    "n": 7,
-    "mean_pp": -2.9331,
+    "n": 8,
+    "mean_pp": -2.9579,
     "reference_book": "pinnacle",
     "bucket": "1-3h"
    },
@@ -1932,6 +1934,15 @@
     "pause_candidate": false
    },
    {
+    "n": 1,
+    "mean_pp": -3.131,
+    "reference_book": "pinnacle",
+    "venue": "kalshi",
+    "market": "h2h",
+    "price_band": "25-40c",
+    "pause_candidate": false
+   },
+   {
     "n": 9,
     "mean_pp": 0.2299,
     "reference_book": "pinnacle",
@@ -1987,9 +1998,9 @@
    }
   ],
   "close_capture_completeness_9": {
-   "pregame_fills_started": 75,
-   "with_graded_close": 39,
-   "completeness_pct": 52.0
+   "pregame_fills_started": 77,
+   "with_graded_close": 40,
+   "completeness_pct": 51.9
   },
   "promo_expiry_10": [
    {
