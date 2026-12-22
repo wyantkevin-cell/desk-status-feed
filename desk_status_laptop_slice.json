@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-22T19:55:37.679335Z",
+ "generated_at": "2026-12-22T19:56:56.701958Z",
  "pt_date": "2026-12-22",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -81,8 +81,8 @@
    ],
    "open_positions_count": 1,
    "open_stake_at_risk_usd": 0.8336,
-   "realized_pnl_today_usd": -0.4315,
-   "realized_pnl_booked_usd": -0.4315,
+   "realized_pnl_today_usd": -0.4239,
+   "realized_pnl_booked_usd": -0.4239,
    "loss_cap_usd": null,
    "loss_budget_left_usd": null,
    "halted_by_daily_stop": false,
@@ -919,13 +919,25 @@
      "market": "Rice Owls vs Texas Southern Tigers - h2h",
      "side": "Rice Owls",
      "evidence": "live_settlements.jsonl"
+    },
+    {
+     "venue": "kalshi",
+     "position_id": "laptop:kalshi:18a45204f165568f",
+     "kind": "kalshi_fill_trueup",
+     "pnl_usd": 0.0076,
+     "fee_usd": null,
+     "result": null,
+     "settled_at": null,
+     "market": "Rice Owls vs Texas Southern Tigers - h2h",
+     "side": "Rice Owls",
+     "evidence": "live_settlements.jsonl"
     }
    ],
    "orders_today_by_state": {
     "FILLED": 9
    },
-   "last_successful_scan_at": "2026-12-22T19:55:11.012774Z",
-   "daemon_heartbeat_age_s": 26.7,
+   "last_successful_scan_at": "2026-12-22T19:56:07.212575Z",
+   "daemon_heartbeat_age_s": 49.5,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -952,7 +964,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-22T19:55:37.679335Z"
+    "cash_balance_usd": "2026-12-22T19:56:56.701958Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -1016,8 +1028,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-22T19:55:11.012774Z",
-   "daemon_heartbeat_age_s": 26.7,
+   "last_successful_scan_at": "2026-12-22T19:56:07.212575Z",
+   "daemon_heartbeat_age_s": 49.5,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -1041,7 +1053,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-22T19:55:37.679335Z"
+    "cash_balance_usd": "2026-12-22T19:56:56.701958Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -1091,11 +1103,11 @@
  "invariants": {
   "pause_entries_active": false,
   "pause_entries_note": "new entries and hedge legs blocked (Kevin Dec 21); plain exits stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-  "last_check_at": "2026-12-22T19:55:09.731912+00:00",
-  "last_check_ok": null,
+  "last_check_at": "2026-12-22T19:56:05.876389+00:00",
+  "last_check_ok": true,
   "checks": {
-   "positions:kalshi": "mismatch",
-   "history:kalshi": "mismatch",
+   "positions:kalshi": "ok",
+   "history:kalshi": "ok",
    "positions:novig": "ok",
    "history:novig": "ok",
    "opposite_sides": "ok",
