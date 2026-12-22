@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-22T17:33:57.792893Z",
+ "generated_at": "2026-12-22T17:36:44.792406Z",
  "pt_date": "2026-12-22",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -40,13 +40,13 @@
    "venue": "kalshi",
    "stale": false,
    "status": "ok",
-   "cash_balance_usd": 57.5777,
+   "cash_balance_usd": 56.9609,
    "cash_detail": {
     "shards_usd": {
      "0": 0.5868,
      "1": 3.8358,
      "2": 0.0,
-     "3": 53.1551
+     "3": 52.5383
     },
     "shard_note": "an order spends only its own shard's cash; the bot auto-transfers between shards of this account"
    },
@@ -104,10 +104,37 @@
      "evidence": "live_trades.jsonl + live_order_recon.jsonl",
      "closed_fraction": 0.0,
      "at_risk_usd": 0.75
+    },
+    {
+     "event_id": "898b946c0a657047",
+     "side_id": "e18485a8dde82ab0",
+     "market_type": "h2h",
+     "event_id_fallback": true,
+     "mode_kind": "entry",
+     "venue": "kalshi",
+     "position_id": "laptop:kalshi:4da2edfe01bd74b6",
+     "order_id": "01a29ed2-d538-7a47-a3a7-004916fbea62",
+     "market": "William & Mary Tribe vs Coastal Carolina Chanticleers - h2h",
+     "side": "William & Mary Tribe",
+     "game": "William & Mary Tribe vs Coastal Carolina Chanticleers",
+     "pre_event": false,
+     "commence_time": "2026-12-22T16:35:44.502552+00:00",
+     "sport": "NCAAB",
+     "stake_usd": 0.62,
+     "stake_basis": "all_in_incl_fee",
+     "entry_price": 0.6,
+     "fee_usd": null,
+     "fee_est_usd": null,
+     "fill_state": "FILLED",
+     "opened_at": "2026-12-22T17:35:44.502552+00:00",
+     "cost_logged_usd": 0.62,
+     "evidence": "live_trades.jsonl + live_order_recon.jsonl",
+     "closed_fraction": 0.0,
+     "at_risk_usd": 0.62
     }
    ],
-   "open_positions_count": 2,
-   "open_stake_at_risk_usd": 1.5836,
+   "open_positions_count": 3,
+   "open_stake_at_risk_usd": 2.2036,
    "realized_pnl_today_usd": null,
    "realized_pnl_booked_usd": 0.2815,
    "loss_cap_usd": null,
@@ -237,6 +264,31 @@
      "fill_state": "FILLED",
      "opened_at": "2026-12-22T17:18:36.459237+00:00",
      "cost_logged_usd": 0.75,
+     "evidence": "live_trades.jsonl + live_order_recon.jsonl"
+    },
+    {
+     "event_id": "898b946c0a657047",
+     "side_id": "e18485a8dde82ab0",
+     "market_type": "h2h",
+     "event_id_fallback": true,
+     "mode_kind": "entry",
+     "venue": "kalshi",
+     "position_id": "laptop:kalshi:4da2edfe01bd74b6",
+     "order_id": "01a29ed2-d538-7a47-a3a7-004916fbea62",
+     "market": "William & Mary Tribe vs Coastal Carolina Chanticleers - h2h",
+     "side": "William & Mary Tribe",
+     "game": "William & Mary Tribe vs Coastal Carolina Chanticleers",
+     "pre_event": false,
+     "commence_time": "2026-12-22T16:35:44.502552+00:00",
+     "sport": "NCAAB",
+     "stake_usd": 0.62,
+     "stake_basis": "all_in_incl_fee",
+     "entry_price": 0.6,
+     "fee_usd": null,
+     "fee_est_usd": null,
+     "fill_state": "FILLED",
+     "opened_at": "2026-12-22T17:35:44.502552+00:00",
+     "cost_logged_usd": 0.62,
      "evidence": "live_trades.jsonl + live_order_recon.jsonl"
     }
    ],
@@ -429,10 +481,10 @@
     }
    ],
    "orders_today_by_state": {
-    "FILLED": 5
+    "FILLED": 6
    },
-   "last_successful_scan_at": "2026-12-22T17:33:16.138404Z",
-   "daemon_heartbeat_age_s": 41.7,
+   "last_successful_scan_at": "2026-12-22T17:36:18.285680Z",
+   "daemon_heartbeat_age_s": 26.5,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -459,14 +511,14 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-22T17:33:57.792893Z"
+    "cash_balance_usd": "2026-12-22T17:36:44.792406Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
    ],
    "cap_reset_active": false,
    "cap_reset_at_pt": null,
-   "open_at_risk_usd": 1.5836,
+   "open_at_risk_usd": 2.2036,
    "daemon_backoff_s": 0.0,
    "entries": "on"
   },
@@ -525,8 +577,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-22T17:33:16.138404Z",
-   "daemon_heartbeat_age_s": 41.7,
+   "last_successful_scan_at": "2026-12-22T17:36:18.285680Z",
+   "daemon_heartbeat_age_s": 26.5,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -550,7 +602,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-22T17:33:57.792893Z"
+    "cash_balance_usd": "2026-12-22T17:36:44.792406Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -570,8 +622,8 @@
   "pt_date": "2026-12-22",
   "dedupe": "distinct game-sides (sport|game|market|side|point) per PT day; a game-side counts once under its best outcome; flag_rows/unique_flag_ids are raw (each fair refresh is a new flag id)",
   "pregame": {
-   "flag_rows": 36,
-   "unique_flag_ids": 36,
+   "flag_rows": 38,
+   "unique_flag_ids": 38,
    "game_sides": 20,
    "games": 20,
    "game_sides_entered": 2,
@@ -599,7 +651,7 @@
  "invariants": {
   "pause_entries_active": false,
   "pause_entries_note": "new entries and hedge legs blocked (Kevin Dec 21); plain exits stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-  "last_check_at": "2026-12-22T17:33:14.740219+00:00",
+  "last_check_at": "2026-12-22T17:36:16.825105+00:00",
   "last_check_ok": true,
   "checks": {
    "positions:kalshi": "ok",
