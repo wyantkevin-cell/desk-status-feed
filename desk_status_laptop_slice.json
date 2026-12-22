@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-22T17:51:01.921775Z",
+ "generated_at": "2026-12-22T17:51:56.462660Z",
  "pt_date": "2026-12-22",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -120,21 +120,21 @@
      "pre_event": false,
      "commence_time": "2026-12-22T16:51:00.801379+00:00",
      "sport": "NCAAB",
-     "stake_usd": null,
+     "stake_usd": 0.6953,
      "stake_basis": "all_in_incl_fee",
      "entry_price": 0.68,
-     "fee_usd": null,
+     "fee_usd": 0.0153,
      "fee_est_usd": null,
-     "fill_state": "PENDING",
+     "fill_state": "FILLED",
      "opened_at": "2026-12-22T17:51:00.801379+00:00",
      "cost_logged_usd": 0.7,
-     "evidence": "live_trades.jsonl",
+     "evidence": "live_trades.jsonl + live_order_recon.jsonl",
      "closed_fraction": 0.0,
-     "at_risk_usd": 0.7
+     "at_risk_usd": 0.6953
     }
    ],
    "open_positions_count": 3,
-   "open_stake_at_risk_usd": 2.347,
+   "open_stake_at_risk_usd": 2.3423,
    "realized_pnl_today_usd": null,
    "realized_pnl_booked_usd": -0.084,
    "loss_cap_usd": null,
@@ -331,15 +331,15 @@
      "pre_event": false,
      "commence_time": "2026-12-22T16:51:00.801379+00:00",
      "sport": "NCAAB",
-     "stake_usd": null,
+     "stake_usd": 0.6953,
      "stake_basis": "all_in_incl_fee",
      "entry_price": 0.68,
-     "fee_usd": null,
+     "fee_usd": 0.0153,
      "fee_est_usd": null,
-     "fill_state": "PENDING",
+     "fill_state": "FILLED",
      "opened_at": "2026-12-22T17:51:00.801379+00:00",
      "cost_logged_usd": 0.7,
-     "evidence": "live_trades.jsonl"
+     "evidence": "live_trades.jsonl + live_order_recon.jsonl"
     }
    ],
    "exits_today": [
@@ -641,11 +641,10 @@
     }
    ],
    "orders_today_by_state": {
-    "FILLED": 7,
-    "PENDING": 1
+    "FILLED": 8
    },
-   "last_successful_scan_at": "2026-12-22T17:50:34.409952Z",
-   "daemon_heartbeat_age_s": 27.5,
+   "last_successful_scan_at": "2026-12-22T17:51:43.386888Z",
+   "daemon_heartbeat_age_s": 13.1,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -672,14 +671,14 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-22T17:51:01.921775Z"
+    "cash_balance_usd": "2026-12-22T17:51:56.462660Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
    ],
    "cap_reset_active": false,
    "cap_reset_at_pt": null,
-   "open_at_risk_usd": 2.347,
+   "open_at_risk_usd": 2.3423,
    "daemon_backoff_s": 0.0,
    "entries": "on"
   },
@@ -738,8 +737,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-22T17:50:34.409952Z",
-   "daemon_heartbeat_age_s": 27.5,
+   "last_successful_scan_at": "2026-12-22T17:51:43.386888Z",
+   "daemon_heartbeat_age_s": 13.1,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -763,7 +762,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-22T17:51:01.921775Z"
+    "cash_balance_usd": "2026-12-22T17:51:56.462660Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -813,7 +812,7 @@
  "invariants": {
   "pause_entries_active": false,
   "pause_entries_note": "new entries and hedge legs blocked (Kevin Dec 21); plain exits stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-  "last_check_at": "2026-12-22T17:50:33.513295+00:00",
+  "last_check_at": "2026-12-22T17:51:42.429628+00:00",
   "last_check_ok": true,
   "checks": {
    "positions:kalshi": "ok",
