@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-22T03:03:56.861833Z",
+ "generated_at": "2026-12-22T03:04:56.846150Z",
  "pt_date": "2026-12-21",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -52,33 +52,6 @@
    },
    "open_positions": [
     {
-     "event_id": "04c95fb86105c5a2",
-     "side_id": "3b2eeb358a34cc77",
-     "market_type": "h2h",
-     "event_id_fallback": true,
-     "mode_kind": "entry",
-     "venue": "kalshi",
-     "position_id": "laptop:kalshi:89a42b4d8e17c714",
-     "order_id": "01a29b8c-b6a0-73ad-a4c4-409862c0bdaf",
-     "market": "UT Rio Grande Valley Vaqueros vs Lamar Cardinals - h2h",
-     "side": "UT Rio Grande Valley Vaqueros",
-     "game": "UT Rio Grande Valley Vaqueros vs Lamar Cardinals",
-     "pre_event": false,
-     "commence_time": "2026-12-22T00:30Z",
-     "sport": "NCAAB",
-     "stake_usd": 0.9534,
-     "stake_basis": "all_in_incl_fee",
-     "entry_price": 0.95,
-     "fee_usd": 0.0034,
-     "fee_est_usd": null,
-     "fill_state": "FILLED",
-     "opened_at": "2026-12-22T02:20:17.643716+00:00",
-     "cost_logged_usd": 0.96,
-     "evidence": "live_trades.jsonl + live_order_recon.jsonl",
-     "closed_fraction": 0.0,
-     "at_risk_usd": 0.9534
-    },
-    {
      "event_id": "401199d80354497a",
      "side_id": "df2f543c4bc9f7a7",
      "market_type": "h2h",
@@ -106,10 +79,10 @@
      "at_risk_usd": 0.944
     }
    ],
-   "open_positions_count": 2,
-   "open_stake_at_risk_usd": 1.8974,
+   "open_positions_count": 1,
+   "open_stake_at_risk_usd": 0.944,
    "realized_pnl_today_usd": null,
-   "realized_pnl_booked_usd": 0.1331,
+   "realized_pnl_booked_usd": -0.8203,
    "loss_cap_usd": null,
    "loss_budget_left_usd": null,
    "halted_by_daily_stop": false,
@@ -315,14 +288,26 @@
      "market": "Portland Trail Blazers vs Brooklyn Nets - h2h",
      "side": "Portland Trail Blazers",
      "evidence": "live_settlements.jsonl"
+    },
+    {
+     "venue": "kalshi",
+     "position_id": "laptop:kalshi:89a42b4d8e17c714",
+     "kind": "provisional_worst_case",
+     "pnl_usd": -0.9534,
+     "fee_usd": null,
+     "result": null,
+     "settled_at": null,
+     "market": "UT Rio Grande Valley Vaqueros vs Lamar Cardinals - h2h",
+     "side": "UT Rio Grande Valley Vaqueros",
+     "evidence": "live_settlements.jsonl"
     }
    ],
    "orders_today_by_state": {
     "FILLED": 4,
     "UNFILLED": 2
    },
-   "last_successful_scan_at": "2026-12-22T03:03:45.500267Z",
-   "daemon_heartbeat_age_s": 11.4,
+   "last_successful_scan_at": "2026-12-22T03:04:48.776149Z",
+   "daemon_heartbeat_age_s": 8.1,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -349,14 +334,14 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-22T03:03:56.861833Z"
+    "cash_balance_usd": "2026-12-22T03:04:56.846150Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
    ],
    "cap_reset_active": false,
    "cap_reset_at_pt": null,
-   "open_at_risk_usd": 1.8974,
+   "open_at_risk_usd": 0.944,
    "daemon_backoff_s": 0.0,
    "entries": "on"
   },
@@ -415,8 +400,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-22T03:03:45.500267Z",
-   "daemon_heartbeat_age_s": 11.4,
+   "last_successful_scan_at": "2026-12-22T03:04:48.776149Z",
+   "daemon_heartbeat_age_s": 8.1,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -440,7 +425,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-22T03:03:56.861833Z"
+    "cash_balance_usd": "2026-12-22T03:04:56.846150Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -486,7 +471,7 @@
  "invariants": {
   "pause_entries_active": false,
   "pause_entries_note": "new entries and hedge legs blocked (Kevin Dec 21); plain exits stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-  "last_check_at": "2026-12-22T03:03:44.640697+00:00",
+  "last_check_at": "2026-12-22T03:04:47.934246+00:00",
   "last_check_ok": true,
   "checks": {
    "positions:kalshi": "ok",
