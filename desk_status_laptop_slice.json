@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-22T19:54:56.684294Z",
+ "generated_at": "2026-12-22T19:55:37.679335Z",
  "pt_date": "2026-12-22",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -77,39 +77,12 @@
      "evidence": "live_trades.jsonl + live_order_recon.jsonl",
      "closed_fraction": 0.0,
      "at_risk_usd": 0.8336
-    },
-    {
-     "event_id": "1d69d6773c14bf98",
-     "side_id": "7b5b3f7860e708ef",
-     "market_type": "h2h",
-     "event_id_fallback": true,
-     "mode_kind": "entry",
-     "venue": "kalshi",
-     "position_id": "laptop:kalshi:18a45204f165568f",
-     "order_id": "01a29f41-17c8-7945-add4-4034e7317177",
-     "market": "Rice Owls vs Texas Southern Tigers - h2h",
-     "side": "Rice Owls",
-     "game": "Rice Owls vs Texas Southern Tigers",
-     "pre_event": false,
-     "commence_time": "2026-12-22T18:36:12.377348+00:00",
-     "sport": "NCAAB",
-     "stake_usd": 0.7824,
-     "stake_basis": "all_in_incl_fee",
-     "entry_price": 0.77,
-     "fee_usd": 0.0124,
-     "fee_est_usd": null,
-     "fill_state": "FILLED",
-     "opened_at": "2026-12-22T19:36:12.377348+00:00",
-     "cost_logged_usd": 0.79,
-     "evidence": "live_trades.jsonl + live_order_recon.jsonl",
-     "closed_fraction": 0.0,
-     "at_risk_usd": 0.7824
     }
    ],
-   "open_positions_count": 2,
-   "open_stake_at_risk_usd": 1.616,
-   "realized_pnl_today_usd": null,
-   "realized_pnl_booked_usd": -0.5015,
+   "open_positions_count": 1,
+   "open_stake_at_risk_usd": 0.8336,
+   "realized_pnl_today_usd": -0.4315,
+   "realized_pnl_booked_usd": -0.4315,
    "loss_cap_usd": null,
    "loss_budget_left_usd": null,
    "halted_by_daily_stop": false,
@@ -625,6 +598,25 @@
      "side": "New Hampshire",
      "pre_event": false,
      "evidence": "live_exits.jsonl"
+    },
+    {
+     "venue": "kalshi",
+     "exit_id": "mtp-exit-01a29f4b-6c50-73c6-a50f-b11f86a3c0e2-1",
+     "position_id": "laptop:kalshi:18a45204f165568f",
+     "at": "2026-12-22T19:55:36.803977+00:00",
+     "mode": "swing",
+     "kind": "maker_tp_exit",
+     "tier": "maker_tp",
+     "result": "exit_sent",
+     "state": "filled",
+     "filled_units": 1.0,
+     "net_proceeds_usd": 0.86,
+     "realized_pnl_usd": 0.07,
+     "mechanism": "kalshi_maker_tp_post_only",
+     "market": "Rice Owls vs Texas Southern Tigers - h2h",
+     "side": "Rice Owls",
+     "pre_event": false,
+     "evidence": "live_exits.jsonl"
     }
    ],
    "settlements_today": [
@@ -915,13 +907,25 @@
      "market": "Fairfield Stags @ New Hampshire Wildcats - h2h",
      "side": "New Hampshire",
      "evidence": "live_settlements.jsonl"
+    },
+    {
+     "venue": "kalshi",
+     "position_id": "laptop:kalshi:18a45204f165568f",
+     "kind": "exit",
+     "pnl_usd": 0.07,
+     "fee_usd": null,
+     "result": null,
+     "settled_at": null,
+     "market": "Rice Owls vs Texas Southern Tigers - h2h",
+     "side": "Rice Owls",
+     "evidence": "live_settlements.jsonl"
     }
    ],
    "orders_today_by_state": {
     "FILLED": 9
    },
-   "last_successful_scan_at": "2026-12-22T19:54:05.051606Z",
-   "daemon_heartbeat_age_s": 51.6,
+   "last_successful_scan_at": "2026-12-22T19:55:11.012774Z",
+   "daemon_heartbeat_age_s": 26.7,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -940,7 +944,7 @@
     "exits_today": "live_exits.jsonl (dry-run rows excluded)",
     "settlements_today": "live_settlements.jsonl",
     "orders_today_by_state": "live_trades.jsonl via cap_status",
-    "realized_pnl_today_usd": "null: this venue's settlements are not booked by the live layer, so unsettled filled positions may be missing",
+    "realized_pnl_today_usd": "same as realized_pnl_booked_usd (settlement booking verified, or no unsettled filled position)",
     "cash_balance_usd": "GET api.elections.kalshi.com/trade-api/v2/portfolio/balance balance_breakdown (read-only); sum of exchange shards",
     "last_successful_scan_at": "daemon_heartbeat.json last_cycle (backoff 0) else newest cycle/idle event in daemon.log",
     "armed": "LIVE_ARMED file (empty under KILL_STALE)",
@@ -948,14 +952,12 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-22T19:54:56.684294Z"
+    "cash_balance_usd": "2026-12-22T19:55:37.679335Z"
    },
-   "notes": [
-    "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
-   ],
+   "notes": [],
    "cap_reset_active": false,
    "cap_reset_at_pt": null,
-   "open_at_risk_usd": 1.616,
+   "open_at_risk_usd": 0.8336,
    "daemon_backoff_s": 0.0,
    "entries": "on"
   },
@@ -1014,8 +1016,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-22T19:54:05.051606Z",
-   "daemon_heartbeat_age_s": 51.6,
+   "last_successful_scan_at": "2026-12-22T19:55:11.012774Z",
+   "daemon_heartbeat_age_s": 26.7,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -1039,7 +1041,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-22T19:54:56.684294Z"
+    "cash_balance_usd": "2026-12-22T19:55:37.679335Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -1089,11 +1091,11 @@
  "invariants": {
   "pause_entries_active": false,
   "pause_entries_note": "new entries and hedge legs blocked (Kevin Dec 21); plain exits stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-  "last_check_at": "2026-12-22T19:54:03.422202+00:00",
-  "last_check_ok": true,
+  "last_check_at": "2026-12-22T19:55:09.731912+00:00",
+  "last_check_ok": null,
   "checks": {
-   "positions:kalshi": "ok",
-   "history:kalshi": "ok",
+   "positions:kalshi": "mismatch",
+   "history:kalshi": "mismatch",
    "positions:novig": "ok",
    "history:novig": "ok",
    "opposite_sides": "ok",
