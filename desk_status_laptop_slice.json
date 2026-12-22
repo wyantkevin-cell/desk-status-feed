@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-22T03:12:56.910601Z",
+ "generated_at": "2026-12-22T03:13:53.607405Z",
  "pt_date": "2026-12-21",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -40,21 +40,21 @@
    "venue": "kalshi",
    "stale": false,
    "status": "ok",
-   "cash_balance_usd": 57.1028,
+   "cash_balance_usd": 58.1028,
    "cash_detail": {
     "shards_usd": {
      "0": 0.5868,
      "1": 0.01,
      "2": 0.0,
-     "3": 56.506
+     "3": 57.506
     },
     "shard_note": "an order spends only its own shard's cash; the bot auto-transfers between shards of this account"
    },
    "open_positions": [],
    "open_positions_count": 0,
    "open_stake_at_risk_usd": 0.0,
-   "realized_pnl_today_usd": -1.7577,
-   "realized_pnl_booked_usd": -1.7577,
+   "realized_pnl_today_usd": -0.7577,
+   "realized_pnl_booked_usd": -0.7577,
    "loss_cap_usd": null,
    "loss_budget_left_usd": null,
    "halted_by_daily_stop": false,
@@ -288,11 +288,11 @@
     {
      "venue": "kalshi",
      "position_id": "laptop:kalshi:524111aee83233b5",
-     "kind": "provisional_worst_case",
-     "pnl_usd": -0.944,
+     "kind": "settlement",
+     "pnl_usd": 0.056,
      "fee_usd": null,
      "result": null,
-     "settled_at": null,
+     "settled_at": "2026-12-22T03:13:34.073028+00:00",
      "market": "New Mexico Lobos vs Oregon State Beavers - h2h",
      "side": "New Mexico Lobos",
      "evidence": "live_settlements.jsonl"
@@ -303,7 +303,7 @@
     "UNFILLED": 2
    },
    "last_successful_scan_at": "2026-12-22T03:12:56.195778Z",
-   "daemon_heartbeat_age_s": 0.7,
+   "daemon_heartbeat_age_s": 57.4,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -330,7 +330,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-22T03:12:56.910601Z"
+    "cash_balance_usd": "2026-12-22T03:13:53.607405Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -395,7 +395,7 @@
    "settlements_today": [],
    "orders_today_by_state": {},
    "last_successful_scan_at": "2026-12-22T03:12:56.195778Z",
-   "daemon_heartbeat_age_s": 0.7,
+   "daemon_heartbeat_age_s": 57.4,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -419,7 +419,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-22T03:12:56.910601Z"
+    "cash_balance_usd": "2026-12-22T03:13:53.607405Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -465,7 +465,7 @@
  "invariants": {
   "pause_entries_active": false,
   "pause_entries_note": "new entries and hedge legs blocked (Kevin Dec 21); plain exits stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-  "last_check_at": "2026-12-22T03:12:55.099241+00:00",
+  "last_check_at": "2026-12-22T03:13:53.547975+00:00",
   "last_check_ok": true,
   "checks": {
    "positions:kalshi": "ok",
