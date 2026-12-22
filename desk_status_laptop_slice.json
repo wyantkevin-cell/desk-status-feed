@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-22T17:25:57.191528Z",
+ "generated_at": "2026-12-22T17:26:44.159019Z",
  "pt_date": "2026-12-22",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -79,33 +79,6 @@
      "at_risk_usd": 0.8336
     },
     {
-     "event_id": "898b946c0a657047",
-     "side_id": "e18485a8dde82ab0",
-     "market_type": "h2h",
-     "event_id_fallback": true,
-     "mode_kind": "entry",
-     "venue": "kalshi",
-     "position_id": "laptop:kalshi:20961cf11553dca6",
-     "order_id": "01a29ec2-8d40-7a3c-a551-b58b4bb1877a",
-     "market": "William & Mary Tribe vs Coastal Carolina Chanticleers - h2h",
-     "side": "William & Mary Tribe",
-     "game": "William & Mary Tribe vs Coastal Carolina Chanticleers",
-     "pre_event": false,
-     "commence_time": "2026-12-22T16:17:58.235807+00:00",
-     "sport": "NCAAB",
-     "stake_usd": 0.5674,
-     "stake_basis": "all_in_incl_fee",
-     "entry_price": 0.55,
-     "fee_usd": 0.0174,
-     "fee_est_usd": null,
-     "fill_state": "FILLED",
-     "opened_at": "2026-12-22T17:17:58.235807+00:00",
-     "cost_logged_usd": 0.57,
-     "evidence": "live_trades.jsonl + live_order_recon.jsonl",
-     "closed_fraction": 0.0,
-     "at_risk_usd": 0.5674
-    },
-    {
      "event_id": "c7c5ef933715000f",
      "side_id": "789a8b276a7ff016",
      "market_type": "h2h",
@@ -133,10 +106,10 @@
      "at_risk_usd": 0.75
     }
    ],
-   "open_positions_count": 3,
-   "open_stake_at_risk_usd": 2.151,
+   "open_positions_count": 2,
+   "open_stake_at_risk_usd": 1.5836,
    "realized_pnl_today_usd": null,
-   "realized_pnl_booked_usd": 0.2089,
+   "realized_pnl_booked_usd": 0.2789,
    "loss_cap_usd": null,
    "loss_budget_left_usd": null,
    "halted_by_daily_stop": false,
@@ -324,6 +297,25 @@
      "side": "Purdue Boilermakers",
      "pre_event": false,
      "evidence": "live_exits.jsonl"
+    },
+    {
+     "venue": "kalshi",
+     "exit_id": "mtp-exit-01a29ec3-1dc8-7e28-a8e7-5967c533d81a-1",
+     "position_id": "laptop:kalshi:20961cf11553dca6",
+     "at": "2026-12-22T17:26:43.342636+00:00",
+     "mode": "swing",
+     "kind": "maker_tp_exit",
+     "tier": "maker_tp",
+     "result": "exit_sent",
+     "state": "filled",
+     "filled_units": 1.0,
+     "net_proceeds_usd": 0.64,
+     "realized_pnl_usd": 0.07,
+     "mechanism": "kalshi_maker_tp_post_only",
+     "market": "William & Mary Tribe vs Coastal Carolina Chanticleers - h2h",
+     "side": "William & Mary Tribe",
+     "pre_event": false,
+     "evidence": "live_exits.jsonl"
     }
    ],
    "settlements_today": [
@@ -410,13 +402,25 @@
      "market": "Purdue Boilermakers vs Western Michigan Broncos - h2h",
      "side": "Purdue Boilermakers",
      "evidence": "live_settlements.jsonl"
+    },
+    {
+     "venue": "kalshi",
+     "position_id": "laptop:kalshi:20961cf11553dca6",
+     "kind": "exit",
+     "pnl_usd": 0.07,
+     "fee_usd": null,
+     "result": null,
+     "settled_at": null,
+     "market": "William & Mary Tribe vs Coastal Carolina Chanticleers - h2h",
+     "side": "William & Mary Tribe",
+     "evidence": "live_settlements.jsonl"
     }
    ],
    "orders_today_by_state": {
     "FILLED": 5
    },
-   "last_successful_scan_at": "2026-12-22T17:25:11.299107Z",
-   "daemon_heartbeat_age_s": 45.9,
+   "last_successful_scan_at": "2026-12-22T17:26:17.815126Z",
+   "daemon_heartbeat_age_s": 26.3,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -443,14 +447,14 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-22T17:25:57.191528Z"
+    "cash_balance_usd": "2026-12-22T17:26:44.159019Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
    ],
    "cap_reset_active": false,
    "cap_reset_at_pt": null,
-   "open_at_risk_usd": 2.151,
+   "open_at_risk_usd": 1.5836,
    "daemon_backoff_s": 0.0,
    "entries": "on"
   },
@@ -509,8 +513,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-22T17:25:11.299107Z",
-   "daemon_heartbeat_age_s": 45.9,
+   "last_successful_scan_at": "2026-12-22T17:26:17.815126Z",
+   "daemon_heartbeat_age_s": 26.3,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -534,7 +538,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-22T17:25:57.191528Z"
+    "cash_balance_usd": "2026-12-22T17:26:44.159019Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -580,11 +584,11 @@
  "invariants": {
   "pause_entries_active": false,
   "pause_entries_note": "new entries and hedge legs blocked (Kevin Dec 21); plain exits stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-  "last_check_at": "2026-12-22T17:25:10.329659+00:00",
-  "last_check_ok": true,
+  "last_check_at": "2026-12-22T17:26:16.651904+00:00",
+  "last_check_ok": null,
   "checks": {
-   "positions:kalshi": "ok",
-   "history:kalshi": "ok",
+   "positions:kalshi": "mismatch",
+   "history:kalshi": "mismatch",
    "positions:novig": "ok",
    "history:novig": "ok",
    "opposite_sides": "ok",
