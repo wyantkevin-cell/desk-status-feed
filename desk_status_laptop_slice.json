@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-22T00:47:56.869563Z",
+ "generated_at": "2026-12-22T00:49:56.892944Z",
  "pt_date": "2026-12-21",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -50,39 +50,11 @@
     },
     "shard_note": "an order spends only its own shard's cash; the bot auto-transfers between shards of this account"
    },
-   "open_positions": [
-    {
-     "event_id": "26cd6f8cf2e259cb",
-     "side_id": "529c9375a2c84c63",
-     "market_type": "h2h",
-     "event_id_fallback": true,
-     "mode_kind": "entry",
-     "venue": "kalshi",
-     "position_id": "laptop:kalshi:3a28f74f0aaee169",
-     "order_id": "01a29b2c-db90-721a-9f65-33ae061453d0",
-     "market": "Duke Blue Devils vs Texas Tech Red Raiders - h2h",
-     "side": "Duke Blue Devils",
-     "game": "Duke Blue Devils vs Texas Tech Red Raiders",
-     "pre_event": false,
-     "commence_time": "2026-12-21T23:35:36.300532+00:00",
-     "sport": "NCAAB",
-     "stake_usd": 0.5344,
-     "stake_basis": "all_in_incl_fee",
-     "entry_price": 0.53,
-     "fee_usd": 0.0044,
-     "fee_est_usd": null,
-     "fill_state": "FILLED",
-     "opened_at": "2026-12-22T00:35:36.300532+00:00",
-     "cost_logged_usd": 0.55,
-     "evidence": "live_trades.jsonl + live_order_recon.jsonl",
-     "closed_fraction": 0.0,
-     "at_risk_usd": 0.5344
-    }
-   ],
-   "open_positions_count": 1,
-   "open_stake_at_risk_usd": 0.5344,
-   "realized_pnl_today_usd": null,
-   "realized_pnl_booked_usd": 0,
+   "open_positions": [],
+   "open_positions_count": 0,
+   "open_stake_at_risk_usd": 0.0,
+   "realized_pnl_today_usd": 0.1012,
+   "realized_pnl_booked_usd": 0.1012,
    "loss_cap_usd": null,
    "loss_budget_left_usd": null,
    "halted_by_daily_stop": false,
@@ -113,13 +85,58 @@
      "evidence": "live_trades.jsonl + live_order_recon.jsonl"
     }
    ],
-   "exits_today": [],
-   "settlements_today": [],
+   "exits_today": [
+    {
+     "venue": "kalshi",
+     "exit_id": "mtp-exit-01a29b31-cd30-726c-b550-fa15561b98fa-1",
+     "position_id": "laptop:kalshi:3a28f74f0aaee169",
+     "at": "2026-12-22T00:48:07.870817+00:00",
+     "mode": "swing",
+     "kind": "maker_tp_exit",
+     "tier": "maker_tp",
+     "result": "exit_sent",
+     "state": "filled",
+     "filled_units": 1.0,
+     "net_proceeds_usd": 0.62,
+     "realized_pnl_usd": 0.0856,
+     "mechanism": "kalshi_maker_tp_post_only",
+     "market": "Duke Blue Devils vs Texas Tech Red Raiders - h2h",
+     "side": "Duke Blue Devils",
+     "pre_event": false,
+     "evidence": "live_exits.jsonl"
+    }
+   ],
+   "settlements_today": [
+    {
+     "venue": "kalshi",
+     "position_id": "laptop:kalshi:3a28f74f0aaee169",
+     "kind": "exit",
+     "pnl_usd": 0.0856,
+     "fee_usd": null,
+     "result": null,
+     "settled_at": null,
+     "market": "Duke Blue Devils vs Texas Tech Red Raiders - h2h",
+     "side": "Duke Blue Devils",
+     "evidence": "live_settlements.jsonl"
+    },
+    {
+     "venue": "kalshi",
+     "position_id": "laptop:kalshi:3a28f74f0aaee169",
+     "kind": "kalshi_fill_trueup",
+     "pnl_usd": 0.0156,
+     "fee_usd": null,
+     "result": null,
+     "settled_at": null,
+     "market": "Duke Blue Devils vs Texas Tech Red Raiders - h2h",
+     "side": "Duke Blue Devils",
+     "evidence": "live_settlements.jsonl"
+    }
+   ],
    "orders_today_by_state": {
     "FILLED": 1
    },
-   "last_successful_scan_at": "2026-12-22T00:47:44.842236Z",
-   "daemon_heartbeat_age_s": 12.0,
+   "last_successful_scan_at": "2026-12-22T00:49:47.864041Z",
+   "daemon_heartbeat_age_s": 9.0,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -138,7 +155,7 @@
     "exits_today": "live_exits.jsonl (dry-run rows excluded)",
     "settlements_today": "live_settlements.jsonl",
     "orders_today_by_state": "live_trades.jsonl via cap_status",
-    "realized_pnl_today_usd": "null: this venue's settlements are not booked by the live layer, so unsettled filled positions may be missing",
+    "realized_pnl_today_usd": "same as realized_pnl_booked_usd (settlement booking verified, or no unsettled filled position)",
     "cash_balance_usd": "GET api.elections.kalshi.com/trade-api/v2/portfolio/balance balance_breakdown (read-only); sum of exchange shards",
     "last_successful_scan_at": "daemon_heartbeat.json last_cycle (backoff 0) else newest cycle/idle event in daemon.log",
     "armed": "LIVE_ARMED file (empty under KILL_STALE)",
@@ -146,14 +163,12 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-22T00:47:56.869563Z"
+    "cash_balance_usd": "2026-12-22T00:49:56.892944Z"
    },
-   "notes": [
-    "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
-   ],
+   "notes": [],
    "cap_reset_active": false,
    "cap_reset_at_pt": null,
-   "open_at_risk_usd": 0.5344,
+   "open_at_risk_usd": 0.0,
    "daemon_backoff_s": 0.0,
    "entries": "on"
   },
@@ -212,8 +227,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-22T00:47:44.842236Z",
-   "daemon_heartbeat_age_s": 12.0,
+   "last_successful_scan_at": "2026-12-22T00:49:47.864041Z",
+   "daemon_heartbeat_age_s": 9.0,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -237,7 +252,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-22T00:47:56.869563Z"
+    "cash_balance_usd": "2026-12-22T00:49:56.892944Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -257,13 +272,13 @@
   "pt_date": "2026-12-21",
   "dedupe": "distinct game-sides (sport|game|market|side|point) per PT day; a game-side counts once under its best outcome; flag_rows/unique_flag_ids are raw (each fair refresh is a new flag id)",
   "pregame": {
-   "flag_rows": 79,
-   "unique_flag_ids": 79,
-   "game_sides": 30,
-   "games": 28,
+   "flag_rows": 80,
+   "unique_flag_ids": 80,
+   "game_sides": 31,
+   "games": 29,
    "game_sides_entered": 0,
    "game_sides_by_best_status": {
-    "no_qualifying_ask": 29,
+    "no_qualifying_ask": 30,
     "skipped_stale_age_day": 1
    },
    "fair_unverified_rows": 0
@@ -283,11 +298,11 @@
  "invariants": {
   "pause_entries_active": false,
   "pause_entries_note": "new entries and hedge legs blocked (Kevin Dec 21); plain exits stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-  "last_check_at": "2026-12-22T00:47:43.873269+00:00",
-  "last_check_ok": null,
+  "last_check_at": "2026-12-22T00:49:46.971971+00:00",
+  "last_check_ok": true,
   "checks": {
-   "positions:kalshi": "mismatch",
-   "history:kalshi": "mismatch",
+   "positions:kalshi": "ok",
+   "history:kalshi": "ok",
    "positions:novig": "ok",
    "history:novig": "ok",
    "opposite_sides": "ok",
