@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-22T02:24:56.562802Z",
+ "generated_at": "2026-12-22T02:25:16.182212Z",
  "pt_date": "2026-12-21",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -77,10 +77,37 @@
      "evidence": "live_trades.jsonl + live_order_recon.jsonl",
      "closed_fraction": 0.0,
      "at_risk_usd": 0.9534
+    },
+    {
+     "event_id": "e79b3370bce772eb",
+     "side_id": "f8ea8d223caad88e",
+     "market_type": "h2h",
+     "event_id_fallback": true,
+     "mode_kind": "entry",
+     "venue": "kalshi",
+     "position_id": "laptop:kalshi:bcde6ff10b493f5d",
+     "order_id": "01a29b91-3ae0-77e2-b5db-bc5eed34940f",
+     "market": "South Dakota State Jackrabbits vs Green Bay Phoenix - h2h",
+     "side": "South Dakota State Jackrabbits",
+     "game": "South Dakota State Jackrabbits vs Green Bay Phoenix",
+     "pre_event": false,
+     "commence_time": "2026-12-22T01:25:10.608991+00:00",
+     "sport": "NCAAB",
+     "stake_usd": null,
+     "stake_basis": "all_in_incl_fee",
+     "entry_price": 0.63,
+     "fee_usd": null,
+     "fee_est_usd": null,
+     "fill_state": "PENDING",
+     "opened_at": "2026-12-22T02:25:10.608991+00:00",
+     "cost_logged_usd": 0.64,
+     "evidence": "live_trades.jsonl",
+     "closed_fraction": 0.0,
+     "at_risk_usd": 0.64
     }
    ],
-   "open_positions_count": 1,
-   "open_stake_at_risk_usd": 0.9534,
+   "open_positions_count": 2,
+   "open_stake_at_risk_usd": 1.5934,
    "realized_pnl_today_usd": null,
    "realized_pnl_booked_usd": 0.1331,
    "loss_cap_usd": null,
@@ -161,6 +188,31 @@
      "opened_at": "2026-12-22T02:20:17.643716+00:00",
      "cost_logged_usd": 0.96,
      "evidence": "live_trades.jsonl + live_order_recon.jsonl"
+    },
+    {
+     "event_id": "e79b3370bce772eb",
+     "side_id": "f8ea8d223caad88e",
+     "market_type": "h2h",
+     "event_id_fallback": true,
+     "mode_kind": "entry",
+     "venue": "kalshi",
+     "position_id": "laptop:kalshi:bcde6ff10b493f5d",
+     "order_id": "01a29b91-3ae0-77e2-b5db-bc5eed34940f",
+     "market": "South Dakota State Jackrabbits vs Green Bay Phoenix - h2h",
+     "side": "South Dakota State Jackrabbits",
+     "game": "South Dakota State Jackrabbits vs Green Bay Phoenix",
+     "pre_event": false,
+     "commence_time": "2026-12-22T01:25:10.608991+00:00",
+     "sport": "NCAAB",
+     "stake_usd": null,
+     "stake_basis": "all_in_incl_fee",
+     "entry_price": 0.63,
+     "fee_usd": null,
+     "fee_est_usd": null,
+     "fill_state": "PENDING",
+     "opened_at": "2026-12-22T02:25:10.608991+00:00",
+     "cost_logged_usd": 0.64,
+     "evidence": "live_trades.jsonl"
     }
    ],
    "exits_today": [
@@ -267,10 +319,11 @@
    ],
    "orders_today_by_state": {
     "FILLED": 3,
-    "UNFILLED": 1
+    "UNFILLED": 1,
+    "PENDING": 1
    },
    "last_successful_scan_at": "2026-12-22T02:24:47.360341Z",
-   "daemon_heartbeat_age_s": 9.2,
+   "daemon_heartbeat_age_s": 28.8,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -297,14 +350,14 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-22T02:24:56.562802Z"
+    "cash_balance_usd": "2026-12-22T02:25:16.182212Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
    ],
    "cap_reset_active": false,
    "cap_reset_at_pt": null,
-   "open_at_risk_usd": 0.9534,
+   "open_at_risk_usd": 1.5934,
    "daemon_backoff_s": 0.0,
    "entries": "on"
   },
@@ -364,7 +417,7 @@
    "settlements_today": [],
    "orders_today_by_state": {},
    "last_successful_scan_at": "2026-12-22T02:24:47.360341Z",
-   "daemon_heartbeat_age_s": 9.2,
+   "daemon_heartbeat_age_s": 28.8,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -388,7 +441,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-22T02:24:56.562802Z"
+    "cash_balance_usd": "2026-12-22T02:25:16.182212Z"
    },
    "notes": [],
    "cap_reset_active": false,
