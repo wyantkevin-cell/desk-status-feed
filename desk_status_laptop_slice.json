@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-22T14:03:57.223394Z",
+ "generated_at": "2026-12-22T14:04:30.690036Z",
  "pt_date": "2026-12-22",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -40,30 +40,78 @@
    "venue": "kalshi",
    "stale": false,
    "status": "ok",
-   "cash_balance_usd": 58.8708,
-   "cash_detail": {
-    "shards_usd": {
-     "0": 0.5868,
-     "1": 3.8358,
-     "2": 0.0,
-     "3": 54.4482
-    },
-    "shard_note": "an order spends only its own shard's cash; the bot auto-transfers between shards of this account"
-   },
-   "open_positions": [],
-   "open_positions_count": 0,
-   "open_stake_at_risk_usd": 0.0,
+   "cash_balance_usd": null,
+   "cash_detail": null,
+   "open_positions": [
+    {
+     "event_id": "6db46db90c4e26f2",
+     "side_id": "2c747afa694ff640",
+     "market_type": "h2h",
+     "event_id_fallback": false,
+     "mode_kind": "entry",
+     "venue": "kalshi",
+     "position_id": "laptop:kalshi:69056fd269cb3410",
+     "order_id": "01a29e11-65b0-7ab5-85c3-6f2421524157",
+     "market": "NCAAB h2h #031c0a (pre-event)",
+     "side": "pre-event",
+     "game": null,
+     "pre_event": true,
+     "commence_time": null,
+     "sport": "NCAAB",
+     "stake_usd": 0.84,
+     "stake_basis": "all_in_incl_fee",
+     "entry_price": 0.4,
+     "fee_usd": null,
+     "fee_est_usd": 0.0336,
+     "fill_state": "FILLED",
+     "opened_at": "2026-12-22T14:04:25.192948+00:00",
+     "cost_logged_usd": 0.84,
+     "evidence": "live_trades.jsonl + live_order_recon.jsonl",
+     "closed_fraction": 0.0,
+     "at_risk_usd": 0.84
+    }
+   ],
+   "open_positions_count": 1,
+   "open_stake_at_risk_usd": 0.84,
    "realized_pnl_today_usd": 0,
    "realized_pnl_booked_usd": 0,
    "loss_cap_usd": null,
    "loss_budget_left_usd": null,
    "halted_by_daily_stop": false,
-   "fills_today": [],
+   "fills_today": [
+    {
+     "event_id": "6db46db90c4e26f2",
+     "side_id": "2c747afa694ff640",
+     "market_type": "h2h",
+     "event_id_fallback": false,
+     "mode_kind": "entry",
+     "venue": "kalshi",
+     "position_id": "laptop:kalshi:69056fd269cb3410",
+     "order_id": "01a29e11-65b0-7ab5-85c3-6f2421524157",
+     "market": "NCAAB h2h #031c0a (pre-event)",
+     "side": "pre-event",
+     "game": null,
+     "pre_event": true,
+     "commence_time": null,
+     "sport": "NCAAB",
+     "stake_usd": 0.84,
+     "stake_basis": "all_in_incl_fee",
+     "entry_price": 0.4,
+     "fee_usd": null,
+     "fee_est_usd": 0.0336,
+     "fill_state": "FILLED",
+     "opened_at": "2026-12-22T14:04:25.192948+00:00",
+     "cost_logged_usd": 0.84,
+     "evidence": "live_trades.jsonl + live_order_recon.jsonl"
+    }
+   ],
    "exits_today": [],
    "settlements_today": [],
-   "orders_today_by_state": {},
+   "orders_today_by_state": {
+    "FILLED": 1
+   },
    "last_successful_scan_at": "2026-12-22T14:03:24.461699Z",
-   "daemon_heartbeat_age_s": 32.8,
+   "daemon_heartbeat_age_s": 66.2,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -83,19 +131,17 @@
     "settlements_today": "live_settlements.jsonl",
     "orders_today_by_state": "live_trades.jsonl via cap_status",
     "realized_pnl_today_usd": "same as realized_pnl_booked_usd (settlement booking verified, or no unsettled filled position)",
-    "cash_balance_usd": "GET api.elections.kalshi.com/trade-api/v2/portfolio/balance balance_breakdown (read-only); sum of exchange shards",
+    "cash_balance_usd": "null: balance read failed or not attempted (HTTP 429)",
     "last_successful_scan_at": "daemon_heartbeat.json last_cycle (backoff 0) else newest cycle/idle event in daemon.log",
     "armed": "LIVE_ARMED file (empty under KILL_STALE)",
     "kill_switch_active": "KILL_STALE file present",
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
-   "as_of": {
-    "cash_balance_usd": "2026-12-22T14:03:57.223394Z"
-   },
+   "as_of": {},
    "notes": [],
    "cap_reset_active": false,
    "cap_reset_at_pt": null,
-   "open_at_risk_usd": 0.0,
+   "open_at_risk_usd": 0.84,
    "daemon_backoff_s": 0.0,
    "entries": "on"
   },
@@ -155,7 +201,7 @@
    "settlements_today": [],
    "orders_today_by_state": {},
    "last_successful_scan_at": "2026-12-22T14:03:24.461699Z",
-   "daemon_heartbeat_age_s": 32.8,
+   "daemon_heartbeat_age_s": 66.2,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -179,7 +225,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-22T14:03:57.223394Z"
+    "cash_balance_usd": "2026-12-22T14:04:30.690036Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -199,12 +245,15 @@
   "pt_date": "2026-12-22",
   "dedupe": "distinct game-sides (sport|game|market|side|point) per PT day; a game-side counts once under its best outcome; flag_rows/unique_flag_ids are raw (each fair refresh is a new flag id)",
   "pregame": {
-   "flag_rows": 0,
-   "unique_flag_ids": 0,
-   "game_sides": 0,
-   "games": 0,
-   "game_sides_entered": 0,
-   "game_sides_by_best_status": {},
+   "flag_rows": 10,
+   "unique_flag_ids": 10,
+   "game_sides": 7,
+   "games": 7,
+   "game_sides_entered": 1,
+   "game_sides_by_best_status": {
+    "no_qualifying_ask": 6,
+    "order_sent": 1
+   },
    "fair_unverified_rows": 0
   },
   "inplay": {
