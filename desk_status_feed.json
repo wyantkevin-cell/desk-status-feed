@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "feed_id": "desk_status_feed",
- "generated_at": "2026-12-22T18:23:56.755750Z",
+ "generated_at": "2026-12-22T18:24:27.506137Z",
  "pt_date": "2026-12-22",
  "public_url": "https://raw.githubusercontent.com/wyantkevin-cell/desk-status-feed/main/desk_status_feed.json",
  "read_only": true,
@@ -15,7 +15,7 @@
  "sources": {
   "box": {
    "generated_at": "2026-12-22T18:20:27.356813Z",
-   "age_s": 209.4,
+   "age_s": 240.1,
    "stale": false,
    "via": "desk_status_box_slice.json",
    "used_for": [],
@@ -24,12 +24,12 @@
    "note": "not read: every box venue is laptop-written (venue_writers); its age/stale flag cannot change any venue, signal or invariant field"
   },
   "laptop": {
-   "generated_at": "2026-12-22T18:23:56.755750Z",
+   "generated_at": "2026-12-22T18:24:27.506137Z",
    "age_s": 0.0,
    "stale": false
   },
   "laptop_boxhost": {
-   "generated_at": "2026-12-22T18:24:08.206172Z",
+   "generated_at": "2026-12-22T18:24:34.577409Z",
    "age_s": 0.0,
    "stale": false,
    "via": "stale_desk_boxhost/stale_line/data/desk_status_box_slice.json",
@@ -41,13 +41,13 @@
    "venue": "kalshi",
    "stale": false,
    "status": "ok",
-   "cash_balance_usd": 57.4159,
+   "cash_balance_usd": 57.5319,
    "cash_detail": {
     "shards_usd": {
      "0": 0.5868,
      "1": 3.8358,
      "2": 0.0,
-     "3": 52.9933
+     "3": 53.1093
     },
     "shard_note": "an order spends only its own shard's cash; the bot auto-transfers between shards of this account"
    },
@@ -78,39 +78,12 @@
      "evidence": "live_trades.jsonl + live_order_recon.jsonl",
      "closed_fraction": 0.0,
      "at_risk_usd": 0.8336
-    },
-    {
-     "event_id": "1e9d373558a16e11",
-     "side_id": "46425c2ed5bfec7b",
-     "market_type": "h2h",
-     "event_id_fallback": false,
-     "mode_kind": "entry",
-     "venue": "kalshi",
-     "position_id": "laptop:kalshi:487c06de41e6bdbd",
-     "order_id": "01a29ede-8d38-7792-8fd3-3e8d010a80c0",
-     "market": "Fairfield Stags @ New Hampshire Wildcats - h2h",
-     "side": "New Hampshire",
-     "game": "Fairfield Stags @ New Hampshire Wildcats",
-     "pre_event": false,
-     "commence_time": "2026-12-22T18:00:00Z",
-     "sport": "NCAAB",
-     "stake_usd": 0.8134,
-     "stake_basis": "all_in_incl_fee",
-     "entry_price": 0.39,
-     "fee_usd": 0.0334,
-     "fee_est_usd": null,
-     "fill_state": "FILLED",
-     "opened_at": "2026-12-22T17:48:32.673094+00:00",
-     "cost_logged_usd": 0.82,
-     "evidence": "live_trades.jsonl + live_order_recon.jsonl",
-     "closed_fraction": 0.755,
-     "at_risk_usd": 0.1993
     }
    ],
-   "open_positions_count": 2,
-   "open_stake_at_risk_usd": 1.0329,
-   "realized_pnl_today_usd": null,
-   "realized_pnl_booked_usd": -0.4248,
+   "open_positions_count": 1,
+   "open_stake_at_risk_usd": 0.8336,
+   "realized_pnl_today_usd": -0.5081,
+   "realized_pnl_booked_usd": -0.5081,
    "loss_cap_usd": null,
    "loss_budget_left_usd": null,
    "halted_by_daily_stop": false,
@@ -582,6 +555,25 @@
      "side": "Western Kentucky Hilltoppers",
      "pre_event": false,
      "evidence": "live_exits.jsonl"
+    },
+    {
+     "venue": "kalshi",
+     "exit_id": "6623e70016c6edc9",
+     "position_id": "laptop:kalshi:487c06de41e6bdbd",
+     "at": "2026-12-22T18:24:20.690149+00:00",
+     "mode": "swing",
+     "kind": "swing_exit",
+     "tier": "25to50",
+     "result": "exit_sent",
+     "state": "filled",
+     "filled_units": 0.49,
+     "net_proceeds_usd": 0.116,
+     "realized_pnl_usd": -0.0833,
+     "mechanism": "v2_reduce_only_sell",
+     "market": "Fairfield Stags @ New Hampshire Wildcats - h2h",
+     "side": "New Hampshire",
+     "pre_event": false,
+     "evidence": "live_exits.jsonl"
     }
    ],
    "settlements_today": [
@@ -848,13 +840,25 @@
      "market": "Western Kentucky Hilltoppers vs Tulane Green Wave - h2h",
      "side": "Western Kentucky Hilltoppers",
      "evidence": "live_settlements.jsonl"
+    },
+    {
+     "venue": "kalshi",
+     "position_id": "laptop:kalshi:487c06de41e6bdbd",
+     "kind": "exit",
+     "pnl_usd": -0.0833,
+     "fee_usd": null,
+     "result": null,
+     "settled_at": null,
+     "market": "Fairfield Stags @ New Hampshire Wildcats - h2h",
+     "side": "New Hampshire",
+     "evidence": "live_settlements.jsonl"
     }
    ],
    "orders_today_by_state": {
     "FILLED": 8
    },
-   "last_successful_scan_at": "2026-12-22T18:23:01.926207Z",
-   "daemon_heartbeat_age_s": 54.8,
+   "last_successful_scan_at": "2026-12-22T18:24:00.674276Z",
+   "daemon_heartbeat_age_s": 26.8,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -873,7 +877,7 @@
     "exits_today": "live_exits.jsonl (dry-run rows excluded)",
     "settlements_today": "live_settlements.jsonl",
     "orders_today_by_state": "live_trades.jsonl via cap_status",
-    "realized_pnl_today_usd": "null: this venue's settlements are not booked by the live layer, so unsettled filled positions may be missing",
+    "realized_pnl_today_usd": "same as realized_pnl_booked_usd (settlement booking verified, or no unsettled filled position)",
     "cash_balance_usd": "GET api.elections.kalshi.com/trade-api/v2/portfolio/balance balance_breakdown (read-only); sum of exchange shards",
     "last_successful_scan_at": "daemon_heartbeat.json last_cycle (backoff 0) else newest cycle/idle event in daemon.log",
     "armed": "LIVE_ARMED file (empty under KILL_STALE)",
@@ -881,18 +885,16 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-22T18:23:56.755750Z"
+    "cash_balance_usd": "2026-12-22T18:24:27.506137Z"
    },
-   "notes": [
-    "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
-   ],
+   "notes": [],
    "cap_reset_active": false,
    "cap_reset_at_pt": null,
-   "open_at_risk_usd": 1.0329,
+   "open_at_risk_usd": 0.8336,
    "daemon_backoff_s": 0.0,
    "entries": "on",
    "slice_age_s": 0.0,
-   "slice_generated_at": "2026-12-22T18:23:56.755750Z"
+   "slice_generated_at": "2026-12-22T18:24:27.506137Z"
   },
   "polymarket_us": {
    "venue": "polymarket_us",
@@ -1087,10 +1089,10 @@
     "PARTIAL": 3
    },
    "last_successful_scan_at": "2026-12-22T18:23:45.588248Z",
-   "daemon_heartbeat_age_s": 8.5,
+   "daemon_heartbeat_age_s": 4.8,
    "daemon_alive": true,
    "daemon_phase": "monitor",
-   "daemon_iteration_age_s": 16.4,
+   "daemon_iteration_age_s": 42.7,
    "daemon_loop_stalled": false,
    "last_loop_completed_at": "2026-12-22T18:23:45.588248+00:00",
    "kill_switch_active": false,
@@ -1120,14 +1122,14 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-22T18:24:08.206172Z"
+    "cash_balance_usd": "2026-12-22T18:24:34.577409Z"
    },
    "notes": [],
    "open_at_risk_usd": 1.35,
    "daemon_backoff_s": 0.0,
    "entries": "on",
    "slice_age_s": 0.0,
-   "slice_generated_at": "2026-12-22T18:24:08.206172Z",
+   "slice_generated_at": "2026-12-22T18:24:34.577409Z",
    "source": "laptop_boxhost",
    "writer": "laptop"
   },
@@ -1181,10 +1183,10 @@
    "settlements_today": [],
    "orders_today_by_state": {},
    "last_successful_scan_at": "2026-12-22T18:23:45.588248Z",
-   "daemon_heartbeat_age_s": 8.5,
+   "daemon_heartbeat_age_s": 4.8,
    "daemon_alive": true,
    "daemon_phase": "monitor",
-   "daemon_iteration_age_s": 16.4,
+   "daemon_iteration_age_s": 42.7,
    "daemon_loop_stalled": false,
    "last_loop_completed_at": "2026-12-22T18:23:45.588248+00:00",
    "kill_switch_active": false,
@@ -1211,7 +1213,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-22T18:24:08.206172Z"
+    "cash_balance_usd": "2026-12-22T18:24:34.577409Z"
    },
    "notes": [],
    "open_at_risk_usd": 2.0464,
@@ -1224,7 +1226,7 @@
     "swing"
    ],
    "slice_age_s": 0.0,
-   "slice_generated_at": "2026-12-22T18:24:08.206172Z",
+   "slice_generated_at": "2026-12-22T18:24:34.577409Z",
    "source": "laptop_boxhost",
    "writer": "laptop"
   },
@@ -1283,8 +1285,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-22T18:23:01.926207Z",
-   "daemon_heartbeat_age_s": 54.8,
+   "last_successful_scan_at": "2026-12-22T18:24:00.674276Z",
+   "daemon_heartbeat_age_s": 26.8,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -1308,7 +1310,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-22T18:23:56.755750Z"
+    "cash_balance_usd": "2026-12-22T18:24:27.506137Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -1323,7 +1325,7 @@
     "swing"
    ],
    "slice_age_s": 0.0,
-   "slice_generated_at": "2026-12-22T18:23:56.755750Z"
+   "slice_generated_at": "2026-12-22T18:24:27.506137Z"
   },
   "gemini": {
    "venue": "gemini",
@@ -1348,10 +1350,10 @@
    "settlements_today": [],
    "orders_today_by_state": {},
    "last_successful_scan_at": "2026-12-22T18:23:45.588248Z",
-   "daemon_heartbeat_age_s": 8.5,
+   "daemon_heartbeat_age_s": 4.8,
    "daemon_alive": true,
    "daemon_phase": "monitor",
-   "daemon_iteration_age_s": 16.4,
+   "daemon_iteration_age_s": 42.7,
    "daemon_loop_stalled": false,
    "last_loop_completed_at": "2026-12-22T18:23:45.588248+00:00",
    "kill_switch_active": false,
@@ -1378,7 +1380,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-22T18:24:08.206172Z"
+    "cash_balance_usd": "2026-12-22T18:24:34.577409Z"
    },
    "notes": [],
    "open_at_risk_usd": 0.0,
@@ -1391,24 +1393,24 @@
     "swing"
    ],
    "slice_age_s": 0.0,
-   "slice_generated_at": "2026-12-22T18:24:08.206172Z",
+   "slice_generated_at": "2026-12-22T18:24:34.577409Z",
    "source": "laptop_boxhost",
    "writer": "laptop"
   }
  },
  "totals": {
-  "cash_balance_usd": 221.9683,
-  "cash_balance_usd_known_venues_only": 221.9683,
-  "open_stake_at_risk_usd": 6.4285,
-  "open_stake_at_risk_usd_known_venues_only": 6.4285,
-  "realized_pnl_today_usd": null,
-  "realized_pnl_today_usd_known_venues_only": 0.54,
-  "open_positions": 6,
-  "open_positions_known_venues_only": 6,
+  "cash_balance_usd": 222.0843,
+  "cash_balance_usd_known_venues_only": 222.0843,
+  "open_stake_at_risk_usd": 6.2292,
+  "open_stake_at_risk_usd_known_venues_only": 6.2292,
+  "realized_pnl_today_usd": 0.0319,
+  "realized_pnl_today_usd_known_venues_only": 0.0319,
+  "open_positions": 5,
+  "open_positions_known_venues_only": 5,
   "fills_today": 11,
   "fills_today_known_venues_only": 11,
-  "exits_today": 15,
-  "exits_today_known_venues_only": 15,
+  "exits_today": 16,
+  "exits_today_known_venues_only": 16,
   "loss_budget_left_usd_sum": null,
   "loss_budget_left_usd_min": null,
   "venues_reporting": [
@@ -1629,7 +1631,7 @@
   "laptop": {
    "pause_entries_active": false,
    "pause_entries_note": "new entries and hedge legs blocked (Kevin Dec 21); plain exits stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-   "last_check_at": "2026-12-22T18:23:00.767178+00:00",
+   "last_check_at": "2026-12-22T18:23:59.242276+00:00",
    "last_check_ok": true,
    "checks": {
     "positions:kalshi": "ok",
@@ -2418,16 +2420,16 @@
    "pt_date": "2026-12-22",
    "venues": {
     "kalshi": {
-     "realized_pnl_usd": -0.4248,
+     "realized_pnl_usd": -0.5081,
      "fees_usd": null,
-     "bot_pnl_usd": -0.4248,
+     "bot_pnl_usd": -0.5081,
      "manual_pnl_usd": 0.0,
      "unknown_pnl_usd": 0.0,
-     "n_rows": 22,
+     "n_rows": 23,
      "venue_recon": "unverified",
      "fees_basis": "settled_trades positions closed this PT day (entry + exit fees)",
-     "fees_unknown_n": 2,
-     "fees_positions_n": 6
+     "fees_unknown_n": 3,
+     "fees_positions_n": 7
     },
     "novig": null,
     "polymarket_us": {
@@ -2446,9 +2448,9 @@
     "gemini": null
    },
    "totals": {
-    "realized_pnl_usd": 0.1152,
+    "realized_pnl_usd": 0.0319,
     "fees_usd": null,
-    "bot_pnl_usd": 0.1152,
+    "bot_pnl_usd": 0.0319,
     "manual_pnl_usd": 0.0,
     "unknown_pnl_usd": 0.0
    },
@@ -2556,10 +2558,10 @@
    }
   },
   "exit_cost_5": {
-   "n_exits": 99,
+   "n_exits": 100,
    "weekly_fee_drag_by_venue": {
     "kalshi": {
-     "gross_usd": 61.3581,
+     "gross_usd": 61.4741,
      "fees_usd": 0.0,
      "fee_drag_pct": 0.0
     },
@@ -2788,9 +2790,9 @@
   "cash_drag_11": {
    "by_venue": {
     "kalshi": {
-     "cash_usd": 57.4159,
-     "open_at_risk_usd": 1.0329,
-     "utilization_pct": 1.77
+     "cash_usd": 57.5319,
+     "open_at_risk_usd": 0.8336,
+     "utilization_pct": 1.43
     },
     "polymarket_us": {
      "cash_usd": 89.5447,
@@ -11517,6 +11519,64 @@
   },
   {
    "date": "2026-12-22",
+   "game": "Fairfield Stags @ New Hampshire Wildcats",
+   "event": "Fairfield Stags @ New Hampshire Wildcats",
+   "event_id": "72477ea48532018217ec1ec961b39373",
+   "sport": "basketball_ncaab",
+   "market": "h2h",
+   "market_id": "KXNCAAMBGAME-26DEC22FAIRUNH-FAIR",
+   "side": "New Hampshire Wildcats",
+   "point": null,
+   "venue": "kalshi",
+   "leg": 1,
+   "entry_price": 0.39,
+   "stake": 0.8134,
+   "exit_settle_price": null,
+   "exit_price": null,
+   "settle_price": null,
+   "settle_price_basis": null,
+   "close_kind": "exit",
+   "pnl_net_fees": -0.2715,
+   "fees": null,
+   "fees_legacy_sum": 0.0,
+   "entry_fee": 0.0334,
+   "exit_fees": 0.0222,
+   "fee_sources": [
+    "kalshi_exit_fee_from_fills_trueup",
+    "kalshi_fills_fee_cost"
+   ],
+   "clv_pp": -1.2377,
+   "exit_ts": "2026-12-22T18:24:20.690149Z",
+   "exit_price_basis": null,
+   "entry_fee_pp": 1.67,
+   "exit_fee_pp": 1.11,
+   "fee_pp_missing_reason": "a_fee_component_unknown_total_null",
+   "fees_pct_stake": null,
+   "close_ref_missing_reason": null,
+   "reference_book": "pinnacle",
+   "close_ref_source": "close_snapshot",
+   "clv_ref_default": false,
+   "rule_hash": "ed5cdeaa03483eed",
+   "sample_tag": "post_v9_sharp_shrink_pp100",
+   "fair_at_entry": 0.3948,
+   "edge_pp": -1.1853,
+   "edge_frac": -0.011853,
+   "gate_tag": null,
+   "clv_kind": "post_v9_sharp_shrink_pp100",
+   "hold_pnl_net": null,
+   "exit_vs_hold_diff": null,
+   "pick_hash": null,
+   "pick_logged_at": null,
+   "fill_ts": "2026-12-22T17:48:32.673094Z",
+   "close_ref_ts": "2026-12-22T17:57:02.151851Z",
+   "fill_price_basis": "venue_avg_fill",
+   "owner": "bot",
+   "manual_touch": false,
+   "pos_ref": "0ffb84097dfb",
+   "n_ledger_rows": 5
+  },
+  {
+   "date": "2026-12-22",
    "game": "Western Kentucky Hilltoppers vs Tulane Green Wave",
    "event": "Western Kentucky Hilltoppers vs Tulane Green Wave",
    "event_id": null,
@@ -11708,14 +11768,13 @@
     "kalshi": 5
    },
    "2026-12-22": {
-    "kalshi": 6,
+    "kalshi": 7,
     "polymarket_us": 1
    }
   },
-  "n": 153,
+  "n": 154,
   "excluded_counts": {
    "not_bot_live_trade": 2,
-   "open_or_partial": 1,
    "not_filled": 2
   },
   "unlisted_bot_ledger_pnl": []
@@ -11725,11 +11784,11 @@
   "start_pt": "2026-12-12",
   "by_venue": {
    "kalshi": {
-    "cum_bot_pnl_daily": 0.4216,
-    "cum_settled_trades": 0.6098,
+    "cum_bot_pnl_daily": 0.3383,
+    "cum_settled_trades": 0.3383,
     "unlisted_not_filled_ledger_pnl": 0,
-    "diff": -0.1882,
-    "ties": false,
+    "diff": 0.0,
+    "ties": true,
     "unknown_pnl_excluded": 0.0
    },
    "polymarket_us": {
