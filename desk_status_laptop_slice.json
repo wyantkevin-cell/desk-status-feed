@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-22T17:37:54.761983Z",
+ "generated_at": "2026-12-22T17:38:57.432197Z",
  "pt_date": "2026-12-22",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -109,7 +109,7 @@
    "open_positions_count": 2,
    "open_stake_at_risk_usd": 1.4536,
    "realized_pnl_today_usd": null,
-   "realized_pnl_booked_usd": 0.0615,
+   "realized_pnl_booked_usd": 0.0703,
    "loss_cap_usd": null,
    "loss_budget_left_usd": null,
    "halted_by_daily_stop": false,
@@ -482,13 +482,37 @@
      "market": "Western Kentucky Hilltoppers vs Tulane Green Wave - h2h",
      "side": "Western Kentucky Hilltoppers",
      "evidence": "live_settlements.jsonl"
+    },
+    {
+     "venue": "kalshi",
+     "position_id": "laptop:kalshi:5040fec2ed794a4b",
+     "kind": "kalshi_fill_trueup",
+     "pnl_usd": 0.0062,
+     "fee_usd": null,
+     "result": null,
+     "settled_at": null,
+     "market": "Western Kentucky Hilltoppers vs Tulane Green Wave - h2h",
+     "side": "Western Kentucky Hilltoppers",
+     "evidence": "live_settlements.jsonl"
+    },
+    {
+     "venue": "kalshi",
+     "position_id": "laptop:kalshi:5040fec2ed794a4b",
+     "kind": "kalshi_fill_trueup",
+     "pnl_usd": 0.0026,
+     "fee_usd": null,
+     "result": null,
+     "settled_at": null,
+     "market": "Western Kentucky Hilltoppers vs Tulane Green Wave - h2h",
+     "side": "Western Kentucky Hilltoppers",
+     "evidence": "live_settlements.jsonl"
     }
    ],
    "orders_today_by_state": {
     "FILLED": 6
    },
-   "last_successful_scan_at": "2026-12-22T17:37:27.410826Z",
-   "daemon_heartbeat_age_s": 27.4,
+   "last_successful_scan_at": "2026-12-22T17:38:20.450344Z",
+   "daemon_heartbeat_age_s": 37.0,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -515,7 +539,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-22T17:37:54.761983Z"
+    "cash_balance_usd": "2026-12-22T17:38:57.432197Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
@@ -581,8 +605,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-22T17:37:27.410826Z",
-   "daemon_heartbeat_age_s": 27.4,
+   "last_successful_scan_at": "2026-12-22T17:38:20.450344Z",
+   "daemon_heartbeat_age_s": 37.0,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -606,7 +630,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-22T17:37:54.761983Z"
+    "cash_balance_usd": "2026-12-22T17:38:57.432197Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -655,7 +679,7 @@
  "invariants": {
   "pause_entries_active": false,
   "pause_entries_note": "new entries and hedge legs blocked (Kevin Dec 21); plain exits stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-  "last_check_at": "2026-12-22T17:37:24.632100+00:00",
+  "last_check_at": "2026-12-22T17:38:18.431654+00:00",
   "last_check_ok": true,
   "checks": {
    "positions:kalshi": "ok",
