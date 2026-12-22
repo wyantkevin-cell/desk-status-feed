@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-22T23:14:56.832562Z",
+ "generated_at": "2026-12-22T23:15:18.875385Z",
  "pt_date": "2026-12-22",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -131,10 +131,37 @@
      "evidence": "live_trades.jsonl + live_order_recon.jsonl",
      "closed_fraction": 0.0,
      "at_risk_usd": 1.014
+    },
+    {
+     "event_id": "d566850c88ab49d1",
+     "side_id": "50ff5feb437f063f",
+     "market_type": "h2h",
+     "event_id_fallback": true,
+     "mode_kind": "entry",
+     "venue": "kalshi",
+     "position_id": "laptop:kalshi:b79c81f31c672920",
+     "order_id": "01a2a009-ab70-72bc-980b-e788b82e0aed",
+     "market": "Loyola Marymount Lions vs Wyoming Cowboys - h2h",
+     "side": "Loyola Marymount Lions",
+     "game": "Loyola Marymount Lions vs Wyoming Cowboys",
+     "pre_event": false,
+     "commence_time": "2026-12-22T22:15:15.625627+00:00",
+     "sport": "NCAAB",
+     "stake_usd": null,
+     "stake_basis": "all_in_incl_fee",
+     "entry_price": 0.31,
+     "fee_usd": null,
+     "fee_est_usd": null,
+     "fill_state": "PENDING",
+     "opened_at": "2026-12-22T23:15:15.625627+00:00",
+     "cost_logged_usd": 0.98,
+     "evidence": "live_trades.jsonl",
+     "closed_fraction": 0.0,
+     "at_risk_usd": 0.98
     }
    ],
-   "open_positions_count": 3,
-   "open_stake_at_risk_usd": 2.7825,
+   "open_positions_count": 4,
+   "open_stake_at_risk_usd": 3.7625,
    "realized_pnl_today_usd": null,
    "realized_pnl_booked_usd": -0.4239,
    "loss_cap_usd": null,
@@ -415,6 +442,31 @@
      "opened_at": "2026-12-22T23:11:12.198016+00:00",
      "cost_logged_usd": 1.06,
      "evidence": "live_trades.jsonl + live_order_recon.jsonl"
+    },
+    {
+     "event_id": "d566850c88ab49d1",
+     "side_id": "50ff5feb437f063f",
+     "market_type": "h2h",
+     "event_id_fallback": true,
+     "mode_kind": "entry",
+     "venue": "kalshi",
+     "position_id": "laptop:kalshi:b79c81f31c672920",
+     "order_id": "01a2a009-ab70-72bc-980b-e788b82e0aed",
+     "market": "Loyola Marymount Lions vs Wyoming Cowboys - h2h",
+     "side": "Loyola Marymount Lions",
+     "game": "Loyola Marymount Lions vs Wyoming Cowboys",
+     "pre_event": false,
+     "commence_time": "2026-12-22T22:15:15.625627+00:00",
+     "sport": "NCAAB",
+     "stake_usd": null,
+     "stake_basis": "all_in_incl_fee",
+     "entry_price": 0.31,
+     "fee_usd": null,
+     "fee_est_usd": null,
+     "fill_state": "PENDING",
+     "opened_at": "2026-12-22T23:15:15.625627+00:00",
+     "cost_logged_usd": 0.98,
+     "evidence": "live_trades.jsonl"
     }
    ],
    "exits_today": [
@@ -1039,10 +1091,11 @@
    ],
    "orders_today_by_state": {
     "FILLED": 11,
-    "UNFILLED": 3
+    "UNFILLED": 3,
+    "PENDING": 1
    },
    "last_successful_scan_at": "2026-12-22T23:14:49.051902Z",
-   "daemon_heartbeat_age_s": 7.8,
+   "daemon_heartbeat_age_s": 29.8,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -1069,14 +1122,14 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-22T23:14:56.832562Z"
+    "cash_balance_usd": "2026-12-22T23:15:18.875385Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
    ],
    "cap_reset_active": false,
    "cap_reset_at_pt": null,
-   "open_at_risk_usd": 2.7825,
+   "open_at_risk_usd": 3.7625,
    "daemon_backoff_s": 0.0,
    "entries": "on"
   },
@@ -1136,7 +1189,7 @@
    "settlements_today": [],
    "orders_today_by_state": {},
    "last_successful_scan_at": "2026-12-22T23:14:49.051902Z",
-   "daemon_heartbeat_age_s": 7.8,
+   "daemon_heartbeat_age_s": 29.8,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -1160,7 +1213,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-22T23:14:56.832562Z"
+    "cash_balance_usd": "2026-12-22T23:15:18.875385Z"
    },
    "notes": [],
    "cap_reset_active": false,
