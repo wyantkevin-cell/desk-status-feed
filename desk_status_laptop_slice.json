@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-22T17:09:19.594763Z",
+ "generated_at": "2026-12-22T17:10:57.077568Z",
  "pt_date": "2026-12-22",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -40,13 +40,13 @@
    "venue": "kalshi",
    "stale": false,
    "status": "ok",
-   "cash_balance_usd": 57.513,
+   "cash_balance_usd": 56.6731,
    "cash_detail": {
     "shards_usd": {
      "0": 0.5868,
      "1": 3.8358,
      "2": 0.0,
-     "3": 53.0904
+     "3": 52.2505
     },
     "shard_note": "an order spends only its own shard's cash; the bot auto-transfers between shards of this account"
    },
@@ -104,10 +104,37 @@
      "evidence": "live_trades.jsonl + live_order_recon.jsonl",
      "closed_fraction": 0.3333,
      "at_risk_usd": 0.547
+    },
+    {
+     "event_id": "8301cf48f65a2013",
+     "side_id": "34aa757d4fedb453",
+     "market_type": "h2h",
+     "event_id_fallback": true,
+     "mode_kind": "entry",
+     "venue": "kalshi",
+     "position_id": "laptop:kalshi:834743181774c2f0",
+     "order_id": "01a29ebb-0b60-7a83-b070-1e55d82ce29d",
+     "market": "Purdue Boilermakers vs Western Michigan Broncos - h2h",
+     "side": "Purdue Boilermakers",
+     "game": "Purdue Boilermakers vs Western Michigan Broncos",
+     "pre_event": false,
+     "commence_time": "2026-12-22T16:09:47.659220+00:00",
+     "sport": "BASKETBALL",
+     "stake_usd": 0.8399,
+     "stake_basis": "all_in_incl_fee",
+     "entry_price": 0.83,
+     "fee_usd": 0.0099,
+     "fee_est_usd": null,
+     "fill_state": "FILLED",
+     "opened_at": "2026-12-22T17:09:47.659220+00:00",
+     "cost_logged_usd": 0.84,
+     "evidence": "live_trades.jsonl + live_order_recon.jsonl",
+     "closed_fraction": 0.0,
+     "at_risk_usd": 0.8399
     }
    ],
-   "open_positions_count": 2,
-   "open_stake_at_risk_usd": 1.3806,
+   "open_positions_count": 3,
+   "open_stake_at_risk_usd": 2.2205,
    "realized_pnl_today_usd": null,
    "realized_pnl_booked_usd": 0.0165,
    "loss_cap_usd": null,
@@ -163,6 +190,31 @@
      "opened_at": "2026-12-22T14:04:25.192948+00:00",
      "cost_logged_usd": 0.83,
      "evidence": "live_trades.jsonl + live_order_recon.jsonl"
+    },
+    {
+     "event_id": "8301cf48f65a2013",
+     "side_id": "34aa757d4fedb453",
+     "market_type": "h2h",
+     "event_id_fallback": true,
+     "mode_kind": "entry",
+     "venue": "kalshi",
+     "position_id": "laptop:kalshi:834743181774c2f0",
+     "order_id": "01a29ebb-0b60-7a83-b070-1e55d82ce29d",
+     "market": "Purdue Boilermakers vs Western Michigan Broncos - h2h",
+     "side": "Purdue Boilermakers",
+     "game": "Purdue Boilermakers vs Western Michigan Broncos",
+     "pre_event": false,
+     "commence_time": "2026-12-22T16:09:47.659220+00:00",
+     "sport": "BASKETBALL",
+     "stake_usd": 0.8399,
+     "stake_basis": "all_in_incl_fee",
+     "entry_price": 0.83,
+     "fee_usd": 0.0099,
+     "fee_est_usd": null,
+     "fill_state": "FILLED",
+     "opened_at": "2026-12-22T17:09:47.659220+00:00",
+     "cost_logged_usd": 0.84,
+     "evidence": "live_trades.jsonl + live_order_recon.jsonl"
     }
    ],
    "exits_today": [
@@ -201,10 +253,10 @@
     }
    ],
    "orders_today_by_state": {
-    "FILLED": 2
+    "FILLED": 3
    },
-   "last_successful_scan_at": "2026-12-22T17:08:53.679348Z",
-   "daemon_heartbeat_age_s": 25.9,
+   "last_successful_scan_at": "2026-12-22T17:10:55.654681Z",
+   "daemon_heartbeat_age_s": 1.4,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -231,14 +283,14 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-22T17:09:19.594763Z"
+    "cash_balance_usd": "2026-12-22T17:10:57.077568Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
    ],
    "cap_reset_active": false,
    "cap_reset_at_pt": null,
-   "open_at_risk_usd": 1.3806,
+   "open_at_risk_usd": 2.2205,
    "daemon_backoff_s": 0.0,
    "entries": "on"
   },
@@ -297,8 +349,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-22T17:08:53.679348Z",
-   "daemon_heartbeat_age_s": 25.9,
+   "last_successful_scan_at": "2026-12-22T17:10:55.654681Z",
+   "daemon_heartbeat_age_s": 1.4,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -322,7 +374,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-22T17:09:19.594763Z"
+    "cash_balance_usd": "2026-12-22T17:10:57.077568Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -368,7 +420,7 @@
  "invariants": {
   "pause_entries_active": false,
   "pause_entries_note": "new entries and hedge legs blocked (Kevin Dec 21); plain exits stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-  "last_check_at": "2026-12-22T17:08:52.695422+00:00",
+  "last_check_at": "2026-12-22T17:10:54.554010+00:00",
   "last_check_ok": true,
   "checks": {
    "positions:kalshi": "ok",
