@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-22T17:46:58.093051Z",
+ "generated_at": "2026-12-22T17:47:57.366036Z",
  "pt_date": "2026-12-22",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -40,8 +40,16 @@
    "venue": "kalshi",
    "stale": false,
    "status": "ok",
-   "cash_balance_usd": null,
-   "cash_detail": null,
+   "cash_balance_usd": 57.956,
+   "cash_detail": {
+    "shards_usd": {
+     "0": 0.5868,
+     "1": 3.8358,
+     "2": 0.0,
+     "3": 53.5334
+    },
+    "shard_note": "an order spends only its own shard's cash; the bot auto-transfers between shards of this account"
+   },
    "open_positions": [
     {
      "event_id": "6db46db90c4e26f2",
@@ -73,8 +81,8 @@
    ],
    "open_positions_count": 1,
    "open_stake_at_risk_usd": 0.8336,
-   "realized_pnl_today_usd": -0.0897,
-   "realized_pnl_booked_usd": -0.0897,
+   "realized_pnl_today_usd": -0.084,
+   "realized_pnl_booked_usd": -0.084,
    "loss_cap_usd": null,
    "loss_budget_left_usd": null,
    "halted_by_daily_stop": false,
@@ -502,13 +510,37 @@
      "market": "William & Mary Tribe vs Coastal Carolina Chanticleers - h2h",
      "side": "William & Mary Tribe",
      "evidence": "live_settlements.jsonl"
+    },
+    {
+     "venue": "kalshi",
+     "position_id": "laptop:kalshi:4da2edfe01bd74b6",
+     "kind": "kalshi_fill_trueup",
+     "pnl_usd": 0.0032,
+     "fee_usd": null,
+     "result": null,
+     "settled_at": null,
+     "market": "William & Mary Tribe vs Coastal Carolina Chanticleers - h2h",
+     "side": "William & Mary Tribe",
+     "evidence": "live_settlements.jsonl"
+    },
+    {
+     "venue": "kalshi",
+     "position_id": "laptop:kalshi:4da2edfe01bd74b6",
+     "kind": "kalshi_fill_trueup",
+     "pnl_usd": 0.0025,
+     "fee_usd": null,
+     "result": null,
+     "settled_at": null,
+     "market": "William & Mary Tribe vs Coastal Carolina Chanticleers - h2h",
+     "side": "William & Mary Tribe",
+     "evidence": "live_settlements.jsonl"
     }
    ],
    "orders_today_by_state": {
     "FILLED": 6
    },
-   "last_successful_scan_at": "2026-12-22T17:46:31.246457Z",
-   "daemon_heartbeat_age_s": 26.8,
+   "last_successful_scan_at": "2026-12-22T17:47:38.344010Z",
+   "daemon_heartbeat_age_s": 19.0,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -528,13 +560,15 @@
     "settlements_today": "live_settlements.jsonl",
     "orders_today_by_state": "live_trades.jsonl via cap_status",
     "realized_pnl_today_usd": "same as realized_pnl_booked_usd (settlement booking verified, or no unsettled filled position)",
-    "cash_balance_usd": "null: balance read failed or not attempted (HTTP 429)",
+    "cash_balance_usd": "GET api.elections.kalshi.com/trade-api/v2/portfolio/balance balance_breakdown (read-only); sum of exchange shards",
     "last_successful_scan_at": "daemon_heartbeat.json last_cycle (backoff 0) else newest cycle/idle event in daemon.log",
     "armed": "LIVE_ARMED file (empty under KILL_STALE)",
     "kill_switch_active": "KILL_STALE file present",
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
-   "as_of": {},
+   "as_of": {
+    "cash_balance_usd": "2026-12-22T17:47:57.366036Z"
+   },
    "notes": [],
    "cap_reset_active": false,
    "cap_reset_at_pt": null,
@@ -597,8 +631,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-22T17:46:31.246457Z",
-   "daemon_heartbeat_age_s": 26.8,
+   "last_successful_scan_at": "2026-12-22T17:47:38.344010Z",
+   "daemon_heartbeat_age_s": 19.0,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -622,7 +656,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-22T17:46:58.093051Z"
+    "cash_balance_usd": "2026-12-22T17:47:57.366036Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -672,7 +706,7 @@
  "invariants": {
   "pause_entries_active": false,
   "pause_entries_note": "new entries and hedge legs blocked (Kevin Dec 21); plain exits stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-  "last_check_at": "2026-12-22T17:46:30.161471+00:00",
+  "last_check_at": "2026-12-22T17:47:36.875645+00:00",
   "last_check_ok": true,
   "checks": {
    "positions:kalshi": "ok",
