@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "feed_id": "desk_status_feed",
- "generated_at": "2026-12-23T02:46:13.976450Z",
+ "generated_at": "2026-12-23T02:47:56.743065Z",
  "pt_date": "2026-12-22",
  "public_url": "https://raw.githubusercontent.com/wyantkevin-cell/desk-status-feed/main/desk_status_feed.json",
  "read_only": true,
@@ -15,7 +15,7 @@
  "sources": {
   "box": {
    "generated_at": "2026-12-23T01:34:03.843593Z",
-   "age_s": 4330.1,
+   "age_s": 4432.9,
    "stale": true,
    "via": "desk_status_box_slice.json",
    "used_for": [],
@@ -24,12 +24,12 @@
    "note": "not read: every box venue is laptop-written (venue_writers); its age/stale flag cannot change any venue, signal or invariant field"
   },
   "laptop": {
-   "generated_at": "2026-12-23T02:46:13.976450Z",
+   "generated_at": "2026-12-23T02:47:56.743065Z",
    "age_s": 0.0,
    "stale": false
   },
   "laptop_boxhost": {
-   "generated_at": "2026-12-23T02:46:19.989073Z",
+   "generated_at": "2026-12-23T02:48:08.411662Z",
    "age_s": 0.0,
    "stale": false,
    "via": "stale_desk_boxhost/stale_line/data/desk_status_box_slice.json",
@@ -54,8 +54,8 @@
    "open_positions": [],
    "open_positions_count": 0,
    "open_stake_at_risk_usd": 0.0,
-   "realized_pnl_today_usd": -2.1629,
-   "realized_pnl_booked_usd": -2.1629,
+   "realized_pnl_today_usd": -2.1311,
+   "realized_pnl_booked_usd": -2.1311,
    "loss_cap_usd": null,
    "loss_budget_left_usd": null,
    "halted_by_daily_stop": false,
@@ -1361,14 +1361,38 @@
      "market": "Oklahoma Sooners vs SMU Mustangs - h2h",
      "side": "Oklahoma Sooners",
      "evidence": "live_settlements.jsonl"
+    },
+    {
+     "venue": "kalshi",
+     "position_id": "laptop:kalshi:35d873958510ba32",
+     "kind": "kalshi_fill_trueup",
+     "pnl_usd": 0.0319,
+     "fee_usd": null,
+     "result": null,
+     "settled_at": null,
+     "market": "Oklahoma Sooners vs SMU Mustangs - h2h",
+     "side": "Oklahoma Sooners",
+     "evidence": "live_settlements.jsonl"
+    },
+    {
+     "venue": "kalshi",
+     "position_id": "laptop:kalshi:35d873958510ba32",
+     "kind": "kalshi_fill_trueup",
+     "pnl_usd": -0.0001,
+     "fee_usd": null,
+     "result": null,
+     "settled_at": null,
+     "market": "Oklahoma Sooners vs SMU Mustangs - h2h",
+     "side": "Oklahoma Sooners",
+     "evidence": "live_settlements.jsonl"
     }
    ],
    "orders_today_by_state": {
     "FILLED": 14,
     "UNFILLED": 8
    },
-   "last_successful_scan_at": "2026-12-23T02:46:07.756931Z",
-   "daemon_heartbeat_age_s": 6.2,
+   "last_successful_scan_at": "2026-12-23T02:47:05.227983Z",
+   "daemon_heartbeat_age_s": 51.5,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -1395,7 +1419,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-23T02:46:13.976450Z"
+    "cash_balance_usd": "2026-12-23T02:47:56.743065Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -1404,7 +1428,7 @@
    "daemon_backoff_s": 0.0,
    "entries": "on",
    "slice_age_s": 0.0,
-   "slice_generated_at": "2026-12-23T02:46:13.976450Z"
+   "slice_generated_at": "2026-12-23T02:47:56.743065Z"
   },
   "polymarket_us": {
    "venue": "polymarket_us",
@@ -1876,13 +1900,13 @@
     "PARTIAL": 4,
     "UNFILLED": 1
    },
-   "last_successful_scan_at": "2026-12-23T02:45:09.668004Z",
-   "daemon_heartbeat_age_s": 10.1,
+   "last_successful_scan_at": "2026-12-23T02:47:24.525853Z",
+   "daemon_heartbeat_age_s": 2.0,
    "daemon_alive": true,
-   "daemon_phase": "cycle",
-   "daemon_iteration_age_s": 10.1,
+   "daemon_phase": "sleep",
+   "daemon_iteration_age_s": null,
    "daemon_loop_stalled": false,
-   "last_loop_completed_at": "2026-12-23T02:45:09.668004+00:00",
+   "last_loop_completed_at": "2026-12-23T02:47:24.525853+00:00",
    "kill_switch_active": false,
    "armed": true,
    "armed_configured": true,
@@ -1910,14 +1934,14 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-23T02:46:19.989073Z"
+    "cash_balance_usd": "2026-12-23T02:48:08.411662Z"
    },
    "notes": [],
    "open_at_risk_usd": 0.0,
    "daemon_backoff_s": 0.0,
    "entries": "on",
    "slice_age_s": 0.0,
-   "slice_generated_at": "2026-12-23T02:46:19.989073Z",
+   "slice_generated_at": "2026-12-23T02:48:08.411662Z",
    "source": "laptop_boxhost",
    "writer": "laptop"
   },
@@ -1970,13 +1994,13 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-23T02:45:09.668004Z",
-   "daemon_heartbeat_age_s": 10.1,
+   "last_successful_scan_at": "2026-12-23T02:47:24.525853Z",
+   "daemon_heartbeat_age_s": 2.0,
    "daemon_alive": true,
-   "daemon_phase": "cycle",
-   "daemon_iteration_age_s": 10.1,
+   "daemon_phase": "sleep",
+   "daemon_iteration_age_s": null,
    "daemon_loop_stalled": false,
-   "last_loop_completed_at": "2026-12-23T02:45:09.668004+00:00",
+   "last_loop_completed_at": "2026-12-23T02:47:24.525853+00:00",
    "kill_switch_active": false,
    "armed": false,
    "armed_configured": false,
@@ -2001,7 +2025,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-23T02:46:19.989073Z"
+    "cash_balance_usd": "2026-12-23T02:48:08.411662Z"
    },
    "notes": [],
    "open_at_risk_usd": 2.0464,
@@ -2014,7 +2038,7 @@
     "swing"
    ],
    "slice_age_s": 0.0,
-   "slice_generated_at": "2026-12-23T02:46:19.989073Z",
+   "slice_generated_at": "2026-12-23T02:48:08.411662Z",
    "source": "laptop_boxhost",
    "writer": "laptop"
   },
@@ -2073,8 +2097,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-23T02:46:07.756931Z",
-   "daemon_heartbeat_age_s": 6.2,
+   "last_successful_scan_at": "2026-12-23T02:47:05.227983Z",
+   "daemon_heartbeat_age_s": 51.5,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -2098,7 +2122,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-23T02:46:13.976450Z"
+    "cash_balance_usd": "2026-12-23T02:47:56.743065Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -2113,7 +2137,7 @@
     "swing"
    ],
    "slice_age_s": 0.0,
-   "slice_generated_at": "2026-12-23T02:46:13.976450Z"
+   "slice_generated_at": "2026-12-23T02:47:56.743065Z"
   },
   "gemini": {
    "venue": "gemini",
@@ -2137,13 +2161,13 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-23T02:45:09.668004Z",
-   "daemon_heartbeat_age_s": 10.1,
+   "last_successful_scan_at": "2026-12-23T02:47:24.525853Z",
+   "daemon_heartbeat_age_s": 2.0,
    "daemon_alive": true,
-   "daemon_phase": "cycle",
-   "daemon_iteration_age_s": 10.1,
+   "daemon_phase": "sleep",
+   "daemon_iteration_age_s": null,
    "daemon_loop_stalled": false,
-   "last_loop_completed_at": "2026-12-23T02:45:09.668004+00:00",
+   "last_loop_completed_at": "2026-12-23T02:47:24.525853+00:00",
    "kill_switch_active": false,
    "armed": false,
    "armed_configured": false,
@@ -2168,7 +2192,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-23T02:46:19.989073Z"
+    "cash_balance_usd": "2026-12-23T02:48:08.411662Z"
    },
    "notes": [],
    "open_at_risk_usd": 0.0,
@@ -2181,7 +2205,7 @@
     "swing"
    ],
    "slice_age_s": 0.0,
-   "slice_generated_at": "2026-12-23T02:46:19.989073Z",
+   "slice_generated_at": "2026-12-23T02:48:08.411662Z",
    "source": "laptop_boxhost",
    "writer": "laptop"
   }
@@ -2191,8 +2215,8 @@
   "cash_balance_usd_known_venues_only": 147.7349,
   "open_stake_at_risk_usd": 4.0456,
   "open_stake_at_risk_usd_known_venues_only": 4.0456,
-  "realized_pnl_today_usd": -1.5329,
-  "realized_pnl_today_usd_known_venues_only": -1.5329,
+  "realized_pnl_today_usd": -1.5011,
+  "realized_pnl_today_usd_known_venues_only": -1.5011,
   "open_positions": 2,
   "open_positions_known_venues_only": 2,
   "fills_today": 18,
@@ -2251,14 +2275,14 @@
     "fair_unverified_rows": 0
    },
    "inplay": {
-    "flag_rows": 316,
-    "unique_flag_ids": 316,
-    "game_sides": 66,
-    "games": 33,
+    "flag_rows": 362,
+    "unique_flag_ids": 362,
+    "game_sides": 74,
+    "games": 37,
     "game_sides_entered": 0,
     "game_sides_by_best_status": {
      "duplicate_side_locked": 3,
-     "no_qualifying_ask": 60,
+     "no_qualifying_ask": 68,
      "side_switch_blocked_today": 3
     },
     "fair_unverified_rows": 0
@@ -2282,8 +2306,8 @@
     "fair_unverified_rows": 0
    },
    "inplay": {
-    "flag_rows": 536,
-    "unique_flag_ids": 536,
+    "flag_rows": 564,
+    "unique_flag_ids": 564,
     "game_sides": 76,
     "games": 38,
     "game_sides_entered": 0,
@@ -2300,7 +2324,7 @@
   "box": {
    "pause_entries_active": false,
    "pause_entries_note": "new entries and hedge legs blocked (Kevin Dec 21); plain exits stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-   "last_check_at": "2026-12-23T02:46:09.862713+00:00",
+   "last_check_at": "2026-12-23T02:47:11.649967+00:00",
    "last_check_ok": true,
    "checks": {
     "positions:polymarket_us": "ok",
@@ -2422,7 +2446,7 @@
   "laptop": {
    "pause_entries_active": false,
    "pause_entries_note": "new entries and hedge legs blocked (Kevin Dec 21); plain exits stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-   "last_check_at": "2026-12-23T02:46:06.588550+00:00",
+   "last_check_at": "2026-12-23T02:47:04.126421+00:00",
    "last_check_ok": true,
    "checks": {
     "positions:kalshi": "ok",
@@ -3211,12 +3235,12 @@
    "pt_date": "2026-12-22",
    "venues": {
     "kalshi": {
-     "realized_pnl_usd": -2.1629,
+     "realized_pnl_usd": -2.1311,
      "fees_usd": null,
-     "bot_pnl_usd": -2.1629,
+     "bot_pnl_usd": -2.1311,
      "manual_pnl_usd": 0.0,
      "unknown_pnl_usd": 0.0,
-     "n_rows": 41,
+     "n_rows": 43,
      "venue_recon": "unverified",
      "fees_basis": "settled_trades positions closed this PT day (entry + exit fees)",
      "fees_unknown_n": 7,
@@ -3239,9 +3263,9 @@
     "gemini": null
    },
    "totals": {
-    "realized_pnl_usd": -1.5329,
+    "realized_pnl_usd": -1.5011,
     "fees_usd": null,
-    "bot_pnl_usd": -1.5329,
+    "bot_pnl_usd": -1.5011,
     "manual_pnl_usd": 0.0,
     "unknown_pnl_usd": 0.0
    },
@@ -12822,22 +12846,22 @@
    "settle_price": null,
    "settle_price_basis": null,
    "close_kind": "exit",
-   "pnl_net_fees": -0.4588,
-   "fees": 0.0281,
+   "pnl_net_fees": -0.427,
+   "fees": 0.027,
    "fees_legacy_sum": 0.0,
    "entry_fee": 0.0081,
-   "exit_fees": 0.02,
+   "exit_fees": 0.0189,
    "fee_sources": [
-    "kalshi_exit_fee_derived_from_net_proceeds",
+    "kalshi_exit_fee_from_fills_trueup",
     "kalshi_fills_fee_cost"
    ],
    "clv_pp": null,
    "exit_ts": "2026-12-23T02:46:11.227780Z",
    "exit_price_basis": "kalshi_derived_from_net_proceeds",
    "entry_fee_pp": 0.405,
-   "exit_fee_pp": 1.0,
+   "exit_fee_pp": 0.945,
    "fee_pp_missing_reason": null,
-   "fees_pct_stake": 3.86,
+   "fees_pct_stake": 3.71,
    "close_ref_missing_reason": "inplay_entry_no_pregame_close",
    "reference_book": null,
    "close_ref_source": null,
@@ -12859,7 +12883,7 @@
    "owner": "bot",
    "manual_touch": false,
    "pos_ref": "fc46509810f7",
-   "n_ledger_rows": 1
+   "n_ledger_rows": 3
   },
   {
    "date": "2026-12-22",
@@ -13186,8 +13210,8 @@
   "start_pt": "2026-12-12",
   "by_venue": {
    "kalshi": {
-    "cum_bot_pnl_daily": -1.3165,
-    "cum_settled_trades": -1.3165,
+    "cum_bot_pnl_daily": -1.2847,
+    "cum_settled_trades": -1.2847,
     "unlisted_not_filled_ledger_pnl": 0,
     "diff": 0.0,
     "ties": true,
