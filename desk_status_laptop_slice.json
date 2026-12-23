@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-23T15:02:57.135234Z",
+ "generated_at": "2026-12-23T15:03:46.358834Z",
  "pt_date": "2026-12-23",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -50,76 +50,22 @@
     },
     "shard_note": "an order spends only its own shard's cash; the bot auto-transfers between shards of this account"
    },
-   "open_positions": [
-    {
-     "event_id": "0a52d4156203d310",
-     "side_id": "3933530e327beec7",
-     "market_type": "h2h",
-     "event_id_fallback": false,
-     "mode_kind": "entry",
-     "venue": "kalshi",
-     "position_id": "laptop:kalshi:2e136be3c38cc121",
-     "order_id": "01a2a360-4c98-7714-bdf1-dc9542a3647e",
-     "market": "NBA h2h #cf8f93 (pre-event)",
-     "side": "pre-event",
-     "game": null,
-     "pre_event": true,
-     "commence_time": null,
-     "sport": "NBA",
-     "stake_usd": null,
-     "stake_basis": "all_in_incl_fee",
-     "entry_price": 0.27,
-     "fee_usd": null,
-     "fee_est_usd": 0.0,
-     "fill_state": "PENDING",
-     "opened_at": "2026-12-23T14:48:45.029527+00:00",
-     "cost_logged_usd": 0.55,
-     "evidence": "live_trades.jsonl",
-     "closed_fraction": 0.0,
-     "at_risk_usd": 0.55
-    }
-   ],
-   "open_positions_count": 1,
-   "open_stake_at_risk_usd": 0.55,
+   "open_positions": [],
+   "open_positions_count": 0,
+   "open_stake_at_risk_usd": 0.0,
    "realized_pnl_today_usd": 0,
    "realized_pnl_booked_usd": 0,
    "loss_cap_usd": null,
    "loss_budget_left_usd": null,
    "halted_by_daily_stop": false,
-   "fills_today": [
-    {
-     "event_id": "0a52d4156203d310",
-     "side_id": "3933530e327beec7",
-     "market_type": "h2h",
-     "event_id_fallback": false,
-     "mode_kind": "entry",
-     "venue": "kalshi",
-     "position_id": "laptop:kalshi:2e136be3c38cc121",
-     "order_id": "01a2a360-4c98-7714-bdf1-dc9542a3647e",
-     "market": "NBA h2h #cf8f93 (pre-event)",
-     "side": "pre-event",
-     "game": null,
-     "pre_event": true,
-     "commence_time": null,
-     "sport": "NBA",
-     "stake_usd": null,
-     "stake_basis": "all_in_incl_fee",
-     "entry_price": 0.27,
-     "fee_usd": null,
-     "fee_est_usd": 0.0,
-     "fill_state": "PENDING",
-     "opened_at": "2026-12-23T14:48:45.029527+00:00",
-     "cost_logged_usd": 0.55,
-     "evidence": "live_trades.jsonl"
-    }
-   ],
+   "fills_today": [],
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {
-    "PENDING": 1
+    "UNFILLED": 1
    },
-   "last_successful_scan_at": "2026-12-23T15:02:05.174676Z",
-   "daemon_heartbeat_age_s": 52.0,
+   "last_successful_scan_at": "2026-12-23T15:03:02.575243Z",
+   "daemon_heartbeat_age_s": 43.8,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -146,12 +92,12 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-23T15:02:57.135234Z"
+    "cash_balance_usd": "2026-12-23T15:03:46.358834Z"
    },
    "notes": [],
    "cap_reset_active": false,
    "cap_reset_at_pt": null,
-   "open_at_risk_usd": 0.55,
+   "open_at_risk_usd": 0.0,
    "daemon_backoff_s": 0.0,
    "entries": "on"
   },
@@ -210,8 +156,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-23T15:02:05.174676Z",
-   "daemon_heartbeat_age_s": 52.0,
+   "last_successful_scan_at": "2026-12-23T15:03:02.575243Z",
+   "daemon_heartbeat_age_s": 43.8,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -235,7 +181,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-23T15:02:57.135234Z"
+    "cash_balance_usd": "2026-12-23T15:03:46.358834Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -278,7 +224,7 @@
  "invariants": {
   "pause_entries_active": false,
   "pause_entries_note": "new entries and hedge legs blocked (Kevin Dec 21); plain exits stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-  "last_check_at": "2026-12-23T15:02:03.382625+00:00",
+  "last_check_at": "2026-12-23T15:03:01.572449+00:00",
   "last_check_ok": true,
   "checks": {
    "positions:kalshi": "ok",
