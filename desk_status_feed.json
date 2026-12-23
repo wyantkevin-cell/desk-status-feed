@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "feed_id": "desk_status_feed",
- "generated_at": "2026-12-23T03:19:57.001494Z",
+ "generated_at": "2026-12-23T03:20:43.384849Z",
  "pt_date": "2026-12-22",
  "public_url": "https://raw.githubusercontent.com/wyantkevin-cell/desk-status-feed/main/desk_status_feed.json",
  "read_only": true,
@@ -15,7 +15,7 @@
  "sources": {
   "box": {
    "generated_at": "2026-12-23T01:34:03.843593Z",
-   "age_s": 6353.2,
+   "age_s": 6399.5,
    "stale": true,
    "via": "desk_status_box_slice.json",
    "used_for": [],
@@ -24,12 +24,12 @@
    "note": "not read: every box venue is laptop-written (venue_writers); its age/stale flag cannot change any venue, signal or invariant field"
   },
   "laptop": {
-   "generated_at": "2026-12-23T03:19:57.001494Z",
+   "generated_at": "2026-12-23T03:20:43.384849Z",
    "age_s": 0.0,
    "stale": false
   },
   "laptop_boxhost": {
-   "generated_at": "2026-12-23T03:20:06.717845Z",
+   "generated_at": "2026-12-23T03:20:53.736791Z",
    "age_s": 0.0,
    "stale": false,
    "via": "stale_desk_boxhost/stale_line/data/desk_status_box_slice.json",
@@ -41,13 +41,13 @@
    "venue": "kalshi",
    "stale": false,
    "status": "ok",
-   "cash_balance_usd": 55.7501,
+   "cash_balance_usd": 56.0029,
    "cash_detail": {
     "shards_usd": {
      "0": 0.5868,
      "1": 3.8358,
      "2": 0.0,
-     "3": 51.3275
+     "3": 51.5803
     },
     "shard_note": "an order spends only its own shard's cash; the bot auto-transfers between shards of this account"
    },
@@ -78,39 +78,12 @@
      "evidence": "live_trades.jsonl + live_order_recon.jsonl",
      "closed_fraction": 0.0,
      "at_risk_usd": 0.4143
-    },
-    {
-     "event_id": "5b86d7597a635a54",
-     "side_id": "13f1af2b022c6f1b",
-     "market_type": "h2h",
-     "event_id_fallback": true,
-     "mode_kind": "entry",
-     "venue": "kalshi",
-     "position_id": "laptop:kalshi:e240c2d2821688d7",
-     "order_id": "01a2a0e2-7770-7379-b818-0e05cb9f3280",
-     "market": "Cal Poly Mustangs vs UNLV Rebels - h2h",
-     "side": "Cal Poly Mustangs",
-     "game": "Cal Poly Mustangs vs UNLV Rebels",
-     "pre_event": false,
-     "commence_time": "2026-12-23T02:12:04.159257+00:00",
-     "sport": "NCAAB",
-     "stake_usd": 0.5781,
-     "stake_basis": "all_in_incl_fee",
-     "entry_price": 0.19,
-     "fee_usd": 0.0081,
-     "fee_est_usd": null,
-     "fill_state": "FILLED",
-     "opened_at": "2026-12-23T03:12:04.159257+00:00",
-     "cost_logged_usd": 0.61,
-     "evidence": "live_trades.jsonl + live_order_recon.jsonl",
-     "closed_fraction": 0.0,
-     "at_risk_usd": 0.5781
     }
    ],
-   "open_positions_count": 2,
-   "open_stake_at_risk_usd": 0.9924,
+   "open_positions_count": 1,
+   "open_stake_at_risk_usd": 0.4143,
    "realized_pnl_today_usd": null,
-   "realized_pnl_booked_usd": -2.1311,
+   "realized_pnl_booked_usd": -2.4882,
    "loss_cap_usd": null,
    "loss_budget_left_usd": null,
    "halted_by_daily_stop": false,
@@ -972,6 +945,25 @@
      "side": "Oklahoma Sooners",
      "pre_event": false,
      "evidence": "live_exits.jsonl"
+    },
+    {
+     "venue": "kalshi",
+     "exit_id": "a8fa3377b0f6ebd2",
+     "position_id": "laptop:kalshi:e240c2d2821688d7",
+     "at": "2026-12-23T03:20:39.723706+00:00",
+     "mode": "swing",
+     "kind": "swing_exit",
+     "tier": "forced_swing_v2_dec21",
+     "result": "exit_sent",
+     "state": "filled",
+     "filled_units": 3.0,
+     "net_proceeds_usd": 0.2529,
+     "realized_pnl_usd": -0.3571,
+     "mechanism": "v2_reduce_only_sell",
+     "market": "Cal Poly Mustangs vs UNLV Rebels - h2h",
+     "side": "Cal Poly Mustangs",
+     "pre_event": false,
+     "evidence": "live_exits.jsonl"
     }
    ],
    "settlements_today": [
@@ -1490,14 +1482,26 @@
      "market": "Oklahoma Sooners vs SMU Mustangs - h2h",
      "side": "Oklahoma Sooners",
      "evidence": "live_settlements.jsonl"
+    },
+    {
+     "venue": "kalshi",
+     "position_id": "laptop:kalshi:e240c2d2821688d7",
+     "kind": "exit",
+     "pnl_usd": -0.3571,
+     "fee_usd": null,
+     "result": null,
+     "settled_at": null,
+     "market": "Cal Poly Mustangs vs UNLV Rebels - h2h",
+     "side": "Cal Poly Mustangs",
+     "evidence": "live_settlements.jsonl"
     }
    ],
    "orders_today_by_state": {
     "FILLED": 16,
     "UNFILLED": 8
    },
-   "last_successful_scan_at": "2026-12-23T03:19:08.550822Z",
-   "daemon_heartbeat_age_s": 48.5,
+   "last_successful_scan_at": "2026-12-23T03:20:05.550578Z",
+   "daemon_heartbeat_age_s": 37.8,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -1524,18 +1528,18 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-23T03:19:57.001494Z"
+    "cash_balance_usd": "2026-12-23T03:20:43.384849Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
    ],
    "cap_reset_active": false,
    "cap_reset_at_pt": null,
-   "open_at_risk_usd": 0.9924,
+   "open_at_risk_usd": 0.4143,
    "daemon_backoff_s": 0.0,
    "entries": "on",
    "slice_age_s": 0.0,
-   "slice_generated_at": "2026-12-23T03:19:57.001494Z"
+   "slice_generated_at": "2026-12-23T03:20:43.384849Z"
   },
   "polymarket_us": {
    "venue": "polymarket_us",
@@ -2007,13 +2011,13 @@
     "PARTIAL": 4,
     "UNFILLED": 1
    },
-   "last_successful_scan_at": "2026-12-23T03:19:09.587107Z",
-   "daemon_heartbeat_age_s": 0.0,
+   "last_successful_scan_at": "2026-12-23T03:20:11.728853Z",
+   "daemon_heartbeat_age_s": 17.0,
    "daemon_alive": true,
    "daemon_phase": "sleep",
    "daemon_iteration_age_s": null,
    "daemon_loop_stalled": false,
-   "last_loop_completed_at": "2026-12-23T03:19:09.587107+00:00",
+   "last_loop_completed_at": "2026-12-23T03:20:11.728853+00:00",
    "kill_switch_active": false,
    "armed": true,
    "armed_configured": true,
@@ -2041,14 +2045,14 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-23T03:20:06.717845Z"
+    "cash_balance_usd": "2026-12-23T03:20:53.736791Z"
    },
    "notes": [],
    "open_at_risk_usd": 0.0,
    "daemon_backoff_s": 0.0,
    "entries": "on",
    "slice_age_s": 0.0,
-   "slice_generated_at": "2026-12-23T03:20:06.717845Z",
+   "slice_generated_at": "2026-12-23T03:20:53.736791Z",
    "source": "laptop_boxhost",
    "writer": "laptop"
   },
@@ -2101,13 +2105,13 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-23T03:19:09.587107Z",
-   "daemon_heartbeat_age_s": 0.0,
+   "last_successful_scan_at": "2026-12-23T03:20:11.728853Z",
+   "daemon_heartbeat_age_s": 17.0,
    "daemon_alive": true,
    "daemon_phase": "sleep",
    "daemon_iteration_age_s": null,
    "daemon_loop_stalled": false,
-   "last_loop_completed_at": "2026-12-23T03:19:09.587107+00:00",
+   "last_loop_completed_at": "2026-12-23T03:20:11.728853+00:00",
    "kill_switch_active": false,
    "armed": false,
    "armed_configured": false,
@@ -2132,7 +2136,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-23T03:20:06.717845Z"
+    "cash_balance_usd": "2026-12-23T03:20:53.736791Z"
    },
    "notes": [],
    "open_at_risk_usd": 2.0464,
@@ -2145,7 +2149,7 @@
     "swing"
    ],
    "slice_age_s": 0.0,
-   "slice_generated_at": "2026-12-23T03:20:06.717845Z",
+   "slice_generated_at": "2026-12-23T03:20:53.736791Z",
    "source": "laptop_boxhost",
    "writer": "laptop"
   },
@@ -2204,8 +2208,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-23T03:19:08.550822Z",
-   "daemon_heartbeat_age_s": 48.5,
+   "last_successful_scan_at": "2026-12-23T03:20:05.550578Z",
+   "daemon_heartbeat_age_s": 37.8,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -2229,7 +2233,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-23T03:19:57.001494Z"
+    "cash_balance_usd": "2026-12-23T03:20:43.384849Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -2244,7 +2248,7 @@
     "swing"
    ],
    "slice_age_s": 0.0,
-   "slice_generated_at": "2026-12-23T03:19:57.001494Z"
+   "slice_generated_at": "2026-12-23T03:20:43.384849Z"
   },
   "gemini": {
    "venue": "gemini",
@@ -2268,13 +2272,13 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-23T03:19:09.587107Z",
-   "daemon_heartbeat_age_s": 0.0,
+   "last_successful_scan_at": "2026-12-23T03:20:11.728853Z",
+   "daemon_heartbeat_age_s": 17.0,
    "daemon_alive": true,
    "daemon_phase": "sleep",
    "daemon_iteration_age_s": null,
    "daemon_loop_stalled": false,
-   "last_loop_completed_at": "2026-12-23T03:19:09.587107+00:00",
+   "last_loop_completed_at": "2026-12-23T03:20:11.728853+00:00",
    "kill_switch_active": false,
    "armed": false,
    "armed_configured": false,
@@ -2299,7 +2303,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-23T03:20:06.717845Z"
+    "cash_balance_usd": "2026-12-23T03:20:53.736791Z"
    },
    "notes": [],
    "open_at_risk_usd": 0.0,
@@ -2312,24 +2316,24 @@
     "swing"
    ],
    "slice_age_s": 0.0,
-   "slice_generated_at": "2026-12-23T03:20:06.717845Z",
+   "slice_generated_at": "2026-12-23T03:20:53.736791Z",
    "source": "laptop_boxhost",
    "writer": "laptop"
   }
  },
  "totals": {
-  "cash_balance_usd": 146.7425,
-  "cash_balance_usd_known_venues_only": 146.7425,
-  "open_stake_at_risk_usd": 5.038,
-  "open_stake_at_risk_usd_known_venues_only": 5.038,
+  "cash_balance_usd": 146.9953,
+  "cash_balance_usd_known_venues_only": 146.9953,
+  "open_stake_at_risk_usd": 4.4599,
+  "open_stake_at_risk_usd_known_venues_only": 4.4599,
   "realized_pnl_today_usd": null,
   "realized_pnl_today_usd_known_venues_only": 0.63,
-  "open_positions": 4,
-  "open_positions_known_venues_only": 4,
+  "open_positions": 3,
+  "open_positions_known_venues_only": 3,
   "fills_today": 20,
   "fills_today_known_venues_only": 20,
-  "exits_today": 38,
-  "exits_today_known_venues_only": 38,
+  "exits_today": 39,
+  "exits_today_known_venues_only": 39,
   "loss_budget_left_usd_sum": null,
   "loss_budget_left_usd_min": null,
   "venues_reporting": [
@@ -2431,7 +2435,7 @@
   "box": {
    "pause_entries_active": false,
    "pause_entries_note": "new entries and hedge legs blocked (Kevin Dec 21); plain exits stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-   "last_check_at": "2026-12-23T03:19:08.153180+00:00",
+   "last_check_at": "2026-12-23T03:20:09.812634+00:00",
    "last_check_ok": true,
    "checks": {
     "positions:polymarket_us": "ok",
@@ -2553,7 +2557,7 @@
   "laptop": {
    "pause_entries_active": false,
    "pause_entries_note": "new entries and hedge legs blocked (Kevin Dec 21); plain exits stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-   "last_check_at": "2026-12-23T03:19:07.491867+00:00",
+   "last_check_at": "2026-12-23T03:20:04.469210+00:00",
    "last_check_ok": true,
    "checks": {
     "positions:kalshi": "ok",
@@ -3342,16 +3346,16 @@
    "pt_date": "2026-12-22",
    "venues": {
     "kalshi": {
-     "realized_pnl_usd": -2.1311,
+     "realized_pnl_usd": -2.4882,
      "fees_usd": null,
-     "bot_pnl_usd": -2.1311,
+     "bot_pnl_usd": -2.4882,
      "manual_pnl_usd": 0.0,
      "unknown_pnl_usd": 0.0,
-     "n_rows": 43,
+     "n_rows": 44,
      "venue_recon": "unverified",
      "fees_basis": "settled_trades positions closed this PT day (entry + exit fees)",
      "fees_unknown_n": 7,
-     "fees_positions_n": 14
+     "fees_positions_n": 15
     },
     "novig": null,
     "polymarket_us": {
@@ -3370,9 +3374,9 @@
     "gemini": null
    },
    "totals": {
-    "realized_pnl_usd": -1.5011,
+    "realized_pnl_usd": -1.8582,
     "fees_usd": null,
-    "bot_pnl_usd": -1.5011,
+    "bot_pnl_usd": -1.8582,
     "manual_pnl_usd": 0.0,
     "unknown_pnl_usd": 0.0
    },
@@ -3495,10 +3499,10 @@
    }
   },
   "exit_cost_5": {
-   "n_exits": 114,
+   "n_exits": 115,
    "weekly_fee_drag_by_venue": {
     "kalshi": {
-     "gross_usd": 47.465,
+     "gross_usd": 47.7179,
      "fees_usd": 0.0,
      "fee_drag_pct": 0.0
     },
@@ -3745,9 +3749,9 @@
   "cash_drag_11": {
    "by_venue": {
     "kalshi": {
-     "cash_usd": 55.7501,
-     "open_at_risk_usd": 0.9924,
-     "utilization_pct": 1.75
+     "cash_usd": 56.0029,
+     "open_at_risk_usd": 0.4143,
+     "utilization_pct": 0.73
     },
     "polymarket_us": {
      "cash_usd": 90.9847,
@@ -12994,6 +12998,64 @@
   },
   {
    "date": "2026-12-22",
+   "game": "Cal Poly Mustangs vs UNLV Rebels",
+   "event": "Cal Poly Mustangs vs UNLV Rebels",
+   "event_id": null,
+   "sport": "basketball_ncaab",
+   "market": "h2h",
+   "market_id": "KXNCAAMBGAME-26DEC22CPUNLV-CP",
+   "side": "Cal Poly Mustangs",
+   "point": null,
+   "venue": "kalshi",
+   "leg": 1,
+   "entry_price": 0.19,
+   "stake": 0.5781,
+   "exit_settle_price": 0.09,
+   "exit_price": 0.09,
+   "settle_price": null,
+   "settle_price_basis": null,
+   "close_kind": "exit",
+   "pnl_net_fees": -0.3571,
+   "fees": 0.0281,
+   "fees_legacy_sum": 0.0,
+   "entry_fee": 0.0081,
+   "exit_fees": 0.02,
+   "fee_sources": [
+    "kalshi_exit_fee_derived_from_net_proceeds",
+    "kalshi_fills_fee_cost"
+   ],
+   "clv_pp": null,
+   "exit_ts": "2026-12-23T03:20:39.723706Z",
+   "exit_price_basis": "kalshi_derived_from_net_proceeds",
+   "entry_fee_pp": 0.27,
+   "exit_fee_pp": 0.667,
+   "fee_pp_missing_reason": null,
+   "fees_pct_stake": 4.86,
+   "close_ref_missing_reason": "inplay_entry_no_pregame_close",
+   "reference_book": null,
+   "close_ref_source": null,
+   "clv_ref_default": false,
+   "rule_hash": null,
+   "sample_tag": null,
+   "fair_at_entry": 0.1587,
+   "edge_pp": null,
+   "edge_frac": null,
+   "gate_tag": "dog_swing:v15y59",
+   "clv_kind": "pregame_close",
+   "hold_pnl_net": null,
+   "exit_vs_hold_diff": null,
+   "pick_hash": null,
+   "pick_logged_at": null,
+   "fill_ts": "2026-12-23T03:12:04.159257Z",
+   "close_ref_ts": null,
+   "fill_price_basis": "venue_avg_fill",
+   "owner": "bot",
+   "manual_touch": false,
+   "pos_ref": "e2e0106e5afb",
+   "n_ledger_rows": 1
+  },
+  {
+   "date": "2026-12-22",
    "game": "Coastal Carolina Chanticleers @ William & Mary Tribe",
    "event": "Coastal Carolina Chanticleers @ William & Mary Tribe",
    "event_id": "0a055cc3d38959534684e761e8ca917c",
@@ -13301,11 +13363,11 @@
     "kalshi": 5
    },
    "2026-12-22": {
-    "kalshi": 14,
+    "kalshi": 15,
     "polymarket_us": 4
    }
   },
-  "n": 164,
+  "n": 165,
   "excluded_counts": {
    "not_bot_live_trade": 2,
    "not_filled": 2
@@ -13317,8 +13379,8 @@
   "start_pt": "2026-12-12",
   "by_venue": {
    "kalshi": {
-    "cum_bot_pnl_daily": -1.2847,
-    "cum_settled_trades": -1.2847,
+    "cum_bot_pnl_daily": -1.6418,
+    "cum_settled_trades": -1.6418,
     "unlisted_not_filled_ledger_pnl": 0,
     "diff": 0.0,
     "ties": true,
