@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-23T01:12:27.361786Z",
+ "generated_at": "2026-12-23T01:13:56.920879Z",
  "pt_date": "2026-12-22",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -82,7 +82,7 @@
    "open_positions_count": 1,
    "open_stake_at_risk_usd": 0.78,
    "realized_pnl_today_usd": null,
-   "realized_pnl_booked_usd": -1.3159,
+   "realized_pnl_booked_usd": -1.2761,
    "loss_cap_usd": null,
    "loss_budget_left_usd": null,
    "halted_by_daily_stop": false,
@@ -1277,14 +1277,26 @@
      "market": "Buffalo Bulls vs Rhode Island Rams - h2h",
      "side": "Buffalo Bulls",
      "evidence": "live_settlements.jsonl"
+    },
+    {
+     "venue": "kalshi",
+     "position_id": "laptop:kalshi:14131bbd4cddd17a",
+     "kind": "kalshi_fill_trueup",
+     "pnl_usd": 0.0398,
+     "fee_usd": null,
+     "result": null,
+     "settled_at": null,
+     "market": "Buffalo Bulls vs Rhode Island Rams - h2h",
+     "side": "Buffalo Bulls",
+     "evidence": "live_settlements.jsonl"
     }
    ],
    "orders_today_by_state": {
     "FILLED": 13,
     "UNFILLED": 6
    },
-   "last_successful_scan_at": "2026-12-23T01:11:36.899425Z",
-   "daemon_heartbeat_age_s": 50.5,
+   "last_successful_scan_at": "2026-12-23T01:13:38.812145Z",
+   "daemon_heartbeat_age_s": 18.1,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -1311,7 +1323,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-23T01:12:27.361786Z"
+    "cash_balance_usd": "2026-12-23T01:13:56.920879Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
@@ -1377,8 +1389,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-23T01:11:36.899425Z",
-   "daemon_heartbeat_age_s": 50.5,
+   "last_successful_scan_at": "2026-12-23T01:13:38.812145Z",
+   "daemon_heartbeat_age_s": 18.1,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -1402,7 +1414,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-23T01:12:27.361786Z"
+    "cash_balance_usd": "2026-12-23T01:13:56.920879Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -1452,7 +1464,7 @@
  "invariants": {
   "pause_entries_active": false,
   "pause_entries_note": "new entries and hedge legs blocked (Kevin Dec 21); plain exits stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-  "last_check_at": "2026-12-23T01:11:35.827852+00:00",
+  "last_check_at": "2026-12-23T01:13:37.711924+00:00",
   "last_check_ok": true,
   "checks": {
    "positions:kalshi": "ok",
