@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-23T15:03:46.358834Z",
+ "generated_at": "2026-12-23T15:04:57.162583Z",
  "pt_date": "2026-12-23",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -50,22 +50,77 @@
     },
     "shard_note": "an order spends only its own shard's cash; the bot auto-transfers between shards of this account"
    },
-   "open_positions": [],
-   "open_positions_count": 0,
-   "open_stake_at_risk_usd": 0.0,
+   "open_positions": [
+    {
+     "event_id": "0a52d4156203d310",
+     "side_id": "3933530e327beec7",
+     "market_type": "h2h",
+     "event_id_fallback": false,
+     "mode_kind": "entry",
+     "venue": "kalshi",
+     "position_id": "laptop:kalshi:9ace865d687208ca",
+     "order_id": "01a2a36e-4e88-7505-ae16-2fa1b06e89e9",
+     "market": "NBA h2h #cf8f93 (pre-event)",
+     "side": "pre-event",
+     "game": null,
+     "pre_event": true,
+     "commence_time": null,
+     "sport": "NBA",
+     "stake_usd": null,
+     "stake_basis": "all_in_incl_fee",
+     "entry_price": 0.27,
+     "fee_usd": null,
+     "fee_est_usd": 0.0,
+     "fill_state": "PENDING",
+     "opened_at": "2026-12-23T15:04:02.840395+00:00",
+     "cost_logged_usd": 0.55,
+     "evidence": "live_trades.jsonl",
+     "closed_fraction": 0.0,
+     "at_risk_usd": 0.55
+    }
+   ],
+   "open_positions_count": 1,
+   "open_stake_at_risk_usd": 0.55,
    "realized_pnl_today_usd": 0,
    "realized_pnl_booked_usd": 0,
    "loss_cap_usd": null,
    "loss_budget_left_usd": null,
    "halted_by_daily_stop": false,
-   "fills_today": [],
+   "fills_today": [
+    {
+     "event_id": "0a52d4156203d310",
+     "side_id": "3933530e327beec7",
+     "market_type": "h2h",
+     "event_id_fallback": false,
+     "mode_kind": "entry",
+     "venue": "kalshi",
+     "position_id": "laptop:kalshi:9ace865d687208ca",
+     "order_id": "01a2a36e-4e88-7505-ae16-2fa1b06e89e9",
+     "market": "NBA h2h #cf8f93 (pre-event)",
+     "side": "pre-event",
+     "game": null,
+     "pre_event": true,
+     "commence_time": null,
+     "sport": "NBA",
+     "stake_usd": null,
+     "stake_basis": "all_in_incl_fee",
+     "entry_price": 0.27,
+     "fee_usd": null,
+     "fee_est_usd": 0.0,
+     "fill_state": "PENDING",
+     "opened_at": "2026-12-23T15:04:02.840395+00:00",
+     "cost_logged_usd": 0.55,
+     "evidence": "live_trades.jsonl"
+    }
+   ],
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {
-    "UNFILLED": 1
+    "UNFILLED": 1,
+    "PENDING": 1
    },
-   "last_successful_scan_at": "2026-12-23T15:03:02.575243Z",
-   "daemon_heartbeat_age_s": 43.8,
+   "last_successful_scan_at": "2026-12-23T15:04:10.324916Z",
+   "daemon_heartbeat_age_s": 46.8,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -92,12 +147,12 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-23T15:03:46.358834Z"
+    "cash_balance_usd": "2026-12-23T15:04:57.162583Z"
    },
    "notes": [],
    "cap_reset_active": false,
    "cap_reset_at_pt": null,
-   "open_at_risk_usd": 0.0,
+   "open_at_risk_usd": 0.55,
    "daemon_backoff_s": 0.0,
    "entries": "on"
   },
@@ -156,8 +211,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-23T15:03:02.575243Z",
-   "daemon_heartbeat_age_s": 43.8,
+   "last_successful_scan_at": "2026-12-23T15:04:10.324916Z",
+   "daemon_heartbeat_age_s": 46.8,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -181,7 +236,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-23T15:03:46.358834Z"
+    "cash_balance_usd": "2026-12-23T15:04:57.162583Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -201,13 +256,14 @@
   "pt_date": "2026-12-23",
   "dedupe": "distinct game-sides (sport|game|market|side|point) per PT day; a game-side counts once under its best outcome; flag_rows/unique_flag_ids are raw (each fair refresh is a new flag id)",
   "pregame": {
-   "flag_rows": 1,
-   "unique_flag_ids": 1,
-   "game_sides": 1,
-   "games": 1,
+   "flag_rows": 3,
+   "unique_flag_ids": 3,
+   "game_sides": 2,
+   "games": 2,
    "game_sides_entered": 1,
    "game_sides_by_best_status": {
-    "order_sent": 1
+    "order_sent": 1,
+    "qualified_but_blocked": 1
    },
    "fair_unverified_rows": 0
   },
@@ -224,7 +280,7 @@
  "invariants": {
   "pause_entries_active": false,
   "pause_entries_note": "new entries and hedge legs blocked (Kevin Dec 21); plain exits stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-  "last_check_at": "2026-12-23T15:03:01.572449+00:00",
+  "last_check_at": "2026-12-23T15:04:09.333986+00:00",
   "last_check_ok": true,
   "checks": {
    "positions:kalshi": "ok",
