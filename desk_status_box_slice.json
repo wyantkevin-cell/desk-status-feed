@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "feed_id": "desk_status_feed",
- "generated_at": "2026-12-23T00:35:21.491551Z",
+ "generated_at": "2026-12-23T00:40:26.931936Z",
  "pt_date": "2026-12-22",
  "public_url": "https://raw.githubusercontent.com/wyantkevin-cell/desk-status-feed/main/desk_status_feed.json",
  "read_only": true,
@@ -14,13 +14,13 @@
  },
  "sources": {
   "box": {
-   "generated_at": "2026-12-23T00:35:21.491551Z",
+   "generated_at": "2026-12-23T00:40:26.931936Z",
    "age_s": 0.0,
    "stale": false
   },
   "laptop": {
-   "generated_at": "2026-12-23T00:34:56.622105Z",
-   "age_s": 24.9,
+   "generated_at": "2026-12-23T00:39:43.603853Z",
+   "age_s": 43.3,
    "stale": false
   }
  },
@@ -29,44 +29,17 @@
    "venue": "kalshi",
    "stale": false,
    "status": "ok",
-   "cash_balance_usd": 57.1321,
+   "cash_balance_usd": 57.506,
    "cash_detail": {
     "shards_usd": {
      "0": 0.5868,
      "1": 3.8358,
      "2": 0.0,
-     "3": 52.7095
+     "3": 53.0834
     },
     "shard_note": "an order spends only its own shard's cash; the bot auto-transfers between shards of this account"
    },
    "open_positions": [
-    {
-     "event_id": "d4e1eb487ba9312e",
-     "side_id": "fc72c096d7a5bdec",
-     "market_type": "h2h",
-     "event_id_fallback": false,
-     "mode_kind": "entry",
-     "venue": "kalshi",
-     "position_id": "laptop:kalshi:e4ec55ab9417476d",
-     "order_id": "01a29fba-7a00-7335-a3a2-5650dcad6095",
-     "market": "Mercer Bears @ Tennessee Tech Golden Eagles - h2h",
-     "side": "Mercer",
-     "game": "Mercer Bears @ Tennessee Tech Golden Eagles",
-     "pre_event": false,
-     "commence_time": "2026-12-23T00:30:00Z",
-     "sport": "NCAAB",
-     "stake_usd": 0.9349,
-     "stake_basis": "all_in_incl_fee",
-     "entry_price": 0.11,
-     "fee_usd": 0.0549,
-     "fee_est_usd": null,
-     "fill_state": "FILLED",
-     "opened_at": "2026-12-22T21:48:45.071565+00:00",
-     "cost_logged_usd": 0.94,
-     "evidence": "live_trades.jsonl + live_order_recon.jsonl",
-     "closed_fraction": 0.0,
-     "at_risk_usd": 0.9349
-    },
     {
      "event_id": "b9d2df419c7f249e",
      "side_id": "b9c8a2bdba851fa0",
@@ -95,10 +68,10 @@
      "at_risk_usd": 0.1976
     }
    ],
-   "open_positions_count": 2,
-   "open_stake_at_risk_usd": 1.1325,
+   "open_positions_count": 1,
+   "open_stake_at_risk_usd": 0.1976,
    "realized_pnl_today_usd": null,
-   "realized_pnl_booked_usd": -0.644,
+   "realized_pnl_booked_usd": -1.2048,
    "loss_cap_usd": null,
    "loss_budget_left_usd": null,
    "halted_by_daily_stop": false,
@@ -765,6 +738,44 @@
      "side": "Buffalo Bulls",
      "pre_event": false,
      "evidence": "live_exits.jsonl"
+    },
+    {
+     "venue": "kalshi",
+     "exit_id": "32a1a9001fe2948f",
+     "position_id": "laptop:kalshi:e4ec55ab9417476d",
+     "at": "2026-12-23T00:36:27.998438+00:00",
+     "mode": "swing",
+     "kind": "swing_exit",
+     "tier": "lt25",
+     "result": "exit_sent",
+     "state": "partial",
+     "filled_units": 0.01,
+     "net_proceeds_usd": 0.001,
+     "realized_pnl_usd": -0.0002,
+     "mechanism": "v2_reduce_only_sell",
+     "market": "Mercer Bears @ Tennessee Tech Golden Eagles - h2h",
+     "side": "Mercer",
+     "pre_event": false,
+     "evidence": "live_exits.jsonl"
+    },
+    {
+     "venue": "kalshi",
+     "exit_id": "bbc5bfc77ed3b662",
+     "position_id": "laptop:kalshi:e4ec55ab9417476d",
+     "at": "2026-12-23T00:39:37.228380+00:00",
+     "mode": "swing",
+     "kind": "swing_exit",
+     "tier": "lt25",
+     "result": "exit_sent",
+     "state": "filled",
+     "filled_units": 7.99,
+     "net_proceeds_usd": 0.3731,
+     "realized_pnl_usd": -0.5606,
+     "mechanism": "v2_reduce_only_sell",
+     "market": "Mercer Bears @ Tennessee Tech Golden Eagles - h2h",
+     "side": "Mercer",
+     "pre_event": false,
+     "evidence": "live_exits.jsonl"
     }
    ],
    "settlements_today": [
@@ -1151,14 +1162,38 @@
      "market": "Buffalo Bulls vs Rhode Island Rams - h2h",
      "side": "Buffalo Bulls",
      "evidence": "live_settlements.jsonl"
+    },
+    {
+     "venue": "kalshi",
+     "position_id": "laptop:kalshi:e4ec55ab9417476d",
+     "kind": "exit",
+     "pnl_usd": -0.0002,
+     "fee_usd": null,
+     "result": null,
+     "settled_at": null,
+     "market": "Mercer Bears @ Tennessee Tech Golden Eagles - h2h",
+     "side": "Mercer",
+     "evidence": "live_settlements.jsonl"
+    },
+    {
+     "venue": "kalshi",
+     "position_id": "laptop:kalshi:e4ec55ab9417476d",
+     "kind": "exit",
+     "pnl_usd": -0.5606,
+     "fee_usd": null,
+     "result": null,
+     "settled_at": null,
+     "market": "Mercer Bears @ Tennessee Tech Golden Eagles - h2h",
+     "side": "Mercer",
+     "evidence": "live_settlements.jsonl"
     }
    ],
    "orders_today_by_state": {
     "FILLED": 12,
     "UNFILLED": 4
    },
-   "last_successful_scan_at": "2026-12-23T00:34:00.590544Z",
-   "daemon_heartbeat_age_s": 56.0,
+   "last_successful_scan_at": "2026-12-23T00:39:17.209177Z",
+   "daemon_heartbeat_age_s": 26.4,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -1185,18 +1220,18 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-23T00:34:56.622105Z"
+    "cash_balance_usd": "2026-12-23T00:39:43.603853Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
    ],
    "cap_reset_active": false,
    "cap_reset_at_pt": null,
-   "open_at_risk_usd": 1.1325,
+   "open_at_risk_usd": 0.1976,
    "daemon_backoff_s": 0.0,
    "entries": "on",
-   "slice_age_s": 24.9,
-   "slice_generated_at": "2026-12-23T00:34:56.622105Z",
+   "slice_age_s": 43.3,
+   "slice_generated_at": "2026-12-23T00:39:43.603853Z",
    "armed_configured": true,
    "armed_state": "armed"
   },
@@ -1226,13 +1261,13 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-23T00:35:15.711072Z",
-   "daemon_heartbeat_age_s": 5.8,
+   "last_successful_scan_at": "2026-12-23T00:40:26.221131Z",
+   "daemon_heartbeat_age_s": 0.7,
    "daemon_alive": true,
    "daemon_phase": "sleep",
    "daemon_iteration_age_s": null,
    "daemon_loop_stalled": false,
-   "last_loop_completed_at": "2026-12-23T00:35:15.711072+00:00",
+   "last_loop_completed_at": "2026-12-23T00:40:26.221131+00:00",
    "kill_switch_active": false,
    "armed": false,
    "armed_configured": false,
@@ -1260,25 +1295,25 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-23T00:35:21.491551Z"
+    "cash_balance_usd": "2026-12-23T00:40:26.931936Z"
    },
    "notes": [],
    "open_at_risk_usd": 0.0,
    "daemon_backoff_s": 0.0,
    "slice_age_s": 0.0,
-   "slice_generated_at": "2026-12-23T00:35:21.491551Z"
+   "slice_generated_at": "2026-12-23T00:40:26.931936Z"
   },
   "prophetx": {
    "venue": "prophetx",
    "stale": false,
    "status": "ok",
-   "cash_balance_usd": 30.0,
+   "cash_balance_usd": 27.0,
    "cash_detail": {
     "matched_order_balance_usd": 9.78,
     "unmatched_order_balance_usd": 0.0,
-    "total_usd": 30.0,
+    "total_usd": 27.0,
     "promo_usd": 7.95,
-    "cash_usd": 22.05,
+    "cash_usd": 19.05,
     "bonus_used_estimate_usd": 2.05,
     "split_source": "promo amount = Kevin's ProphetX app reading (API has no promo field); cash = API total - promo",
     "split_app_as_of": "2026-12-15T14:20:00-08:00"
@@ -1340,13 +1375,13 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-23T00:35:15.711072Z",
-   "daemon_heartbeat_age_s": 5.8,
+   "last_successful_scan_at": "2026-12-23T00:40:26.221131Z",
+   "daemon_heartbeat_age_s": 0.7,
    "daemon_alive": true,
    "daemon_phase": "sleep",
    "daemon_iteration_age_s": null,
    "daemon_loop_stalled": false,
-   "last_loop_completed_at": "2026-12-23T00:35:15.711072+00:00",
+   "last_loop_completed_at": "2026-12-23T00:40:26.221131+00:00",
    "kill_switch_active": false,
    "armed": false,
    "armed_configured": false,
@@ -1374,13 +1409,13 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-23T00:35:21.491551Z"
+    "cash_balance_usd": "2026-12-23T00:40:26.931936Z"
    },
    "notes": [],
    "open_at_risk_usd": 2.1665,
    "daemon_backoff_s": 0.0,
    "slice_age_s": 0.0,
-   "slice_generated_at": "2026-12-23T00:35:21.491551Z"
+   "slice_generated_at": "2026-12-23T00:40:26.931936Z"
   },
   "novig": {
    "venue": "novig",
@@ -1437,8 +1472,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-23T00:34:00.590544Z",
-   "daemon_heartbeat_age_s": 56.0,
+   "last_successful_scan_at": "2026-12-23T00:39:17.209177Z",
+   "daemon_heartbeat_age_s": 26.4,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -1462,7 +1497,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-23T00:34:56.622105Z"
+    "cash_balance_usd": "2026-12-23T00:39:43.603853Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -1476,8 +1511,8 @@
     "seq_leg",
     "swing"
    ],
-   "slice_age_s": 24.9,
-   "slice_generated_at": "2026-12-23T00:34:56.622105Z",
+   "slice_age_s": 43.3,
+   "slice_generated_at": "2026-12-23T00:39:43.603853Z",
    "armed_configured": false,
    "armed_state": "disarmed"
   },
@@ -1503,13 +1538,13 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-23T00:35:15.711072Z",
-   "daemon_heartbeat_age_s": 5.8,
+   "last_successful_scan_at": "2026-12-23T00:40:26.221131Z",
+   "daemon_heartbeat_age_s": 0.7,
    "daemon_alive": true,
    "daemon_phase": "sleep",
    "daemon_iteration_age_s": null,
    "daemon_loop_stalled": false,
-   "last_loop_completed_at": "2026-12-23T00:35:15.711072+00:00",
+   "last_loop_completed_at": "2026-12-23T00:40:26.221131+00:00",
    "kill_switch_active": false,
    "armed": false,
    "armed_configured": false,
@@ -1537,7 +1572,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-23T00:35:21.491551Z"
+    "cash_balance_usd": "2026-12-23T00:40:26.931936Z"
    },
    "notes": [],
    "open_at_risk_usd": 0.0,
@@ -1545,18 +1580,18 @@
   }
  },
  "totals": {
-  "cash_balance_usd": 178.1245,
-  "cash_balance_usd_known_venues_only": 178.1245,
-  "open_stake_at_risk_usd": 5.2982,
-  "open_stake_at_risk_usd_known_venues_only": 5.2982,
+  "cash_balance_usd": 175.4984,
+  "cash_balance_usd_known_venues_only": 175.4984,
+  "open_stake_at_risk_usd": 4.3633,
+  "open_stake_at_risk_usd_known_venues_only": 4.3633,
   "realized_pnl_today_usd": null,
   "realized_pnl_today_usd_known_venues_only": 0,
-  "open_positions": 5,
-  "open_positions_known_venues_only": 5,
+  "open_positions": 4,
+  "open_positions_known_venues_only": 4,
   "fills_today": 12,
   "fills_today_known_venues_only": 12,
-  "exits_today": 19,
-  "exits_today_known_venues_only": 19,
+  "exits_today": 21,
+  "exits_today_known_venues_only": 21,
   "loss_budget_left_usd_sum": null,
   "loss_budget_left_usd_min": null,
   "venues_reporting": [
@@ -1642,7 +1677,7 @@
   "box": {
    "pause_entries_active": false,
    "pause_entries_note": "new entries blocked; exits and hedges stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-   "last_check_at": "2026-12-23T00:34:36.313366+00:00",
+   "last_check_at": "2026-12-23T00:39:42.429732+00:00",
    "last_check_ok": true,
    "checks": {
     "positions:polymarket_us": "skipped_failback_standby",
@@ -1769,7 +1804,7 @@
   "laptop": {
    "pause_entries_active": false,
    "pause_entries_note": "new entries and hedge legs blocked (Kevin Dec 21); plain exits stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-   "last_check_at": "2026-12-23T00:33:59.346353+00:00",
+   "last_check_at": "2026-12-23T00:39:16.105513+00:00",
    "last_check_ok": true,
    "checks": {
     "positions:kalshi": "ok",
