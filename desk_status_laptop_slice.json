@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-23T01:51:57.943932Z",
+ "generated_at": "2026-12-23T01:51:57.215235Z",
  "pt_date": "2026-12-22",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -40,8 +40,16 @@
    "venue": "kalshi",
    "stale": false,
    "status": "ok",
-   "cash_balance_usd": null,
-   "cash_detail": null,
+   "cash_balance_usd": 56.8493,
+   "cash_detail": {
+    "shards_usd": {
+     "0": 0.5868,
+     "1": 3.8358,
+     "2": 0.0,
+     "3": 52.4267
+    },
+    "shard_note": "an order spends only its own shard's cash; the bot auto-transfers between shards of this account"
+   },
    "open_positions": [
     {
      "event_id": "29a878621741ef56",
@@ -69,37 +77,10 @@
      "evidence": "live_trades.jsonl + live_order_recon.jsonl",
      "closed_fraction": 0.0,
      "at_risk_usd": 0.78
-    },
-    {
-     "event_id": "ccb9edd5aaeabaf3",
-     "side_id": "a29ed4bec8e81a8f",
-     "market_type": "h2h",
-     "event_id_fallback": true,
-     "mode_kind": "entry",
-     "venue": "kalshi",
-     "position_id": "laptop:kalshi:35244c46b86cfea2",
-     "order_id": "01a2a099-1a30-7d98-9af6-d4fde0f3e4e3",
-     "market": "Oklahoma Sooners vs SMU Mustangs - h2h",
-     "side": "Oklahoma Sooners",
-     "game": "Oklahoma Sooners vs SMU Mustangs",
-     "pre_event": false,
-     "commence_time": "2026-12-23T00:51:54.922817+00:00",
-     "sport": "NCAAB",
-     "stake_usd": null,
-     "stake_basis": "all_in_incl_fee",
-     "entry_price": 0.39,
-     "fee_usd": null,
-     "fee_est_usd": null,
-     "fill_state": "PENDING",
-     "opened_at": "2026-12-23T01:51:54.922817+00:00",
-     "cost_logged_usd": 0.82,
-     "evidence": "live_trades.jsonl",
-     "closed_fraction": 0.0,
-     "at_risk_usd": 0.82
     }
    ],
-   "open_positions_count": 2,
-   "open_stake_at_risk_usd": 1.6,
+   "open_positions_count": 1,
+   "open_stake_at_risk_usd": 0.78,
    "realized_pnl_today_usd": null,
    "realized_pnl_booked_usd": -1.2761,
    "loss_cap_usd": null,
@@ -430,31 +411,6 @@
      "opened_at": "2026-12-23T00:44:39.349819+00:00",
      "cost_logged_usd": 0.78,
      "evidence": "live_trades.jsonl + live_order_recon.jsonl"
-    },
-    {
-     "event_id": "ccb9edd5aaeabaf3",
-     "side_id": "a29ed4bec8e81a8f",
-     "market_type": "h2h",
-     "event_id_fallback": true,
-     "mode_kind": "entry",
-     "venue": "kalshi",
-     "position_id": "laptop:kalshi:35244c46b86cfea2",
-     "order_id": "01a2a099-1a30-7d98-9af6-d4fde0f3e4e3",
-     "market": "Oklahoma Sooners vs SMU Mustangs - h2h",
-     "side": "Oklahoma Sooners",
-     "game": "Oklahoma Sooners vs SMU Mustangs",
-     "pre_event": false,
-     "commence_time": "2026-12-23T00:51:54.922817+00:00",
-     "sport": "NCAAB",
-     "stake_usd": null,
-     "stake_basis": "all_in_incl_fee",
-     "entry_price": 0.39,
-     "fee_usd": null,
-     "fee_est_usd": null,
-     "fill_state": "PENDING",
-     "opened_at": "2026-12-23T01:51:54.922817+00:00",
-     "cost_logged_usd": 0.82,
-     "evidence": "live_trades.jsonl"
     }
    ],
    "exits_today": [
@@ -1337,11 +1293,10 @@
    ],
    "orders_today_by_state": {
     "FILLED": 13,
-    "UNFILLED": 6,
-    "PENDING": 1
+    "UNFILLED": 6
    },
    "last_successful_scan_at": "2026-12-23T01:51:31.729310Z",
-   "daemon_heartbeat_age_s": 26.2,
+   "daemon_heartbeat_age_s": 25.5,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -1361,19 +1316,21 @@
     "settlements_today": "live_settlements.jsonl",
     "orders_today_by_state": "live_trades.jsonl via cap_status",
     "realized_pnl_today_usd": "null: this venue's settlements are not booked by the live layer, so unsettled filled positions may be missing",
-    "cash_balance_usd": "null: balance read failed or not attempted (HTTP 429)",
+    "cash_balance_usd": "GET api.elections.kalshi.com/trade-api/v2/portfolio/balance balance_breakdown (read-only); sum of exchange shards",
     "last_successful_scan_at": "daemon_heartbeat.json last_cycle (backoff 0) else newest cycle/idle event in daemon.log",
     "armed": "LIVE_ARMED file (empty under KILL_STALE)",
     "kill_switch_active": "KILL_STALE file present",
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
-   "as_of": {},
+   "as_of": {
+    "cash_balance_usd": "2026-12-23T01:51:57.215235Z"
+   },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
    ],
    "cap_reset_active": false,
    "cap_reset_at_pt": null,
-   "open_at_risk_usd": 1.6,
+   "open_at_risk_usd": 0.78,
    "daemon_backoff_s": 0.0,
    "entries": "on"
   },
@@ -1433,7 +1390,7 @@
    "settlements_today": [],
    "orders_today_by_state": {},
    "last_successful_scan_at": "2026-12-23T01:51:31.729310Z",
-   "daemon_heartbeat_age_s": 26.2,
+   "daemon_heartbeat_age_s": 25.5,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -1457,7 +1414,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-23T01:51:57.943932Z"
+    "cash_balance_usd": "2026-12-23T01:51:57.215235Z"
    },
    "notes": [],
    "cap_reset_active": false,
