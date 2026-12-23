@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-23T17:45:59.983324Z",
+ "generated_at": "2026-12-23T17:46:56.703125Z",
  "pt_date": "2026-12-23",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -328,8 +328,8 @@
     "FILLED": 4,
     "PENDING": 1
    },
-   "last_successful_scan_at": "2026-12-23T17:45:39.618143Z",
-   "daemon_heartbeat_age_s": 20.4,
+   "last_successful_scan_at": "2026-12-23T17:46:38.311011Z",
+   "daemon_heartbeat_age_s": 18.4,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -356,7 +356,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-23T17:45:59.983324Z"
+    "cash_balance_usd": "2026-12-23T17:46:56.703125Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -420,8 +420,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-23T17:45:39.618143Z",
-   "daemon_heartbeat_age_s": 20.4,
+   "last_successful_scan_at": "2026-12-23T17:46:38.311011Z",
+   "daemon_heartbeat_age_s": 18.4,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -445,7 +445,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-23T17:45:59.983324Z"
+    "cash_balance_usd": "2026-12-23T17:46:56.703125Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -490,7 +490,7 @@
  "invariants": {
   "pause_entries_active": true,
   "pause_entries_note": "new entries and hedge legs blocked (Kevin Dec 21); plain exits stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-  "last_check_at": "2026-12-23T17:45:38.534067+00:00",
+  "last_check_at": "2026-12-23T17:46:36.554180+00:00",
   "last_check_ok": true,
   "checks": {
    "positions:kalshi": "ok",
@@ -503,13 +503,6 @@
   },
   "mismatches": [],
   "last_alerts": [
-   {
-    "at": "2026-12-21T19:24:44.533752+00:00",
-    "event": "pause_webhook",
-    "host": "laptop",
-    "sent": "cleared",
-    "status": 200
-   },
    {
     "action": "verify venue vs ledger, then clear stale_line/PAUSE_ENTRIES by hand",
     "at": "2026-12-22T04:39:28.644859+00:00",
@@ -576,6 +569,13 @@
     "event": "pause_webhook",
     "host": "laptop",
     "sent": "cleared",
+    "status": 200
+   },
+   {
+    "at": "2026-12-23T17:46:37.182419+00:00",
+    "event": "pause_webhook",
+    "host": "laptop",
+    "sent": "tripped",
     "status": 200
    }
   ]
