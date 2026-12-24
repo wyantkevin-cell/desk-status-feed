@@ -6,7 +6,7 @@
  "used_by_bots": false,
  "armed": [],
  "orders": "none: this program has no order code and no venue keys",
- "generated_at": "2026-12-24T22:47:41Z",
+ "generated_at": "2026-12-24T22:49:41Z",
  "how_to_read": {
   "basketball": "ppm = points per minute. ppm_recent = last 5 game minutes, ppm_game = whole game, ppm_expected = pregame market total and spread split per team over regulation. recent_edge = who won the last 5 game minutes and by how much per minute.",
   "football": "scrimmage plays only (no kicks, kneels, spikes or wiped-out plays). success = 50% / 70% / 100% of the needed yards on 1st / 2nd / 3rd-4th down. epa = expected points added, our own model fitted on this season's plays. recent = each team's last 12 plays. expected_points = value of the current down and spot for the side with the ball.",
@@ -47,7 +47,7 @@
    "live_games": 1,
    "games_listed": 47,
    "next_start": "2026-12-25T00:00:00Z",
-   "checked_at": "2026-12-24T22:47:29Z"
+   "checked_at": "2026-12-24T22:49:29Z"
   }
  },
  "epa_model": {
@@ -237,7 +237,7 @@
    "start": "2026-12-24T19:30:00Z",
    "state": "live",
    "period": 4,
-   "clock": "2:13",
+   "clock": "2:00",
    "score": {
     "away": 34,
     "home": 26
@@ -252,21 +252,21 @@
     "abbr": "WYO",
     "score": 34,
     "game": {
-     "plays": 53,
-     "yards_per_play": 5.77,
-     "success_rate": 0.472,
-     "epa_per_play": 0.154
+     "plays": 54,
+     "yards_per_play": 5.69,
+     "success_rate": 0.481,
+     "epa_per_play": 0.182
     },
     "recent": {
      "plays": 12,
-     "yards_per_play": 3.33,
-     "success_rate": 0.333,
-     "epa_per_play": -0.168
+     "yards_per_play": 3.08,
+     "success_rate": 0.417,
+     "epa_per_play": 0.013
     },
     "recent_minus_game": {
-     "yards_per_play": -2.44,
-     "success_rate": -0.139,
-     "epa_per_play": -0.322
+     "yards_per_play": -2.61,
+     "success_rate": -0.064,
+     "epa_per_play": -0.169
     },
     "drives": {
      "finished": 8,
@@ -345,42 +345,48 @@
      ]
     }
    },
-   "situation": null,
+   "situation": {
+    "possession": "away",
+    "down": 1,
+    "distance": 10,
+    "yards_to_endzone": 45,
+    "expected_points": 2.6
+   },
    "current_drive": {
     "team": "away",
-    "plays": 6,
-    "yards": 26,
+    "plays": 7,
+    "yards": 30,
     "start": "WYO 25"
    },
    "last_play": {
-    "type": "Timeout",
+    "type": "Rush",
     "period": 4,
-    "clock_s_left": 133.0,
-    "at": "2026-12-24T22:46:20Z"
+    "clock_s_left": 125.0,
+    "at": "2026-12-24T22:47:37Z"
    },
    "recent_edge": {
     "team": "home",
-    "epa_per_play_gap": 0.412
+    "epa_per_play_gap": 0.231
    },
    "fast_state": {
     "away_score": 34,
     "home_score": 26,
     "period": 4,
-    "clock": "2:10",
+    "clock": "2:00",
     "possession": "away",
-    "down": 4,
-    "distance": 1,
-    "yards_to_endzone": 46,
-    "expected_points": 0.91,
+    "down": 1,
+    "distance": 10,
+    "yards_to_endzone": 45,
+    "expected_points": 2.57,
     "provider": "statsperform"
    },
-   "plays_seen": 156,
-   "updated_at": "2026-12-24T22:47:29Z",
+   "plays_seen": 157,
+   "updated_at": "2026-12-24T22:49:29Z",
    "seconds_from_play_to_us": {
     "espn_median": 44.4,
-    "espn_plays": 160,
+    "espn_plays": 161,
     "kalshi_median": 4.7,
-    "kalshi_plays": 165
+    "kalshi_plays": 167
    }
   }
  ]
