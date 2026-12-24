@@ -1,0 +1,571 @@
+{
+ "schema_version": 1,
+ "kind": "momentum_screener",
+ "shadow_only": true,
+ "measurement_only": true,
+ "used_by_bots": false,
+ "armed": [],
+ "orders": "none: this program has no order code and no venue keys",
+ "generated_at": "2026-12-24T18:56:39Z",
+ "how_to_read": {
+  "basketball": "ppm = points per minute. ppm_recent = last 5 game minutes, ppm_game = whole game, ppm_expected = pregame market total and spread split per team over regulation. recent_edge = who won the last 5 game minutes and by how much per minute.",
+  "football": "scrimmage plays only (no kicks, kneels, spikes or wiped-out plays). success = 50% / 70% / 100% of the needed yards on 1st / 2nd / 3rd-4th down. epa = expected points added, our own model fitted on this season's plays. recent = each team's last 12 plays. expected_points = value of the current down and spot for the side with the ball.",
+  "warning": "Description of what already happened. Not tested as a predictor, not a pick, not used by either bot."
+ },
+ "leagues": {
+  "nba": {
+   "live_games": 0,
+   "games_listed": 5,
+   "next_start": "2026-12-25T17:00:00Z",
+   "checked_at": "2026-12-24T18:56:24Z"
+  },
+  "mens-college-basketball": {
+   "live_games": 0,
+   "games_listed": 4,
+   "next_start": "2026-12-27T19:00:00Z",
+   "checked_at": "2026-12-24T18:56:24Z"
+  },
+  "womens-college-basketball": {
+   "live_games": 0,
+   "games_listed": 2,
+   "next_start": "2026-12-27T20:00:00Z",
+   "checked_at": "2026-12-24T18:56:24Z"
+  },
+  "wnba": {
+   "live_games": 0,
+   "games_listed": 3,
+   "next_start": "2027-05-07T23:30:00Z",
+   "checked_at": "2026-12-24T18:56:24Z"
+  },
+  "nfl": {
+   "live_games": 0,
+   "games_listed": 16,
+   "next_start": "2026-12-25T01:15:00Z",
+   "checked_at": "2026-12-24T18:56:25Z"
+  },
+  "college-football": {
+   "live_games": 0,
+   "games_listed": 47,
+   "next_start": "2026-12-24T19:30:00Z",
+   "checked_at": "2026-12-24T18:56:25Z"
+  }
+ },
+ "epa_model": {
+  "nfl": {
+   "source": "ESPN play lists, own least-squares fit; next score in the half",
+   "games": 224,
+   "plays_checked_out_of_sample": 6477,
+   "out_of_sample_mean_predicted_vs_actual": [
+    2.087,
+    1.985
+   ]
+  },
+  "college-football": {
+   "source": "ESPN play lists, own least-squares fit; next score in the half",
+   "games": 400,
+   "plays_checked_out_of_sample": 12021,
+   "out_of_sample_mean_predicted_vs_actual": [
+    1.771,
+    1.713
+   ]
+  }
+ },
+ "live_count": {
+  "basketball": 0,
+  "football": 0
+ },
+ "basketball": [
+  {
+   "league": "nba",
+   "espn_id": "401910186",
+   "teams": {
+    "away": "Golden State Warriors",
+    "home": "LA Clippers"
+   },
+   "start": "2026-12-24T03:30:00Z",
+   "state": "final",
+   "period": 4,
+   "clock": "0:00",
+   "score": {
+    "away": 109,
+    "home": 114
+   },
+   "pregame_line": {
+    "total": 230.5,
+    "home_margin": -5.5,
+    "book": "Draft Kings"
+   },
+   "minutes_played": 48.0,
+   "window_min": 5.0,
+   "away": {
+    "points": 109,
+    "ppm_game": 2.271,
+    "ppm_recent": 3.2,
+    "points_recent": 16,
+    "ppm_expected": 2.458,
+    "recent_minus_game": 0.929,
+    "recent_minus_expected": 0.742
+   },
+   "home": {
+    "points": 114,
+    "ppm_game": 2.375,
+    "ppm_recent": 2.0,
+    "points_recent": 10,
+    "ppm_expected": 2.344,
+    "recent_minus_game": -0.375,
+    "recent_minus_expected": -0.344
+   },
+   "recent_edge": {
+    "team": "away",
+    "run": [
+     16,
+     10
+    ],
+    "margin_per_min": 1.2
+   },
+   "updated_at": "2026-12-24T18:56:24Z"
+  },
+  {
+   "league": "nba",
+   "espn_id": "401910184",
+   "teams": {
+    "away": "Denver Nuggets",
+    "home": "Los Angeles Lakers"
+   },
+   "start": "2026-12-24T03:00:00Z",
+   "state": "final",
+   "period": 4,
+   "clock": "0:00",
+   "score": {
+    "away": 132,
+    "home": 110
+   },
+   "pregame_line": {
+    "total": 232.5,
+    "home_margin": 2.5,
+    "book": "Draft Kings"
+   },
+   "minutes_played": 48.0,
+   "window_min": 5.0,
+   "away": {
+    "points": 132,
+    "ppm_game": 2.75,
+    "ppm_recent": 1.8,
+    "points_recent": 9,
+    "ppm_expected": 2.396,
+    "recent_minus_game": -0.95,
+    "recent_minus_expected": -0.596
+   },
+   "home": {
+    "points": 110,
+    "ppm_game": 2.292,
+    "ppm_recent": 2.8,
+    "points_recent": 14,
+    "ppm_expected": 2.448,
+    "recent_minus_game": 0.508,
+    "recent_minus_expected": 0.352
+   },
+   "recent_edge": {
+    "team": "home",
+    "run": [
+     9,
+     14
+    ],
+    "margin_per_min": 1.0
+   },
+   "updated_at": "2026-12-24T18:56:24Z"
+  },
+  {
+   "league": "nba",
+   "espn_id": "401910181",
+   "teams": {
+    "away": "Minnesota Timberwolves",
+    "home": "Milwaukee Bucks"
+   },
+   "start": "2026-12-24T01:00:00Z",
+   "state": "final",
+   "period": 4,
+   "clock": "0:00",
+   "score": {
+    "away": 104,
+    "home": 96
+   },
+   "pregame_line": {
+    "total": 227.5,
+    "home_margin": -11.5,
+    "book": "Draft Kings"
+   },
+   "minutes_played": 48.0,
+   "window_min": 5.0,
+   "away": {
+    "points": 104,
+    "ppm_game": 2.167,
+    "ppm_recent": 1.6,
+    "points_recent": 8,
+    "ppm_expected": 2.49,
+    "recent_minus_game": -0.567,
+    "recent_minus_expected": -0.89
+   },
+   "home": {
+    "points": 96,
+    "ppm_game": 2.0,
+    "ppm_recent": 2.4,
+    "points_recent": 12,
+    "ppm_expected": 2.25,
+    "recent_minus_game": 0.4,
+    "recent_minus_expected": 0.15
+   },
+   "recent_edge": {
+    "team": "home",
+    "run": [
+     8,
+     12
+    ],
+    "margin_per_min": 0.8
+   },
+   "updated_at": "2026-12-24T18:56:24Z"
+  },
+  {
+   "league": "nba",
+   "espn_id": "401910182",
+   "teams": {
+    "away": "Oklahoma City Thunder",
+    "home": "New Orleans Pelicans"
+   },
+   "start": "2026-12-24T01:00:00Z",
+   "state": "final",
+   "period": 4,
+   "clock": "0:00",
+   "score": {
+    "away": 108,
+    "home": 98
+   },
+   "pregame_line": {
+    "total": 226.5,
+    "home_margin": -2.5,
+    "book": "Draft Kings"
+   },
+   "minutes_played": 48.0,
+   "window_min": 5.0,
+   "away": {
+    "points": 108,
+    "ppm_game": 2.25,
+    "ppm_recent": 2.8,
+    "points_recent": 14,
+    "ppm_expected": 2.385,
+    "recent_minus_game": 0.55,
+    "recent_minus_expected": 0.415
+   },
+   "home": {
+    "points": 98,
+    "ppm_game": 2.042,
+    "ppm_recent": 2.0,
+    "points_recent": 10,
+    "ppm_expected": 2.333,
+    "recent_minus_game": -0.042,
+    "recent_minus_expected": -0.333
+   },
+   "recent_edge": {
+    "team": "away",
+    "run": [
+     14,
+     10
+    ],
+    "margin_per_min": 0.8
+   },
+   "updated_at": "2026-12-24T18:56:24Z"
+  },
+  {
+   "league": "nba",
+   "espn_id": "401910183",
+   "teams": {
+    "away": "Indiana Pacers",
+    "home": "Phoenix Suns"
+   },
+   "start": "2026-12-24T02:00:00Z",
+   "state": "final",
+   "period": 4,
+   "clock": "0:00",
+   "score": {
+    "away": 111,
+    "home": 82
+   },
+   "pregame_line": {
+    "total": 223.5,
+    "home_margin": 2.5,
+    "book": "Draft Kings"
+   },
+   "minutes_played": 48.0,
+   "window_min": 5.0,
+   "away": {
+    "points": 111,
+    "ppm_game": 2.312,
+    "ppm_recent": 2.0,
+    "points_recent": 10,
+    "ppm_expected": 2.302,
+    "recent_minus_game": -0.312,
+    "recent_minus_expected": -0.302
+   },
+   "home": {
+    "points": 82,
+    "ppm_game": 1.708,
+    "ppm_recent": 1.4,
+    "points_recent": 7,
+    "ppm_expected": 2.354,
+    "recent_minus_game": -0.308,
+    "recent_minus_expected": -0.954
+   },
+   "recent_edge": {
+    "team": "away",
+    "run": [
+     10,
+     7
+    ],
+    "margin_per_min": 0.6
+   },
+   "updated_at": "2026-12-24T18:56:24Z"
+  },
+  {
+   "league": "nba",
+   "espn_id": "401910180",
+   "teams": {
+    "away": "Toronto Raptors",
+    "home": "Memphis Grizzlies"
+   },
+   "start": "2026-12-24T01:00:00Z",
+   "state": "final",
+   "period": 4,
+   "clock": "0:00",
+   "score": {
+    "away": 104,
+    "home": 141
+   },
+   "pregame_line": {
+    "total": 218.5,
+    "home_margin": 5.5,
+    "book": "Draft Kings"
+   },
+   "minutes_played": 48.0,
+   "window_min": 5.0,
+   "away": {
+    "points": 104,
+    "ppm_game": 2.167,
+    "ppm_recent": 1.8,
+    "points_recent": 9,
+    "ppm_expected": 2.219,
+    "recent_minus_game": -0.367,
+    "recent_minus_expected": -0.419
+   },
+   "home": {
+    "points": 141,
+    "ppm_game": 2.938,
+    "ppm_recent": 1.6,
+    "points_recent": 8,
+    "ppm_expected": 2.333,
+    "recent_minus_game": -1.337,
+    "recent_minus_expected": -0.733
+   },
+   "recent_edge": {
+    "team": "away",
+    "run": [
+     9,
+     8
+    ],
+    "margin_per_min": 0.2
+   },
+   "updated_at": "2026-12-24T18:56:24Z"
+  },
+  {
+   "league": "nba",
+   "espn_id": "401910185",
+   "teams": {
+    "away": "Dallas Mavericks",
+    "home": "Sacramento Kings"
+   },
+   "start": "2026-12-24T03:00:00Z",
+   "state": "final",
+   "period": 4,
+   "clock": "0:00",
+   "score": {
+    "away": 117,
+    "home": 111
+   },
+   "pregame_line": {
+    "total": 228.5,
+    "home_margin": -7.5,
+    "book": "Draft Kings"
+   },
+   "minutes_played": 48.0,
+   "window_min": 5.0,
+   "away": {
+    "points": 117,
+    "ppm_game": 2.438,
+    "ppm_recent": 2.6,
+    "points_recent": 13,
+    "ppm_expected": 2.458,
+    "recent_minus_game": 0.163,
+    "recent_minus_expected": 0.142
+   },
+   "home": {
+    "points": 111,
+    "ppm_game": 2.312,
+    "ppm_recent": 2.4,
+    "points_recent": 12,
+    "ppm_expected": 2.302,
+    "recent_minus_game": 0.087,
+    "recent_minus_expected": 0.098
+   },
+   "recent_edge": {
+    "team": "away",
+    "run": [
+     13,
+     12
+    ],
+    "margin_per_min": 0.2
+   },
+   "updated_at": "2026-12-24T18:56:24Z"
+  }
+ ],
+ "football": [
+  {
+   "league": "college-football",
+   "espn_id": "401874414",
+   "teams": {
+    "away": "Liberty Flames",
+    "home": "New Mexico Lobos"
+   },
+   "start": "2026-12-24T02:00:00Z",
+   "state": "final",
+   "period": 4,
+   "clock": "0:00",
+   "score": {
+    "away": 20,
+    "home": 34
+   },
+   "pregame_line": {
+    "total": 45.5,
+    "home_margin": -1.5,
+    "book": "Draft Kings"
+   },
+   "away": {
+    "team": "Liberty Flames",
+    "abbr": "LIB",
+    "score": 20,
+    "game": {
+     "plays": 78,
+     "yards_per_play": 4.78,
+     "success_rate": 0.423,
+     "epa_per_play": 0.002
+    },
+    "recent": {
+     "plays": 12,
+     "yards_per_play": 6.0,
+     "success_rate": 0.5,
+     "epa_per_play": 0.004
+    },
+    "recent_minus_game": {
+     "yards_per_play": 1.22,
+     "success_rate": 0.077,
+     "epa_per_play": 0.002
+    },
+    "drives": {
+     "finished": 11,
+     "scoring": 4,
+     "last": [
+      {
+       "result": "Touchdown",
+       "plays": 13,
+       "yards": 75,
+       "start": "LIB 25",
+       "time": "4:49"
+      },
+      {
+       "result": "Punt",
+       "plays": 3,
+       "yards": 5,
+       "start": "LIB 25",
+       "time": "0:35"
+      },
+      {
+       "result": "Field Goal",
+       "plays": 8,
+       "yards": 41,
+       "start": "LIB 30",
+       "time": "1:18"
+      }
+     ]
+    }
+   },
+   "home": {
+    "team": "New Mexico Lobos",
+    "abbr": "UNM",
+    "score": 34,
+    "game": {
+     "plays": 55,
+     "yards_per_play": 7.87,
+     "success_rate": 0.436,
+     "epa_per_play": 0.207
+    },
+    "recent": {
+     "plays": 12,
+     "yards_per_play": 6.42,
+     "success_rate": 0.25,
+     "epa_per_play": 0.074
+    },
+    "recent_minus_game": {
+     "yards_per_play": -1.45,
+     "success_rate": -0.186,
+     "epa_per_play": -0.133
+    },
+    "drives": {
+     "finished": 12,
+     "scoring": 7,
+     "last": [
+      {
+       "result": "Touchdown",
+       "plays": 1,
+       "yards": 43,
+       "start": "LIB 43",
+       "time": "0:10"
+      },
+      {
+       "result": "Punt",
+       "plays": 3,
+       "yards": 3,
+       "start": "UNM 15",
+       "time": "0:25"
+      },
+      {
+       "result": "End of Game",
+       "plays": 2,
+       "yards": -3,
+       "start": "UNM 47",
+       "time": "1:12"
+      }
+     ]
+    }
+   },
+   "situation": null,
+   "current_drive": null,
+   "last_play": {
+    "type": "End of Game",
+    "period": 4,
+    "clock_s_left": 0.0,
+    "at": "2026-12-24T05:37:01Z"
+   },
+   "recent_edge": {
+    "team": "home",
+    "epa_per_play_gap": 0.07
+   },
+   "fast_state": null,
+   "plays_seen": 186,
+   "updated_at": "2026-12-24T18:56:25Z",
+   "seconds_from_play_to_us": {
+    "espn_median": null,
+    "espn_plays": 0,
+    "kalshi_median": null,
+    "kalshi_plays": 0
+   }
+  }
+ ]
+}
