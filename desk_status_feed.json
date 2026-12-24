@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "feed_id": "desk_status_feed",
- "generated_at": "2026-12-24T01:08:57.114378Z",
+ "generated_at": "2026-12-24T01:10:57.116524Z",
  "pt_date": "2026-12-23",
  "public_url": "https://raw.githubusercontent.com/wyantkevin-cell/desk-status-feed/main/desk_status_feed.json",
  "read_only": true,
@@ -15,7 +15,7 @@
  "sources": {
   "box": {
    "generated_at": "2026-12-23T23:14:45.909496Z",
-   "age_s": 6851.2,
+   "age_s": 6971.2,
    "stale": true,
    "via": "desk_status_box_slice.json",
    "used_for": [],
@@ -24,12 +24,12 @@
    "note": "not read: every box venue is laptop-written (venue_writers); its age/stale flag cannot change any venue, signal or invariant field"
   },
   "laptop": {
-   "generated_at": "2026-12-24T01:08:57.114378Z",
+   "generated_at": "2026-12-24T01:10:57.116524Z",
    "age_s": 0.0,
    "stale": false
   },
   "laptop_boxhost": {
-   "generated_at": "2026-12-24T01:09:07.701925Z",
+   "generated_at": "2026-12-24T01:11:08.221661Z",
    "age_s": 0.0,
    "stale": false,
    "via": "stale_desk_boxhost/stale_line/data/desk_status_box_slice.json",
@@ -115,11 +115,11 @@
      "venue": "kalshi",
      "position_id": "laptop:kalshi:a34089fa822c5b2c",
      "order_id": "01a2a373-b940-7a43-8d52-41b46774b8c2",
-     "market": "NBA h2h #423751 (pre-event)",
-     "side": "pre-event",
-     "game": null,
-     "pre_event": true,
-     "commence_time": null,
+     "market": "New Orleans Pelicans vs Oklahoma City Thunder - h2h",
+     "side": "New Orleans Pelicans",
+     "game": "New Orleans Pelicans vs Oklahoma City Thunder",
+     "pre_event": false,
+     "commence_time": "2026-12-24T01:10:00Z",
      "sport": "NBA",
      "stake_usd": 0.4944,
      "stake_basis": "all_in_incl_fee",
@@ -141,9 +141,9 @@
       "units_still_to_sell": 0.75,
       "units_sold": 0.0,
       "order_type": "resting limit sell (maker) at the venue",
-      "resting_order_id": "01a2a590-d898-77a2-a712-1f678826bb7b",
-      "posted_at": "2026-12-24T01:01:01.098730+00:00",
-      "expires_at": "2026-12-24T01:11:01Z",
+      "resting_order_id": "01a2a59a-0440-7f91-94ee-7adac024354e",
+      "posted_at": "2026-12-24T01:11:02.014244+00:00",
+      "expires_at": "2026-12-24T01:21:02Z",
       "renewed_every_s": 600,
       "evidence": "live_maker_tp.jsonl + swing_v2_state.json"
      },
@@ -195,9 +195,9 @@
       "units_still_to_sell": 0.75,
       "units_sold": 0.0,
       "order_type": "resting limit sell (maker) at the venue",
-      "resting_order_id": "01a2a590-e450-78ef-853e-cad2ad0c6db6",
-      "posted_at": "2026-12-24T01:01:04.561022+00:00",
-      "expires_at": "2026-12-24T01:11:04Z",
+      "resting_order_id": "01a2a59a-0ff8-7046-bcb8-ffd21a8839bd",
+      "posted_at": "2026-12-24T01:11:05.523115+00:00",
+      "expires_at": "2026-12-24T01:21:05Z",
       "renewed_every_s": 600,
       "evidence": "live_maker_tp.jsonl + swing_v2_state.json"
      },
@@ -311,11 +311,11 @@
      "venue": "kalshi",
      "position_id": "laptop:kalshi:a34089fa822c5b2c",
      "order_id": "01a2a373-b940-7a43-8d52-41b46774b8c2",
-     "market": "NBA h2h #423751 (pre-event)",
-     "side": "pre-event",
-     "game": null,
-     "pre_event": true,
-     "commence_time": null,
+     "market": "New Orleans Pelicans vs Oklahoma City Thunder - h2h",
+     "side": "New Orleans Pelicans",
+     "game": "New Orleans Pelicans vs Oklahoma City Thunder",
+     "pre_event": false,
+     "commence_time": "2026-12-24T01:10:00Z",
      "sport": "NBA",
      "stake_usd": 0.4944,
      "stake_basis": "all_in_incl_fee",
@@ -384,8 +384,8 @@
     "UNFILLED": 6,
     "FILLED": 4
    },
-   "last_successful_scan_at": "2026-12-24T01:07:51.704594Z",
-   "daemon_heartbeat_age_s": 65.4,
+   "last_successful_scan_at": "2026-12-24T01:09:54.153009Z",
+   "daemon_heartbeat_age_s": 63.0,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -409,7 +409,7 @@
     "modes_armed": "[] while PAUSE_ENTRIES exists; modes_armed_file = the MODES_ARMED file, which exits also need"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-24T01:08:57.114378Z"
+    "cash_balance_usd": "2026-12-24T01:10:57.116524Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
@@ -420,7 +420,7 @@
    "daemon_backoff_s": 0.0,
    "entries": "paused_strict_pulse",
    "slice_age_s": 0.0,
-   "slice_generated_at": "2026-12-24T01:08:57.114378Z",
+   "slice_generated_at": "2026-12-24T01:10:57.116524Z",
    "armed_configured": true,
    "modes_armed_file": [
     "seq_leg",
@@ -456,13 +456,13 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-24T01:08:52.073027Z",
-   "daemon_heartbeat_age_s": 14.0,
+   "last_successful_scan_at": "2026-12-24T01:10:52.557557Z",
+   "daemon_heartbeat_age_s": 14.5,
    "daemon_alive": true,
    "daemon_phase": "sleep",
    "daemon_iteration_age_s": null,
    "daemon_loop_stalled": false,
-   "last_loop_completed_at": "2026-12-24T01:08:52.073027+00:00",
+   "last_loop_completed_at": "2026-12-24T01:10:52.557557+00:00",
    "kill_switch_active": false,
    "armed": false,
    "armed_configured": true,
@@ -487,14 +487,14 @@
     "modes_armed": "[] while PAUSE_ENTRIES exists; modes_armed_file = the MODES_ARMED file, which exits also need"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-24T01:09:07.701925Z"
+    "cash_balance_usd": "2026-12-24T01:11:08.221661Z"
    },
    "notes": [],
    "open_at_risk_usd": 0.0,
    "daemon_backoff_s": 0.0,
    "entries": "paused_strict_pulse",
    "slice_age_s": 0.0,
-   "slice_generated_at": "2026-12-24T01:09:07.701925Z",
+   "slice_generated_at": "2026-12-24T01:11:08.221661Z",
    "source": "laptop_boxhost",
    "writer": "laptop",
    "modes_armed_file": [
@@ -553,13 +553,13 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-24T01:08:52.073027Z",
-   "daemon_heartbeat_age_s": 14.0,
+   "last_successful_scan_at": "2026-12-24T01:10:52.557557Z",
+   "daemon_heartbeat_age_s": 14.5,
    "daemon_alive": true,
    "daemon_phase": "sleep",
    "daemon_iteration_age_s": null,
    "daemon_loop_stalled": false,
-   "last_loop_completed_at": "2026-12-24T01:08:52.073027+00:00",
+   "last_loop_completed_at": "2026-12-24T01:10:52.557557+00:00",
    "kill_switch_active": false,
    "armed": false,
    "armed_configured": false,
@@ -584,7 +584,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-24T01:09:07.701925Z"
+    "cash_balance_usd": "2026-12-24T01:11:08.221661Z"
    },
    "notes": [],
    "open_at_risk_usd": 2.0464,
@@ -597,7 +597,7 @@
     "swing"
    ],
    "slice_age_s": 0.0,
-   "slice_generated_at": "2026-12-24T01:09:07.701925Z",
+   "slice_generated_at": "2026-12-24T01:11:08.221661Z",
    "source": "laptop_boxhost",
    "writer": "laptop",
    "counted_in_totals": false
@@ -657,8 +657,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-24T01:07:51.704594Z",
-   "daemon_heartbeat_age_s": 65.4,
+   "last_successful_scan_at": "2026-12-24T01:09:54.153009Z",
+   "daemon_heartbeat_age_s": 63.0,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -682,7 +682,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-24T01:08:57.114378Z"
+    "cash_balance_usd": "2026-12-24T01:10:57.116524Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -697,7 +697,7 @@
     "swing"
    ],
    "slice_age_s": 0.0,
-   "slice_generated_at": "2026-12-24T01:08:57.114378Z",
+   "slice_generated_at": "2026-12-24T01:10:57.116524Z",
    "counted_in_totals": false
   },
   "gemini": {
@@ -722,13 +722,13 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-24T01:08:52.073027Z",
-   "daemon_heartbeat_age_s": 14.0,
+   "last_successful_scan_at": "2026-12-24T01:10:52.557557Z",
+   "daemon_heartbeat_age_s": 14.5,
    "daemon_alive": true,
    "daemon_phase": "sleep",
    "daemon_iteration_age_s": null,
    "daemon_loop_stalled": false,
-   "last_loop_completed_at": "2026-12-24T01:08:52.073027+00:00",
+   "last_loop_completed_at": "2026-12-24T01:10:52.557557+00:00",
    "kill_switch_active": false,
    "armed": false,
    "armed_configured": false,
@@ -753,7 +753,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-24T01:09:07.701925Z"
+    "cash_balance_usd": "2026-12-24T01:11:08.221661Z"
    },
    "notes": [],
    "open_at_risk_usd": 0.0,
@@ -766,7 +766,7 @@
     "swing"
    ],
    "slice_age_s": 0.0,
-   "slice_generated_at": "2026-12-24T01:09:07.701925Z",
+   "slice_generated_at": "2026-12-24T01:11:08.221661Z",
    "source": "laptop_boxhost",
    "writer": "laptop",
    "counted_in_totals": false
@@ -910,7 +910,7 @@
   "box": {
    "pause_entries_active": true,
    "pause_entries_note": "new entries and hedge legs blocked (Kevin Dec 21); plain exits stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-   "last_check_at": "2026-12-24T01:08:50.215373+00:00",
+   "last_check_at": "2026-12-24T01:10:50.667311+00:00",
    "last_check_ok": true,
    "checks": {
     "positions:polymarket_us": "ok",
@@ -1032,7 +1032,7 @@
   "laptop": {
    "pause_entries_active": true,
    "pause_entries_note": "new entries and hedge legs blocked (Kevin Dec 21); plain exits stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-   "last_check_at": "2026-12-24T01:08:56.773971+00:00",
+   "last_check_at": "2026-12-24T01:09:52.911735+00:00",
    "last_check_ok": true,
    "checks": {
     "positions:kalshi": "ok",
@@ -2259,9 +2259,9 @@
    }
   ],
   "close_capture_completeness_9": {
-   "pregame_fills_started": 97,
+   "pregame_fills_started": 98,
    "with_graded_close": 47,
-   "completeness_pct": 48.5
+   "completeness_pct": 48.0
   },
   "promo_expiry_10": [
    {
