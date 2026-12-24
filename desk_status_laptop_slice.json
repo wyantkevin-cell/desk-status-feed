@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-24T02:25:56.731910Z",
+ "generated_at": "2026-12-24T02:26:56.755089Z",
  "pt_date": "2026-12-23",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -269,14 +269,34 @@
      "evidence": "live_trades.jsonl + live_order_recon.jsonl"
     }
    ],
-   "exits_today": [],
+   "exits_today": [
+    {
+     "venue": "kalshi",
+     "exit_id": "6e04a3c234ffafa9",
+     "position_id": "laptop:kalshi:a34089fa822c5b2c",
+     "at": "2026-12-24T02:26:53.260560+00:00",
+     "mode": "swing",
+     "kind": "swing_exit",
+     "tier": "forced_swing_v2_dec21",
+     "result": "exit_sent",
+     "state": "partial",
+     "filled_units": 0.0,
+     "net_proceeds_usd": 0.0,
+     "realized_pnl_usd": 0.0,
+     "mechanism": "v2_reduce_only_sell",
+     "market": "New Orleans Pelicans vs Oklahoma City Thunder - h2h",
+     "side": "New Orleans Pelicans",
+     "pre_event": false,
+     "evidence": "live_exits.jsonl"
+    }
+   ],
    "settlements_today": [],
    "orders_today_by_state": {
     "UNFILLED": 6,
     "FILLED": 4
    },
-   "last_successful_scan_at": "2026-12-24T02:25:13.054816Z",
-   "daemon_heartbeat_age_s": 43.7,
+   "last_successful_scan_at": "2026-12-24T02:26:16.054188Z",
+   "daemon_heartbeat_age_s": 40.7,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -303,7 +323,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-24T02:25:56.731910Z"
+    "cash_balance_usd": "2026-12-24T02:26:56.755089Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
@@ -369,8 +389,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-24T02:25:13.054816Z",
-   "daemon_heartbeat_age_s": 43.7,
+   "last_successful_scan_at": "2026-12-24T02:26:16.054188Z",
+   "daemon_heartbeat_age_s": 40.7,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -394,7 +414,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-24T02:25:56.731910Z"
+    "cash_balance_usd": "2026-12-24T02:26:56.755089Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -443,7 +463,7 @@
  "invariants": {
   "pause_entries_active": true,
   "pause_entries_note": "new entries and hedge legs blocked (Kevin Dec 21); plain exits stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-  "last_check_at": "2026-12-24T02:25:11.361354+00:00",
+  "last_check_at": "2026-12-24T02:26:14.484404+00:00",
   "last_check_ok": false,
   "checks": {
    "positions:kalshi": "mismatch",
