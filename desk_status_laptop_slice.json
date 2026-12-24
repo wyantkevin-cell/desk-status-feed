@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-24T01:21:57.233859Z",
+ "generated_at": "2026-12-24T01:22:57.254414Z",
  "pt_date": "2026-12-23",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -40,10 +40,10 @@
    "venue": "kalshi",
    "stale": false,
    "status": "ok",
-   "cash_balance_usd": 68.3024,
+   "cash_balance_usd": 66.0065,
    "cash_detail": {
     "shards_usd": {
-     "0": 66.5953,
+     "0": 64.2994,
      "1": 0.01,
      "2": 0.0,
      "3": 1.6971
@@ -275,8 +275,8 @@
     "UNFILLED": 6,
     "FILLED": 4
    },
-   "last_successful_scan_at": "2026-12-24T01:21:53.913405Z",
-   "daemon_heartbeat_age_s": 3.3,
+   "last_successful_scan_at": "2026-12-24T01:22:51.373436Z",
+   "daemon_heartbeat_age_s": 5.9,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -303,7 +303,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-24T01:21:57.233859Z"
+    "cash_balance_usd": "2026-12-24T01:22:57.254414Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
@@ -369,8 +369,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-24T01:21:53.913405Z",
-   "daemon_heartbeat_age_s": 3.3,
+   "last_successful_scan_at": "2026-12-24T01:22:51.373436Z",
+   "daemon_heartbeat_age_s": 5.9,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -394,7 +394,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-24T01:21:57.233859Z"
+    "cash_balance_usd": "2026-12-24T01:22:57.254414Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -427,8 +427,8 @@
    "fair_unverified_rows": 3
   },
   "inplay": {
-   "flag_rows": 140,
-   "unique_flag_ids": 140,
+   "flag_rows": 154,
+   "unique_flag_ids": 154,
    "game_sides": 24,
    "games": 12,
    "game_sides_entered": 0,
@@ -442,8 +442,8 @@
  "invariants": {
   "pause_entries_active": true,
   "pause_entries_note": "new entries and hedge legs blocked (Kevin Dec 21); plain exits stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-  "last_check_at": "2026-12-24T01:21:51.708862+00:00",
-  "last_check_ok": null,
+  "last_check_at": "2026-12-24T01:22:49.552285+00:00",
+  "last_check_ok": false,
   "checks": {
    "positions:kalshi": "mismatch",
    "history:kalshi": "ok",
@@ -453,38 +453,57 @@
    "stakes": "ok",
    "worst_case": "ok"
   },
-  "mismatches": [],
-  "last_alerts": [
+  "mismatches": [
    {
-    "action": "verify venue vs ledger, then clear stale_line/PAUSE_ENTRIES by hand",
-    "at": "2026-12-22T04:39:28.644859+00:00",
-    "event": "pause_entries_alert",
-    "host": "laptop",
-    "mismatches": [
-     {
-      "check": "positions",
-      "kind": "untracked_venue_position",
-      "ledger_units": 0.0,
-      "market": "97bc6e456066",
-      "order": null,
-      "venue": "kalshi",
-      "venue_units": 52.08
-     },
-     {
-      "check": "history",
-      "kind": "venue_fill_not_in_log",
-      "ledger_units": null,
-      "market": null,
-      "order": "54a8b6725a40",
-      "venue": "kalshi",
-      "venue_units": null
-     }
+    "check": "positions",
+    "venue": "kalshi",
+    "market": "8e5ce6c301da",
+    "ledger_units": 1.0,
+    "venue_units": 0.0,
+    "positions": [
+     "6e7cccb11a57"
     ],
-    "n": 2,
-    "notify": "kevin",
-    "priority": true,
-    "wake": "chief_of_staff"
+    "kind": "size_mismatch",
+    "auto_tag_refused": "no_venue_position_or_bot_order_pending"
    },
+   {
+    "check": "positions",
+    "venue": "kalshi",
+    "market": "6c02dff98aa7",
+    "ledger_units": 1.0,
+    "venue_units": 0.0,
+    "positions": [
+     "a3e705727211"
+    ],
+    "kind": "size_mismatch",
+    "auto_tag_refused": "no_venue_position_or_bot_order_pending"
+   },
+   {
+    "check": "positions",
+    "venue": "kalshi",
+    "market": "e739b49a59f8",
+    "ledger_units": 1.0,
+    "venue_units": 0.0,
+    "positions": [
+     "02092aa37aac"
+    ],
+    "kind": "size_mismatch",
+    "auto_tag_refused": "no_venue_position_or_bot_order_pending"
+   },
+   {
+    "check": "positions",
+    "venue": "kalshi",
+    "market": "2b1f00c87a2b",
+    "ledger_units": 1.0,
+    "venue_units": 0.0,
+    "positions": [
+     "22e26cffcdf5"
+    ],
+    "kind": "size_mismatch",
+    "auto_tag_refused": "no_venue_position_or_bot_order_pending"
+   }
+  ],
+  "last_alerts": [
    {
     "at": "2026-12-22T04:39:29.177896+00:00",
     "event": "pause_webhook",
@@ -529,6 +548,62 @@
     "host": "laptop",
     "sent": "tripped",
     "status": 200
+   },
+   {
+    "at": "2026-12-24T01:22:49.552285+00:00",
+    "event": "invariant_mismatch",
+    "mismatches": [
+     {
+      "auto_tag_refused": "no_venue_position_or_bot_order_pending",
+      "check": "positions",
+      "kind": "size_mismatch",
+      "ledger_units": 1.0,
+      "market": "8e5ce6c301da",
+      "positions": [
+       "6e7cccb11a57"
+      ],
+      "venue": "kalshi",
+      "venue_units": 0.0
+     },
+     {
+      "auto_tag_refused": "no_venue_position_or_bot_order_pending",
+      "check": "positions",
+      "kind": "size_mismatch",
+      "ledger_units": 1.0,
+      "market": "6c02dff98aa7",
+      "positions": [
+       "a3e705727211"
+      ],
+      "venue": "kalshi",
+      "venue_units": 0.0
+     },
+     {
+      "auto_tag_refused": "no_venue_position_or_bot_order_pending",
+      "check": "positions",
+      "kind": "size_mismatch",
+      "ledger_units": 1.0,
+      "market": "e739b49a59f8",
+      "positions": [
+       "02092aa37aac"
+      ],
+      "venue": "kalshi",
+      "venue_units": 0.0
+     },
+     {
+      "auto_tag_refused": "no_venue_position_or_bot_order_pending",
+      "check": "positions",
+      "kind": "size_mismatch",
+      "ledger_units": 1.0,
+      "market": "2b1f00c87a2b",
+      "positions": [
+       "22e26cffcdf5"
+      ],
+      "venue": "kalshi",
+      "venue_units": 0.0
+     }
+    ],
+    "n": 4,
+    "pause_entries_written": false
    }
   ]
  }
