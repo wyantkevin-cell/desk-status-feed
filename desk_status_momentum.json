@@ -6,7 +6,7 @@
  "used_by_bots": false,
  "armed": [],
  "orders": "none: this program has no order code and no venue keys",
- "generated_at": "2026-12-25T19:49:28Z",
+ "generated_at": "2026-12-25T19:51:28Z",
  "how_to_read": {
   "basketball": "ppm = points per minute. ppm_recent = last 5 game minutes, ppm_game = whole game, ppm_expected = pregame market total and spread split per team over regulation. recent_edge = who won the last 5 game minutes and by how much per minute.",
   "football": "scrimmage plays only (no kicks, kneels, spikes or wiped-out plays). success = 50% / 70% / 100% of the needed yards on 1st / 2nd / 3rd-4th down. epa = expected points added, our own model fitted on this season's plays. recent = each team's last 10 plays. expected_points = value of the current down and spot for the side with the ball.",
@@ -16,38 +16,38 @@
   "nba": {
    "live_games": 1,
    "games_listed": 5,
-   "next_start": "2026-12-25T19:30:00Z",
-   "checked_at": "2026-12-25T19:49:22Z"
+   "next_start": "2026-12-25T22:00:00Z",
+   "checked_at": "2026-12-25T19:51:22Z"
   },
   "mens-college-basketball": {
    "live_games": 0,
    "games_listed": 4,
    "next_start": "2026-12-27T19:00:00Z",
-   "checked_at": "2026-12-25T19:45:57Z"
+   "checked_at": "2026-12-25T19:50:57Z"
   },
   "womens-college-basketball": {
    "live_games": 0,
    "games_listed": 2,
    "next_start": "2026-12-27T20:00:00Z",
-   "checked_at": "2026-12-25T19:45:57Z"
+   "checked_at": "2026-12-25T19:50:57Z"
   },
   "wnba": {
    "live_games": 0,
    "games_listed": 3,
    "next_start": "2027-05-07T23:30:00Z",
-   "checked_at": "2026-12-25T19:45:57Z"
+   "checked_at": "2026-12-25T19:50:57Z"
   },
   "nfl": {
    "live_games": 1,
    "games_listed": 16,
    "next_start": "2026-12-25T21:30:00Z",
-   "checked_at": "2026-12-25T19:49:22Z"
+   "checked_at": "2026-12-25T19:51:22Z"
   },
   "college-football": {
    "live_games": 0,
    "games_listed": 47,
    "next_start": "2026-12-26T17:00:00Z",
-   "checked_at": "2026-12-25T19:45:57Z"
+   "checked_at": "2026-12-25T19:50:57Z"
   }
  },
  "epa_model": {
@@ -77,53 +77,96 @@
  "basketball": [
   {
    "league": "nba",
+   "espn_id": "401909098",
+   "teams": {
+    "away": "Miami Heat",
+    "home": "Boston Celtics"
+   },
+   "start": "2026-12-25T19:30:00Z",
+   "state": "live",
+   "period": 1,
+   "clock": "10:27",
+   "score": {
+    "away": 5,
+    "home": 6
+   },
+   "pregame_line": {
+    "total": 226.5,
+    "home_margin": 6.5,
+    "book": "Draft Kings"
+   },
+   "minutes_played": 1.55,
+   "window_min": 5.0,
+   "away": {
+    "points": 5,
+    "ppm_game": 3.226,
+    "ppm_recent": null,
+    "points_recent": null,
+    "ppm_expected": 2.292,
+    "recent_minus_game": null,
+    "recent_minus_expected": null
+   },
+   "home": {
+    "points": 6,
+    "ppm_game": 3.871,
+    "ppm_recent": null,
+    "points_recent": null,
+    "ppm_expected": 2.427,
+    "recent_minus_game": null,
+    "recent_minus_expected": null
+   },
+   "recent_edge": null,
+   "updated_at": "2026-12-25T19:51:22Z"
+  },
+  {
+   "league": "nba",
    "espn_id": "401909097",
    "teams": {
     "away": "San Antonio Spurs",
     "home": "New York Knicks"
    },
    "start": "2026-12-25T17:00:00Z",
-   "state": "live",
+   "state": "final",
    "period": 4,
-   "clock": "8.3",
+   "clock": "0:00",
    "score": {
-    "away": 92,
-    "home": 88
+    "away": 93,
+    "home": 91
    },
    "pregame_line": {
     "total": 211.5,
     "home_margin": -4.5,
     "book": "Draft Kings"
    },
-   "minutes_played": 47.86,
+   "minutes_played": 48.0,
    "window_min": 5.0,
    "away": {
-    "points": 92,
-    "ppm_game": 1.922,
-    "ppm_recent": 3.0,
-    "points_recent": 15,
-    "ppm_expected": 2.25,
-    "recent_minus_game": 1.078,
-    "recent_minus_expected": 0.75
-   },
-   "home": {
-    "points": 88,
-    "ppm_game": 1.839,
+    "points": 93,
+    "ppm_game": 1.938,
     "ppm_recent": 3.2,
     "points_recent": 16,
+    "ppm_expected": 2.25,
+    "recent_minus_game": 1.263,
+    "recent_minus_expected": 0.95
+   },
+   "home": {
+    "points": 91,
+    "ppm_game": 1.896,
+    "ppm_recent": 3.8,
+    "points_recent": 19,
     "ppm_expected": 2.156,
-    "recent_minus_game": 1.361,
-    "recent_minus_expected": 1.044
+    "recent_minus_game": 1.904,
+    "recent_minus_expected": 1.644
    },
    "recent_edge": {
     "team": "home",
     "run": [
-     15,
-     16
+     16,
+     19
     ],
-    "margin_per_min": 0.2
+    "margin_per_min": 0.6
    },
-   "updated_at": "2026-12-25T19:49:22Z"
+   "updated_at": "2026-12-25T19:50:07Z"
   }
  ],
  "football": [
@@ -137,7 +180,7 @@
    "start": "2026-12-25T18:00:00Z",
    "state": "live",
    "period": 3,
-   "clock": "11:37",
+   "clock": "10:37",
    "score": {
     "away": 10,
     "home": 7
@@ -201,21 +244,21 @@
     "abbr": "CHI",
     "score": 7,
     "game": {
-     "plays": 34,
-     "yards_per_play": 2.62,
-     "success_rate": 0.412,
-     "epa_per_play": -0.102
+     "plays": 35,
+     "yards_per_play": 2.97,
+     "success_rate": 0.429,
+     "epa_per_play": -0.071
     },
     "recent": {
      "plays": 10,
-     "yards_per_play": 0.6,
-     "success_rate": 0.1,
-     "epa_per_play": -0.554
+     "yards_per_play": 1.8,
+     "success_rate": 0.2,
+     "epa_per_play": -0.425
     },
     "recent_minus_game": {
-     "yards_per_play": -2.02,
-     "success_rate": -0.312,
-     "epa_per_play": -0.452
+     "yards_per_play": -1.17,
+     "success_rate": -0.229,
+     "epa_per_play": -0.354
     },
     "drives": {
      "finished": 5,
@@ -248,40 +291,45 @@
    "situation": {
     "possession": "home",
     "down": 1,
-    "distance": 10,
-    "yards_to_endzone": 49,
-    "expected_points": 2.75
+    "distance": 15,
+    "yards_to_endzone": 39,
+    "expected_points": 3.25
    },
-   "current_drive": null,
+   "current_drive": {
+    "team": "home",
+    "plays": 1,
+    "yards": 10,
+    "start": "GB 49"
+   },
    "last_play": {
-    "type": "Official Timeout",
+    "type": "Penalty",
     "period": 3,
-    "clock_s_left": 697.0,
-    "at": "2026-12-25T19:46:41Z"
+    "clock_s_left": 657.0,
+    "at": "2026-12-25T19:50:04Z"
    },
    "recent_edge": {
     "team": "away",
-    "epa_per_play_gap": 0.468
+    "epa_per_play_gap": 0.339
    },
    "fast_state": {
     "away_score": 10,
     "home_score": 7,
     "period": 3,
-    "clock": "11:37",
+    "clock": "10:27",
     "possession": "home",
-    "down": 1,
-    "distance": 10,
-    "yards_to_endzone": 49,
-    "expected_points": 2.75,
+    "down": 2,
+    "distance": 7,
+    "yards_to_endzone": 31,
+    "expected_points": 3.49,
     "provider": null
    },
-   "plays_seen": 96,
-   "updated_at": "2026-12-25T19:49:28Z",
+   "plays_seen": 98,
+   "updated_at": "2026-12-25T19:51:28Z",
    "seconds_from_play_to_us": {
-    "espn_median": 56.1,
-    "espn_plays": 95,
+    "espn_median": 55.5,
+    "espn_plays": 97,
     "kalshi_median": 16.8,
-    "kalshi_plays": 95
+    "kalshi_plays": 98
    }
   },
   {
