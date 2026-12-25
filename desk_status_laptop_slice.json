@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-25T21:47:02.705775Z",
+ "generated_at": "2026-12-25T21:48:57.078802Z",
  "pt_date": "2026-12-25",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -42,8 +42,16 @@
    "venue": "kalshi",
    "stale": false,
    "status": "ok",
-   "cash_balance_usd": null,
-   "cash_detail": null,
+   "cash_balance_usd": 54.0403,
+   "cash_detail": {
+    "shards_usd": {
+     "0": 8.999,
+     "1": 0.0,
+     "2": 0.0,
+     "3": 45.0413
+    },
+    "shard_note": "an order spends only its own shard's cash; the bot auto-transfers between shards of this account"
+   },
    "open_positions": [],
    "open_positions_count": 0,
    "open_stake_at_risk_usd": 0.0,
@@ -56,8 +64,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-25T21:46:06.430110Z",
-   "daemon_heartbeat_age_s": 56.3,
+   "last_successful_scan_at": "2026-12-25T21:48:50.300444Z",
+   "daemon_heartbeat_age_s": 6.8,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -74,13 +82,15 @@
     "settlements_today": "live_settlements.jsonl",
     "orders_today_by_state": "live_trades.jsonl via cap_status",
     "realized_pnl_today_usd": "same as realized_pnl_booked_usd (settlement booking verified, or no unsettled filled position)",
-    "cash_balance_usd": "null: balance read failed or not attempted (HTTP 429)",
+    "cash_balance_usd": "GET api.elections.kalshi.com/trade-api/v2/portfolio/balance balance_breakdown (read-only); sum of exchange shards",
     "last_successful_scan_at": "daemon_heartbeat.json last_cycle (backoff 0) else newest cycle/idle event in daemon.log",
     "armed": "false while stale_line/PAUSE_ENTRIES exists on this host; armed_configured = the LIVE_ARMED file, which still lists the venue so exits work",
     "kill_switch_active": "KILL_STALE file present",
     "modes_armed": "[] while PAUSE_ENTRIES exists; modes_armed_file = the MODES_ARMED file, which exits also need"
    },
-   "as_of": {},
+   "as_of": {
+    "cash_balance_usd": "2026-12-25T21:48:57.078802Z"
+   },
    "notes": [],
    "cap_reset_active": false,
    "cap_reset_at_pt": null,
@@ -151,8 +161,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-25T21:46:06.430110Z",
-   "daemon_heartbeat_age_s": 56.3,
+   "last_successful_scan_at": "2026-12-25T21:48:50.300444Z",
+   "daemon_heartbeat_age_s": 6.8,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -176,7 +186,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-25T21:47:02.705775Z"
+    "cash_balance_usd": "2026-12-25T21:48:57.078802Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -222,7 +232,7 @@
  "invariants": {
   "pause_entries_active": true,
   "pause_entries_note": "new entries and hedge legs blocked (Kevin Dec 21); plain exits stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-  "last_check_at": "2026-12-25T21:46:05.108647+00:00",
+  "last_check_at": "2026-12-25T21:48:48.972000+00:00",
   "last_check_ok": true,
   "checks": {
    "positions:kalshi": "ok",
@@ -392,7 +402,7 @@
     "away": "Philadelphia 76ers",
     "home": "Los Angeles Lakers",
     "commence_time": "2026-12-25T22:00:00Z",
-    "seen_at": "2026-12-25T21:46:47.685289+00:00",
+    "seen_at": "2026-12-25T21:48:48.616319+00:00",
     "price_american": {
      "Los Angeles Lakers": -127,
      "Philadelphia 76ers": 117
@@ -401,9 +411,9 @@
      "Philadelphia 76ers": 0.45166,
      "Los Angeles Lakers": 0.54834
     },
-    "pinnacle_last_update": "2026-12-25T21:46:44Z",
+    "pinnacle_last_update": "2026-12-25T21:48:34Z",
     "via": "bot_poll",
-    "minutes_before_start": 13.2,
+    "minutes_before_start": 11.2,
     "usable_as_close": false
    }
   ]
