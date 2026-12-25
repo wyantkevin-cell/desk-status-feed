@@ -1,8 +1,8 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-25T07:59:56.565860Z",
- "pt_date": "2026-12-24",
+ "generated_at": "2026-12-25T08:00:56.540055Z",
+ "pt_date": "2026-12-25",
  "core_strategies": {
   "version": "core_strategies_v9",
   "core_strategies_hash": "e474f4fb7f891049",
@@ -64,8 +64,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-25T07:59:01.205353Z",
-   "daemon_heartbeat_age_s": 55.4,
+   "last_successful_scan_at": "2026-12-25T08:00:04.333811Z",
+   "daemon_heartbeat_age_s": 52.2,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -89,7 +89,7 @@
     "modes_armed": "[] while PAUSE_ENTRIES exists; modes_armed_file = the MODES_ARMED file, which exits also need"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-25T07:59:56.565860Z"
+    "cash_balance_usd": "2026-12-25T08:00:56.540055Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -161,8 +161,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-25T07:59:01.205353Z",
-   "daemon_heartbeat_age_s": 55.4,
+   "last_successful_scan_at": "2026-12-25T08:00:04.333811Z",
+   "daemon_heartbeat_age_s": 52.2,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -186,7 +186,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-25T07:59:56.565860Z"
+    "cash_balance_usd": "2026-12-25T08:00:56.540055Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -203,36 +203,31 @@
   }
  },
  "signals": {
-  "pt_date": "2026-12-24",
+  "pt_date": "2026-12-25",
   "dedupe": "distinct game-sides (sport|game|market|side|point) per PT day; a game-side counts once under its best outcome; flag_rows/unique_flag_ids are raw (each fair refresh is a new flag id)",
   "pregame": {
-   "flag_rows": 6,
-   "unique_flag_ids": 6,
-   "game_sides": 2,
-   "games": 2,
+   "flag_rows": 0,
+   "unique_flag_ids": 0,
+   "game_sides": 0,
+   "games": 0,
    "game_sides_entered": 0,
-   "game_sides_by_best_status": {
-    "no_qualifying_ask": 2
-   },
+   "game_sides_by_best_status": {},
    "fair_unverified_rows": 0
   },
   "inplay": {
-   "flag_rows": 54,
-   "unique_flag_ids": 54,
-   "game_sides": 2,
-   "games": 1,
+   "flag_rows": 0,
+   "unique_flag_ids": 0,
+   "game_sides": 0,
+   "games": 0,
    "game_sides_entered": 0,
-   "game_sides_by_best_status": {
-    "no_qualifying_ask": 1,
-    "qualified_but_blocked": 1
-   },
+   "game_sides_by_best_status": {},
    "fair_unverified_rows": 0
   }
  },
  "invariants": {
   "pause_entries_active": true,
   "pause_entries_note": "new entries and hedge legs blocked (Kevin Dec 21); plain exits stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-  "last_check_at": "2026-12-25T07:58:58.668402+00:00",
+  "last_check_at": "2026-12-25T08:00:03.212112+00:00",
   "last_check_ok": true,
   "checks": {
    "positions:kalshi": "ok",
