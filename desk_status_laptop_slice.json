@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-25T17:24:56.389679Z",
+ "generated_at": "2026-12-25T17:25:56.367801Z",
  "pt_date": "2026-12-25",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -64,8 +64,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-25T17:23:52.793551Z",
-   "daemon_heartbeat_age_s": 63.6,
+   "last_successful_scan_at": "2026-12-25T17:25:53.857515Z",
+   "daemon_heartbeat_age_s": 2.5,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -89,7 +89,7 @@
     "modes_armed": "[] while PAUSE_ENTRIES exists; modes_armed_file = the MODES_ARMED file, which exits also need"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-25T17:24:56.389679Z"
+    "cash_balance_usd": "2026-12-25T17:25:56.367801Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -161,8 +161,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-25T17:23:52.793551Z",
-   "daemon_heartbeat_age_s": 63.6,
+   "last_successful_scan_at": "2026-12-25T17:25:53.857515Z",
+   "daemon_heartbeat_age_s": 2.5,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -186,7 +186,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-25T17:24:56.389679Z"
+    "cash_balance_usd": "2026-12-25T17:25:56.367801Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -217,19 +217,21 @@
    "fair_unverified_rows": 0
   },
   "inplay": {
-   "flag_rows": 0,
-   "unique_flag_ids": 0,
-   "game_sides": 0,
-   "games": 0,
+   "flag_rows": 2,
+   "unique_flag_ids": 2,
+   "game_sides": 2,
+   "games": 1,
    "game_sides_entered": 0,
-   "game_sides_by_best_status": {},
+   "game_sides_by_best_status": {
+    "no_qualifying_ask": 2
+   },
    "fair_unverified_rows": 0
   }
  },
  "invariants": {
   "pause_entries_active": true,
   "pause_entries_note": "new entries and hedge legs blocked (Kevin Dec 21); plain exits stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-  "last_check_at": "2026-12-25T17:24:55.332969+00:00",
+  "last_check_at": "2026-12-25T17:25:52.721545+00:00",
   "last_check_ok": true,
   "checks": {
    "positions:kalshi": "ok",
@@ -379,18 +381,18 @@
     "away": "Green Bay Packers",
     "home": "Chicago Bears",
     "commence_time": "2026-12-25T18:00:00Z",
-    "seen_at": "2026-12-25T17:22:10.445065+00:00",
+    "seen_at": "2026-12-25T17:25:22.037467+00:00",
     "price_american": {
-     "Chicago Bears": -170,
-     "Green Bay Packers": 153
+     "Chicago Bears": -169.0,
+     "Green Bay Packers": 152.0
     },
     "fair": {
-     "Green Bay Packers": 0.385659,
-     "Chicago Bears": 0.614341
+     "Green Bay Packers": 0.387117,
+     "Chicago Bears": 0.612883
     },
-    "pinnacle_last_update": "2026-12-25T17:22:01Z",
-    "via": "bot_poll",
-    "minutes_before_start": 37.8,
+    "pinnacle_last_update": "2026-12-25T17:25:19Z",
+    "via": "t60_scan",
+    "minutes_before_start": 34.6,
     "usable_as_close": false
    }
   ]
