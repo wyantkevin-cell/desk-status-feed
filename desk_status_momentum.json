@@ -6,7 +6,7 @@
  "used_by_bots": false,
  "armed": [],
  "orders": "none: this program has no order code and no venue keys",
- "generated_at": "2026-12-25T04:07:31Z",
+ "generated_at": "2026-12-25T04:09:31Z",
  "how_to_read": {
   "basketball": "ppm = points per minute. ppm_recent = last 5 game minutes, ppm_game = whole game, ppm_expected = pregame market total and spread split per team over regulation. recent_edge = who won the last 5 game minutes and by how much per minute.",
   "football": "scrimmage plays only (no kicks, kneels, spikes or wiped-out plays). success = 50% / 70% / 100% of the needed yards on 1st / 2nd / 3rd-4th down. epa = expected points added, our own model fitted on this season's plays. recent = each team's last 10 plays. expected_points = value of the current down and spot for the side with the ball.",
@@ -41,13 +41,13 @@
    "live_games": 1,
    "games_listed": 16,
    "next_start": "2026-12-25T18:00:00Z",
-   "checked_at": "2026-12-25T04:07:24Z"
+   "checked_at": "2026-12-25T04:09:24Z"
   },
   "college-football": {
    "live_games": 0,
    "games_listed": 47,
    "next_start": "2026-12-26T17:00:00Z",
-   "checked_at": "2026-12-25T04:03:09Z"
+   "checked_at": "2026-12-25T04:08:09Z"
   }
  },
  "epa_model": {
@@ -194,13 +194,24 @@
      ]
     }
    },
-   "situation": null,
-   "current_drive": null,
+   "situation": {
+    "possession": "home",
+    "down": 1,
+    "distance": 10,
+    "yards_to_endzone": 70,
+    "expected_points": 0.78
+   },
+   "current_drive": {
+    "team": "home",
+    "plays": 0,
+    "yards": 0,
+    "start": "PHI 0"
+   },
    "last_play": {
-    "type": "Passing Touchdown",
+    "type": "Kickoff",
     "period": 4,
     "clock_s_left": 46.0,
-    "at": "2026-12-25T04:06:01Z"
+    "at": "2026-12-25T04:08:24Z"
    },
    "recent_edge": {
     "team": "away",
@@ -210,21 +221,21 @@
     "away_score": 17,
     "home_score": 13,
     "period": 4,
-    "clock": "00:46",
-    "possession": "away",
-    "down": 0,
-    "distance": 0,
-    "yards_to_endzone": 65,
-    "expected_points": null,
+    "clock": "00:43",
+    "possession": "home",
+    "down": 1,
+    "distance": 10,
+    "yards_to_endzone": 70,
+    "expected_points": 0.76,
     "provider": null
    },
-   "plays_seen": 179,
-   "updated_at": "2026-12-25T04:07:29Z",
+   "plays_seen": 180,
+   "updated_at": "2026-12-25T04:09:29Z",
    "seconds_from_play_to_us": {
     "espn_median": 46.0,
-    "espn_plays": 178,
+    "espn_plays": 179,
     "kalshi_median": 15.7,
-    "kalshi_plays": 176
+    "kalshi_plays": 177
    }
   },
   {
