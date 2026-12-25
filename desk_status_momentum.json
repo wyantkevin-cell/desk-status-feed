@@ -6,7 +6,7 @@
  "used_by_bots": false,
  "armed": [],
  "orders": "none: this program has no order code and no venue keys",
- "generated_at": "2026-12-25T22:46:09Z",
+ "generated_at": "2026-12-25T22:48:09Z",
  "how_to_read": {
   "basketball": "ppm = points per minute. ppm_recent = last 5 game minutes, ppm_game = whole game, ppm_expected = pregame market total and spread split per team over regulation. recent_edge = who won the last 5 game minutes and by how much per minute.",
   "football": "scrimmage plays only (no kicks, kneels, spikes or wiped-out plays). success = 50% / 70% / 100% of the needed yards on 1st / 2nd / 3rd-4th down. epa = expected points added, our own model fitted on this season's plays. recent = each team's last 10 plays. expected_points = value of the current down and spot for the side with the ball.",
@@ -17,7 +17,7 @@
    "live_games": 1,
    "games_listed": 5,
    "next_start": "2026-12-26T01:00:00Z",
-   "checked_at": "2026-12-25T22:46:06Z"
+   "checked_at": "2026-12-25T22:48:06Z"
   },
   "mens-college-basketball": {
    "live_games": 0,
@@ -41,7 +41,7 @@
    "live_games": 1,
    "games_listed": 16,
    "next_start": "2026-12-26T01:15:00Z",
-   "checked_at": "2026-12-25T22:46:06Z"
+   "checked_at": "2026-12-25T22:48:06Z"
   },
   "college-football": {
    "live_games": 0,
@@ -85,7 +85,7 @@
    "start": "2026-12-25T22:00:00Z",
    "state": "live",
    "period": 1,
-   "clock": "0.1",
+   "clock": "0.0",
    "score": {
     "away": 26,
     "home": 39
@@ -123,7 +123,7 @@
     ],
     "margin_per_min": 0.2
    },
-   "updated_at": "2026-12-25T22:46:06Z"
+   "updated_at": "2026-12-25T22:48:06Z"
   },
   {
    "league": "nba",
@@ -237,7 +237,7 @@
    "start": "2026-12-25T21:30:00Z",
    "state": "live",
    "period": 2,
-   "clock": "3:19",
+   "clock": "2:37",
    "score": {
     "away": 10,
     "home": 3
@@ -301,21 +301,21 @@
     "abbr": "DEN",
     "score": 3,
     "game": {
-     "plays": 28,
-     "yards_per_play": 4.79,
-     "success_rate": 0.429,
-     "epa_per_play": -0.016
+     "plays": 29,
+     "yards_per_play": 4.69,
+     "success_rate": 0.414,
+     "epa_per_play": -0.028
     },
     "recent": {
      "plays": 10,
-     "yards_per_play": 4.2,
+     "yards_per_play": 3.6,
      "success_rate": 0.3,
-     "epa_per_play": -0.217
+     "epa_per_play": -0.243
     },
     "recent_minus_game": {
-     "yards_per_play": -0.59,
-     "success_rate": -0.129,
-     "epa_per_play": -0.201
+     "yards_per_play": -1.09,
+     "success_rate": -0.114,
+     "epa_per_play": -0.215
     },
     "drives": {
      "finished": 3,
@@ -345,38 +345,49 @@
      ]
     }
    },
-   "situation": null,
-   "current_drive": null,
+   "situation": {
+    "possession": "home",
+    "down": 2,
+    "distance": 8,
+    "yards_to_endzone": 71,
+    "expected_points": 0.78
+   },
+   "current_drive": {
+    "team": "home",
+    "plays": 1,
+    "yards": 2,
+    "start": "DEN 27"
+   },
    "last_play": {
-    "type": "Official Timeout",
+    "type": "Rush",
     "period": 2,
-    "clock_s_left": 199.0,
-    "at": "2026-12-25T22:42:55Z"
+    "clock_s_left": 195.0,
+    "at": "2026-12-25T22:46:29Z"
    },
    "recent_edge": {
     "team": "away",
-    "epa_per_play_gap": 0.572
+    "epa_per_play_gap": 0.598
    },
    "fast_state": {
     "away_score": 10,
     "home_score": 3,
     "period": 2,
-    "clock": "3:19",
-    "possession": "away",
-    "down": 0,
-    "distance": 0,
-    "yards_to_endzone": 65,
-    "expected_points": null,
+    "clock": "2:27",
+    "possession": "home",
+    "down": 2,
+    "distance": 18,
+    "yards_to_endzone": 81,
+    "expected_points": -0.16,
     "provider": null
    },
-   "run_source": "espn play list",
-   "plays_seen": 71,
-   "updated_at": "2026-12-25T22:46:08Z",
+   "run_source": "espn play list + 1 newer kalshi plays",
+   "plays_seen": 73,
+   "updated_at": "2026-12-25T22:48:08Z",
    "seconds_from_play_to_us": {
     "espn_median": 50.9,
-    "espn_plays": 70,
-    "kalshi_median": 13.9,
-    "kalshi_plays": 71
+    "espn_plays": 72,
+    "kalshi_median": 14.2,
+    "kalshi_plays": 74
    }
   },
   {
