@@ -6,7 +6,7 @@
  "used_by_bots": false,
  "armed": [],
  "orders": "none: this program has no order code and no venue keys",
- "generated_at": "2026-12-25T01:37:14Z",
+ "generated_at": "2026-12-25T01:39:14Z",
  "how_to_read": {
   "basketball": "ppm = points per minute. ppm_recent = last 5 game minutes, ppm_game = whole game, ppm_expected = pregame market total and spread split per team over regulation. recent_edge = who won the last 5 game minutes and by how much per minute.",
   "football": "scrimmage plays only (no kicks, kneels, spikes or wiped-out plays). success = 50% / 70% / 100% of the needed yards on 1st / 2nd / 3rd-4th down. epa = expected points added, our own model fitted on this season's plays. recent = each team's last 10 plays. expected_points = value of the current down and spot for the side with the ball.",
@@ -41,13 +41,13 @@
    "live_games": 1,
    "games_listed": 16,
    "next_start": "2026-12-25T18:00:00Z",
-   "checked_at": "2026-12-25T01:37:05Z"
+   "checked_at": "2026-12-25T01:39:05Z"
   },
   "college-football": {
    "live_games": 1,
    "games_listed": 47,
    "next_start": "2026-12-26T17:00:00Z",
-   "checked_at": "2026-12-25T01:37:05Z"
+   "checked_at": "2026-12-25T01:39:05Z"
   }
  },
  "epa_model": {
@@ -86,10 +86,10 @@
    "start": "2026-12-25T00:00:00Z",
    "state": "live",
    "period": 2,
-   "clock": "0:30",
+   "clock": "0:17",
    "score": {
     "away": 25,
-    "home": 20
+    "home": 26
    },
    "pregame_line": {
     "total": 50.5,
@@ -148,35 +148,28 @@
    "home": {
     "team": "UNLV Rebels",
     "abbr": "UNLV",
-    "score": 20,
+    "score": 26,
     "game": {
-     "plays": 32,
-     "yards_per_play": 9.0,
-     "success_rate": 0.531,
-     "epa_per_play": 0.425
+     "plays": 33,
+     "yards_per_play": 9.39,
+     "success_rate": 0.545,
+     "epa_per_play": 0.553
     },
     "recent": {
      "plays": 10,
-     "yards_per_play": 12.4,
-     "success_rate": 0.6,
-     "epa_per_play": 0.603
+     "yards_per_play": 14.6,
+     "success_rate": 0.7,
+     "epa_per_play": 1.176
     },
     "recent_minus_game": {
-     "yards_per_play": 3.4,
-     "success_rate": 0.069,
-     "epa_per_play": 0.178
+     "yards_per_play": 5.21,
+     "success_rate": 0.155,
+     "epa_per_play": 0.623
     },
     "drives": {
-     "finished": 6,
-     "scoring": 3,
+     "finished": 7,
+     "scoring": 4,
      "last": [
-      {
-       "result": "Punt",
-       "plays": 3,
-       "yards": 0,
-       "start": "UNLV 23",
-       "time": "1:34"
-      },
       {
        "result": "Punt",
        "plays": 5,
@@ -190,52 +183,48 @@
        "yards": 75,
        "start": "UNLV 25",
        "time": "1:16"
+      },
+      {
+       "result": "Touchdown",
+       "plays": 7,
+       "yards": 66,
+       "start": "UNLV 34",
+       "time": "1:36"
       }
      ]
     }
    },
-   "situation": {
-    "possession": "home",
-    "down": 2,
-    "distance": 10,
-    "yards_to_endzone": 17,
-    "expected_points": 2.92
-   },
-   "current_drive": {
-    "team": "home",
-    "plays": 6,
-    "yards": 49,
-    "start": "UNLV 34"
-   },
+   "situation": null,
+   "current_drive": null,
    "last_play": {
-    "type": "Pass Incompletion",
+    "type": "Passing Touchdown",
     "period": 2,
-    "clock_s_left": 30.0,
-    "at": "2026-12-25T01:36:28Z"
+    "clock_s_left": 17.0,
+    "at": "2026-12-25T01:38:04Z"
    },
    "recent_edge": {
     "team": "home",
-    "epa_per_play_gap": 0.05
+    "epa_per_play_gap": 0.623
    },
    "fast_state": {
     "away_score": 25,
-    "home_score": 20,
+    "home_score": 26,
     "period": 2,
-    "clock": "0:30",
+    "clock": "0:17",
     "possession": "home",
-    "down": 2,
-    "distance": 10,
-    "yards_to_endzone": 17,
-    "expected_points": 2.92,
+    "down": null,
+    "distance": null,
+    "yards_to_endzone": null,
+    "expected_points": null,
     "provider": "statsperform"
    },
-   "plays_seen": 101,
-   "updated_at": "2026-12-25T01:37:03Z",
+   "plays_seen": 103,
+   "updated_at": "2026-12-25T01:39:03Z",
    "seconds_from_play_to_us": {
-    "espn_median": 45.7,
-    "espn_plays": 74,
-    "kalshi_median": 4.8,
-    "kalshi_plays": 73
+    "espn_median": 45.4,
+    "espn_plays": 76,
+    "kalshi_median": 4.7,
+    "kalshi_plays": 75
    }
   },
   {
@@ -305,10 +294,10 @@
     "abbr": "PHI",
     "score": 0,
     "game": {
-     "plays": 8,
-     "yards_per_play": 0.12,
-     "success_rate": 0.125,
-     "epa_per_play": 0.075
+     "plays": 9,
+     "yards_per_play": 0.33,
+     "success_rate": 0.111,
+     "epa_per_play": 0.017
     },
     "recent": null,
     "recent_minus_game": null,
@@ -333,34 +322,45 @@
      ]
     }
    },
-   "situation": null,
-   "current_drive": null,
+   "situation": {
+    "possession": "home",
+    "down": 2,
+    "distance": 8,
+    "yards_to_endzone": 63,
+    "expected_points": 1.29
+   },
+   "current_drive": {
+    "team": "home",
+    "plays": 1,
+    "yards": 2,
+    "start": "PHI 35"
+   },
    "last_play": {
-    "type": "Official Timeout",
+    "type": "Rush",
     "period": 1,
     "clock_s_left": 254.0,
-    "at": "2026-12-25T01:34:49Z"
+    "at": "2026-12-25T01:38:28Z"
    },
    "recent_edge": null,
    "fast_state": {
     "away_score": 7,
     "home_score": 0,
     "period": 1,
-    "clock": "4:14",
-    "possession": "away",
-    "down": 0,
-    "distance": 0,
-    "yards_to_endzone": 65,
-    "expected_points": null,
+    "clock": "4:08",
+    "possession": "home",
+    "down": 2,
+    "distance": 8,
+    "yards_to_endzone": 63,
+    "expected_points": 1.29,
     "provider": null
    },
-   "plays_seen": 26,
-   "updated_at": "2026-12-25T01:37:06Z",
+   "plays_seen": 28,
+   "updated_at": "2026-12-25T01:39:06Z",
    "seconds_from_play_to_us": {
-    "espn_median": 44.8,
-    "espn_plays": 25,
-    "kalshi_median": 17.8,
-    "kalshi_plays": 25
+    "espn_median": 44.3,
+    "espn_plays": 27,
+    "kalshi_median": 15.8,
+    "kalshi_plays": 27
    }
   },
   {
