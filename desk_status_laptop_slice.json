@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-25T21:04:56.743343Z",
+ "generated_at": "2026-12-25T21:05:56.761681Z",
  "pt_date": "2026-12-25",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -64,8 +64,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-25T21:04:51.496243Z",
-   "daemon_heartbeat_age_s": 5.2,
+   "last_successful_scan_at": "2026-12-25T21:05:55.407114Z",
+   "daemon_heartbeat_age_s": 1.4,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -89,7 +89,7 @@
     "modes_armed": "[] while PAUSE_ENTRIES exists; modes_armed_file = the MODES_ARMED file, which exits also need"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-25T21:04:56.743343Z"
+    "cash_balance_usd": "2026-12-25T21:05:56.761681Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -161,8 +161,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-25T21:04:51.496243Z",
-   "daemon_heartbeat_age_s": 5.2,
+   "last_successful_scan_at": "2026-12-25T21:05:55.407114Z",
+   "daemon_heartbeat_age_s": 1.4,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -186,7 +186,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-25T21:04:56.743343Z"
+    "cash_balance_usd": "2026-12-25T21:05:56.761681Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -232,7 +232,7 @@
  "invariants": {
   "pause_entries_active": true,
   "pause_entries_note": "new entries and hedge legs blocked (Kevin Dec 21); plain exits stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-  "last_check_at": "2026-12-25T21:04:50.417417+00:00",
+  "last_check_at": "2026-12-25T21:05:54.132289+00:00",
   "last_check_ok": true,
   "checks": {
    "positions:kalshi": "ok",
@@ -357,26 +357,6 @@
   "how_to_use": "skip the paid h2h call only when usable_as_close is true (seen within 10 minutes of the start); otherwise pay as before. fair = de-vigged, multiplicative",
   "games": [
    {
-    "sport": "americanfootball_nfl",
-    "event_id": "2828c07018dfafbe96aba205809cc7ac",
-    "away": "Green Bay Packers",
-    "home": "Chicago Bears",
-    "commence_time": "2026-12-25T18:05:00Z",
-    "seen_at": "2026-12-25T18:03:31.393185+00:00",
-    "price_american": {
-     "Chicago Bears": -173,
-     "Green Bay Packers": 155
-    },
-    "fair": {
-     "Green Bay Packers": 0.382273,
-     "Chicago Bears": 0.617727
-    },
-    "pinnacle_last_update": "2026-12-25T18:02:32Z",
-    "via": "bot_poll",
-    "minutes_before_start": 1.5,
-    "usable_as_close": true
-   },
-   {
     "sport": "basketball_nba",
     "event_id": "d60e7fc0690e4dff121a086395e24de4",
     "away": "Miami Heat",
@@ -402,18 +382,18 @@
     "away": "Buffalo Bills",
     "home": "Denver Broncos",
     "commence_time": "2026-12-25T21:30:00Z",
-    "seen_at": "2026-12-25T21:03:10.138984+00:00",
+    "seen_at": "2026-12-25T21:05:21.293937+00:00",
     "price_american": {
-     "Buffalo Bills": -163,
-     "Denver Broncos": 146
+     "Buffalo Bills": -163.0,
+     "Denver Broncos": 146.0
     },
     "fair": {
      "Buffalo Bills": 0.603904,
      "Denver Broncos": 0.396096
     },
-    "pinnacle_last_update": "2026-12-25T21:03:05Z",
-    "via": "bot_poll",
-    "minutes_before_start": 26.8,
+    "pinnacle_last_update": "2026-12-25T21:05:11Z",
+    "via": "t60_scan",
+    "minutes_before_start": 24.6,
     "usable_as_close": false
    },
    {
@@ -422,18 +402,18 @@
     "away": "Philadelphia 76ers",
     "home": "Los Angeles Lakers",
     "commence_time": "2026-12-25T22:00:00Z",
-    "seen_at": "2026-12-25T21:04:11.914149+00:00",
+    "seen_at": "2026-12-25T21:05:21.293937+00:00",
     "price_american": {
-     "Los Angeles Lakers": -115,
-     "Philadelphia 76ers": 107
+     "Los Angeles Lakers": -115.0,
+     "Philadelphia 76ers": 107.0
     },
     "fair": {
      "Philadelphia 76ers": 0.474561,
      "Los Angeles Lakers": 0.525439
     },
-    "pinnacle_last_update": "2026-12-25T21:04:07Z",
-    "via": "bot_poll",
-    "minutes_before_start": 55.8,
+    "pinnacle_last_update": "2026-12-25T21:05:16Z",
+    "via": "t60_scan",
+    "minutes_before_start": 54.6,
     "usable_as_close": false
    }
   ]
