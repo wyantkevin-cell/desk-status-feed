@@ -6,7 +6,7 @@
  "used_by_bots": false,
  "armed": [],
  "orders": "none: this program has no order code and no venue keys",
- "generated_at": "2026-12-25T00:53:14Z",
+ "generated_at": "2026-12-25T00:55:14Z",
  "how_to_read": {
   "basketball": "ppm = points per minute. ppm_recent = last 5 game minutes, ppm_game = whole game, ppm_expected = pregame market total and spread split per team over regulation. recent_edge = who won the last 5 game minutes and by how much per minute.",
   "football": "scrimmage plays only (no kicks, kneels, spikes or wiped-out plays). success = 50% / 70% / 100% of the needed yards on 1st / 2nd / 3rd-4th down. epa = expected points added, our own model fitted on this season's plays. recent = each team's last 10 plays. expected_points = value of the current down and spot for the side with the ball.",
@@ -47,7 +47,7 @@
    "live_games": 1,
    "games_listed": 47,
    "next_start": "2026-12-26T17:00:00Z",
-   "checked_at": "2026-12-25T00:53:04Z"
+   "checked_at": "2026-12-25T00:55:04Z"
   }
  },
  "epa_model": {
@@ -86,9 +86,9 @@
    "start": "2026-12-25T00:00:00Z",
    "state": "live",
    "period": 2,
-   "clock": "11:44",
+   "clock": "11:43",
    "score": {
-    "away": 7,
+    "away": 14,
     "home": 14
    },
    "pregame_line": {
@@ -99,35 +99,28 @@
    "away": {
     "team": "San Diego State Aztecs",
     "abbr": "SDSU",
-    "score": 7,
+    "score": 14,
     "game": {
-     "plays": 25,
-     "yards_per_play": 11.64,
-     "success_rate": 0.4,
-     "epa_per_play": 0.34
+     "plays": 26,
+     "yards_per_play": 11.27,
+     "success_rate": 0.423,
+     "epa_per_play": 0.351
     },
     "recent": {
      "plays": 10,
-     "yards_per_play": 15.2,
+     "yards_per_play": 10.1,
      "success_rate": 0.4,
-     "epa_per_play": -0.044
+     "epa_per_play": 0.293
     },
     "recent_minus_game": {
-     "yards_per_play": 3.56,
-     "success_rate": 0.0,
-     "epa_per_play": -0.384
+     "yards_per_play": -1.17,
+     "success_rate": -0.023,
+     "epa_per_play": -0.058
     },
     "drives": {
-     "finished": 3,
-     "scoring": 1,
+     "finished": 4,
+     "scoring": 2,
      "last": [
-      {
-       "result": "Missed FG",
-       "plays": 12,
-       "yards": 53,
-       "start": "SDSU 25",
-       "time": "3:59"
-      },
       {
        "result": "Touchdown",
        "plays": 5,
@@ -141,6 +134,13 @@
        "yards": 43,
        "start": "SDSU 21",
        "time": "2:57"
+      },
+      {
+       "result": "Touchdown",
+       "plays": 3,
+       "yards": 73,
+       "start": "SDSU 27",
+       "time": "1:26"
       }
      ]
     }
@@ -194,48 +194,37 @@
      ]
     }
    },
-   "situation": {
-    "possession": "away",
-    "down": 1,
-    "distance": 2,
-    "yards_to_endzone": 2,
-    "expected_points": 6.38
-   },
-   "current_drive": {
-    "team": "away",
-    "plays": 2,
-    "yards": 71,
-    "start": "SDSU 27"
-   },
+   "situation": null,
+   "current_drive": null,
    "last_play": {
-    "type": "Rush",
+    "type": "Timeout",
     "period": 2,
-    "clock_s_left": 739.0,
-    "at": "2026-12-25T00:51:56Z"
+    "clock_s_left": 704.0,
+    "at": "2026-12-25T00:53:57Z"
    },
    "recent_edge": {
-    "team": "home",
-    "epa_per_play_gap": 0.271
+    "team": "away",
+    "epa_per_play_gap": 0.066
    },
    "fast_state": {
-    "away_score": 7,
+    "away_score": 14,
     "home_score": 14,
     "period": 2,
-    "clock": "12:19",
+    "clock": "11:44",
     "possession": "away",
-    "down": 1,
-    "distance": 2,
-    "yards_to_endzone": 2,
-    "expected_points": 6.38,
+    "down": null,
+    "distance": null,
+    "yards_to_endzone": 3,
+    "expected_points": null,
     "provider": "statsperform"
    },
-   "plays_seen": 56,
-   "updated_at": "2026-12-25T00:53:01Z",
+   "plays_seen": 58,
+   "updated_at": "2026-12-25T00:55:01Z",
    "seconds_from_play_to_us": {
-    "espn_median": 44.4,
-    "espn_plays": 29,
-    "kalshi_median": 5.0,
-    "kalshi_plays": 27
+    "espn_median": 44.8,
+    "espn_plays": 31,
+    "kalshi_median": 5.1,
+    "kalshi_plays": 29
    }
   },
   {
