@@ -6,7 +6,7 @@
  "used_by_bots": false,
  "armed": [],
  "orders": "none: this program has no order code and no venue keys",
- "generated_at": "2026-12-25T00:23:42Z",
+ "generated_at": "2026-12-25T00:25:42Z",
  "how_to_read": {
   "basketball": "ppm = points per minute. ppm_recent = last 5 game minutes, ppm_game = whole game, ppm_expected = pregame market total and spread split per team over regulation. recent_edge = who won the last 5 game minutes and by how much per minute.",
   "football": "scrimmage plays only (no kicks, kneels, spikes or wiped-out plays). success = 50% / 70% / 100% of the needed yards on 1st / 2nd / 3rd-4th down. epa = expected points added, our own model fitted on this season's plays. recent = each team's last 12 plays. expected_points = value of the current down and spot for the side with the ball.",
@@ -47,7 +47,7 @@
    "live_games": 1,
    "games_listed": 47,
    "next_start": "2026-12-26T17:00:00Z",
-   "checked_at": "2026-12-25T00:23:40Z"
+   "checked_at": "2026-12-25T00:25:40Z"
   }
  },
  "epa_model": {
@@ -86,9 +86,9 @@
    "start": "2026-12-25T00:00:00Z",
    "state": "live",
    "period": 1,
-   "clock": "7:59",
+   "clock": "7:16",
    "score": {
-    "away": 0,
+    "away": 7,
     "home": 7
    },
    "pregame_line": {
@@ -99,27 +99,27 @@
    "away": {
     "team": "San Diego State Aztecs",
     "abbr": "SDSU",
-    "score": 0,
+    "score": 7,
     "game": {
-     "plays": 13,
-     "yards_per_play": 5.15,
-     "success_rate": 0.308,
-     "epa_per_play": 0.047
+     "plays": 16,
+     "yards_per_play": 12.0,
+     "success_rate": 0.438,
+     "epa_per_play": 0.596
     },
     "recent": {
      "plays": 12,
-     "yards_per_play": 5.92,
+     "yards_per_play": 13.25,
      "success_rate": 0.333,
-     "epa_per_play": 0.151
+     "epa_per_play": 0.602
     },
     "recent_minus_game": {
-     "yards_per_play": 0.77,
-     "success_rate": 0.025,
-     "epa_per_play": 0.104
+     "yards_per_play": 1.25,
+     "success_rate": -0.105,
+     "epa_per_play": 0.006
     },
     "drives": {
-     "finished": 1,
-     "scoring": 0,
+     "finished": 2,
+     "scoring": 1,
      "last": [
       {
        "result": "Missed FG",
@@ -127,6 +127,13 @@
        "yards": 53,
        "start": "SDSU 25",
        "time": "3:59"
+      },
+      {
+       "result": "Touchdown",
+       "plays": 5,
+       "yards": 77,
+       "start": "SDSU 23",
+       "time": "1:32"
       }
      ]
     }
@@ -157,45 +164,34 @@
      ]
     }
    },
-   "situation": {
-    "possession": "away",
-    "down": 3,
-    "distance": 6,
-    "yards_to_endzone": 73,
-    "expected_points": -0.57
-   },
-   "current_drive": {
-    "team": "away",
-    "plays": 2,
-    "yards": 4,
-    "start": "SDSU 23"
-   },
+   "situation": null,
+   "current_drive": null,
    "last_play": {
-    "type": "Pass Reception",
+    "type": "Rushing Touchdown",
     "period": 1,
-    "clock_s_left": 499.0,
-    "at": "2026-12-25T00:22:40Z"
+    "clock_s_left": 436.0,
+    "at": "2026-12-25T00:24:53Z"
    },
    "recent_edge": null,
    "fast_state": {
-    "away_score": 0,
+    "away_score": 7,
     "home_score": 7,
     "period": 1,
-    "clock": "7:59",
+    "clock": "7:16",
     "possession": "away",
-    "down": 3,
-    "distance": 6,
-    "yards_to_endzone": 73,
-    "expected_points": -0.57,
+    "down": null,
+    "distance": null,
+    "yards_to_endzone": 3,
+    "expected_points": null,
     "provider": "statsperform"
    },
-   "plays_seen": 23,
-   "updated_at": "2026-12-25T00:23:37Z",
+   "plays_seen": 27,
+   "updated_at": "2026-12-25T00:25:37Z",
    "seconds_from_play_to_us": {
-    "espn_median": 42.0,
-    "espn_plays": 22,
+    "espn_median": 42.6,
+    "espn_plays": 26,
     "kalshi_median": 5.3,
-    "kalshi_plays": 21
+    "kalshi_plays": 25
    }
   },
   {
