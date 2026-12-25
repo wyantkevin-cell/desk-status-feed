@@ -6,7 +6,7 @@
  "used_by_bots": false,
  "armed": [],
  "orders": "none: this program has no order code and no venue keys",
- "generated_at": "2026-12-25T02:09:30Z",
+ "generated_at": "2026-12-25T02:11:30Z",
  "how_to_read": {
   "basketball": "ppm = points per minute. ppm_recent = last 5 game minutes, ppm_game = whole game, ppm_expected = pregame market total and spread split per team over regulation. recent_edge = who won the last 5 game minutes and by how much per minute.",
   "football": "scrimmage plays only (no kicks, kneels, spikes or wiped-out plays). success = 50% / 70% / 100% of the needed yards on 1st / 2nd / 3rd-4th down. epa = expected points added, our own model fitted on this season's plays. recent = each team's last 10 plays. expected_points = value of the current down and spot for the side with the ball.",
@@ -41,13 +41,13 @@
    "live_games": 1,
    "games_listed": 16,
    "next_start": "2026-12-25T18:00:00Z",
-   "checked_at": "2026-12-25T02:09:21Z"
+   "checked_at": "2026-12-25T02:11:21Z"
   },
   "college-football": {
    "live_games": 1,
    "games_listed": 47,
    "next_start": "2026-12-26T17:00:00Z",
-   "checked_at": "2026-12-25T02:09:21Z"
+   "checked_at": "2026-12-25T02:11:21Z"
   }
  },
  "epa_model": {
@@ -77,168 +77,6 @@
  "basketball": [],
  "football": [
   {
-   "league": "nfl",
-   "espn_id": "401873140",
-   "teams": {
-    "away": "Houston Texans",
-    "home": "Philadelphia Eagles"
-   },
-   "start": "2026-12-25T01:15:00Z",
-   "state": "live",
-   "period": 2,
-   "clock": "7:12",
-   "score": {
-    "away": 7,
-    "home": 7
-   },
-   "pregame_line": {
-    "total": 35.5,
-    "home_margin": -6.5,
-    "book": "Draft Kings"
-   },
-   "away": {
-    "team": "Houston Texans",
-    "abbr": "HOU",
-    "score": 7,
-    "game": {
-     "plays": 21,
-     "yards_per_play": 4.62,
-     "success_rate": 0.429,
-     "epa_per_play": -0.119
-    },
-    "recent": {
-     "plays": 10,
-     "yards_per_play": 4.4,
-     "success_rate": 0.2,
-     "epa_per_play": -0.271
-    },
-    "recent_minus_game": {
-     "yards_per_play": -0.22,
-     "success_rate": -0.229,
-     "epa_per_play": -0.152
-    },
-    "drives": {
-     "finished": 4,
-     "scoring": 1,
-     "last": [
-      {
-       "result": "Touchdown",
-       "plays": 5,
-       "yards": 39,
-       "start": "PHI 39",
-       "time": "2:31"
-      },
-      {
-       "result": "Punt",
-       "plays": 4,
-       "yards": 16,
-       "start": "HOU 13",
-       "time": "2:11"
-      },
-      {
-       "result": "Punt",
-       "plays": 3,
-       "yards": 2,
-       "start": "HOU 16",
-       "time": "2:15"
-      }
-     ]
-    }
-   },
-   "home": {
-    "team": "Philadelphia Eagles",
-    "abbr": "PHI",
-    "score": 7,
-    "game": {
-     "plays": 20,
-     "yards_per_play": 3.1,
-     "success_rate": 0.35,
-     "epa_per_play": 0.223
-    },
-    "recent": {
-     "plays": 10,
-     "yards_per_play": 5.3,
-     "success_rate": 0.5,
-     "epa_per_play": 0.405
-    },
-    "recent_minus_game": {
-     "yards_per_play": 2.2,
-     "success_rate": 0.15,
-     "epa_per_play": 0.182
-    },
-    "drives": {
-     "finished": 5,
-     "scoring": 1,
-     "last": [
-      {
-       "result": "Punt",
-       "plays": 3,
-       "yards": 8,
-       "start": "PHI 35",
-       "time": "1:29"
-      },
-      {
-       "result": "Punt",
-       "plays": 3,
-       "yards": 0,
-       "start": "PHI 26",
-       "time": "1:59"
-      },
-      {
-       "result": "Touchdown",
-       "plays": 6,
-       "yards": 68,
-       "start": "PHI 32",
-       "time": "2:44"
-      }
-     ]
-    }
-   },
-   "situation": {
-    "possession": "away",
-    "down": 3,
-    "distance": 9,
-    "yards_to_endzone": 73,
-    "expected_points": -0.24
-   },
-   "current_drive": {
-    "team": "away",
-    "plays": 2,
-    "yards": 1,
-    "start": "HOU 26"
-   },
-   "last_play": {
-    "type": "Pass Reception",
-    "period": 2,
-    "clock_s_left": 476.0,
-    "at": "2026-12-25T02:07:57Z"
-   },
-   "recent_edge": {
-    "team": "home",
-    "epa_per_play_gap": 0.676
-   },
-   "fast_state": {
-    "away_score": 7,
-    "home_score": 7,
-    "period": 2,
-    "clock": "7:06",
-    "possession": "away",
-    "down": 4,
-    "distance": 9,
-    "yards_to_endzone": 73,
-    "expected_points": -1.46,
-    "provider": null
-   },
-   "plays_seen": 58,
-   "updated_at": "2026-12-25T02:09:23Z",
-   "seconds_from_play_to_us": {
-    "espn_median": 44.8,
-    "espn_plays": 57,
-    "kalshi_median": 17.4,
-    "kalshi_plays": 59
-   }
-  },
-  {
    "league": "college-football",
    "espn_id": "401874416",
    "teams": {
@@ -248,7 +86,7 @@
    "start": "2026-12-25T00:00:00Z",
    "state": "live",
    "period": 3,
-   "clock": "12:10",
+   "clock": "10:45",
    "score": {
     "away": 25,
     "home": 26
@@ -263,21 +101,21 @@
     "abbr": "SDSU",
     "score": 25,
     "game": {
-     "plays": 40,
-     "yards_per_play": 11.62,
-     "success_rate": 0.4,
-     "epa_per_play": 0.403
+     "plays": 42,
+     "yards_per_play": 11.14,
+     "success_rate": 0.381,
+     "epa_per_play": 0.335
     },
     "recent": {
      "plays": 10,
-     "yards_per_play": 9.1,
-     "success_rate": 0.3,
-     "epa_per_play": 0.084
+     "yards_per_play": 1.6,
+     "success_rate": 0.2,
+     "epa_per_play": -0.656
     },
     "recent_minus_game": {
-     "yards_per_play": -2.52,
-     "success_rate": -0.1,
-     "epa_per_play": -0.319
+     "yards_per_play": -9.54,
+     "success_rate": -0.181,
+     "epa_per_play": -0.991
     },
     "drives": {
      "finished": 8,
@@ -358,46 +196,203 @@
    },
    "situation": {
     "possession": "away",
-    "down": 2,
-    "distance": 7,
-    "yards_to_endzone": 63,
-    "expected_points": 1.05
+    "down": 4,
+    "distance": 4,
+    "yards_to_endzone": 60,
+    "expected_points": -1.02
    },
    "current_drive": {
     "team": "away",
-    "plays": 1,
-    "yards": 3,
-    "start": "UNLV 0"
+    "plays": 3,
+    "yards": 6,
+    "start": "SDSU 34"
    },
    "last_play": {
     "type": "Rush",
     "period": 3,
-    "clock_s_left": 765.0,
-    "at": "2026-12-25T02:08:32Z"
+    "clock_s_left": 688.0,
+    "at": "2026-12-25T02:09:48Z"
    },
    "recent_edge": {
     "team": "home",
-    "epa_per_play_gap": 0.577
+    "epa_per_play_gap": 1.317
    },
    "fast_state": {
     "away_score": 25,
     "home_score": 26,
     "period": 3,
-    "clock": "12:47",
-    "possession": "away",
-    "down": 2,
-    "distance": 7,
-    "yards_to_endzone": 63,
-    "expected_points": 1.05,
+    "clock": "10:45",
+    "possession": "home",
+    "down": 1,
+    "distance": 10,
+    "yards_to_endzone": 85,
+    "expected_points": 0.29,
     "provider": "statsperform"
    },
-   "plays_seen": 113,
-   "updated_at": "2026-12-25T02:09:20Z",
+   "plays_seen": 115,
+   "updated_at": "2026-12-25T02:11:20Z",
    "seconds_from_play_to_us": {
-    "espn_median": 45.5,
-    "espn_plays": 86,
-    "kalshi_median": 4.8,
-    "kalshi_plays": 85
+    "espn_median": 45.4,
+    "espn_plays": 88,
+    "kalshi_median": 4.9,
+    "kalshi_plays": 88
+   }
+  },
+  {
+   "league": "nfl",
+   "espn_id": "401873140",
+   "teams": {
+    "away": "Houston Texans",
+    "home": "Philadelphia Eagles"
+   },
+   "start": "2026-12-25T01:15:00Z",
+   "state": "live",
+   "period": 2,
+   "clock": "6:54",
+   "score": {
+    "away": 7,
+    "home": 7
+   },
+   "pregame_line": {
+    "total": 35.5,
+    "home_margin": -6.5,
+    "book": "Draft Kings"
+   },
+   "away": {
+    "team": "Houston Texans",
+    "abbr": "HOU",
+    "score": 7,
+    "game": {
+     "plays": 23,
+     "yards_per_play": 4.96,
+     "success_rate": 0.391,
+     "epa_per_play": 0.061
+    },
+    "recent": {
+     "plays": 10,
+     "yards_per_play": 3.4,
+     "success_rate": 0.0,
+     "epa_per_play": -0.161
+    },
+    "recent_minus_game": {
+     "yards_per_play": -1.56,
+     "success_rate": -0.391,
+     "epa_per_play": -0.222
+    },
+    "drives": {
+     "finished": 5,
+     "scoring": 1,
+     "last": [
+      {
+       "result": "Punt",
+       "plays": 4,
+       "yards": 16,
+       "start": "HOU 13",
+       "time": "2:11"
+      },
+      {
+       "result": "Punt",
+       "plays": 3,
+       "yards": 2,
+       "start": "HOU 16",
+       "time": "2:15"
+      },
+      {
+       "result": "Punt",
+       "plays": 3,
+       "yards": 1,
+       "start": "HOU 26",
+       "time": "1:42"
+      }
+     ]
+    }
+   },
+   "home": {
+    "team": "Philadelphia Eagles",
+    "abbr": "PHI",
+    "score": 7,
+    "game": {
+     "plays": 20,
+     "yards_per_play": 3.1,
+     "success_rate": 0.35,
+     "epa_per_play": 0.223
+    },
+    "recent": {
+     "plays": 10,
+     "yards_per_play": 5.3,
+     "success_rate": 0.5,
+     "epa_per_play": 0.405
+    },
+    "recent_minus_game": {
+     "yards_per_play": 2.2,
+     "success_rate": 0.15,
+     "epa_per_play": 0.182
+    },
+    "drives": {
+     "finished": 5,
+     "scoring": 1,
+     "last": [
+      {
+       "result": "Punt",
+       "plays": 3,
+       "yards": 8,
+       "start": "PHI 35",
+       "time": "1:29"
+      },
+      {
+       "result": "Punt",
+       "plays": 3,
+       "yards": 0,
+       "start": "PHI 26",
+       "time": "1:59"
+      },
+      {
+       "result": "Touchdown",
+       "plays": 6,
+       "yards": 68,
+       "start": "PHI 32",
+       "time": "2:44"
+      }
+     ]
+    }
+   },
+   "situation": {
+    "possession": "away",
+    "down": 1,
+    "distance": 10,
+    "yards_to_endzone": 35,
+    "expected_points": 3.65
+   },
+   "current_drive": null,
+   "last_play": {
+    "type": "Fumble Recovery (Opponent)",
+    "period": 2,
+    "clock_s_left": 428.0,
+    "at": "2026-12-25T02:09:15Z"
+   },
+   "recent_edge": {
+    "team": "home",
+    "epa_per_play_gap": 0.566
+   },
+   "fast_state": {
+    "away_score": 7,
+    "home_score": 7,
+    "period": 2,
+    "clock": "6:45",
+    "possession": "away",
+    "down": 2,
+    "distance": 9,
+    "yards_to_endzone": 34,
+    "expected_points": 3.18,
+    "provider": null
+   },
+   "plays_seen": 60,
+   "updated_at": "2026-12-25T02:11:23Z",
+   "seconds_from_play_to_us": {
+    "espn_median": 45.0,
+    "espn_plays": 59,
+    "kalshi_median": 17.4,
+    "kalshi_plays": 61
    }
   },
   {
