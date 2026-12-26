@@ -6,7 +6,7 @@
  "used_by_bots": false,
  "armed": [],
  "orders": "none: this program has no order code and no venue keys",
- "generated_at": "2026-12-26T20:29:43Z",
+ "generated_at": "2026-12-26T20:31:43Z",
  "how_to_read": {
   "basketball": "ppm = points per minute. ppm_recent = last 5 game minutes, ppm_game = whole game, ppm_expected = pregame market total and spread split per team over regulation. recent_edge = who won the last 5 game minutes and by how much per minute.",
   "football": "scrimmage plays only (no kicks, kneels, spikes or wiped-out plays). success = 50% / 70% / 100% of the needed yards on 1st / 2nd / 3rd-4th down. epa = expected points added, our own model fitted on this season's plays. recent = each team's last 10 plays. expected_points = value of the current down and spot for the side with the ball.",
@@ -17,25 +17,25 @@
    "live_games": 1,
    "games_listed": 8,
    "next_start": "2026-12-26T20:30:00Z",
-   "checked_at": "2026-12-26T20:29:31Z"
+   "checked_at": "2026-12-26T20:31:31Z"
   },
   "mens-college-basketball": {
    "live_games": 0,
    "games_listed": 4,
    "next_start": "2026-12-27T19:00:00Z",
-   "checked_at": "2026-12-26T20:26:01Z"
+   "checked_at": "2026-12-26T20:31:01Z"
   },
   "womens-college-basketball": {
    "live_games": 0,
    "games_listed": 2,
    "next_start": "2026-12-27T20:00:00Z",
-   "checked_at": "2026-12-26T20:26:01Z"
+   "checked_at": "2026-12-26T20:31:01Z"
   },
   "wnba": {
    "live_games": 0,
    "games_listed": 3,
    "next_start": "2027-05-07T23:30:00Z",
-   "checked_at": "2026-12-26T20:26:01Z"
+   "checked_at": "2026-12-26T20:31:01Z"
   },
   "nfl": {
    "live_games": 0,
@@ -47,7 +47,7 @@
    "live_games": 1,
    "games_listed": 47,
    "next_start": "2026-12-26T20:30:00Z",
-   "checked_at": "2026-12-26T20:29:31Z"
+   "checked_at": "2026-12-26T20:31:31Z"
   }
  },
  "epa_model": {
@@ -85,45 +85,45 @@
    "start": "2026-12-26T18:00:00Z",
    "state": "live",
    "period": 4,
-   "clock": "33.2",
+   "clock": "19.0",
    "score": {
     "away": 112,
-    "home": 119
+    "home": 123
    },
    "pregame_line": {
     "total": 221.5,
     "home_margin": -7.5,
     "book": "Draft Kings"
    },
-   "minutes_played": 47.45,
+   "minutes_played": 47.68,
    "window_min": 5.0,
    "away": {
     "points": 112,
-    "ppm_game": 2.361,
+    "ppm_game": 2.349,
     "ppm_recent": 3.6,
     "points_recent": 18,
     "ppm_expected": 2.385,
-    "recent_minus_game": 1.239,
+    "recent_minus_game": 1.251,
     "recent_minus_expected": 1.215
    },
    "home": {
-    "points": 119,
-    "ppm_game": 2.508,
-    "ppm_recent": 1.8,
-    "points_recent": 9,
+    "points": 123,
+    "ppm_game": 2.58,
+    "ppm_recent": 2.6,
+    "points_recent": 13,
     "ppm_expected": 2.229,
-    "recent_minus_game": -0.708,
-    "recent_minus_expected": -0.429
+    "recent_minus_game": 0.02,
+    "recent_minus_expected": 0.371
    },
    "recent_edge": {
     "team": "away",
     "run": [
      18,
-     9
+     13
     ],
-    "margin_per_min": 1.8
+    "margin_per_min": 1.0
    },
-   "updated_at": "2026-12-26T20:29:31Z"
+   "updated_at": "2026-12-26T20:31:31Z"
   },
   {
    "league": "nba",
@@ -301,21 +301,21 @@
     "abbr": "PITT",
     "score": 10,
     "game": {
-     "plays": 25,
-     "yards_per_play": 4.52,
-     "success_rate": 0.44,
-     "epa_per_play": -0.279
+     "plays": 26,
+     "yards_per_play": 4.73,
+     "success_rate": 0.462,
+     "epa_per_play": -0.244
     },
     "recent": {
      "plays": 10,
-     "yards_per_play": 6.3,
-     "success_rate": 0.3,
-     "epa_per_play": -0.069
+     "yards_per_play": 7.3,
+     "success_rate": 0.4,
+     "epa_per_play": 0.057
     },
     "recent_minus_game": {
-     "yards_per_play": 1.78,
-     "success_rate": -0.14,
-     "epa_per_play": 0.21
+     "yards_per_play": 2.57,
+     "success_rate": -0.062,
+     "epa_per_play": 0.301
     },
     "drives": {
      "finished": 6,
@@ -345,43 +345,49 @@
      ]
     }
    },
-   "situation": null,
+   "situation": {
+    "possession": "home",
+    "down": 1,
+    "distance": 10,
+    "yards_to_endzone": 65,
+    "expected_points": 1.46
+   },
    "current_drive": {
-    "team": "away",
-    "plays": 3,
-    "yards": -9,
+    "team": "home",
+    "plays": 1,
+    "yards": 10,
     "start": "PITT 0"
    },
    "last_play": {
-    "type": "Passing Touchdown",
+    "type": "Pass Reception",
     "period": 2,
-    "clock_s_left": 356.0,
-    "at": "2026-12-26T20:27:57Z"
+    "clock_s_left": 272.0,
+    "at": "2026-12-26T20:30:56Z"
    },
    "recent_edge": {
     "team": "away",
-    "epa_per_play_gap": 0.949
+    "epa_per_play_gap": 0.823
    },
    "fast_state": {
     "away_score": 21,
     "home_score": 10,
     "period": 2,
     "clock": "4:32",
-    "possession": "away",
-    "down": null,
-    "distance": null,
-    "yards_to_endzone": 3,
-    "expected_points": null,
+    "possession": "home",
+    "down": 1,
+    "distance": 10,
+    "yards_to_endzone": 75,
+    "expected_points": 0.82,
     "provider": "statsperform"
    },
-   "run_source": "espn play list + 1 newer kalshi plays",
-   "plays_seen": 78,
-   "updated_at": "2026-12-26T20:29:41Z",
+   "run_source": "espn play list",
+   "plays_seen": 80,
+   "updated_at": "2026-12-26T20:31:41Z",
    "seconds_from_play_to_us": {
     "espn_median": 49.3,
-    "espn_plays": 43,
+    "espn_plays": 45,
     "kalshi_median": 2.3,
-    "kalshi_plays": 78
+    "kalshi_plays": 79
    }
   },
   {
