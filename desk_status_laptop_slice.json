@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-26T22:54:57.263081Z",
+ "generated_at": "2026-12-26T22:55:57.264650Z",
  "pt_date": "2026-12-26",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -42,8 +42,16 @@
    "venue": "kalshi",
    "stale": false,
    "status": "ok",
-   "cash_balance_usd": null,
-   "cash_detail": null,
+   "cash_balance_usd": 54.0528,
+   "cash_detail": {
+    "shards_usd": {
+     "0": 9.183,
+     "1": 0.0,
+     "2": 0.0,
+     "3": 44.8698
+    },
+    "shard_note": "an order spends only its own shard's cash; the bot auto-transfers between shards of this account"
+   },
    "open_positions": [],
    "open_positions_count": 0,
    "open_stake_at_risk_usd": 0.0,
@@ -56,8 +64,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-26T22:53:54.823763Z",
-   "daemon_heartbeat_age_s": 62.4,
+   "last_successful_scan_at": "2026-12-26T22:55:00.553609Z",
+   "daemon_heartbeat_age_s": 56.7,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -74,13 +82,15 @@
     "settlements_today": "live_settlements.jsonl",
     "orders_today_by_state": "live_trades.jsonl via cap_status",
     "realized_pnl_today_usd": "same as realized_pnl_booked_usd (settlement booking verified, or no unsettled filled position)",
-    "cash_balance_usd": "null: balance read failed or not attempted (HTTP 429)",
+    "cash_balance_usd": "GET api.elections.kalshi.com/trade-api/v2/portfolio/balance balance_breakdown (read-only); sum of exchange shards",
     "last_successful_scan_at": "daemon_heartbeat.json last_cycle (backoff 0) else newest cycle/idle event in daemon.log",
     "armed": "false while stale_line/PAUSE_ENTRIES exists on this host; armed_configured = the LIVE_ARMED file, which still lists the venue so exits work",
     "kill_switch_active": "KILL_STALE file present",
     "modes_armed": "[] while PAUSE_ENTRIES exists; modes_armed_file = the MODES_ARMED file, which exits also need"
    },
-   "as_of": {},
+   "as_of": {
+    "cash_balance_usd": "2026-12-26T22:55:57.264650Z"
+   },
    "notes": [],
    "cap_reset_active": false,
    "cap_reset_at_pt": null,
@@ -151,8 +161,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-26T22:53:54.823763Z",
-   "daemon_heartbeat_age_s": 62.4,
+   "last_successful_scan_at": "2026-12-26T22:55:00.553609Z",
+   "daemon_heartbeat_age_s": 56.7,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -176,7 +186,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-26T22:54:57.263081Z"
+    "cash_balance_usd": "2026-12-26T22:55:57.264650Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -224,7 +234,7 @@
  "invariants": {
   "pause_entries_active": true,
   "pause_entries_note": "new entries and hedge legs blocked (Kevin Dec 21); plain exits stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-  "last_check_at": "2026-12-26T22:53:53.589187+00:00",
+  "last_check_at": "2026-12-26T22:55:56.642759+00:00",
   "last_check_ok": true,
   "checks": {
    "positions:kalshi": "ok",
@@ -434,18 +444,18 @@
     "away": "Tampa Bay Lightning",
     "home": "Florida Panthers",
     "commence_time": "2026-12-26T23:00:00Z",
-    "seen_at": "2026-12-26T22:54:52.842526+00:00",
+    "seen_at": "2026-12-26T22:55:21.918207+00:00",
     "price_american": {
-     "Florida Panthers": 105,
-     "Tampa Bay Lightning": -116
+     "Florida Panthers": 105.0,
+     "Tampa Bay Lightning": -116.0
     },
     "fair": {
      "Tampa Bay Lightning": 0.524019,
      "Florida Panthers": 0.475981
     },
-    "pinnacle_last_update": "2026-12-26T22:54:47Z",
-    "via": "bot_poll",
-    "minutes_before_start": 5.1,
+    "pinnacle_last_update": "2026-12-26T22:55:14Z",
+    "via": "t60_scan",
+    "minutes_before_start": 4.6,
     "usable_as_close": true
    },
    {
@@ -454,18 +464,138 @@
     "away": "New Orleans Pelicans",
     "home": "Brooklyn Nets",
     "commence_time": "2026-12-26T23:10:00Z",
-    "seen_at": "2026-12-26T22:53:11.824570+00:00",
+    "seen_at": "2026-12-26T22:55:21.918207+00:00",
     "price_american": {
-     "Brooklyn Nets": -134,
-     "New Orleans Pelicans": 124
+     "Brooklyn Nets": -134.0,
+     "New Orleans Pelicans": 124.0
     },
     "fair": {
      "New Orleans Pelicans": 0.438071,
      "Brooklyn Nets": 0.561929
     },
-    "pinnacle_last_update": "2026-12-26T22:53:03Z",
+    "pinnacle_last_update": "2026-12-26T22:55:13Z",
+    "via": "t60_scan",
+    "minutes_before_start": 14.6,
+    "usable_as_close": false
+   },
+   {
+    "sport": "icehockey_nhl",
+    "event_id": "93c0f4b947b1a354841affcf8e99b8ae",
+    "away": "New York Islanders",
+    "home": "Boston Bruins",
+    "commence_time": "2026-12-27T00:00:00Z",
+    "seen_at": "2026-12-26T22:54:52.842526+00:00",
+    "price_american": {
+     "Boston Bruins": -129,
+     "New York Islanders": 117
+    },
+    "fair": {
+     "New York Islanders": 0.449964,
+     "Boston Bruins": 0.550036
+    },
+    "pinnacle_last_update": "2026-12-26T22:54:47Z",
     "via": "bot_poll",
-    "minutes_before_start": 16.8,
+    "minutes_before_start": 65.1,
+    "usable_as_close": false
+   },
+   {
+    "sport": "icehockey_nhl",
+    "event_id": "70b95f3850ff4ba8618fb4864097e523",
+    "away": "New Jersey Devils",
+    "home": "Buffalo Sabres",
+    "commence_time": "2026-12-27T00:00:00Z",
+    "seen_at": "2026-12-26T22:54:52.842526+00:00",
+    "price_american": {
+     "Buffalo Sabres": 129,
+     "New Jersey Devils": -143
+    },
+    "fair": {
+     "New Jersey Devils": 0.574035,
+     "Buffalo Sabres": 0.425965
+    },
+    "pinnacle_last_update": "2026-12-26T22:54:47Z",
+    "via": "bot_poll",
+    "minutes_before_start": 65.1,
+    "usable_as_close": false
+   },
+   {
+    "sport": "icehockey_nhl",
+    "event_id": "f691318dc906e602eb3d1a9e565f7923",
+    "away": "Pittsburgh Penguins",
+    "home": "Carolina Hurricanes",
+    "commence_time": "2026-12-27T00:00:00Z",
+    "seen_at": "2026-12-26T22:54:52.842526+00:00",
+    "price_american": {
+     "Carolina Hurricanes": -357,
+     "Pittsburgh Penguins": 304
+    },
+    "fair": {
+     "Pittsburgh Penguins": 0.240617,
+     "Carolina Hurricanes": 0.759383
+    },
+    "pinnacle_last_update": "2026-12-26T22:54:47Z",
+    "via": "bot_poll",
+    "minutes_before_start": 65.1,
+    "usable_as_close": false
+   },
+   {
+    "sport": "icehockey_nhl",
+    "event_id": "7188f7b47ab2edcafc4395f30da31e56",
+    "away": "Winnipeg Jets",
+    "home": "Minnesota Wild",
+    "commence_time": "2026-12-27T00:00:00Z",
+    "seen_at": "2026-12-26T22:54:52.842526+00:00",
+    "price_american": {
+     "Minnesota Wild": -208,
+     "Winnipeg Jets": 185
+    },
+    "fair": {
+     "Winnipeg Jets": 0.341918,
+     "Minnesota Wild": 0.658082
+    },
+    "pinnacle_last_update": "2026-12-26T22:54:47Z",
+    "via": "bot_poll",
+    "minutes_before_start": 65.1,
+    "usable_as_close": false
+   },
+   {
+    "sport": "icehockey_nhl",
+    "event_id": "9128196a21d38371bc9caae9e2b5c446",
+    "away": "Toronto Maple Leafs",
+    "home": "Montr\u00e9al Canadiens",
+    "commence_time": "2026-12-27T00:00:00Z",
+    "seen_at": "2026-12-26T22:54:52.842526+00:00",
+    "price_american": {
+     "Montr\u00e9al Canadiens": -146,
+     "Toronto Maple Leafs": 131
+    },
+    "fair": {
+     "Toronto Maple Leafs": 0.421767,
+     "Montr\u00e9al Canadiens": 0.578233
+    },
+    "pinnacle_last_update": "2026-12-26T22:54:47Z",
+    "via": "bot_poll",
+    "minutes_before_start": 65.1,
+    "usable_as_close": false
+   },
+   {
+    "sport": "icehockey_nhl",
+    "event_id": "62a4b244f1e462dd282a30f5a2bf255d",
+    "away": "Detroit Red Wings",
+    "home": "Nashville Predators",
+    "commence_time": "2026-12-27T00:00:00Z",
+    "seen_at": "2026-12-26T22:54:52.842526+00:00",
+    "price_american": {
+     "Detroit Red Wings": 115,
+     "Nashville Predators": -127
+    },
+    "fair": {
+     "Detroit Red Wings": 0.453955,
+     "Nashville Predators": 0.546045
+    },
+    "pinnacle_last_update": "2026-12-26T22:54:47Z",
+    "via": "bot_poll",
+    "minutes_before_start": 65.1,
     "usable_as_close": false
    }
   ]
