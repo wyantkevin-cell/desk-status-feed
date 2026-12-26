@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-26T16:04:56.996566Z",
+ "generated_at": "2026-12-26T16:05:56.978486Z",
  "pt_date": "2026-12-26",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -64,8 +64,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-26T16:04:43.279879Z",
-   "daemon_heartbeat_age_s": 13.7,
+   "last_successful_scan_at": "2026-12-26T16:05:47.877751Z",
+   "daemon_heartbeat_age_s": 9.1,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -89,7 +89,7 @@
     "modes_armed": "[] while PAUSE_ENTRIES exists; modes_armed_file = the MODES_ARMED file, which exits also need"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-26T16:04:56.996566Z"
+    "cash_balance_usd": "2026-12-26T16:05:56.978486Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -161,8 +161,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-26T16:04:43.279879Z",
-   "daemon_heartbeat_age_s": 13.7,
+   "last_successful_scan_at": "2026-12-26T16:05:47.877751Z",
+   "daemon_heartbeat_age_s": 9.1,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -186,7 +186,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-26T16:04:56.996566Z"
+    "cash_balance_usd": "2026-12-26T16:05:56.978486Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -229,7 +229,7 @@
  "invariants": {
   "pause_entries_active": true,
   "pause_entries_note": "new entries and hedge legs blocked (Kevin Dec 21); plain exits stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-  "last_check_at": "2026-12-26T16:04:41.985619+00:00",
+  "last_check_at": "2026-12-26T16:05:46.571581+00:00",
   "last_check_ok": true,
   "checks": {
    "positions:kalshi": "ok",
@@ -352,6 +352,27 @@
   "market": "h2h",
   "book": "pinnacle",
   "how_to_use": "skip the paid h2h call only when usable_as_close is true (seen within 10 minutes of the start); otherwise pay as before. fair = de-vigged, multiplicative",
-  "games": []
+  "games": [
+   {
+    "sport": "americanfootball_ncaaf",
+    "event_id": "e69eb022c3cc916714a48e311539e72e",
+    "away": "Virginia Cavaliers",
+    "home": "Northwestern Wildcats",
+    "commence_time": "2026-12-26T17:00:00Z",
+    "seen_at": "2026-12-26T16:05:21.258969+00:00",
+    "price_american": {
+     "Northwestern Wildcats": -105.0,
+     "Virginia Cavaliers": -105.0
+    },
+    "fair": {
+     "Virginia Cavaliers": 0.5,
+     "Northwestern Wildcats": 0.5
+    },
+    "pinnacle_last_update": "2026-12-26T16:05:15Z",
+    "via": "t60_scan",
+    "minutes_before_start": 54.6,
+    "usable_as_close": false
+   }
+  ]
  }
 }
