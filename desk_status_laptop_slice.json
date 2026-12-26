@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-26T18:34:57.209521Z",
+ "generated_at": "2026-12-26T18:35:57.195080Z",
  "pt_date": "2026-12-26",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -42,8 +42,16 @@
    "venue": "kalshi",
    "stale": false,
    "status": "ok",
-   "cash_balance_usd": null,
-   "cash_detail": null,
+   "cash_balance_usd": 54.3054,
+   "cash_detail": {
+    "shards_usd": {
+     "0": 9.4356,
+     "1": 0.0,
+     "2": 0.0,
+     "3": 44.8698
+    },
+    "shard_note": "an order spends only its own shard's cash; the bot auto-transfers between shards of this account"
+   },
    "open_positions": [],
    "open_positions_count": 0,
    "open_stake_at_risk_usd": 0.0,
@@ -57,7 +65,7 @@
    "settlements_today": [],
    "orders_today_by_state": {},
    "last_successful_scan_at": "2026-12-26T18:34:55.180144Z",
-   "daemon_heartbeat_age_s": 2.0,
+   "daemon_heartbeat_age_s": 62.0,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -74,13 +82,15 @@
     "settlements_today": "live_settlements.jsonl",
     "orders_today_by_state": "live_trades.jsonl via cap_status",
     "realized_pnl_today_usd": "same as realized_pnl_booked_usd (settlement booking verified, or no unsettled filled position)",
-    "cash_balance_usd": "null: balance read failed or not attempted (HTTP 429)",
+    "cash_balance_usd": "GET api.elections.kalshi.com/trade-api/v2/portfolio/balance balance_breakdown (read-only); sum of exchange shards",
     "last_successful_scan_at": "daemon_heartbeat.json last_cycle (backoff 0) else newest cycle/idle event in daemon.log",
     "armed": "false while stale_line/PAUSE_ENTRIES exists on this host; armed_configured = the LIVE_ARMED file, which still lists the venue so exits work",
     "kill_switch_active": "KILL_STALE file present",
     "modes_armed": "[] while PAUSE_ENTRIES exists; modes_armed_file = the MODES_ARMED file, which exits also need"
    },
-   "as_of": {},
+   "as_of": {
+    "cash_balance_usd": "2026-12-26T18:35:57.195080Z"
+   },
    "notes": [],
    "cap_reset_active": false,
    "cap_reset_at_pt": null,
@@ -152,7 +162,7 @@
    "settlements_today": [],
    "orders_today_by_state": {},
    "last_successful_scan_at": "2026-12-26T18:34:55.180144Z",
-   "daemon_heartbeat_age_s": 2.0,
+   "daemon_heartbeat_age_s": 62.0,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -176,7 +186,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-26T18:34:57.209521Z"
+    "cash_balance_usd": "2026-12-26T18:35:57.195080Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -393,18 +403,18 @@
     "away": "James Madison Dukes",
     "home": "Pittsburgh Panthers",
     "commence_time": "2026-12-26T19:00:00Z",
-    "seen_at": "2026-12-26T18:25:21.491391+00:00",
+    "seen_at": "2026-12-26T18:35:21.510087+00:00",
     "price_american": {
-     "James Madison Dukes": -375.0,
-     "Pittsburgh Panthers": 315.0
+     "James Madison Dukes": -388.0,
+     "Pittsburgh Panthers": 325.0
     },
     "fair": {
-     "James Madison Dukes": 0.766154,
-     "Pittsburgh Panthers": 0.233846
+     "James Madison Dukes": 0.771642,
+     "Pittsburgh Panthers": 0.228358
     },
-    "pinnacle_last_update": "2026-12-26T18:25:10Z",
+    "pinnacle_last_update": "2026-12-26T18:35:10Z",
     "via": "t60_scan",
-    "minutes_before_start": 34.6,
+    "minutes_before_start": 24.6,
     "usable_as_close": false
    }
   ]
