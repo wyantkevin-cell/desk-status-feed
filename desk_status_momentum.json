@@ -6,7 +6,7 @@
  "used_by_bots": false,
  "armed": [],
  "orders": "none: this program has no order code and no venue keys",
- "generated_at": "2026-12-27T04:04:20Z",
+ "generated_at": "2026-12-27T04:06:20Z",
  "how_to_read": {
   "basketball": "ppm = points per minute. ppm_recent = last 5 game minutes, ppm_game = whole game, ppm_expected = pregame market total and spread split per team over regulation. recent_edge = who won the last 5 game minutes and by how much per minute.",
   "football": "scrimmage plays only (no kicks, kneels, spikes or wiped-out plays). success = 50% / 70% / 100% of the needed yards on 1st / 2nd / 3rd-4th down. epa = expected points added, our own model fitted on this season's plays. recent = each team's last 10 plays. expected_points = value of the current down and spot for the side with the ball.",
@@ -17,31 +17,31 @@
    "live_games": 1,
    "games_listed": 8,
    "next_start": null,
-   "checked_at": "2026-12-27T04:04:19Z"
+   "checked_at": "2026-12-27T04:06:19Z"
   },
   "mens-college-basketball": {
    "live_games": 0,
    "games_listed": 4,
    "next_start": "2026-12-27T19:00:00Z",
-   "checked_at": "2026-12-27T04:01:14Z"
+   "checked_at": "2026-12-27T04:06:14Z"
   },
   "womens-college-basketball": {
    "live_games": 0,
    "games_listed": 2,
    "next_start": "2026-12-27T20:00:00Z",
-   "checked_at": "2026-12-27T04:01:15Z"
+   "checked_at": "2026-12-27T04:06:15Z"
   },
   "wnba": {
    "live_games": 0,
    "games_listed": 3,
    "next_start": "2027-05-07T23:30:00Z",
-   "checked_at": "2026-12-27T04:01:15Z"
+   "checked_at": "2026-12-27T04:06:15Z"
   },
   "nfl": {
-   "live_games": 1,
+   "live_games": 0,
    "games_listed": 16,
    "next_start": "2026-12-27T18:00:00Z",
-   "checked_at": "2026-12-27T04:04:19Z"
+   "checked_at": "2026-12-27T04:05:20Z"
   },
   "college-football": {
    "live_games": 0,
@@ -72,7 +72,7 @@
  },
  "live_count": {
   "basketball": 1,
-  "football": 1
+  "football": 0
  },
  "basketball": [
   {
@@ -85,45 +85,45 @@
    "start": "2026-12-27T03:30:00Z",
    "state": "live",
    "period": 1,
-   "clock": "55.6",
+   "clock": "0.0",
    "score": {
-    "away": 30,
-    "home": 17
+    "away": 32,
+    "home": 19
    },
    "pregame_line": {
     "total": 222.5,
     "home_margin": -9.5,
     "book": "Draft Kings"
    },
-   "minutes_played": 11.07,
+   "minutes_played": 12.0,
    "window_min": 5.0,
    "away": {
-    "points": 30,
-    "ppm_game": 2.709,
+    "points": 32,
+    "ppm_game": 2.667,
     "ppm_recent": 2.2,
     "points_recent": 11,
     "ppm_expected": 2.417,
-    "recent_minus_game": -0.509,
+    "recent_minus_game": -0.467,
     "recent_minus_expected": -0.217
    },
    "home": {
-    "points": 17,
-    "ppm_game": 1.535,
-    "ppm_recent": 1.4,
-    "points_recent": 7,
+    "points": 19,
+    "ppm_game": 1.583,
+    "ppm_recent": 1.2,
+    "points_recent": 6,
     "ppm_expected": 2.219,
-    "recent_minus_game": -0.135,
-    "recent_minus_expected": -0.819
+    "recent_minus_game": -0.383,
+    "recent_minus_expected": -1.019
    },
    "recent_edge": {
     "team": "away",
     "run": [
      11,
-     7
+     6
     ],
-    "margin_per_min": 0.8
+    "margin_per_min": 1.0
    },
-   "updated_at": "2026-12-27T04:04:19Z"
+   "updated_at": "2026-12-27T04:06:19Z"
   },
   {
    "league": "nba",
@@ -477,169 +477,6 @@
   }
  ],
  "football": [
-  {
-   "league": "nfl",
-   "espn_id": "401873147",
-   "teams": {
-    "away": "Washington Commanders",
-    "home": "Minnesota Vikings"
-   },
-   "start": "2026-12-27T01:00:00Z",
-   "state": "live",
-   "period": 4,
-   "clock": "1:02",
-   "score": {
-    "away": 17,
-    "home": 10
-   },
-   "pregame_line": {
-    "total": 42.5,
-    "home_margin": 7.0,
-    "book": "Draft Kings"
-   },
-   "away": {
-    "team": "Washington Commanders",
-    "abbr": "WSH",
-    "score": 17,
-    "game": {
-     "plays": 54,
-     "yards_per_play": 6.26,
-     "success_rate": 0.537,
-     "epa_per_play": 0.076
-    },
-    "recent": {
-     "plays": 10,
-     "yards_per_play": 5.9,
-     "success_rate": 0.7,
-     "epa_per_play": 0.244
-    },
-    "recent_minus_game": {
-     "yards_per_play": -0.36,
-     "success_rate": 0.163,
-     "epa_per_play": 0.168
-    },
-    "drives": {
-     "finished": 10,
-     "scoring": 3,
-     "last": [
-      {
-       "result": "Punt",
-       "plays": 3,
-       "yards": 5,
-       "start": "WSH 23",
-       "time": "2:19"
-      },
-      {
-       "result": "Touchdown",
-       "plays": 12,
-       "yards": 87,
-       "start": "WSH 13",
-       "time": "5:46"
-      },
-      {
-       "result": "Punt",
-       "plays": 3,
-       "yards": 9,
-       "start": "WSH 15",
-       "time": "0:29"
-      }
-     ]
-    }
-   },
-   "home": {
-    "team": "Minnesota Vikings",
-    "abbr": "MIN",
-    "score": 10,
-    "game": {
-     "plays": 64,
-     "yards_per_play": 5.23,
-     "success_rate": 0.469,
-     "epa_per_play": 0.044
-    },
-    "recent": {
-     "plays": 10,
-     "yards_per_play": 8.7,
-     "success_rate": 0.5,
-     "epa_per_play": 0.062
-    },
-    "recent_minus_game": {
-     "yards_per_play": 3.47,
-     "success_rate": 0.031,
-     "epa_per_play": 0.018
-    },
-    "drives": {
-     "finished": 10,
-     "scoring": 2,
-     "last": [
-      {
-       "result": "Punt",
-       "plays": 5,
-       "yards": 14,
-       "start": "MIN 7",
-       "time": "3:08"
-      },
-      {
-       "result": "Punt",
-       "plays": 5,
-       "yards": 21,
-       "start": "MIN 12",
-       "time": "2:26"
-      },
-      {
-       "result": "Interception",
-       "plays": 10,
-       "yards": 87,
-       "start": "MIN 6",
-       "time": "1:43"
-      }
-     ]
-    }
-   },
-   "situation": {
-    "possession": "away",
-    "down": 3,
-    "distance": 6,
-    "yards_to_endzone": 94,
-    "expected_points": -0.55
-   },
-   "current_drive": {
-    "team": "away",
-    "plays": 2,
-    "yards": 4,
-    "start": "WSH 2"
-   },
-   "last_play": {
-    "type": "Rush",
-    "period": 4,
-    "clock_s_left": 62.0,
-    "at": "2026-12-27T04:03:37Z"
-   },
-   "recent_edge": {
-    "team": "away",
-    "epa_per_play_gap": 0.182
-   },
-   "fast_state": {
-    "away_score": 17,
-    "home_score": 10,
-    "period": 4,
-    "clock": "00:32",
-    "possession": "away",
-    "down": 4,
-    "distance": 7,
-    "yards_to_endzone": 95,
-    "expected_points": -1.45,
-    "provider": null
-   },
-   "run_source": "espn play list + 1 newer kalshi plays",
-   "plays_seen": 171,
-   "updated_at": "2026-12-27T04:04:14Z",
-   "seconds_from_play_to_us": {
-    "espn_median": 52.3,
-    "espn_plays": 170,
-    "kalshi_median": 15.5,
-    "kalshi_plays": 174
-   }
-  },
   {
    "league": "college-football",
    "espn_id": "401874422",
@@ -1484,6 +1321,147 @@
     "espn_plays": 155,
     "kalshi_median": 2.6,
     "kalshi_plays": 155
+   }
+  },
+  {
+   "league": "nfl",
+   "espn_id": "401873147",
+   "teams": {
+    "away": "Washington Commanders",
+    "home": "Minnesota Vikings"
+   },
+   "start": "2026-12-27T01:00:00Z",
+   "state": "final",
+   "period": 4,
+   "clock": "0:00",
+   "score": {
+    "away": 17,
+    "home": 10
+   },
+   "pregame_line": {
+    "total": 42.5,
+    "home_margin": 7.0,
+    "book": "Draft Kings"
+   },
+   "away": {
+    "team": "Washington Commanders",
+    "abbr": "WSH",
+    "score": 17,
+    "game": {
+     "plays": 54,
+     "yards_per_play": 6.26,
+     "success_rate": 0.537,
+     "epa_per_play": 0.076
+    },
+    "recent": {
+     "plays": 10,
+     "yards_per_play": 5.9,
+     "success_rate": 0.7,
+     "epa_per_play": 0.244
+    },
+    "recent_minus_game": {
+     "yards_per_play": -0.36,
+     "success_rate": 0.163,
+     "epa_per_play": 0.168
+    },
+    "drives": {
+     "finished": 11,
+     "scoring": 3,
+     "last": [
+      {
+       "result": "Touchdown",
+       "plays": 12,
+       "yards": 87,
+       "start": "WSH 13",
+       "time": "5:46"
+      },
+      {
+       "result": "Punt",
+       "plays": 3,
+       "yards": 9,
+       "start": "WSH 15",
+       "time": "0:29"
+      },
+      {
+       "result": "End of Game",
+       "plays": 3,
+       "yards": 3,
+       "start": "WSH 2",
+       "time": "1:47"
+      }
+     ]
+    }
+   },
+   "home": {
+    "team": "Minnesota Vikings",
+    "abbr": "MIN",
+    "score": 10,
+    "game": {
+     "plays": 64,
+     "yards_per_play": 5.23,
+     "success_rate": 0.469,
+     "epa_per_play": 0.044
+    },
+    "recent": {
+     "plays": 10,
+     "yards_per_play": 8.7,
+     "success_rate": 0.5,
+     "epa_per_play": 0.062
+    },
+    "recent_minus_game": {
+     "yards_per_play": 3.47,
+     "success_rate": 0.031,
+     "epa_per_play": 0.018
+    },
+    "drives": {
+     "finished": 10,
+     "scoring": 2,
+     "last": [
+      {
+       "result": "Punt",
+       "plays": 5,
+       "yards": 14,
+       "start": "MIN 7",
+       "time": "3:08"
+      },
+      {
+       "result": "Punt",
+       "plays": 5,
+       "yards": 21,
+       "start": "MIN 12",
+       "time": "2:26"
+      },
+      {
+       "result": "Interception",
+       "plays": 10,
+       "yards": 87,
+       "start": "MIN 6",
+       "time": "1:43"
+      }
+     ]
+    }
+   },
+   "situation": null,
+   "current_drive": null,
+   "last_play": {
+    "type": "End of Game",
+    "period": 4,
+    "clock_s_left": 0.0,
+    "at": "2026-12-27T04:04:03Z"
+   },
+   "recent_edge": {
+    "team": "away",
+    "epa_per_play_gap": 0.182
+   },
+   "fast_state": null,
+   "run_source": "espn play list",
+   "plays_seen": 173,
+   "updated_at": "2026-12-27T04:05:29Z",
+   "seconds_from_play_to_us": {
+    "espn_median": 52.3,
+    "espn_plays": 172,
+    "kalshi_median": 15.3,
+    "kalshi_plays": 175
    }
   }
  ]
