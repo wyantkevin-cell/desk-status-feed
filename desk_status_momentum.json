@@ -6,7 +6,7 @@
  "used_by_bots": false,
  "armed": [],
  "orders": "none: this program has no order code and no venue keys",
- "generated_at": "2026-12-27T05:52:23Z",
+ "generated_at": "2026-12-27T05:54:23Z",
  "how_to_read": {
   "basketball": "ppm = points per minute. ppm_recent = last 5 game minutes, ppm_game = whole game, ppm_expected = pregame market total and spread split per team over regulation. recent_edge = who won the last 5 game minutes and by how much per minute.",
   "football": "scrimmage plays only (no kicks, kneels, spikes or wiped-out plays). success = 50% / 70% / 100% of the needed yards on 1st / 2nd / 3rd-4th down. epa = expected points added, our own model fitted on this season's plays. recent = each team's last 10 plays. expected_points = value of the current down and spot for the side with the ball.",
@@ -14,10 +14,10 @@
  },
  "leagues": {
   "nba": {
-   "live_games": 1,
+   "live_games": 0,
    "games_listed": 8,
    "next_start": null,
-   "checked_at": "2026-12-27T05:52:22Z"
+   "checked_at": "2026-12-27T05:53:37Z"
   },
   "mens-college-basketball": {
    "live_games": 0,
@@ -47,7 +47,7 @@
    "live_games": 0,
    "games_listed": 47,
    "next_start": "2026-12-28T19:00:00Z",
-   "checked_at": "2026-12-27T05:48:52Z"
+   "checked_at": "2026-12-27T05:53:52Z"
   }
  },
  "epa_model": {
@@ -71,60 +71,10 @@
   }
  },
  "live_count": {
-  "basketball": 1,
+  "basketball": 0,
   "football": 0
  },
  "basketball": [
-  {
-   "league": "nba",
-   "espn_id": "401910194",
-   "teams": {
-    "away": "Memphis Grizzlies",
-    "home": "LA Clippers"
-   },
-   "start": "2026-12-27T03:30:00Z",
-   "state": "live",
-   "period": 4,
-   "clock": "54.2",
-   "score": {
-    "away": 122,
-    "home": 100
-   },
-   "pregame_line": {
-    "total": 222.5,
-    "home_margin": -9.5,
-    "book": "Draft Kings"
-   },
-   "minutes_played": 47.1,
-   "window_min": 5.0,
-   "away": {
-    "points": 122,
-    "ppm_game": 2.59,
-    "ppm_recent": 2.8,
-    "points_recent": 14,
-    "ppm_expected": 2.417,
-    "recent_minus_game": 0.21,
-    "recent_minus_expected": 0.383
-   },
-   "home": {
-    "points": 100,
-    "ppm_game": 2.123,
-    "ppm_recent": 3.0,
-    "points_recent": 15,
-    "ppm_expected": 2.219,
-    "recent_minus_game": 0.877,
-    "recent_minus_expected": 0.781
-   },
-   "recent_edge": {
-    "team": "home",
-    "run": [
-     14,
-     15
-    ],
-    "margin_per_min": 0.2
-   },
-   "updated_at": "2026-12-27T05:52:22Z"
-  },
   {
    "league": "nba",
    "espn_id": "401910193",
@@ -474,6 +424,56 @@
     "margin_per_min": 0.6
    },
    "updated_at": "2026-12-27T00:34:45Z"
+  },
+  {
+   "league": "nba",
+   "espn_id": "401910194",
+   "teams": {
+    "away": "Memphis Grizzlies",
+    "home": "LA Clippers"
+   },
+   "start": "2026-12-27T03:30:00Z",
+   "state": "final",
+   "period": 4,
+   "clock": "0:00",
+   "score": {
+    "away": 122,
+    "home": 100
+   },
+   "pregame_line": {
+    "total": 222.5,
+    "home_margin": -9.5,
+    "book": "Draft Kings"
+   },
+   "minutes_played": 47.94,
+   "window_min": 5.0,
+   "away": {
+    "points": 122,
+    "ppm_game": 2.545,
+    "ppm_recent": 2.0,
+    "points_recent": 10,
+    "ppm_expected": 2.417,
+    "recent_minus_game": -0.545,
+    "recent_minus_expected": -0.417
+   },
+   "home": {
+    "points": 100,
+    "ppm_game": 2.086,
+    "ppm_recent": 2.6,
+    "points_recent": 13,
+    "ppm_expected": 2.219,
+    "recent_minus_game": 0.514,
+    "recent_minus_expected": 0.381
+   },
+   "recent_edge": {
+    "team": "home",
+    "run": [
+     10,
+     13
+    ],
+    "margin_per_min": 0.6
+   },
+   "updated_at": "2026-12-27T05:53:37Z"
   }
  ],
  "football": [
