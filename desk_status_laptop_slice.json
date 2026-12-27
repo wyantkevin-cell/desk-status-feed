@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-27T06:09:56.934864Z",
+ "generated_at": "2026-12-27T06:10:56.941581Z",
  "pt_date": "2026-12-26",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -64,8 +64,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-27T06:09:37.560536Z",
-   "daemon_heartbeat_age_s": 19.4,
+   "last_successful_scan_at": "2026-12-27T06:10:54.522041Z",
+   "daemon_heartbeat_age_s": 2.4,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -89,7 +89,7 @@
     "modes_armed": "[] while PAUSE_ENTRIES exists; modes_armed_file = the MODES_ARMED file, which exits also need"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-27T06:09:56.934864Z"
+    "cash_balance_usd": "2026-12-27T06:10:56.941581Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -161,8 +161,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-27T06:09:37.560536Z",
-   "daemon_heartbeat_age_s": 19.4,
+   "last_successful_scan_at": "2026-12-27T06:10:54.522041Z",
+   "daemon_heartbeat_age_s": 2.4,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -186,7 +186,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-27T06:09:56.934864Z"
+    "cash_balance_usd": "2026-12-27T06:10:56.941581Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -233,7 +233,7 @@
  "invariants": {
   "pause_entries_active": true,
   "pause_entries_note": "new entries and hedge legs blocked (Kevin Dec 21); plain exits stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-  "last_check_at": "2026-12-27T06:09:36.141558+00:00",
+  "last_check_at": "2026-12-27T06:10:46.054766+00:00",
   "last_check_ok": true,
   "checks": {
    "positions:kalshi": "ok",
@@ -357,6 +357,26 @@
   "book": "pinnacle",
   "how_to_use": "skip the paid h2h call only when usable_as_close is true (seen within 10 minutes of the start); otherwise pay as before. fair = de-vigged, multiplicative",
   "games": [
+   {
+    "sport": "icehockey_nhl",
+    "event_id": "5f1cdbe314b89155d9de7d41a4d30e41",
+    "away": "Vegas Golden Knights",
+    "home": "San Jose Sharks",
+    "commence_time": "2026-12-27T03:14:00Z",
+    "seen_at": "2026-12-27T03:10:21.348001+00:00",
+    "price_american": {
+     "San Jose Sharks": 145.0,
+     "Vegas Golden Knights": -161.0
+    },
+    "fair": {
+     "Vegas Golden Knights": 0.6018,
+     "San Jose Sharks": 0.3982
+    },
+    "pinnacle_last_update": "2026-12-27T03:10:17Z",
+    "via": "t60_scan",
+    "minutes_before_start": 3.6,
+    "usable_as_close": true
+   },
    {
     "sport": "basketball_nba",
     "event_id": "ab2c8ee57af001c27ae4db05e15e3b00",
