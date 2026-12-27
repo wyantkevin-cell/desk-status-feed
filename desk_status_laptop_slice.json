@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-27T16:54:57.245142Z",
+ "generated_at": "2026-12-27T16:55:57.231859Z",
  "pt_date": "2026-12-27",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -64,8 +64,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-27T16:53:58.137240Z",
-   "daemon_heartbeat_age_s": 59.1,
+   "last_successful_scan_at": "2026-12-27T16:55:02.513228Z",
+   "daemon_heartbeat_age_s": 54.7,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -89,7 +89,7 @@
     "modes_armed": "[] while PAUSE_ENTRIES exists; modes_armed_file = the MODES_ARMED file, which exits also need"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-27T16:54:57.245142Z"
+    "cash_balance_usd": "2026-12-27T16:55:57.231859Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -161,8 +161,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-27T16:53:58.137240Z",
-   "daemon_heartbeat_age_s": 59.1,
+   "last_successful_scan_at": "2026-12-27T16:55:02.513228Z",
+   "daemon_heartbeat_age_s": 54.7,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -186,7 +186,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-27T16:54:57.245142Z"
+    "cash_balance_usd": "2026-12-27T16:55:57.231859Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -230,7 +230,7 @@
  "invariants": {
   "pause_entries_active": true,
   "pause_entries_note": "new entries and hedge legs blocked (Kevin Dec 21); plain exits stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-  "last_check_at": "2026-12-27T16:53:56.778880+00:00",
+  "last_check_at": "2026-12-27T16:55:01.230095+00:00",
   "last_check_ok": true,
   "checks": {
    "positions:kalshi": "ok",
@@ -353,6 +353,127 @@
   "market": "h2h",
   "book": "pinnacle",
   "how_to_use": "skip the paid h2h call only when usable_as_close is true (seen within 10 minutes of the start); otherwise pay as before. fair = de-vigged, multiplicative",
-  "games": []
+  "games": [
+   {
+    "sport": "americanfootball_nfl",
+    "event_id": "bd13d00f06ad222b0a1b6ea4d0add763",
+    "away": "Tampa Bay Buccaneers",
+    "home": "Atlanta Falcons",
+    "commence_time": "2026-12-27T18:00:00Z",
+    "seen_at": "2026-12-27T16:50:53.117650+00:00",
+    "price_american": {
+     "Atlanta Falcons": 150,
+     "Tampa Bay Buccaneers": -167
+    },
+    "fair": {
+     "Tampa Bay Buccaneers": 0.609934,
+     "Atlanta Falcons": 0.390066
+    },
+    "pinnacle_last_update": "2026-12-27T16:50:38Z",
+    "via": "bot_poll",
+    "minutes_before_start": 69.1,
+    "usable_as_close": false
+   },
+   {
+    "sport": "americanfootball_nfl",
+    "event_id": "0f23afce92c2f0af28973c0a7533763e",
+    "away": "Cleveland Browns",
+    "home": "Baltimore Ravens",
+    "commence_time": "2026-12-27T18:00:00Z",
+    "seen_at": "2026-12-27T16:50:53.117650+00:00",
+    "price_american": {
+     "Baltimore Ravens": -157,
+     "Cleveland Browns": 141
+    },
+    "fair": {
+     "Cleveland Browns": 0.404489,
+     "Baltimore Ravens": 0.595511
+    },
+    "pinnacle_last_update": "2026-12-27T16:50:38Z",
+    "via": "bot_poll",
+    "minutes_before_start": 69.1,
+    "usable_as_close": false
+   },
+   {
+    "sport": "americanfootball_nfl",
+    "event_id": "fe2eb511d4c2da3a8e88b85b4f4e9f7e",
+    "away": "Los Angeles Chargers",
+    "home": "Miami Dolphins",
+    "commence_time": "2026-12-27T18:00:00Z",
+    "seen_at": "2026-12-27T16:50:53.117650+00:00",
+    "price_american": {
+     "Los Angeles Chargers": -221,
+     "Miami Dolphins": 195
+    },
+    "fair": {
+     "Los Angeles Chargers": 0.670076,
+     "Miami Dolphins": 0.329924
+    },
+    "pinnacle_last_update": "2026-12-27T16:50:38Z",
+    "via": "bot_poll",
+    "minutes_before_start": 69.1,
+    "usable_as_close": false
+   },
+   {
+    "sport": "americanfootball_nfl",
+    "event_id": "8fd00347b6d77ce384d83cba814430d7",
+    "away": "Arizona Cardinals",
+    "home": "New Orleans Saints",
+    "commence_time": "2026-12-27T18:00:00Z",
+    "seen_at": "2026-12-27T16:50:53.117650+00:00",
+    "price_american": {
+     "Arizona Cardinals": 291,
+     "New Orleans Saints": -344
+    },
+    "fair": {
+     "Arizona Cardinals": 0.248178,
+     "New Orleans Saints": 0.751822
+    },
+    "pinnacle_last_update": "2026-12-27T16:50:38Z",
+    "via": "bot_poll",
+    "minutes_before_start": 69.1,
+    "usable_as_close": false
+   },
+   {
+    "sport": "americanfootball_nfl",
+    "event_id": "669a7b568c2a64f9a136dadb0eda1da8",
+    "away": "New England Patriots",
+    "home": "New York Jets",
+    "commence_time": "2026-12-27T18:00:00Z",
+    "seen_at": "2026-12-27T16:50:53.117650+00:00",
+    "price_american": {
+     "New England Patriots": 122,
+     "New York Jets": -135
+    },
+    "fair": {
+     "New England Patriots": 0.439499,
+     "New York Jets": 0.560501
+    },
+    "pinnacle_last_update": "2026-12-27T16:50:38Z",
+    "via": "bot_poll",
+    "minutes_before_start": 69.1,
+    "usable_as_close": false
+   },
+   {
+    "sport": "americanfootball_nfl",
+    "event_id": "74cb0e112d069cdbda1671ae85531f43",
+    "away": "Carolina Panthers",
+    "home": "Pittsburgh Steelers",
+    "commence_time": "2026-12-27T18:00:00Z",
+    "seen_at": "2026-12-27T16:50:53.117650+00:00",
+    "price_american": {
+     "Carolina Panthers": -175,
+     "Pittsburgh Steelers": 157
+    },
+    "fair": {
+     "Carolina Panthers": 0.620559,
+     "Pittsburgh Steelers": 0.379441
+    },
+    "pinnacle_last_update": "2026-12-27T16:50:38Z",
+    "via": "bot_poll",
+    "minutes_before_start": 69.1,
+    "usable_as_close": false
+   }
+  ]
  }
 }
