@@ -6,7 +6,7 @@
  "used_by_bots": false,
  "armed": [],
  "orders": "none: this program has no order code and no venue keys",
- "generated_at": "2026-12-27T18:51:09Z",
+ "generated_at": "2026-12-27T18:53:09Z",
  "how_to_read": {
   "basketball": "ppm = points per minute. ppm_recent = last 5 game minutes, ppm_game = whole game, ppm_expected = pregame market total and spread split per team over regulation. recent_edge = who won the last 5 game minutes and by how much per minute.",
   "football": "scrimmage plays only (no kicks, kneels, spikes or wiped-out plays). success = 50% / 70% / 100% of the needed yards on 1st / 2nd / 3rd-4th down. epa = expected points added, our own model fitted on this season's plays. recent = each team's last 10 plays. expected_points = value of the current down and spot for the side with the ball.",
@@ -23,25 +23,25 @@
    "live_games": 0,
    "games_listed": 4,
    "next_start": "2026-12-27T19:00:00Z",
-   "checked_at": "2026-12-27T18:51:01Z"
+   "checked_at": "2026-12-27T18:53:01Z"
   },
   "womens-college-basketball": {
    "live_games": 0,
    "games_listed": 2,
    "next_start": "2026-12-27T20:00:00Z",
-   "checked_at": "2026-12-27T18:46:26Z"
+   "checked_at": "2026-12-27T18:51:26Z"
   },
   "wnba": {
    "live_games": 0,
    "games_listed": 3,
    "next_start": "2027-05-07T23:30:00Z",
-   "checked_at": "2026-12-27T18:46:26Z"
+   "checked_at": "2026-12-27T18:51:26Z"
   },
   "nfl": {
    "live_games": 6,
    "games_listed": 16,
    "next_start": "2026-12-27T21:05:00Z",
-   "checked_at": "2026-12-27T18:51:06Z"
+   "checked_at": "2026-12-27T18:53:06Z"
   },
   "college-football": {
    "live_games": 0,
@@ -461,22 +461,22 @@
     "away_score": 3,
     "home_score": 14,
     "period": 2,
-    "clock": "14:11",
-    "possession": "home",
-    "down": 0,
-    "distance": 0,
-    "yards_to_endzone": 65,
-    "expected_points": null,
+    "clock": "14:06",
+    "possession": "away",
+    "down": 1,
+    "distance": 10,
+    "yards_to_endzone": 73,
+    "expected_points": 1.24,
     "provider": null
    },
-   "run_source": "espn play list",
+   "run_source": "espn play list + 1 newer kalshi plays",
    "plays_seen": 47,
-   "updated_at": "2026-12-27T18:51:00Z",
+   "updated_at": "2026-12-27T18:53:00Z",
    "seconds_from_play_to_us": {
     "espn_median": 46.1,
     "espn_plays": 46,
-    "kalshi_median": 16.7,
-    "kalshi_plays": 46
+    "kalshi_median": 16.5,
+    "kalshi_plays": 47
    }
   },
   {
@@ -489,7 +489,7 @@
    "start": "2026-12-27T18:00:00Z",
    "state": "live",
    "period": 2,
-   "clock": "11:16",
+   "clock": "11:04",
    "score": {
     "away": 0,
     "home": 0
@@ -599,22 +599,22 @@
    },
    "situation": {
     "possession": "away",
-    "down": 2,
+    "down": 1,
     "distance": 10,
-    "yards_to_endzone": 40,
-    "expected_points": 2.73
+    "yards_to_endzone": 29,
+    "expected_points": 4.04
    },
    "current_drive": {
     "team": "away",
-    "plays": 5,
-    "yards": 29,
+    "plays": 6,
+    "yards": 40,
     "start": "CAR 31"
    },
    "last_play": {
-    "type": "Pass Incompletion",
+    "type": "Official Timeout",
     "period": 2,
-    "clock_s_left": 676.0,
-    "at": "2026-12-27T18:49:53Z"
+    "clock_s_left": 664.0,
+    "at": "2026-12-27T18:51:15Z"
    },
    "recent_edge": {
     "team": "away",
@@ -632,13 +632,164 @@
     "expected_points": 4.04,
     "provider": null
    },
-   "run_source": "espn play list + 1 newer kalshi plays",
-   "plays_seen": 52,
-   "updated_at": "2026-12-27T18:50:57Z",
+   "run_source": "espn play list",
+   "plays_seen": 54,
+   "updated_at": "2026-12-27T18:52:57Z",
    "seconds_from_play_to_us": {
     "espn_median": 49.3,
-    "espn_plays": 51,
+    "espn_plays": 53,
     "kalshi_median": 14.1,
+    "kalshi_plays": 50
+   }
+  },
+  {
+   "league": "nfl",
+   "espn_id": "401873151",
+   "teams": {
+    "away": "New England Patriots",
+    "home": "New York Jets"
+   },
+   "start": "2026-12-27T18:00:00Z",
+   "state": "live",
+   "period": 2,
+   "clock": "6:47",
+   "score": {
+    "away": 0,
+    "home": 7
+   },
+   "pregame_line": {
+    "total": 41.5,
+    "home_margin": 2.5,
+    "book": "Draft Kings"
+   },
+   "away": {
+    "team": "New England Patriots",
+    "abbr": "NE",
+    "score": 0,
+    "game": {
+     "plays": 16,
+     "yards_per_play": 2.75,
+     "success_rate": 0.5,
+     "epa_per_play": -0.382
+    },
+    "recent": {
+     "plays": 10,
+     "yards_per_play": 2.2,
+     "success_rate": 0.4,
+     "epa_per_play": -0.454
+    },
+    "recent_minus_game": {
+     "yards_per_play": -0.55,
+     "success_rate": -0.1,
+     "epa_per_play": -0.072
+    },
+    "drives": {
+     "finished": 3,
+     "scoring": 0,
+     "last": [
+      {
+       "result": "Punt",
+       "plays": 5,
+       "yards": 14,
+       "start": "NE 40",
+       "time": "3:22"
+      },
+      {
+       "result": "Punt",
+       "plays": 8,
+       "yards": 22,
+       "start": "NE 27",
+       "time": "5:13"
+      },
+      {
+       "result": "Punt",
+       "plays": 3,
+       "yards": 8,
+       "start": "NE 3",
+       "time": "2:06"
+      }
+     ]
+    }
+   },
+   "home": {
+    "team": "New York Jets",
+    "abbr": "NYJ",
+    "score": 7,
+    "game": {
+     "plays": 19,
+     "yards_per_play": 7.37,
+     "success_rate": 0.632,
+     "epa_per_play": 0.206
+    },
+    "recent": {
+     "plays": 10,
+     "yards_per_play": 7.9,
+     "success_rate": 0.6,
+     "epa_per_play": -0.06
+    },
+    "recent_minus_game": {
+     "yards_per_play": 0.53,
+     "success_rate": -0.032,
+     "epa_per_play": -0.266
+    },
+    "drives": {
+     "finished": 2,
+     "scoring": 1,
+     "last": [
+      {
+       "result": "Touchdown",
+       "plays": 7,
+       "yards": 89,
+       "start": "NYJ 11",
+       "time": "4:16"
+      },
+      {
+       "result": "Fumble",
+       "plays": 12,
+       "yards": 90,
+       "start": "NYJ 7",
+       "time": "8:16"
+      }
+     ]
+    }
+   },
+   "situation": {
+    "possession": "home",
+    "down": 1,
+    "distance": 10,
+    "yards_to_endzone": 55,
+    "expected_points": 2.37
+   },
+   "current_drive": null,
+   "last_play": {
+    "type": "Official Timeout",
+    "period": 2,
+    "clock_s_left": 407.0,
+    "at": "2026-12-27T18:52:12Z"
+   },
+   "recent_edge": {
+    "team": "home",
+    "epa_per_play_gap": 0.394
+   },
+   "fast_state": {
+    "away_score": 0,
+    "home_score": 7,
+    "period": 2,
+    "clock": "6:47",
+    "possession": "home",
+    "down": 1,
+    "distance": 10,
+    "yards_to_endzone": 55,
+    "expected_points": 2.37,
+    "provider": null
+   },
+   "run_source": "espn play list",
+   "plays_seen": 52,
+   "updated_at": "2026-12-27T18:53:01Z",
+   "seconds_from_play_to_us": {
+    "espn_median": 52.4,
+    "espn_plays": 51,
+    "kalshi_median": 16.5,
     "kalshi_plays": 49
    }
   },
@@ -786,7 +937,7 @@
    },
    "run_source": "espn play list",
    "plays_seen": 51,
-   "updated_at": "2026-12-27T18:51:02Z",
+   "updated_at": "2026-12-27T18:53:02Z",
    "seconds_from_play_to_us": {
     "espn_median": 44.6,
     "espn_plays": 50,
@@ -796,151 +947,147 @@
   },
   {
    "league": "nfl",
-   "espn_id": "401873151",
+   "espn_id": "401873146",
    "teams": {
-    "away": "New England Patriots",
-    "home": "New York Jets"
+    "away": "Tampa Bay Buccaneers",
+    "home": "Atlanta Falcons"
    },
    "start": "2026-12-27T18:00:00Z",
    "state": "live",
    "period": 2,
-   "clock": "8:10",
+   "clock": "7:43",
    "score": {
-    "away": 0,
-    "home": 7
+    "away": 13,
+    "home": 3
    },
    "pregame_line": {
     "total": 41.5,
-    "home_margin": 2.5,
+    "home_margin": -3.0,
     "book": "Draft Kings"
    },
    "away": {
-    "team": "New England Patriots",
-    "abbr": "NE",
-    "score": 0,
+    "team": "Tampa Bay Buccaneers",
+    "abbr": "TB",
+    "score": 13,
     "game": {
-     "plays": 15,
-     "yards_per_play": 2.27,
-     "success_rate": 0.533,
-     "epa_per_play": -0.353
+     "plays": 26,
+     "yards_per_play": 5.15,
+     "success_rate": 0.346,
+     "epa_per_play": 0.126
     },
     "recent": {
      "plays": 10,
-     "yards_per_play": 2.0,
-     "success_rate": 0.5,
-     "epa_per_play": -0.322
+     "yards_per_play": 3.7,
+     "success_rate": 0.2,
+     "epa_per_play": -0.349
     },
     "recent_minus_game": {
-     "yards_per_play": -0.27,
-     "success_rate": -0.033,
-     "epa_per_play": 0.031
+     "yards_per_play": -1.45,
+     "success_rate": -0.146,
+     "epa_per_play": -0.475
     },
     "drives": {
-     "finished": 2,
-     "scoring": 0,
+     "finished": 3,
+     "scoring": 3,
      "last": [
       {
-       "result": "Punt",
-       "plays": 5,
-       "yards": 14,
-       "start": "NE 40",
-       "time": "3:22"
+       "result": "Touchdown",
+       "plays": 12,
+       "yards": 72,
+       "start": "TB 28",
+       "time": "7:42"
       },
       {
-       "result": "Punt",
-       "plays": 8,
-       "yards": 22,
-       "start": "NE 27",
-       "time": "5:13"
+       "result": "Field Goal",
+       "plays": 12,
+       "yards": 53,
+       "start": "TB 30",
+       "time": "7:33"
+      },
+      {
+       "result": "Field Goal",
+       "plays": 4,
+       "yards": 50,
+       "start": "TB 24",
+       "time": "1:52"
       }
      ]
     }
    },
    "home": {
-    "team": "New York Jets",
-    "abbr": "NYJ",
-    "score": 7,
+    "team": "Atlanta Falcons",
+    "abbr": "ATL",
+    "score": 3,
     "game": {
-     "plays": 19,
-     "yards_per_play": 7.37,
-     "success_rate": 0.632,
-     "epa_per_play": 0.206
+     "plays": 11,
+     "yards_per_play": 6.09,
+     "success_rate": 0.455,
+     "epa_per_play": 0.068
     },
     "recent": {
      "plays": 10,
-     "yards_per_play": 7.9,
-     "success_rate": 0.6,
-     "epa_per_play": -0.06
+     "yards_per_play": 4.8,
+     "success_rate": 0.4,
+     "epa_per_play": -0.045
     },
     "recent_minus_game": {
-     "yards_per_play": 0.53,
-     "success_rate": -0.032,
-     "epa_per_play": -0.266
+     "yards_per_play": -1.29,
+     "success_rate": -0.055,
+     "epa_per_play": -0.113
     },
     "drives": {
      "finished": 2,
      "scoring": 1,
      "last": [
       {
-       "result": "Touchdown",
-       "plays": 7,
-       "yards": 89,
-       "start": "NYJ 11",
-       "time": "4:16"
+       "result": "Field Goal",
+       "plays": 9,
+       "yards": 63,
+       "start": "ATL 26",
+       "time": "3:40"
       },
       {
-       "result": "Fumble",
-       "plays": 12,
-       "yards": 90,
-       "start": "NYJ 7",
-       "time": "8:16"
+       "result": "Punt",
+       "plays": 3,
+       "yards": -11,
+       "start": "ATL 29",
+       "time": "1:30"
       }
      ]
     }
    },
-   "situation": {
-    "possession": "away",
-    "down": 2,
-    "distance": 10,
-    "yards_to_endzone": 97,
-    "expected_points": -0.81
-   },
-   "current_drive": {
-    "team": "away",
-    "plays": 1,
-    "yards": 0,
-    "start": "NE 3"
-   },
+   "situation": null,
+   "current_drive": null,
    "last_play": {
-    "type": "Rush",
+    "type": "Official Timeout",
     "period": 2,
-    "clock_s_left": 533.0,
-    "at": "2026-12-27T18:49:35Z"
+    "clock_s_left": 463.0,
+    "at": "2026-12-27T18:52:17Z"
    },
    "recent_edge": {
     "team": "home",
-    "epa_per_play_gap": 0.262
+    "epa_per_play_gap": 0.304
    },
    "fast_state": {
-    "away_score": 0,
-    "home_score": 7,
+    "away_score": 13,
+    "home_score": 3,
     "period": 2,
-    "clock": "7:58",
+    "clock": "7:43",
     "possession": "away",
-    "down": 3,
-    "distance": 12,
-    "yards_to_endzone": 99,
-    "expected_points": -1.86,
+    "down": 0,
+    "distance": 0,
+    "yards_to_endzone": 65,
+    "expected_points": null,
     "provider": null
    },
-   "run_source": "espn play list + 1 newer kalshi plays",
-   "plays_seen": 48,
-   "updated_at": "2026-12-27T18:51:01Z",
+   "run_source": "espn play list",
+   "plays_seen": 55,
+   "updated_at": "2026-12-27T18:52:58Z",
    "seconds_from_play_to_us": {
-    "espn_median": 52.4,
-    "espn_plays": 47,
-    "kalshi_median": 17.0,
-    "kalshi_plays": 46
+    "espn_median": 50.4,
+    "espn_plays": 54,
+    "kalshi_median": 13.7,
+    "kalshi_plays": 54
    }
   },
   {
@@ -1064,10 +1211,10 @@
    "situation": null,
    "current_drive": null,
    "last_play": {
-    "type": "Rushing Touchdown",
+    "type": "Official Timeout",
     "period": 2,
     "clock_s_left": 627.0,
-    "at": "2026-12-27T18:49:26Z"
+    "at": "2026-12-27T18:50:32Z"
    },
    "recent_edge": {
     "team": "away",
@@ -1085,163 +1232,14 @@
     "expected_points": null,
     "provider": null
    },
-   "run_source": "espn play list + 2 newer kalshi plays",
-   "plays_seen": 52,
-   "updated_at": "2026-12-27T18:50:59Z",
+   "run_source": "espn play list",
+   "plays_seen": 53,
+   "updated_at": "2026-12-27T18:52:59Z",
    "seconds_from_play_to_us": {
     "espn_median": 48.2,
-    "espn_plays": 51,
+    "espn_plays": 52,
     "kalshi_median": 13.4,
     "kalshi_plays": 50
-   }
-  },
-  {
-   "league": "nfl",
-   "espn_id": "401873146",
-   "teams": {
-    "away": "Tampa Bay Buccaneers",
-    "home": "Atlanta Falcons"
-   },
-   "start": "2026-12-27T18:00:00Z",
-   "state": "live",
-   "period": 2,
-   "clock": "8:43",
-   "score": {
-    "away": 10,
-    "home": 3
-   },
-   "pregame_line": {
-    "total": 41.5,
-    "home_margin": -3.0,
-    "book": "Draft Kings"
-   },
-   "away": {
-    "team": "Tampa Bay Buccaneers",
-    "abbr": "TB",
-    "score": 10,
-    "game": {
-     "plays": 25,
-     "yards_per_play": 5.36,
-     "success_rate": 0.36,
-     "epa_per_play": 0.223
-    },
-    "recent": {
-     "plays": 10,
-     "yards_per_play": 4.1,
-     "success_rate": 0.2,
-     "epa_per_play": -0.119
-    },
-    "recent_minus_game": {
-     "yards_per_play": -1.26,
-     "success_rate": -0.16,
-     "epa_per_play": -0.342
-    },
-    "drives": {
-     "finished": 2,
-     "scoring": 2,
-     "last": [
-      {
-       "result": "Touchdown",
-       "plays": 12,
-       "yards": 72,
-       "start": "TB 28",
-       "time": "7:42"
-      },
-      {
-       "result": "Field Goal",
-       "plays": 12,
-       "yards": 53,
-       "start": "TB 30",
-       "time": "7:33"
-      }
-     ]
-    }
-   },
-   "home": {
-    "team": "Atlanta Falcons",
-    "abbr": "ATL",
-    "score": 3,
-    "game": {
-     "plays": 11,
-     "yards_per_play": 6.09,
-     "success_rate": 0.455,
-     "epa_per_play": 0.068
-    },
-    "recent": {
-     "plays": 10,
-     "yards_per_play": 4.8,
-     "success_rate": 0.4,
-     "epa_per_play": -0.045
-    },
-    "recent_minus_game": {
-     "yards_per_play": -1.29,
-     "success_rate": -0.055,
-     "epa_per_play": -0.113
-    },
-    "drives": {
-     "finished": 2,
-     "scoring": 1,
-     "last": [
-      {
-       "result": "Field Goal",
-       "plays": 9,
-       "yards": 63,
-       "start": "ATL 26",
-       "time": "3:40"
-      },
-      {
-       "result": "Punt",
-       "plays": 3,
-       "yards": -11,
-       "start": "ATL 29",
-       "time": "1:30"
-      }
-     ]
-    }
-   },
-   "situation": {
-    "possession": "away",
-    "down": 2,
-    "distance": 17,
-    "yards_to_endzone": 37,
-    "expected_points": 2.71
-   },
-   "current_drive": {
-    "team": "away",
-    "plays": 1,
-    "yards": 39,
-    "start": "TB 24"
-   },
-   "last_play": {
-    "type": "Pass Reception",
-    "period": 2,
-    "clock_s_left": 568.0,
-    "at": "2026-12-27T18:49:35Z"
-   },
-   "recent_edge": {
-    "team": "home",
-    "epa_per_play_gap": 0.074
-   },
-   "fast_state": {
-    "away_score": 10,
-    "home_score": 3,
-    "period": 2,
-    "clock": "8:26",
-    "possession": "away",
-    "down": 3,
-    "distance": 6,
-    "yards_to_endzone": 26,
-    "expected_points": 3.23,
-    "provider": null
-   },
-   "run_source": "espn play list + 1 newer kalshi plays",
-   "plays_seen": 51,
-   "updated_at": "2026-12-27T18:50:58Z",
-   "seconds_from_play_to_us": {
-    "espn_median": 50.4,
-    "espn_plays": 50,
-    "kalshi_median": 13.8,
-    "kalshi_plays": 51
    }
   },
   {
