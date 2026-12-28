@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-28T08:03:56.801486Z",
+ "generated_at": "2026-12-28T08:04:56.802111Z",
  "pt_date": "2026-12-28",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -64,8 +64,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-28T08:03:33.706976Z",
-   "daemon_heartbeat_age_s": 23.1,
+   "last_successful_scan_at": "2026-12-28T08:04:37.858262Z",
+   "daemon_heartbeat_age_s": 18.9,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -89,7 +89,7 @@
     "modes_armed": "[] while PAUSE_ENTRIES exists; modes_armed_file = the MODES_ARMED file, which exits also need"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-28T08:03:56.801486Z"
+    "cash_balance_usd": "2026-12-28T08:04:56.802111Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -161,8 +161,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-28T08:03:33.706976Z",
-   "daemon_heartbeat_age_s": 23.1,
+   "last_successful_scan_at": "2026-12-28T08:04:37.858262Z",
+   "daemon_heartbeat_age_s": 18.9,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -186,7 +186,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-28T08:03:56.801486Z"
+    "cash_balance_usd": "2026-12-28T08:04:56.802111Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -227,7 +227,7 @@
  "invariants": {
   "pause_entries_active": true,
   "pause_entries_note": "new entries and hedge legs blocked (Kevin Dec 21); plain exits stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-  "last_check_at": "2026-12-28T08:03:32.548354+00:00",
+  "last_check_at": "2026-12-28T08:04:36.428784+00:00",
   "last_check_ok": true,
   "checks": {
    "positions:kalshi": "ok",
@@ -240,13 +240,6 @@
   },
   "mismatches": [],
   "last_alerts": [
-   {
-    "at": "2026-12-22T05:14:06.834939+00:00",
-    "event": "pause_webhook",
-    "host": "laptop",
-    "sent": "cleared",
-    "status": 200
-   },
    {
     "at": "2026-12-23T17:46:37.182419+00:00",
     "event": "pause_webhook",
@@ -336,6 +329,14 @@
       "venue": "kalshi"
      }
     ]
+   },
+   {
+    "at": "2026-12-28T08:04:54.017877+00:00",
+    "event": "elo_alert",
+    "why": "elo_unknown_teams:basketball_ncaaw:4_of_77_games",
+    "elo_version": "v1",
+    "pt_date": "2026-12-28",
+    "action": "none (alert only)"
    }
   ]
  },
