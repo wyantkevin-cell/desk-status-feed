@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-28T01:08:57.381617Z",
+ "generated_at": "2026-12-28T01:09:56.409444Z",
  "pt_date": "2026-12-27",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -64,8 +64,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-28T01:08:00.633822Z",
-   "daemon_heartbeat_age_s": 56.7,
+   "last_successful_scan_at": "2026-12-28T01:09:05.673988Z",
+   "daemon_heartbeat_age_s": 50.7,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -89,7 +89,7 @@
     "modes_armed": "[] while PAUSE_ENTRIES exists; modes_armed_file = the MODES_ARMED file, which exits also need"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-28T01:08:57.381617Z"
+    "cash_balance_usd": "2026-12-28T01:09:56.409444Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -161,8 +161,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-28T01:08:00.633822Z",
-   "daemon_heartbeat_age_s": 56.7,
+   "last_successful_scan_at": "2026-12-28T01:09:05.673988Z",
+   "daemon_heartbeat_age_s": 50.7,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -186,7 +186,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-28T01:08:57.381617Z"
+    "cash_balance_usd": "2026-12-28T01:09:56.409444Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -233,7 +233,7 @@
  "invariants": {
   "pause_entries_active": true,
   "pause_entries_note": "new entries and hedge legs blocked (Kevin Dec 21); plain exits stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-  "last_check_at": "2026-12-28T01:07:59.215200+00:00",
+  "last_check_at": "2026-12-28T01:09:04.331611+00:00",
   "last_check_ok": true,
   "checks": {
    "positions:kalshi": "ok",
@@ -357,6 +357,26 @@
   "book": "pinnacle",
   "how_to_use": "skip the paid h2h call only when usable_as_close is true (seen within 10 minutes of the start); otherwise pay as before. fair = de-vigged, multiplicative",
   "games": [
+   {
+    "sport": "icehockey_nhl",
+    "event_id": "355849e1e3a022cc75735a884a18499e",
+    "away": "New York Rangers",
+    "home": "St Louis Blues",
+    "commence_time": "2026-12-27T22:10:00Z",
+    "seen_at": "2026-12-27T22:05:22.062809+00:00",
+    "price_american": {
+     "New York Rangers": 116.0,
+     "St Louis Blues": -128.0
+    },
+    "fair": {
+     "New York Rangers": 0.451951,
+     "St Louis Blues": 0.548049
+    },
+    "pinnacle_last_update": "2026-12-27T22:05:19Z",
+    "via": "t60_scan",
+    "minutes_before_start": 4.6,
+    "usable_as_close": true
+   },
    {
     "sport": "icehockey_nhl",
     "event_id": "33001d208175dc426f1199592aa64173",
@@ -623,18 +643,18 @@
     "away": "Jacksonville Jaguars",
     "home": "Dallas Cowboys",
     "commence_time": "2026-12-28T01:20:00Z",
-    "seen_at": "2026-12-28T01:05:21.345980+00:00",
+    "seen_at": "2026-12-28T01:09:29.291082+00:00",
     "price_american": {
-     "Dallas Cowboys": 143.0,
-     "Jacksonville Jaguars": -159.0
+     "Dallas Cowboys": 143,
+     "Jacksonville Jaguars": -159
     },
     "fair": {
      "Jacksonville Jaguars": 0.59868,
      "Dallas Cowboys": 0.40132
     },
-    "pinnacle_last_update": "2026-12-28T01:05:19Z",
-    "via": "t60_scan",
-    "minutes_before_start": 14.6,
+    "pinnacle_last_update": "2026-12-28T01:09:13Z",
+    "via": "bot_poll",
+    "minutes_before_start": 10.5,
     "usable_as_close": false
    },
    {
