@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-29T22:01:56.587766Z",
+ "generated_at": "2026-12-29T22:02:56.595221Z",
  "pt_date": "2026-12-29",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -65,8 +65,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-29T22:01:50.788897Z",
-   "daemon_heartbeat_age_s": 5.8,
+   "last_successful_scan_at": "2026-12-29T22:02:42.366992Z",
+   "daemon_heartbeat_age_s": 14.2,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -90,7 +90,7 @@
     "modes_armed": "[] while PAUSE_ENTRIES exists; modes_armed_file = the MODES_ARMED file, which exits also need"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-29T22:01:56.587766Z"
+    "cash_balance_usd": "2026-12-29T22:02:56.595221Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -162,8 +162,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-29T22:01:50.788897Z",
-   "daemon_heartbeat_age_s": 5.8,
+   "last_successful_scan_at": "2026-12-29T22:02:42.366992Z",
+   "daemon_heartbeat_age_s": 14.2,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -187,7 +187,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-29T22:01:56.587766Z"
+    "cash_balance_usd": "2026-12-29T22:02:56.595221Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
@@ -209,8 +209,8 @@
   "pt_date": "2026-12-29",
   "dedupe": "distinct game-sides (sport|game|market|side|point) per PT day; a game-side counts once under its best outcome; flag_rows/unique_flag_ids are raw (each fair refresh is a new flag id)",
   "pregame": {
-   "flag_rows": 123,
-   "unique_flag_ids": 123,
+   "flag_rows": 125,
+   "unique_flag_ids": 125,
    "game_sides": 25,
    "games": 24,
    "game_sides_entered": 0,
@@ -236,7 +236,7 @@
  "invariants": {
   "pause_entries_active": true,
   "pause_entries_note": "new entries and hedge legs blocked (Kevin Dec 21); plain exits stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-  "last_check_at": "2026-12-29T22:01:49.395914+00:00",
+  "last_check_at": "2026-12-29T22:02:41.154096+00:00",
   "last_check_ok": true,
   "checks": {
    "positions:kalshi": "ok",
@@ -314,26 +314,6 @@
   "book": "pinnacle",
   "how_to_use": "skip the paid h2h call only when usable_as_close is true (seen within 10 minutes of the start); otherwise pay as before. fair = de-vigged, multiplicative",
   "games": [
-   {
-    "sport": "basketball_ncaab",
-    "event_id": "80cf1893365d9d6196176172432033cb",
-    "away": "Harvard Crimson",
-    "home": "Bryant Bulldogs",
-    "commence_time": "2026-12-29T19:02:18Z",
-    "seen_at": "2026-12-29T18:59:40.636733+00:00",
-    "price_american": {
-     "Bryant Bulldogs": 103,
-     "Harvard Crimson": -121
-    },
-    "fair": {
-     "Harvard Crimson": 0.526391,
-     "Bryant Bulldogs": 0.473609
-    },
-    "pinnacle_last_update": "2026-12-29T18:57:54Z",
-    "via": "bot_poll",
-    "minutes_before_start": 2.6,
-    "usable_as_close": true
-   },
    {
     "sport": "basketball_ncaab",
     "event_id": "2241d9004e3a0d3aa31368ee8d222aa1",
