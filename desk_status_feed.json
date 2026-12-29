@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "feed_id": "desk_status_feed",
- "generated_at": "2026-12-29T23:40:56.419208Z",
+ "generated_at": "2026-12-29T23:42:56.474249Z",
  "pt_date": "2026-12-29",
  "public_url": "https://raw.githubusercontent.com/wyantkevin-cell/desk-status-feed/main/desk_status_feed.json",
  "read_only": true,
@@ -24,12 +24,12 @@
    "note": "not read: every box venue is laptop-written (venue_writers); its age/stale flag cannot change any venue, signal or invariant field"
   },
   "laptop": {
-   "generated_at": "2026-12-29T23:40:56.419208Z",
+   "generated_at": "2026-12-29T23:42:56.474249Z",
    "age_s": 0.0,
    "stale": false
   },
   "laptop_boxhost": {
-   "generated_at": "2026-12-29T23:41:08.668230Z",
+   "generated_at": "2026-12-29T23:43:08.891353Z",
    "age_s": 0.0,
    "stale": false,
    "via": "stale_desk_boxhost/stale_line/data/desk_status_box_slice.json",
@@ -41,16 +41,8 @@
    "venue": "kalshi",
    "stale": false,
    "status": "ok",
-   "cash_balance_usd": 50.377,
-   "cash_detail": {
-    "shards_usd": {
-     "0": 8.6234,
-     "1": 2.0,
-     "2": 0.0,
-     "3": 39.7536
-    },
-    "shard_note": "an order spends only its own shard's cash; the bot auto-transfers between shards of this account"
-   },
+   "cash_balance_usd": null,
+   "cash_detail": null,
    "open_positions": [],
    "open_positions_count": 0,
    "open_stake_at_risk_usd": 0.0,
@@ -63,8 +55,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-29T23:40:45.791785Z",
-   "daemon_heartbeat_age_s": 10.6,
+   "last_successful_scan_at": "2026-12-29T23:42:48.595299Z",
+   "daemon_heartbeat_age_s": 7.9,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -81,15 +73,13 @@
     "settlements_today": "live_settlements.jsonl",
     "orders_today_by_state": "live_trades.jsonl via cap_status",
     "realized_pnl_today_usd": "same as realized_pnl_booked_usd (settlement booking verified, or no unsettled filled position)",
-    "cash_balance_usd": "GET api.elections.kalshi.com/trade-api/v2/portfolio/balance balance_breakdown (read-only); sum of exchange shards",
+    "cash_balance_usd": "null: balance read failed or not attempted (HTTP 429)",
     "last_successful_scan_at": "daemon_heartbeat.json last_cycle (backoff 0) else newest cycle/idle event in daemon.log",
     "armed": "false while stale_line/PAUSE_ENTRIES exists on this host; armed_configured = the LIVE_ARMED file, which still lists the venue so exits work",
     "kill_switch_active": "KILL_STALE file present",
     "modes_armed": "[] while PAUSE_ENTRIES exists; modes_armed_file = the MODES_ARMED file, which exits also need"
    },
-   "as_of": {
-    "cash_balance_usd": "2026-12-29T23:40:56.419208Z"
-   },
+   "as_of": {},
    "notes": [],
    "cap_reset_active": false,
    "cap_reset_at_pt": null,
@@ -105,7 +95,7 @@
    "entries_paused_since": "2026-12-23T09:45:43-08:00",
    "exits": "on",
    "slice_age_s": 0.0,
-   "slice_generated_at": "2026-12-29T23:40:56.419208Z"
+   "slice_generated_at": "2026-12-29T23:42:56.474249Z"
   },
   "polymarket_us": {
    "venue": "polymarket_us",
@@ -133,13 +123,13 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-29T23:40:51.361647Z",
-   "daemon_heartbeat_age_s": 15.1,
+   "last_successful_scan_at": "2026-12-29T23:42:54.093479Z",
+   "daemon_heartbeat_age_s": 14.8,
    "daemon_alive": true,
    "daemon_phase": "sleep",
    "daemon_iteration_age_s": null,
    "daemon_loop_stalled": false,
-   "last_loop_completed_at": "2026-12-29T23:40:51.361647+00:00",
+   "last_loop_completed_at": "2026-12-29T23:42:54.093479+00:00",
    "kill_switch_active": false,
    "armed": false,
    "armed_configured": false,
@@ -164,14 +154,14 @@
     "modes_armed": "[] while PAUSE_ENTRIES exists; modes_armed_file = the MODES_ARMED file, which exits also need"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-29T23:41:08.668230Z"
+    "cash_balance_usd": "2026-12-29T23:43:08.891353Z"
    },
    "notes": [],
    "open_at_risk_usd": 0.0,
    "daemon_backoff_s": 0.0,
    "entries": "paused_strict_pulse",
    "slice_age_s": 0.0,
-   "slice_generated_at": "2026-12-29T23:41:08.668230Z",
+   "slice_generated_at": "2026-12-29T23:43:08.891353Z",
    "modes_armed_file": [
     "seq_leg",
     "swing"
@@ -230,13 +220,13 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-29T23:40:51.361647Z",
-   "daemon_heartbeat_age_s": 15.1,
+   "last_successful_scan_at": "2026-12-29T23:42:54.093479Z",
+   "daemon_heartbeat_age_s": 14.8,
    "daemon_alive": true,
    "daemon_phase": "sleep",
    "daemon_iteration_age_s": null,
    "daemon_loop_stalled": false,
-   "last_loop_completed_at": "2026-12-29T23:40:51.361647+00:00",
+   "last_loop_completed_at": "2026-12-29T23:42:54.093479+00:00",
    "kill_switch_active": false,
    "armed": false,
    "armed_configured": false,
@@ -261,7 +251,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-29T23:41:08.668230Z"
+    "cash_balance_usd": "2026-12-29T23:43:08.891353Z"
    },
    "notes": [],
    "open_at_risk_usd": 2.0464,
@@ -274,7 +264,7 @@
     "swing"
    ],
    "slice_age_s": 0.0,
-   "slice_generated_at": "2026-12-29T23:41:08.668230Z",
+   "slice_generated_at": "2026-12-29T23:43:08.891353Z",
    "source": "laptop_boxhost",
    "writer": "laptop",
    "counted_in_totals": false
@@ -319,8 +309,8 @@
     }
    ],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-29T23:40:45.791785Z",
-   "daemon_heartbeat_age_s": 10.6,
+   "last_successful_scan_at": "2026-12-29T23:42:48.595299Z",
+   "daemon_heartbeat_age_s": 7.9,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -344,7 +334,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-29T23:40:56.419208Z"
+    "cash_balance_usd": "2026-12-29T23:42:56.474249Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -359,7 +349,7 @@
     "swing"
    ],
    "slice_age_s": 0.0,
-   "slice_generated_at": "2026-12-29T23:40:56.419208Z",
+   "slice_generated_at": "2026-12-29T23:42:56.474249Z",
    "counted_in_totals": false
   },
   "gemini": {
@@ -384,13 +374,13 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-29T23:40:51.361647Z",
-   "daemon_heartbeat_age_s": 15.1,
+   "last_successful_scan_at": "2026-12-29T23:42:54.093479Z",
+   "daemon_heartbeat_age_s": 14.8,
    "daemon_alive": true,
    "daemon_phase": "sleep",
    "daemon_iteration_age_s": null,
    "daemon_loop_stalled": false,
-   "last_loop_completed_at": "2026-12-29T23:40:51.361647+00:00",
+   "last_loop_completed_at": "2026-12-29T23:42:54.093479+00:00",
    "kill_switch_active": false,
    "armed": false,
    "armed_configured": false,
@@ -415,7 +405,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-29T23:41:08.668230Z"
+    "cash_balance_usd": "2026-12-29T23:43:08.891353Z"
    },
    "notes": [],
    "open_at_risk_usd": 0.0,
@@ -428,15 +418,15 @@
     "swing"
    ],
    "slice_age_s": 0.0,
-   "slice_generated_at": "2026-12-29T23:41:08.668230Z",
+   "slice_generated_at": "2026-12-29T23:43:08.891353Z",
    "source": "laptop_boxhost",
    "writer": "laptop",
    "counted_in_totals": false
   }
  },
  "totals": {
-  "cash_balance_usd": 54.9407,
-  "cash_balance_usd_known_venues_only": 54.9407,
+  "cash_balance_usd": null,
+  "cash_balance_usd_known_venues_only": 4.5637,
   "open_stake_at_risk_usd": 0.0,
   "open_stake_at_risk_usd_known_venues_only": 0.0,
   "realized_pnl_today_usd": 0,
@@ -454,7 +444,9 @@
    "polymarket_us"
   ],
   "venues_stale_or_missing": [],
-  "venues_with_null_cash": [],
+  "venues_with_null_cash": [
+   "kalshi"
+  ],
   "note": "a total is null when any venue's component is null; *_known_venues_only sums only the venues that reported; Kalshi + Polymarket US only (Kevin Dec 23): retired venues are listed in retired_excluded and not counted",
   "venues_counted": [
    "kalshi",
@@ -569,7 +561,7 @@
   "box": {
    "pause_entries_active": true,
    "pause_entries_note": "new entries and hedge legs blocked (Kevin Dec 21); plain exits stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-   "last_check_at": "2026-12-29T23:40:49.858023+00:00",
+   "last_check_at": "2026-12-29T23:42:52.450455+00:00",
    "last_check_ok": true,
    "checks": {
     "positions:polymarket_us": "ok",
@@ -691,7 +683,7 @@
   "laptop": {
    "pause_entries_active": true,
    "pause_entries_note": "new entries and hedge legs blocked (Kevin Dec 21); plain exits stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-   "last_check_at": "2026-12-29T23:40:43.704138+00:00",
+   "last_check_at": "2026-12-29T23:42:47.297008+00:00",
    "last_check_ok": true,
    "checks": {
     "positions:kalshi": "ok",
@@ -1727,9 +1719,9 @@
    "n_exits": 121,
    "weekly_fee_drag_by_venue": {
     "kalshi": {
-     "gross_usd": 5.2922,
+     "gross_usd": 4.9647,
      "fees_usd": 0.0582,
-     "fee_drag_pct": 1.1
+     "fee_drag_pct": 1.172
     },
     "polymarket_us": {
      "gross_usd": 1.0,
@@ -1963,11 +1955,6 @@
   ],
   "cash_drag_11": {
    "by_venue": {
-    "kalshi": {
-     "cash_usd": 50.377,
-     "open_at_risk_usd": 0,
-     "utilization_pct": 0.0
-    },
     "polymarket_us": {
      "cash_usd": 4.5637,
      "open_at_risk_usd": 0,
@@ -14607,7 +14594,7 @@
  },
  "laptop_boxhost_refresh": "ok",
  "clv_capture": {
-  "as_of": "2026-12-29T23:39:29.038839+00:00",
+  "as_of": "2026-12-29T23:42:04.596863+00:00",
   "rule": "every sample is separate: real fills, paper, pregame, in-play T+5, in-play T+15, sold by hand; books and venue-mid closes are never pooled",
   "real_fills_since_dec23": {},
   "real_fills_all_time": {
@@ -14735,33 +14722,33 @@
    "hosts": {
     "laptop_kalshi": {
      "t_plus_5": {
-      "paper_entries": 551,
-      "captured": 470,
+      "paper_entries": 557,
+      "captured": 475,
       "capture_pct": 85.3,
-      "pending": 8,
+      "pending": 3,
       "why_not": {
-       "no_sharp_quote": 57,
+       "no_sharp_quote": 58,
        "snapshot_missed_window": 24
       },
       "clv_net_of_fee_pp": {
        "pinnacle": {
-        "n": 470,
-        "mean": -0.73
+        "n": 475,
+        "mean": -0.72
        }
       }
      },
      "t_plus_15": {
-      "paper_entries": 547,
-      "captured": 439,
-      "capture_pct": 80.3,
-      "pending": 12,
+      "paper_entries": 549,
+      "captured": 440,
+      "capture_pct": 80.1,
+      "pending": 11,
       "why_not": {
        "no_sharp_quote": 81,
-       "snapshot_missed_window": 27
+       "snapshot_missed_window": 28
       },
       "clv_net_of_fee_pp": {
        "pinnacle": {
-        "n": 439,
+        "n": 440,
         "mean": -1.41
        }
       }
@@ -15021,18 +15008,18 @@
     "away": "Northern Iowa Panthers",
     "home": "Belmont Bruins",
     "commence_time": "2026-12-30T00:00:00Z",
-    "seen_at": "2026-12-29T23:40:21.423232+00:00",
+    "seen_at": "2026-12-29T23:41:53.338071+00:00",
     "price_american": {
-     "Belmont Bruins": -279.0,
-     "Northern Iowa Panthers": 230.0
+     "Belmont Bruins": -279,
+     "Northern Iowa Panthers": 230
     },
     "fair": {
      "Northern Iowa Panthers": 0.291606,
      "Belmont Bruins": 0.708394
     },
-    "pinnacle_last_update": "2026-12-29T23:40:20Z",
-    "via": "t60_scan",
-    "minutes_before_start": 19.6,
+    "pinnacle_last_update": "2026-12-29T23:41:49Z",
+    "via": "bot_poll",
+    "minutes_before_start": 18.1,
     "usable_as_close": false
    },
    {
@@ -15041,18 +15028,18 @@
     "away": "Siena Saints",
     "home": "Fairfield Stags",
     "commence_time": "2026-12-30T00:00:00Z",
-    "seen_at": "2026-12-29T23:40:21.423232+00:00",
+    "seen_at": "2026-12-29T23:41:53.338071+00:00",
     "price_american": {
-     "Fairfield Stags": 136.0,
-     "Siena Saints": -160.0
+     "Fairfield Stags": 136,
+     "Siena Saints": -160
     },
     "fair": {
      "Siena Saints": 0.592221,
      "Fairfield Stags": 0.407779
     },
-    "pinnacle_last_update": "2026-12-29T23:40:20Z",
-    "via": "t60_scan",
-    "minutes_before_start": 19.6,
+    "pinnacle_last_update": "2026-12-29T23:41:48Z",
+    "via": "bot_poll",
+    "minutes_before_start": 18.1,
     "usable_as_close": false
    },
    {
@@ -15061,18 +15048,18 @@
     "away": "Drake Bulldogs",
     "home": "Indiana St Sycamores",
     "commence_time": "2026-12-30T00:00:00Z",
-    "seen_at": "2026-12-29T23:40:21.423232+00:00",
+    "seen_at": "2026-12-29T23:41:53.338071+00:00",
     "price_american": {
-     "Drake Bulldogs": -185.0,
-     "Indiana St Sycamores": 157.0
+     "Drake Bulldogs": -185,
+     "Indiana St Sycamores": 157
     },
     "fair": {
      "Drake Bulldogs": 0.625222,
      "Indiana St Sycamores": 0.374778
     },
-    "pinnacle_last_update": "2026-12-29T23:40:20Z",
-    "via": "t60_scan",
-    "minutes_before_start": 19.6,
+    "pinnacle_last_update": "2026-12-29T23:41:49Z",
+    "via": "bot_poll",
+    "minutes_before_start": 18.1,
     "usable_as_close": false
    },
    {
@@ -15081,18 +15068,18 @@
     "away": "Iona Gaels",
     "home": "Merrimack Warriors",
     "commence_time": "2026-12-30T00:00:00Z",
-    "seen_at": "2026-12-29T23:40:21.423232+00:00",
+    "seen_at": "2026-12-29T23:41:53.338071+00:00",
     "price_american": {
-     "Iona Gaels": 144.0,
-     "Merrimack Warriors": -170.0
+     "Iona Gaels": 144,
+     "Merrimack Warriors": -170
     },
     "fair": {
      "Iona Gaels": 0.394276,
      "Merrimack Warriors": 0.605724
     },
-    "pinnacle_last_update": "2026-12-29T23:40:20Z",
-    "via": "t60_scan",
-    "minutes_before_start": 19.6,
+    "pinnacle_last_update": "2026-12-29T23:41:49Z",
+    "via": "bot_poll",
+    "minutes_before_start": 18.1,
     "usable_as_close": false
    },
    {
@@ -15101,18 +15088,18 @@
     "away": "Marist Red Foxes",
     "home": "Mt. St. Mary's Mountaineers",
     "commence_time": "2026-12-30T00:00:00Z",
-    "seen_at": "2026-12-29T23:40:21.423232+00:00",
+    "seen_at": "2026-12-29T23:41:53.338071+00:00",
     "price_american": {
-     "Marist Red Foxes": -139.0,
-     "Mt. St. Mary's Mountaineers": 119.0
+     "Marist Red Foxes": -139,
+     "Mt. St. Mary's Mountaineers": 119
     },
     "fair": {
      "Marist Red Foxes": 0.560185,
      "Mt. St. Mary's Mountaineers": 0.439815
     },
-    "pinnacle_last_update": "2026-12-29T23:40:20Z",
-    "via": "t60_scan",
-    "minutes_before_start": 19.6,
+    "pinnacle_last_update": "2026-12-29T23:41:49Z",
+    "via": "bot_poll",
+    "minutes_before_start": 18.1,
     "usable_as_close": false
    },
    {
@@ -15121,18 +15108,18 @@
     "away": "Quinnipiac Bobcats",
     "home": "Rider Broncs",
     "commence_time": "2026-12-30T00:00:00Z",
-    "seen_at": "2026-12-29T23:40:21.423232+00:00",
+    "seen_at": "2026-12-29T23:41:53.338071+00:00",
     "price_american": {
-     "Quinnipiac Bobcats": -288.0,
-     "Rider Broncs": 237.0
+     "Quinnipiac Bobcats": -288,
+     "Rider Broncs": 237
     },
     "fair": {
      "Quinnipiac Bobcats": 0.714403,
      "Rider Broncs": 0.285597
     },
-    "pinnacle_last_update": "2026-12-29T23:40:20Z",
-    "via": "t60_scan",
-    "minutes_before_start": 19.6,
+    "pinnacle_last_update": "2026-12-29T23:41:48Z",
+    "via": "bot_poll",
+    "minutes_before_start": 18.1,
     "usable_as_close": false
    },
    {
@@ -15201,18 +15188,18 @@
     "away": "Columbus Blue Jackets",
     "home": "Montr\u00e9al Canadiens",
     "commence_time": "2026-12-30T00:10:00Z",
-    "seen_at": "2026-12-29T23:40:21.423232+00:00",
+    "seen_at": "2026-12-29T23:41:53.510020+00:00",
     "price_american": {
-     "Columbus Blue Jackets": 114.0,
-     "Montr\u00e9al Canadiens": -126.0
+     "Columbus Blue Jackets": 114,
+     "Montr\u00e9al Canadiens": -126
     },
     "fair": {
      "Columbus Blue Jackets": 0.455976,
      "Montr\u00e9al Canadiens": 0.544024
     },
-    "pinnacle_last_update": "2026-12-29T23:40:31Z",
-    "via": "t60_scan",
-    "minutes_before_start": 29.6,
+    "pinnacle_last_update": "2026-12-29T23:41:43Z",
+    "via": "bot_poll",
+    "minutes_before_start": 28.1,
     "usable_as_close": false
    },
    {
@@ -15221,18 +15208,18 @@
     "away": "Detroit Red Wings",
     "home": "New York Rangers",
     "commence_time": "2026-12-30T00:10:00Z",
-    "seen_at": "2026-12-29T23:40:21.423232+00:00",
+    "seen_at": "2026-12-29T23:41:53.510020+00:00",
     "price_american": {
-     "Detroit Red Wings": 137.0,
-     "New York Rangers": -152.0
+     "Detroit Red Wings": 137,
+     "New York Rangers": -152
     },
     "fair": {
      "Detroit Red Wings": 0.411603,
      "New York Rangers": 0.588397
     },
-    "pinnacle_last_update": "2026-12-29T23:40:31Z",
-    "via": "t60_scan",
-    "minutes_before_start": 29.6,
+    "pinnacle_last_update": "2026-12-29T23:41:44Z",
+    "via": "bot_poll",
+    "minutes_before_start": 28.1,
     "usable_as_close": false
    },
    {
@@ -15241,18 +15228,18 @@
     "away": "Dallas Stars",
     "home": "Ottawa Senators",
     "commence_time": "2026-12-30T00:10:00Z",
-    "seen_at": "2026-12-29T23:40:21.423232+00:00",
+    "seen_at": "2026-12-29T23:41:53.510020+00:00",
     "price_american": {
-     "Dallas Stars": 134.0,
-     "Ottawa Senators": -149.0
+     "Dallas Stars": 134,
+     "Ottawa Senators": -149
     },
     "fair": {
      "Dallas Stars": 0.416625,
      "Ottawa Senators": 0.583375
     },
-    "pinnacle_last_update": "2026-12-29T23:40:31Z",
-    "via": "t60_scan",
-    "minutes_before_start": 29.6,
+    "pinnacle_last_update": "2026-12-29T23:41:43Z",
+    "via": "bot_poll",
+    "minutes_before_start": 28.1,
     "usable_as_close": false
    },
    {
@@ -15261,18 +15248,18 @@
     "away": "Carolina Hurricanes",
     "home": "Pittsburgh Penguins",
     "commence_time": "2026-12-30T00:10:00Z",
-    "seen_at": "2026-12-29T23:40:21.423232+00:00",
+    "seen_at": "2026-12-29T23:41:53.510020+00:00",
     "price_american": {
-     "Carolina Hurricanes": -221.0,
-     "Pittsburgh Penguins": 195.0
+     "Carolina Hurricanes": -221,
+     "Pittsburgh Penguins": 195
     },
     "fair": {
      "Carolina Hurricanes": 0.670076,
      "Pittsburgh Penguins": 0.329924
     },
-    "pinnacle_last_update": "2026-12-29T23:40:31Z",
-    "via": "t60_scan",
-    "minutes_before_start": 29.6,
+    "pinnacle_last_update": "2026-12-29T23:41:43Z",
+    "via": "bot_poll",
+    "minutes_before_start": 28.1,
     "usable_as_close": false
    },
    {
@@ -15281,18 +15268,18 @@
     "away": "Nashville Predators",
     "home": "Tampa Bay Lightning",
     "commence_time": "2026-12-30T00:10:00Z",
-    "seen_at": "2026-12-29T23:40:21.423232+00:00",
+    "seen_at": "2026-12-29T23:41:53.510020+00:00",
     "price_american": {
-     "Nashville Predators": 107.0,
-     "Tampa Bay Lightning": -118.0
+     "Nashville Predators": 107,
+     "Tampa Bay Lightning": -118
     },
     "fair": {
      "Nashville Predators": 0.471596,
      "Tampa Bay Lightning": 0.528404
     },
-    "pinnacle_last_update": "2026-12-29T23:40:31Z",
-    "via": "t60_scan",
-    "minutes_before_start": 29.6,
+    "pinnacle_last_update": "2026-12-29T23:41:43Z",
+    "via": "bot_poll",
+    "minutes_before_start": 28.1,
     "usable_as_close": false
    },
    {
@@ -15301,18 +15288,18 @@
     "away": "Northwestern St Demons",
     "home": "Stephen F. Austin Lumberjacks",
     "commence_time": "2026-12-30T00:30:00Z",
-    "seen_at": "2026-12-29T23:40:21.423232+00:00",
+    "seen_at": "2026-12-29T23:41:53.338071+00:00",
     "price_american": {
-     "Northwestern St Demons": 295.0,
-     "Stephen F. Austin Lumberjacks": -365.0
+     "Northwestern St Demons": 295,
+     "Stephen F. Austin Lumberjacks": -365
     },
     "fair": {
      "Northwestern St Demons": 0.24387,
      "Stephen F. Austin Lumberjacks": 0.75613
     },
-    "pinnacle_last_update": "2026-12-29T23:40:20Z",
-    "via": "t60_scan",
-    "minutes_before_start": 49.6,
+    "pinnacle_last_update": "2026-12-29T23:41:49Z",
+    "via": "bot_poll",
+    "minutes_before_start": 48.1,
     "usable_as_close": false
    }
   ]
