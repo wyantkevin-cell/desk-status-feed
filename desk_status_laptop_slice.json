@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-29T22:37:56.883732Z",
+ "generated_at": "2026-12-29T22:38:56.891099Z",
  "pt_date": "2026-12-29",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -43,16 +43,8 @@
    "venue": "kalshi",
    "stale": false,
    "status": "ok",
-   "cash_balance_usd": 52.6732,
-   "cash_detail": {
-    "shards_usd": {
-     "0": 8.6234,
-     "1": 2.0,
-     "2": 0.0,
-     "3": 42.0498
-    },
-    "shard_note": "an order spends only its own shard's cash; the bot auto-transfers between shards of this account"
-   },
+   "cash_balance_usd": null,
+   "cash_detail": null,
    "open_positions": [],
    "open_positions_count": 0,
    "open_stake_at_risk_usd": 0.0,
@@ -65,8 +57,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-29T22:37:53.963073Z",
-   "daemon_heartbeat_age_s": 2.9,
+   "last_successful_scan_at": "2026-12-29T22:38:50.955929Z",
+   "daemon_heartbeat_age_s": 5.9,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -83,15 +75,13 @@
     "settlements_today": "live_settlements.jsonl",
     "orders_today_by_state": "live_trades.jsonl via cap_status",
     "realized_pnl_today_usd": "same as realized_pnl_booked_usd (settlement booking verified, or no unsettled filled position)",
-    "cash_balance_usd": "GET api.elections.kalshi.com/trade-api/v2/portfolio/balance balance_breakdown (read-only); sum of exchange shards",
+    "cash_balance_usd": "null: balance read failed or not attempted (HTTP 429)",
     "last_successful_scan_at": "daemon_heartbeat.json last_cycle (backoff 0) else newest cycle/idle event in daemon.log",
     "armed": "false while stale_line/PAUSE_ENTRIES exists on this host; armed_configured = the LIVE_ARMED file, which still lists the venue so exits work",
     "kill_switch_active": "KILL_STALE file present",
     "modes_armed": "[] while PAUSE_ENTRIES exists; modes_armed_file = the MODES_ARMED file, which exits also need"
    },
-   "as_of": {
-    "cash_balance_usd": "2026-12-29T22:37:56.883732Z"
-   },
+   "as_of": {},
    "notes": [],
    "cap_reset_active": false,
    "cap_reset_at_pt": null,
@@ -162,8 +152,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-29T22:37:53.963073Z",
-   "daemon_heartbeat_age_s": 2.9,
+   "last_successful_scan_at": "2026-12-29T22:38:50.955929Z",
+   "daemon_heartbeat_age_s": 5.9,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -187,7 +177,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-29T22:37:56.883732Z"
+    "cash_balance_usd": "2026-12-29T22:38:56.891099Z"
    },
    "notes": [
     "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
@@ -236,7 +226,7 @@
  "invariants": {
   "pause_entries_active": true,
   "pause_entries_note": "new entries and hedge legs blocked (Kevin Dec 21); plain exits stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-  "last_check_at": "2026-12-29T22:37:51.415240+00:00",
+  "last_check_at": "2026-12-29T22:38:49.581279+00:00",
   "last_check_ok": true,
   "checks": {
    "positions:kalshi": "ok",
@@ -340,7 +330,7 @@
     "away": "Maine Black Bears",
     "home": "Brown Bears",
     "commence_time": "2026-12-29T23:00:00Z",
-    "seen_at": "2026-12-29T22:36:06.425477+00:00",
+    "seen_at": "2026-12-29T22:38:10.087565+00:00",
     "price_american": {
      "Brown Bears": -497,
      "Maine Black Bears": 385
@@ -349,9 +339,9 @@
      "Maine Black Bears": 0.198507,
      "Brown Bears": 0.801493
     },
-    "pinnacle_last_update": "2026-12-29T22:36:00Z",
+    "pinnacle_last_update": "2026-12-29T22:38:09Z",
     "via": "bot_poll",
-    "minutes_before_start": 23.9,
+    "minutes_before_start": 21.8,
     "usable_as_close": false
    },
    {
@@ -360,7 +350,7 @@
     "away": "Syracuse Orange",
     "home": "Florida St Seminoles",
     "commence_time": "2026-12-29T23:00:00Z",
-    "seen_at": "2026-12-29T22:36:06.425477+00:00",
+    "seen_at": "2026-12-29T22:38:10.087565+00:00",
     "price_american": {
      "Florida St Seminoles": 103,
      "Syracuse Orange": -120
@@ -369,9 +359,9 @@
      "Syracuse Orange": 0.525453,
      "Florida St Seminoles": 0.474547
     },
-    "pinnacle_last_update": "2026-12-29T22:36:00Z",
+    "pinnacle_last_update": "2026-12-29T22:38:09Z",
     "via": "bot_poll",
-    "minutes_before_start": 23.9,
+    "minutes_before_start": 21.8,
     "usable_as_close": false
    },
    {
@@ -380,7 +370,7 @@
     "away": "Coppin St Eagles",
     "home": "UMBC Retrievers",
     "commence_time": "2026-12-29T23:00:00Z",
-    "seen_at": "2026-12-29T22:36:06.425477+00:00",
+    "seen_at": "2026-12-29T22:38:10.087565+00:00",
     "price_american": {
      "Coppin St Eagles": 237,
      "UMBC Retrievers": -287
@@ -389,9 +379,9 @@
      "Coppin St Eagles": 0.28578,
      "UMBC Retrievers": 0.71422
     },
-    "pinnacle_last_update": "2026-12-29T22:36:00Z",
+    "pinnacle_last_update": "2026-12-29T22:38:09Z",
     "via": "bot_poll",
-    "minutes_before_start": 23.9,
+    "minutes_before_start": 21.8,
     "usable_as_close": false
    },
    {
@@ -400,7 +390,7 @@
     "away": "Columbia Lions",
     "home": "Albany Great Danes",
     "commence_time": "2026-12-29T23:30:00Z",
-    "seen_at": "2026-12-29T22:36:06.425477+00:00",
+    "seen_at": "2026-12-29T22:38:10.087565+00:00",
     "price_american": {
      "Albany Great Danes": 274,
      "Columbia Lions": -337
@@ -409,9 +399,9 @@
      "Columbia Lions": 0.742544,
      "Albany Great Danes": 0.257456
     },
-    "pinnacle_last_update": "2026-12-29T22:36:00Z",
+    "pinnacle_last_update": "2026-12-29T22:38:09Z",
     "via": "bot_poll",
-    "minutes_before_start": 53.9,
+    "minutes_before_start": 51.8,
     "usable_as_close": false
    }
   ]
