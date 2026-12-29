@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-29T22:45:56.981841Z",
+ "generated_at": "2026-12-29T22:46:57.078673Z",
  "pt_date": "2026-12-29",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -65,8 +65,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-29T22:45:00.526598Z",
-   "daemon_heartbeat_age_s": 56.5,
+   "last_successful_scan_at": "2026-12-29T22:46:04.257795Z",
+   "daemon_heartbeat_age_s": 52.8,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -90,7 +90,7 @@
     "modes_armed": "[] while PAUSE_ENTRIES exists; modes_armed_file = the MODES_ARMED file, which exits also need"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-29T22:45:56.981841Z"
+    "cash_balance_usd": "2026-12-29T22:46:57.078673Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -122,48 +122,33 @@
     "open_positions_app_usd": 9.74,
     "app_snapshot_as_of": "2026-12-15T14:41:00-08:00"
    },
-   "open_positions": [
-    {
-     "event_id": "f5ea15edbb91dad6",
-     "side_id": "124b251a7707eb23",
-     "market_type": "h2h",
-     "event_id_fallback": false,
-     "mode_kind": "entry",
-     "venue": "novig",
-     "position_id": "6bc150107c27c056",
-     "order_id": "01a275d4-8fab-7911-8bc4-030adaa3ab0e",
-     "market": "East Carolina Pirates @ South Carolina Gamecocks - h2h",
-     "side": "East Carolina",
-     "game": "East Carolina Pirates @ South Carolina Gamecocks",
-     "pre_event": false,
-     "commence_time": "2026-12-29T19:00:00Z",
-     "sport": "NCAAF",
-     "stake_usd": 1.9992,
-     "stake_basis": "all_in_incl_fee",
-     "entry_price": 0.18,
-     "fee_usd": 0.048,
-     "fee_est_usd": null,
-     "fill_state": "FILLED",
-     "opened_at": "2026-12-14T18:33:11.734481+00:00",
-     "cost_logged_usd": 1.9992,
-     "evidence": "live_trades.jsonl + live_order_recon.jsonl",
-     "closed_fraction": 0.0,
-     "at_risk_usd": 1.9992
-    }
-   ],
-   "open_positions_count": 1,
-   "open_stake_at_risk_usd": 1.9992,
-   "realized_pnl_today_usd": null,
-   "realized_pnl_booked_usd": 0,
+   "open_positions": [],
+   "open_positions_count": 0,
+   "open_stake_at_risk_usd": 0.0,
+   "realized_pnl_today_usd": -1.9992,
+   "realized_pnl_booked_usd": -1.9992,
    "loss_cap_usd": null,
    "loss_budget_left_usd": null,
    "halted_by_daily_stop": false,
    "fills_today": [],
    "exits_today": [],
-   "settlements_today": [],
+   "settlements_today": [
+    {
+     "venue": "novig",
+     "position_id": "6bc150107c27c056",
+     "kind": "settlement",
+     "pnl_usd": -1.9992,
+     "fee_usd": 0.048,
+     "result": "loss",
+     "settled_at": "2026-12-29T22:45:58.513000+00:00",
+     "market": "East Carolina Pirates @ South Carolina Gamecocks - h2h",
+     "side": "East Carolina",
+     "evidence": "live_settlements.jsonl"
+    }
+   ],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-29T22:45:00.526598Z",
-   "daemon_heartbeat_age_s": 56.5,
+   "last_successful_scan_at": "2026-12-29T22:46:04.257795Z",
+   "daemon_heartbeat_age_s": 52.8,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -179,7 +164,7 @@
     "exits_today": "live_exits.jsonl (dry-run rows excluded)",
     "settlements_today": "live_settlements.jsonl",
     "orders_today_by_state": "live_trades.jsonl via cap_status",
-    "realized_pnl_today_usd": "null: this venue's settlements are not booked by the live layer, so unsettled filled positions may be missing",
+    "realized_pnl_today_usd": "same as realized_pnl_booked_usd (settlement booking verified, or no unsettled filled position)",
     "cash_balance_usd": "GET api.novig.com/v3/account/subaccounts/<key>/balance (read-only, signed, laptop only) = the bot subaccount's cash; the ONLY cash the trading key can spend",
     "last_successful_scan_at": "daemon_heartbeat.json last_cycle (backoff 0) else newest cycle/idle event in daemon.log",
     "armed": "LIVE_ARMED file (empty under KILL_STALE)",
@@ -187,14 +172,12 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-29T22:45:56.981841Z"
+    "cash_balance_usd": "2026-12-29T22:46:57.078673Z"
    },
-   "notes": [
-    "realized_pnl_today_usd is null: settled results are not auto-booked for this venue yet; realized_pnl_booked_usd (exits/settlements actually logged) and loss_budget_left_usd (conservative, counts unsettled stakes) are still exact to the logs"
-   ],
+   "notes": [],
    "cap_reset_active": false,
    "cap_reset_at_pt": null,
-   "open_at_risk_usd": 1.9992,
+   "open_at_risk_usd": 0.0,
    "daemon_backoff_s": 0.0,
    "entries": "off_retired_dec19",
    "exits": "on_until_last_position_closes",
@@ -236,7 +219,7 @@
  "invariants": {
   "pause_entries_active": true,
   "pause_entries_note": "new entries and hedge legs blocked (Kevin Dec 21); plain exits stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-  "last_check_at": "2026-12-29T22:44:59.092222+00:00",
+  "last_check_at": "2026-12-29T22:46:01.958752+00:00",
   "last_check_ok": true,
   "checks": {
    "positions:kalshi": "ok",
@@ -340,7 +323,7 @@
     "away": "Maine Black Bears",
     "home": "Brown Bears",
     "commence_time": "2026-12-29T23:00:00Z",
-    "seen_at": "2026-12-29T22:44:19.288966+00:00",
+    "seen_at": "2026-12-29T22:46:23.129668+00:00",
     "price_american": {
      "Brown Bears": -497,
      "Maine Black Bears": 385
@@ -349,9 +332,9 @@
      "Maine Black Bears": 0.198507,
      "Brown Bears": 0.801493
     },
-    "pinnacle_last_update": "2026-12-29T22:44:14Z",
+    "pinnacle_last_update": "2026-12-29T22:46:12Z",
     "via": "bot_poll",
-    "minutes_before_start": 15.7,
+    "minutes_before_start": 13.6,
     "usable_as_close": false
    },
    {
@@ -360,7 +343,7 @@
     "away": "Syracuse Orange",
     "home": "Florida St Seminoles",
     "commence_time": "2026-12-29T23:00:00Z",
-    "seen_at": "2026-12-29T22:44:19.288966+00:00",
+    "seen_at": "2026-12-29T22:46:23.129668+00:00",
     "price_american": {
      "Florida St Seminoles": 103,
      "Syracuse Orange": -120
@@ -369,9 +352,9 @@
      "Syracuse Orange": 0.525453,
      "Florida St Seminoles": 0.474547
     },
-    "pinnacle_last_update": "2026-12-29T22:44:14Z",
+    "pinnacle_last_update": "2026-12-29T22:46:12Z",
     "via": "bot_poll",
-    "minutes_before_start": 15.7,
+    "minutes_before_start": 13.6,
     "usable_as_close": false
    },
    {
@@ -380,18 +363,18 @@
     "away": "Coppin St Eagles",
     "home": "UMBC Retrievers",
     "commence_time": "2026-12-29T23:00:00Z",
-    "seen_at": "2026-12-29T22:44:19.288966+00:00",
+    "seen_at": "2026-12-29T22:46:23.129668+00:00",
     "price_american": {
-     "Coppin St Eagles": 237,
-     "UMBC Retrievers": -287
+     "Coppin St Eagles": 245,
+     "UMBC Retrievers": -297
     },
     "fair": {
-     "Coppin St Eagles": 0.28578,
-     "UMBC Retrievers": 0.71422
+     "Coppin St Eagles": 0.279253,
+     "UMBC Retrievers": 0.720747
     },
-    "pinnacle_last_update": "2026-12-29T22:44:14Z",
+    "pinnacle_last_update": "2026-12-29T22:46:12Z",
     "via": "bot_poll",
-    "minutes_before_start": 15.7,
+    "minutes_before_start": 13.6,
     "usable_as_close": false
    },
    {
@@ -400,18 +383,18 @@
     "away": "Columbia Lions",
     "home": "Albany Great Danes",
     "commence_time": "2026-12-29T23:30:00Z",
-    "seen_at": "2026-12-29T22:44:19.288966+00:00",
+    "seen_at": "2026-12-29T22:46:23.129668+00:00",
     "price_american": {
-     "Albany Great Danes": 274,
-     "Columbia Lions": -337
+     "Albany Great Danes": 267,
+     "Columbia Lions": -327
     },
     "fair": {
-     "Columbia Lions": 0.742544,
-     "Albany Great Danes": 0.257456
+     "Columbia Lions": 0.737568,
+     "Albany Great Danes": 0.262432
     },
-    "pinnacle_last_update": "2026-12-29T22:44:14Z",
+    "pinnacle_last_update": "2026-12-29T22:46:12Z",
     "via": "bot_poll",
-    "minutes_before_start": 45.7,
+    "minutes_before_start": 43.6,
     "usable_as_close": false
    }
   ]
