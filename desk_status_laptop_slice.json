@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-30T21:32:56.915915Z",
+ "generated_at": "2026-12-30T21:33:56.853066Z",
  "pt_date": "2026-12-30",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -65,9 +65,9 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-30T21:30:26.843092Z",
-   "daemon_heartbeat_age_s": 150.1,
-   "daemon_alive": false,
+   "last_successful_scan_at": "2026-12-30T21:33:38.593457Z",
+   "daemon_heartbeat_age_s": 18.3,
+   "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
    "modes_armed": [],
@@ -90,7 +90,7 @@
     "modes_armed": "[] while PAUSE_ENTRIES exists; modes_armed_file = the MODES_ARMED file, which exits also need"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-30T21:32:56.915915Z"
+    "cash_balance_usd": "2026-12-30T21:33:56.853066Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -105,7 +105,7 @@
    ],
    "armed_state": "paused_strict_pulse",
    "entries_paused_since": "2026-12-23T09:45:43-08:00",
-   "exits": "not_confirmed"
+   "exits": "on"
   },
   "novig": {
    "venue": "novig",
@@ -134,9 +134,9 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-30T21:30:26.843092Z",
-   "daemon_heartbeat_age_s": 150.1,
-   "daemon_alive": false,
+   "last_successful_scan_at": "2026-12-30T21:33:38.593457Z",
+   "daemon_heartbeat_age_s": 18.3,
+   "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
    "modes_armed": [],
@@ -159,7 +159,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-30T21:32:56.915915Z"
+    "cash_balance_usd": "2026-12-30T21:33:56.853066Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -179,13 +179,14 @@
   "pt_date": "2026-12-30",
   "dedupe": "distinct game-sides (sport|game|market|side|point) per PT day; a game-side counts once under its best outcome; flag_rows/unique_flag_ids are raw (each fair refresh is a new flag id)",
   "pregame": {
-   "flag_rows": 19,
-   "unique_flag_ids": 19,
-   "game_sides": 10,
-   "games": 10,
+   "flag_rows": 25,
+   "unique_flag_ids": 25,
+   "game_sides": 12,
+   "games": 12,
    "game_sides_entered": 0,
    "game_sides_by_best_status": {
-    "no_qualifying_ask": 10
+    "no_qualifying_ask": 11,
+    "qualified_but_blocked": 1
    },
    "fair_unverified_rows": 0
   },
@@ -204,7 +205,7 @@
  "invariants": {
   "pause_entries_active": true,
   "pause_entries_note": "new entries and hedge legs blocked (Kevin Dec 21); plain exits stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-  "last_check_at": "2026-12-30T21:30:25.461760+00:00",
+  "last_check_at": "2026-12-30T21:33:36.636361+00:00",
   "last_check_ok": true,
   "checks": {
    "positions:kalshi": "ok",
