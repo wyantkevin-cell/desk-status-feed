@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-30T05:59:52.973770Z",
+ "generated_at": "2026-12-30T05:59:58.408829Z",
  "pt_date": "2026-12-29",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -43,8 +43,16 @@
    "venue": "kalshi",
    "stale": false,
    "status": "ok",
-   "cash_balance_usd": null,
-   "cash_detail": null,
+   "cash_balance_usd": 48.9974,
+   "cash_detail": {
+    "shards_usd": {
+     "0": 9.6346,
+     "1": 2.0,
+     "2": 0.0,
+     "3": 37.3628
+    },
+    "shard_note": "an order spends only its own shard's cash; the bot auto-transfers between shards of this account"
+   },
    "open_positions": [],
    "open_positions_count": 0,
    "open_stake_at_risk_usd": 0.0,
@@ -57,9 +65,9 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": null,
-   "daemon_heartbeat_age_s": null,
-   "daemon_alive": null,
+   "last_successful_scan_at": "2026-12-30T05:59:33.775456Z",
+   "daemon_heartbeat_age_s": 24.6,
+   "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
    "modes_armed": [],
@@ -75,49 +83,73 @@
     "settlements_today": "live_settlements.jsonl",
     "orders_today_by_state": "live_trades.jsonl via cap_status",
     "realized_pnl_today_usd": "same as realized_pnl_booked_usd (settlement booking verified, or no unsettled filled position)",
-    "cash_balance_usd": "null: balance read failed or not attempted (HTTP 500)",
+    "cash_balance_usd": "GET api.elections.kalshi.com/trade-api/v2/portfolio/balance balance_breakdown (read-only); sum of exchange shards",
     "last_successful_scan_at": "daemon_heartbeat.json last_cycle (backoff 0) else newest cycle/idle event in daemon.log",
     "armed": "false while stale_line/PAUSE_ENTRIES exists on this host; armed_configured = the LIVE_ARMED file, which still lists the venue so exits work",
     "kill_switch_active": "KILL_STALE file present",
     "modes_armed": "[] while PAUSE_ENTRIES exists; modes_armed_file = the MODES_ARMED file, which exits also need"
    },
-   "as_of": {},
+   "as_of": {
+    "cash_balance_usd": "2026-12-30T05:59:58.408829Z"
+   },
    "notes": [],
    "cap_reset_active": false,
    "cap_reset_at_pt": null,
    "open_at_risk_usd": 0.0,
-   "daemon_backoff_s": null,
+   "daemon_backoff_s": 0.0,
    "entries": "paused_strict_pulse",
-   "armed_configured": false,
+   "armed_configured": true,
    "modes_armed_file": [
     "seq_leg",
     "swing"
    ],
    "armed_state": "paused_strict_pulse",
    "entries_paused_since": "2026-12-23T09:45:43-08:00",
-   "exits": "not_confirmed"
+   "exits": "on"
   },
   "novig": {
    "venue": "novig",
    "stale": false,
    "status": "ok",
-   "cash_balance_usd": null,
-   "cash_detail": null,
+   "cash_balance_usd": 0.0,
+   "cash_detail": {
+    "bot_usable_cash_usd": 0.0,
+    "bot_usable_note": "trading-key subaccount cash; the bot sizes from this (all main-wallet cash was swept into it Dec 15 2026 2:41 PM PT; trade credits are excluded)",
+    "main_cash_wallet_usd": 0.0,
+    "main_cash_wallet_note": "swept into the bot subaccount (counted in bot_usable_cash_usd)",
+    "trade_credits_usd": 0.0,
+    "trade_credits_note": "0: the $10 Novig trade credit was used Dec 15 2026 (manual bet). Never counted as cash or bot-usable; its bet's settlement is P&L only, never cash + P&L.",
+    "open_positions_app_usd": 9.74,
+    "app_snapshot_as_of": "2026-12-15T14:41:00-08:00"
+   },
    "open_positions": [],
    "open_positions_count": 0,
    "open_stake_at_risk_usd": 0.0,
-   "realized_pnl_today_usd": 0,
-   "realized_pnl_booked_usd": 0,
+   "realized_pnl_today_usd": -1.9992,
+   "realized_pnl_booked_usd": -1.9992,
    "loss_cap_usd": null,
    "loss_budget_left_usd": null,
    "halted_by_daily_stop": false,
    "fills_today": [],
    "exits_today": [],
-   "settlements_today": [],
+   "settlements_today": [
+    {
+     "venue": "novig",
+     "position_id": "6bc150107c27c056",
+     "kind": "settlement",
+     "pnl_usd": -1.9992,
+     "fee_usd": 0.048,
+     "result": "loss",
+     "settled_at": "2026-12-29T22:45:58.513000+00:00",
+     "market": "East Carolina Pirates @ South Carolina Gamecocks - h2h",
+     "side": "East Carolina",
+     "evidence": "live_settlements.jsonl"
+    }
+   ],
    "orders_today_by_state": {},
-   "last_successful_scan_at": null,
-   "daemon_heartbeat_age_s": null,
-   "daemon_alive": null,
+   "last_successful_scan_at": "2026-12-30T05:59:33.775456Z",
+   "daemon_heartbeat_age_s": 24.6,
+   "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
    "modes_armed": [],
@@ -133,21 +165,23 @@
     "settlements_today": "live_settlements.jsonl",
     "orders_today_by_state": "live_trades.jsonl via cap_status",
     "realized_pnl_today_usd": "same as realized_pnl_booked_usd (settlement booking verified, or no unsettled filled position)",
-    "cash_balance_usd": "null: balance read failed or not attempted (HTTP 500)",
+    "cash_balance_usd": "GET api.novig.com/v3/account/subaccounts/<key>/balance (read-only, signed, laptop only) = the bot subaccount's cash; the ONLY cash the trading key can spend",
     "last_successful_scan_at": "daemon_heartbeat.json last_cycle (backoff 0) else newest cycle/idle event in daemon.log",
     "armed": "LIVE_ARMED file (empty under KILL_STALE)",
     "kill_switch_active": "KILL_STALE file present",
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
-   "as_of": {},
+   "as_of": {
+    "cash_balance_usd": "2026-12-30T05:59:58.408829Z"
+   },
    "notes": [],
    "cap_reset_active": false,
    "cap_reset_at_pt": null,
    "open_at_risk_usd": 0.0,
-   "daemon_backoff_s": null,
+   "daemon_backoff_s": 0.0,
    "entries": "off_retired_dec19",
    "exits": "on_until_last_position_closes",
-   "armed_file_lists_venue": false,
+   "armed_file_lists_venue": true,
    "modes_armed_file": [
     "seq_leg",
     "swing"
@@ -157,17 +191,100 @@
  "signals": {
   "pt_date": "2026-12-29",
   "dedupe": "distinct game-sides (sport|game|market|side|point) per PT day; a game-side counts once under its best outcome; flag_rows/unique_flag_ids are raw (each fair refresh is a new flag id)",
-  "pregame": null,
-  "inplay": null
+  "pregame": {
+   "flag_rows": 194,
+   "unique_flag_ids": 194,
+   "game_sides": 33,
+   "games": 32,
+   "game_sides_entered": 0,
+   "game_sides_by_best_status": {
+    "no_qualifying_ask": 22,
+    "qualified_but_blocked": 11
+   },
+   "fair_unverified_rows": 0
+  },
+  "inplay": {
+   "flag_rows": 610,
+   "unique_flag_ids": 610,
+   "game_sides": 68,
+   "games": 34,
+   "game_sides_entered": 0,
+   "game_sides_by_best_status": {
+    "manual_hands_off_game": 2,
+    "no_qualifying_ask": 61,
+    "qualified_but_blocked": 5
+   },
+   "fair_unverified_rows": 0
+  }
  },
  "invariants": {
   "pause_entries_active": true,
   "pause_entries_note": "new entries and hedge legs blocked (Kevin Dec 21); plain exits stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-  "last_check_at": null,
-  "last_check_ok": null,
-  "checks": null,
-  "mismatches": null,
-  "last_alerts": []
+  "last_check_at": "2026-12-30T05:59:31.765825+00:00",
+  "last_check_ok": true,
+  "checks": {
+   "positions:kalshi": "ok",
+   "history:kalshi": "ok",
+   "positions:novig": "ok",
+   "history:novig": "ok",
+   "opposite_sides": "ok",
+   "stakes": "ok",
+   "worst_case": "ok"
+  },
+  "mismatches": [],
+  "last_alerts": [
+   {
+    "at": "2026-12-24T06:20:39.494072+00:00",
+    "event": "invariant_unreadable",
+    "unreadable": [
+     {
+      "check": "positions",
+      "error": "RuntimeError",
+      "venue": "novig"
+     },
+     {
+      "check": "history",
+      "error": "RuntimeError",
+      "venue": "novig"
+     }
+    ]
+   },
+   {
+    "at": "2026-12-24T09:27:48.207781+00:00",
+    "event": "invariant_unreadable",
+    "unreadable": [
+     {
+      "check": "history",
+      "error": "RuntimeError",
+      "venue": "kalshi"
+     }
+    ]
+   },
+   {
+    "at": "2026-12-28T08:04:54.017877+00:00",
+    "event": "elo_alert",
+    "why": "elo_unknown_teams:basketball_ncaaw:4_of_77_games",
+    "elo_version": "v1",
+    "pt_date": "2026-12-28",
+    "action": "none (alert only)"
+   },
+   {
+    "at": "2026-12-29T08:06:53.719723+00:00",
+    "event": "elo_alert",
+    "why": "elo_pass_rate:basketball_nba:46%_of_106_sides",
+    "elo_version": "v1",
+    "pt_date": "2026-12-29",
+    "action": "none (alert only)"
+   },
+   {
+    "at": "2026-12-29T08:06:53.719723+00:00",
+    "event": "elo_alert",
+    "why": "elo_unknown_teams:basketball_ncaaw:10_of_74_games",
+    "elo_version": "v1",
+    "pt_date": "2026-12-29",
+    "action": "none (alert only)"
+   }
+  ]
  },
  "desk_state": {
   "host": "laptop",
@@ -180,6 +297,167 @@
   "market": "h2h",
   "book": "pinnacle",
   "how_to_use": "skip the paid h2h call only when usable_as_close is true (seen within 10 minutes of the start); otherwise pay as before. fair = de-vigged, multiplicative",
-  "games": []
+  "games": [
+   {
+    "sport": "basketball_ncaab",
+    "event_id": "d01079de3518b357b16a3f9d20d7258a",
+    "away": "Princeton Tigers",
+    "home": "Saint Mary's Gaels",
+    "commence_time": "2026-12-30T03:02:23Z",
+    "seen_at": "2026-12-30T02:59:11.936793+00:00",
+    "price_american": {
+     "Princeton Tigers": 784,
+     "Saint Mary's Gaels": -1239
+    },
+    "fair": {
+     "Princeton Tigers": 0.108935,
+     "Saint Mary's Gaels": 0.891065
+    },
+    "pinnacle_last_update": "2026-12-30T02:59:02Z",
+    "via": "bot_poll",
+    "minutes_before_start": 3.2,
+    "usable_as_close": true
+   },
+   {
+    "sport": "basketball_ncaab",
+    "event_id": "a2b4c3eee3eda91e38eaf57d903e2ccd",
+    "away": "Yale Bulldogs",
+    "home": "San Francisco Dons",
+    "commence_time": "2026-12-30T03:02:25Z",
+    "seen_at": "2026-12-30T02:59:11.936793+00:00",
+    "price_american": {
+     "San Francisco Dons": -271,
+     "Yale Bulldogs": 225
+    },
+    "fair": {
+     "Yale Bulldogs": 0.296385,
+     "San Francisco Dons": 0.703615
+    },
+    "pinnacle_last_update": "2026-12-30T02:59:02Z",
+    "via": "bot_poll",
+    "minutes_before_start": 3.2,
+    "usable_as_close": true
+   },
+   {
+    "sport": "basketball_ncaab",
+    "event_id": "d5e77dee970e2d7daf31e876b6f6e367",
+    "away": "Pepperdine Waves",
+    "home": "Loyola Marymount Lions",
+    "commence_time": "2026-12-30T03:02:46Z",
+    "seen_at": "2026-12-30T02:59:11.936793+00:00",
+    "price_american": {
+     "Loyola Marymount Lions": 120,
+     "Pepperdine Waves": -140
+    },
+    "fair": {
+     "Pepperdine Waves": 0.562044,
+     "Loyola Marymount Lions": 0.437956
+    },
+    "pinnacle_last_update": "2026-12-30T02:59:02Z",
+    "via": "bot_poll",
+    "minutes_before_start": 3.6,
+    "usable_as_close": true
+   },
+   {
+    "sport": "basketball_ncaab",
+    "event_id": "46773eaac67bf0807379e790a989ad85",
+    "away": "Air Force Falcons",
+    "home": "Utah Utes",
+    "commence_time": "2026-12-30T03:05:54Z",
+    "seen_at": "2026-12-30T02:59:11.936793+00:00",
+    "price_american": {
+     "Air Force Falcons": 486,
+     "Utah Utes": -656
+    },
+    "fair": {
+     "Air Force Falcons": 0.164342,
+     "Utah Utes": 0.835658
+    },
+    "pinnacle_last_update": "2026-12-30T02:59:02Z",
+    "via": "bot_poll",
+    "minutes_before_start": 6.7,
+    "usable_as_close": true
+   },
+   {
+    "sport": "basketball_nba",
+    "event_id": "c8bd3a929fd86a39fe412323fdc811af",
+    "away": "Philadelphia 76ers",
+    "home": "Sacramento Kings",
+    "commence_time": "2026-12-30T03:10:24Z",
+    "seen_at": "2026-12-30T03:10:21.723535+00:00",
+    "price_american": {
+     "Philadelphia 76ers": -474.0,
+     "Sacramento Kings": 402.0
+    },
+    "fair": {
+     "Philadelphia 76ers": 0.805653,
+     "Sacramento Kings": 0.194347
+    },
+    "pinnacle_last_update": "2026-12-30T03:09:47Z",
+    "via": "t60_scan",
+    "minutes_before_start": 0.0,
+    "usable_as_close": true
+   },
+   {
+    "sport": "basketball_nba",
+    "event_id": "aac71b496263ce2637259cbac589d7bd",
+    "away": "Brooklyn Nets",
+    "home": "Portland Trail Blazers",
+    "commence_time": "2026-12-30T03:11:00Z",
+    "seen_at": "2026-12-30T03:10:21.723535+00:00",
+    "price_american": {
+     "Brooklyn Nets": 326.0,
+     "Portland Trail Blazers": -375.0
+    },
+    "fair": {
+     "Brooklyn Nets": 0.229192,
+     "Portland Trail Blazers": 0.770808
+    },
+    "pinnacle_last_update": "2026-12-30T03:09:48Z",
+    "via": "t60_scan",
+    "minutes_before_start": 0.6,
+    "usable_as_close": true
+   },
+   {
+    "sport": "basketball_ncaab",
+    "event_id": "acfeda6cc1ee0242b2126833f73262d5",
+    "away": "San Diego St Aztecs",
+    "home": "UCLA Bruins",
+    "commence_time": "2026-12-30T03:15:55Z",
+    "seen_at": "2026-12-30T03:14:59.117032+00:00",
+    "price_american": {
+     "San Diego St Aztecs": 339,
+     "UCLA Bruins": -428
+    },
+    "fair": {
+     "San Diego St Aztecs": 0.219367,
+     "UCLA Bruins": 0.780633
+    },
+    "pinnacle_last_update": "2026-12-30T02:59:59Z",
+    "via": "bot_poll",
+    "minutes_before_start": 0.9,
+    "usable_as_close": true
+   },
+   {
+    "sport": "basketball_nba",
+    "event_id": "d71e6cdb6fb61191229763c7fbf314cb",
+    "away": "Houston Rockets",
+    "home": "Los Angeles Lakers",
+    "commence_time": "2026-12-30T03:45:00Z",
+    "seen_at": "2026-12-30T03:44:55.552607+00:00",
+    "price_american": {
+     "Houston Rockets": -114,
+     "Los Angeles Lakers": 105
+    },
+    "fair": {
+     "Houston Rockets": 0.522001,
+     "Los Angeles Lakers": 0.477999
+    },
+    "pinnacle_last_update": "2026-12-30T03:44:51Z",
+    "via": "bot_poll",
+    "minutes_before_start": 0.1,
+    "usable_as_close": true
+   }
+  ]
  }
 }
