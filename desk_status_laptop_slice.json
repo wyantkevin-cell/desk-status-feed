@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-30T05:48:57.232565Z",
+ "generated_at": "2026-12-30T05:49:57.226211Z",
  "pt_date": "2026-12-29",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -65,8 +65,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-30T05:48:05.691428Z",
-   "daemon_heartbeat_age_s": 51.5,
+   "last_successful_scan_at": "2026-12-30T05:49:05.935830Z",
+   "daemon_heartbeat_age_s": 51.3,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -90,7 +90,7 @@
     "modes_armed": "[] while PAUSE_ENTRIES exists; modes_armed_file = the MODES_ARMED file, which exits also need"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-30T05:48:57.232565Z"
+    "cash_balance_usd": "2026-12-30T05:49:57.226211Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -147,8 +147,8 @@
     }
    ],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-30T05:48:05.691428Z",
-   "daemon_heartbeat_age_s": 51.5,
+   "last_successful_scan_at": "2026-12-30T05:49:05.935830Z",
+   "daemon_heartbeat_age_s": 51.3,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -172,7 +172,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-30T05:48:57.232565Z"
+    "cash_balance_usd": "2026-12-30T05:49:57.226211Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -220,7 +220,7 @@
  "invariants": {
   "pause_entries_active": true,
   "pause_entries_note": "new entries and hedge legs blocked (Kevin Dec 21); plain exits stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-  "last_check_at": "2026-12-30T05:48:04.357845+00:00",
+  "last_check_at": "2026-12-30T05:49:04.445344+00:00",
   "last_check_ok": true,
   "checks": {
    "positions:kalshi": "ok",
@@ -298,6 +298,26 @@
   "book": "pinnacle",
   "how_to_use": "skip the paid h2h call only when usable_as_close is true (seen within 10 minutes of the start); otherwise pay as before. fair = de-vigged, multiplicative",
   "games": [
+   {
+    "sport": "icehockey_nhl",
+    "event_id": "53f76d19454a095c52d3b5e40e43f9e5",
+    "away": "Philadelphia Flyers",
+    "home": "Seattle Kraken",
+    "commence_time": "2026-12-30T02:50:00Z",
+    "seen_at": "2026-12-30T02:40:21.678251+00:00",
+    "price_american": {
+     "Philadelphia Flyers": -130.0,
+     "Seattle Kraken": 117.0
+    },
+    "fair": {
+     "Philadelphia Flyers": 0.550869,
+     "Seattle Kraken": 0.449131
+    },
+    "pinnacle_last_update": "2026-12-30T02:40:27Z",
+    "via": "t60_scan",
+    "minutes_before_start": 9.6,
+    "usable_as_close": true
+   },
    {
     "sport": "basketball_ncaab",
     "event_id": "d01079de3518b357b16a3f9d20d7258a",
