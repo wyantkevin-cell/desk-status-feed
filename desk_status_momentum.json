@@ -6,7 +6,7 @@
  "used_by_bots": false,
  "armed": [],
  "orders": "none: this program has no order code and no venue keys",
- "generated_at": "2026-12-30T17:59:24Z",
+ "generated_at": "2026-12-30T18:01:27Z",
  "how_to_read": {
   "basketball": "ppm = points per minute. ppm_recent = last 5 game minutes, ppm_game = whole game, ppm_expected = pregame market total and spread split per team over regulation. recent_edge = who won the last 5 game minutes and by how much per minute.",
   "football": "scrimmage plays only (no kicks, kneels, spikes or wiped-out plays). success = 50% / 70% / 100% of the needed yards on 1st / 2nd / 3rd-4th down. epa = expected points added, our own model fitted on this season's plays. recent = each team's last 10 plays. expected_points = value of the current down and spot for the side with the ball.",
@@ -17,19 +17,19 @@
    "live_games": 0,
    "games_listed": 6,
    "next_start": "2026-12-31T00:00:00Z",
-   "checked_at": "2026-12-30T17:55:57Z"
+   "checked_at": "2026-12-30T18:01:01Z"
   },
   "mens-college-basketball": {
    "live_games": 1,
    "games_listed": 51,
    "next_start": "2026-12-30T18:00:00Z",
-   "checked_at": "2026-12-30T17:59:20Z"
+   "checked_at": "2026-12-30T18:01:23Z"
   },
   "womens-college-basketball": {
    "live_games": 1,
    "games_listed": 60,
    "next_start": "2026-12-30T18:00:00Z",
-   "checked_at": "2026-12-30T17:59:09Z"
+   "checked_at": "2026-12-30T18:01:23Z"
   },
   "wnba": {
    "live_games": 0,
@@ -47,7 +47,7 @@
    "live_games": 1,
    "games_listed": 47,
    "next_start": "2026-12-30T20:00:00Z",
-   "checked_at": "2026-12-30T17:59:11Z"
+   "checked_at": "2026-12-30T18:01:23Z"
   }
  },
  "epa_model": {
@@ -123,7 +123,7 @@
     ],
     "margin_per_min": 2.2
    },
-   "updated_at": "2026-12-30T17:59:20Z"
+   "updated_at": "2026-12-30T18:01:23Z"
   },
   {
    "league": "womens-college-basketball",
@@ -169,7 +169,7 @@
     ],
     "margin_per_min": 1.4
    },
-   "updated_at": "2026-12-30T17:59:09Z"
+   "updated_at": "2026-12-30T18:01:23Z"
   },
   {
    "league": "mens-college-basketball",
@@ -5085,7 +5085,7 @@
    "start": "2026-12-30T16:30:00Z",
    "state": "live",
    "period": 2,
-   "clock": "0:56",
+   "clock": "0:36",
    "score": {
     "away": 17,
     "home": 24
@@ -5100,21 +5100,21 @@
     "abbr": "LOU",
     "score": 17,
     "game": {
-     "plays": 29,
-     "yards_per_play": 9.97,
-     "success_rate": 0.552,
-     "epa_per_play": 0.229
+     "plays": 32,
+     "yards_per_play": 9.31,
+     "success_rate": 0.531,
+     "epa_per_play": 0.187
     },
     "recent": {
      "plays": 10,
-     "yards_per_play": 10.9,
+     "yards_per_play": 7.9,
      "success_rate": 0.5,
-     "epa_per_play": 0.153
+     "epa_per_play": 0.376
     },
     "recent_minus_game": {
-     "yards_per_play": 0.93,
-     "success_rate": -0.052,
-     "epa_per_play": -0.076
+     "yards_per_play": -1.41,
+     "success_rate": -0.031,
+     "epa_per_play": 0.189
     },
     "drives": {
      "finished": 7,
@@ -5193,38 +5193,49 @@
      ]
     }
    },
-   "situation": null,
-   "current_drive": null,
+   "situation": {
+    "possession": "away",
+    "down": 3,
+    "distance": 16,
+    "yards_to_endzone": 68,
+    "expected_points": -0.18
+   },
+   "current_drive": {
+    "team": "away",
+    "plays": 3,
+    "yards": 9,
+    "start": "LOU 23"
+   },
    "last_play": {
-    "type": "Kickoff",
+    "type": "Sack",
     "period": 2,
-    "clock_s_left": 60.0,
-    "at": "2026-12-30T17:54:28Z"
+    "clock_s_left": 36.0,
+    "at": "2026-12-30T18:00:08Z"
    },
    "recent_edge": {
     "team": "home",
-    "epa_per_play_gap": 0.465
+    "epa_per_play_gap": 0.242
    },
    "fast_state": {
     "away_score": 17,
     "home_score": 24,
     "period": 2,
-    "clock": "0:56",
+    "clock": "0:42",
     "possession": "away",
-    "down": 1,
-    "distance": 10,
-    "yards_to_endzone": 77,
-    "expected_points": 0.48,
+    "down": 3,
+    "distance": 16,
+    "yards_to_endzone": 68,
+    "expected_points": -0.22,
     "provider": "statsperform"
    },
-   "run_source": "espn play list + 3 newer kalshi plays",
-   "plays_seen": 83,
-   "updated_at": "2026-12-30T17:59:08Z",
+   "run_source": "espn play list",
+   "plays_seen": 87,
+   "updated_at": "2026-12-30T18:01:12Z",
    "seconds_from_play_to_us": {
-    "espn_median": 50.9,
-    "espn_plays": 86,
+    "espn_median": 51.0,
+    "espn_plays": 89,
     "kalshi_median": 2.8,
-    "kalshi_plays": 88
+    "kalshi_plays": 91
    }
   },
   {
