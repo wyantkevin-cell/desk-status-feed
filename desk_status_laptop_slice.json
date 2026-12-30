@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-30T00:27:56.817517Z",
+ "generated_at": "2026-12-30T00:28:56.829564Z",
  "pt_date": "2026-12-29",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -43,8 +43,16 @@
    "venue": "kalshi",
    "stale": false,
    "status": "ok",
-   "cash_balance_usd": null,
-   "cash_detail": null,
+   "cash_balance_usd": 50.377,
+   "cash_detail": {
+    "shards_usd": {
+     "0": 8.6234,
+     "1": 2.0,
+     "2": 0.0,
+     "3": 39.7536
+    },
+    "shard_note": "an order spends only its own shard's cash; the bot auto-transfers between shards of this account"
+   },
    "open_positions": [],
    "open_positions_count": 0,
    "open_stake_at_risk_usd": 0.0,
@@ -57,8 +65,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-30T00:27:07.385039Z",
-   "daemon_heartbeat_age_s": 49.4,
+   "last_successful_scan_at": "2026-12-30T00:28:05.115899Z",
+   "daemon_heartbeat_age_s": 51.7,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -75,13 +83,15 @@
     "settlements_today": "live_settlements.jsonl",
     "orders_today_by_state": "live_trades.jsonl via cap_status",
     "realized_pnl_today_usd": "same as realized_pnl_booked_usd (settlement booking verified, or no unsettled filled position)",
-    "cash_balance_usd": "null: balance read failed or not attempted (HTTP 429)",
+    "cash_balance_usd": "GET api.elections.kalshi.com/trade-api/v2/portfolio/balance balance_breakdown (read-only); sum of exchange shards",
     "last_successful_scan_at": "daemon_heartbeat.json last_cycle (backoff 0) else newest cycle/idle event in daemon.log",
     "armed": "false while stale_line/PAUSE_ENTRIES exists on this host; armed_configured = the LIVE_ARMED file, which still lists the venue so exits work",
     "kill_switch_active": "KILL_STALE file present",
     "modes_armed": "[] while PAUSE_ENTRIES exists; modes_armed_file = the MODES_ARMED file, which exits also need"
    },
-   "as_of": {},
+   "as_of": {
+    "cash_balance_usd": "2026-12-30T00:28:56.829564Z"
+   },
    "notes": [],
    "cap_reset_active": false,
    "cap_reset_at_pt": null,
@@ -137,8 +147,8 @@
     }
    ],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-30T00:27:07.385039Z",
-   "daemon_heartbeat_age_s": 49.4,
+   "last_successful_scan_at": "2026-12-30T00:28:05.115899Z",
+   "daemon_heartbeat_age_s": 51.7,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -162,7 +172,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-30T00:27:56.817517Z"
+    "cash_balance_usd": "2026-12-30T00:28:56.829564Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -194,8 +204,8 @@
    "fair_unverified_rows": 0
   },
   "inplay": {
-   "flag_rows": 90,
-   "unique_flag_ids": 90,
+   "flag_rows": 92,
+   "unique_flag_ids": 92,
    "game_sides": 18,
    "games": 9,
    "game_sides_entered": 0,
@@ -209,7 +219,7 @@
  "invariants": {
   "pause_entries_active": true,
   "pause_entries_note": "new entries and hedge legs blocked (Kevin Dec 21); plain exits stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-  "last_check_at": "2026-12-30T00:27:02.442960+00:00",
+  "last_check_at": "2026-12-30T00:28:03.552760+00:00",
   "last_check_ok": true,
   "checks": {
    "positions:kalshi": "ok",
@@ -773,7 +783,7 @@
     "away": "San Jose Sharks",
     "home": "Calgary Flames",
     "commence_time": "2026-12-30T01:10:00Z",
-    "seen_at": "2026-12-30T00:26:48.828780+00:00",
+    "seen_at": "2026-12-30T00:28:50.299997+00:00",
     "price_american": {
      "Calgary Flames": -129,
      "San Jose Sharks": 116
@@ -782,9 +792,9 @@
      "San Jose Sharks": 0.451107,
      "Calgary Flames": 0.548893
     },
-    "pinnacle_last_update": "2026-12-30T00:26:44Z",
+    "pinnacle_last_update": "2026-12-30T00:28:49Z",
     "via": "bot_poll",
-    "minutes_before_start": 43.2,
+    "minutes_before_start": 41.2,
     "usable_as_close": false
    },
    {
@@ -793,7 +803,7 @@
     "away": "Vegas Golden Knights",
     "home": "Chicago Blackhawks",
     "commence_time": "2026-12-30T01:10:00Z",
-    "seen_at": "2026-12-30T00:26:48.828780+00:00",
+    "seen_at": "2026-12-30T00:28:50.299997+00:00",
     "price_american": {
      "Chicago Blackhawks": 142,
      "Vegas Golden Knights": -158
@@ -802,9 +812,9 @@
      "Vegas Golden Knights": 0.597102,
      "Chicago Blackhawks": 0.402898
     },
-    "pinnacle_last_update": "2026-12-30T00:26:44Z",
+    "pinnacle_last_update": "2026-12-30T00:28:49Z",
     "via": "bot_poll",
-    "minutes_before_start": 43.2,
+    "minutes_before_start": 41.2,
     "usable_as_close": false
    },
    {
@@ -813,18 +823,18 @@
     "away": "Miami Heat",
     "home": "Dallas Mavericks",
     "commence_time": "2026-12-30T01:10:00Z",
-    "seen_at": "2026-12-30T00:25:55.811391+00:00",
+    "seen_at": "2026-12-30T00:28:50.094381+00:00",
     "price_american": {
-     "Dallas Mavericks": 118,
-     "Miami Heat": -128
+     "Dallas Mavericks": 121,
+     "Miami Heat": -132
     },
     "fair": {
-     "Miami Heat": 0.550331,
-     "Dallas Mavericks": 0.449669
+     "Miami Heat": 0.557015,
+     "Dallas Mavericks": 0.442985
     },
-    "pinnacle_last_update": "2026-12-30T00:25:43Z",
+    "pinnacle_last_update": "2026-12-30T00:28:39Z",
     "via": "bot_poll",
-    "minutes_before_start": 44.1,
+    "minutes_before_start": 41.2,
     "usable_as_close": false
    },
    {
@@ -833,18 +843,18 @@
     "away": "San Antonio Spurs",
     "home": "Memphis Grizzlies",
     "commence_time": "2026-12-30T01:10:00Z",
-    "seen_at": "2026-12-30T00:25:55.811391+00:00",
+    "seen_at": "2026-12-30T00:28:50.094381+00:00",
     "price_american": {
-     "Memphis Grizzlies": 208,
-     "San Antonio Spurs": -237
+     "Memphis Grizzlies": 201,
+     "San Antonio Spurs": -222
     },
     "fair": {
-     "San Antonio Spurs": 0.684149,
-     "Memphis Grizzlies": 0.315851
+     "San Antonio Spurs": 0.67482,
+     "Memphis Grizzlies": 0.32518
     },
-    "pinnacle_last_update": "2026-12-30T00:25:43Z",
+    "pinnacle_last_update": "2026-12-30T00:28:39Z",
     "via": "bot_poll",
-    "minutes_before_start": 44.1,
+    "minutes_before_start": 41.2,
     "usable_as_close": false
    },
    {
@@ -853,18 +863,18 @@
     "away": "Milwaukee Bucks",
     "home": "Oklahoma City Thunder",
     "commence_time": "2026-12-30T01:10:00Z",
-    "seen_at": "2026-12-30T00:25:55.811391+00:00",
+    "seen_at": "2026-12-30T00:28:50.094381+00:00",
     "price_american": {
-     "Milwaukee Bucks": 458,
-     "Oklahoma City Thunder": -580
+     "Milwaukee Bucks": 469,
+     "Oklahoma City Thunder": -596
     },
     "fair": {
-     "Milwaukee Bucks": 0.173629,
-     "Oklahoma City Thunder": 0.826371
+     "Milwaukee Bucks": 0.170286,
+     "Oklahoma City Thunder": 0.829714
     },
-    "pinnacle_last_update": "2026-12-30T00:25:43Z",
+    "pinnacle_last_update": "2026-12-30T00:28:39Z",
     "via": "bot_poll",
-    "minutes_before_start": 44.1,
+    "minutes_before_start": 41.2,
     "usable_as_close": false
    }
   ]
