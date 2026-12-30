@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-30T23:53:57.349219Z",
+ "generated_at": "2026-12-30T23:54:57.360144Z",
  "pt_date": "2026-12-30",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -43,8 +43,16 @@
    "venue": "kalshi",
    "stale": false,
    "status": "ok",
-   "cash_balance_usd": null,
-   "cash_detail": null,
+   "cash_balance_usd": 48.3135,
+   "cash_detail": {
+    "shards_usd": {
+     "0": 9.6346,
+     "1": 2.0,
+     "2": 0.0,
+     "3": 36.6789
+    },
+    "shard_note": "an order spends only its own shard's cash; the bot auto-transfers between shards of this account"
+   },
    "open_positions": [],
    "open_positions_count": 0,
    "open_stake_at_risk_usd": 0.0,
@@ -57,8 +65,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-30T23:53:21.015299Z",
-   "daemon_heartbeat_age_s": 36.3,
+   "last_successful_scan_at": "2026-12-30T23:54:21.611948Z",
+   "daemon_heartbeat_age_s": 35.7,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -75,13 +83,15 @@
     "settlements_today": "live_settlements.jsonl",
     "orders_today_by_state": "live_trades.jsonl via cap_status",
     "realized_pnl_today_usd": "same as realized_pnl_booked_usd (settlement booking verified, or no unsettled filled position)",
-    "cash_balance_usd": "null: balance read failed or not attempted (HTTP 429)",
+    "cash_balance_usd": "GET api.elections.kalshi.com/trade-api/v2/portfolio/balance balance_breakdown (read-only); sum of exchange shards",
     "last_successful_scan_at": "daemon_heartbeat.json last_cycle (backoff 0) else newest cycle/idle event in daemon.log",
     "armed": "false while stale_line/PAUSE_ENTRIES exists on this host; armed_configured = the LIVE_ARMED file, which still lists the venue so exits work",
     "kill_switch_active": "KILL_STALE file present",
     "modes_armed": "[] while PAUSE_ENTRIES exists; modes_armed_file = the MODES_ARMED file, which exits also need"
    },
-   "as_of": {},
+   "as_of": {
+    "cash_balance_usd": "2026-12-30T23:54:57.360144Z"
+   },
    "notes": [],
    "cap_reset_active": false,
    "cap_reset_at_pt": null,
@@ -124,8 +134,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-30T23:53:21.015299Z",
-   "daemon_heartbeat_age_s": 36.3,
+   "last_successful_scan_at": "2026-12-30T23:54:21.611948Z",
+   "daemon_heartbeat_age_s": 35.7,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -149,7 +159,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-30T23:53:57.349219Z"
+    "cash_balance_usd": "2026-12-30T23:54:57.360144Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -196,7 +206,7 @@
  "invariants": {
   "pause_entries_active": true,
   "pause_entries_note": "new entries and hedge legs blocked (Kevin Dec 21); plain exits stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-  "last_check_at": "2026-12-30T23:53:19.367299+00:00",
+  "last_check_at": "2026-12-30T23:54:20.270194+00:00",
   "last_check_ok": true,
   "checks": {
    "positions:kalshi": "ok",
@@ -532,7 +542,7 @@
     "away": "Colgate Raiders",
     "home": "Bucknell Bison",
     "commence_time": "2026-12-31T00:00:00Z",
-    "seen_at": "2026-12-30T23:52:15.079105+00:00",
+    "seen_at": "2026-12-30T23:54:15.446316+00:00",
     "price_american": {
      "Bucknell Bison": 146,
      "Colgate Raiders": -171
@@ -541,9 +551,9 @@
      "Colgate Raiders": 0.608189,
      "Bucknell Bison": 0.391811
     },
-    "pinnacle_last_update": "2026-12-30T23:52:00Z",
+    "pinnacle_last_update": "2026-12-30T23:53:59Z",
     "via": "bot_poll",
-    "minutes_before_start": 7.7,
+    "minutes_before_start": 5.7,
     "usable_as_close": true
    },
    {
@@ -552,7 +562,7 @@
     "away": "Wright St Raiders",
     "home": "Cleveland St Vikings",
     "commence_time": "2026-12-31T00:00:00Z",
-    "seen_at": "2026-12-30T23:52:15.079105+00:00",
+    "seen_at": "2026-12-30T23:54:15.446316+00:00",
     "price_american": {
      "Cleveland St Vikings": 525,
      "Wright St Raiders": -722
@@ -561,9 +571,9 @@
      "Wright St Raiders": 0.845909,
      "Cleveland St Vikings": 0.154091
     },
-    "pinnacle_last_update": "2026-12-30T23:52:00Z",
+    "pinnacle_last_update": "2026-12-30T23:53:59Z",
     "via": "bot_poll",
-    "minutes_before_start": 7.7,
+    "minutes_before_start": 5.7,
     "usable_as_close": true
    },
    {
@@ -572,7 +582,7 @@
     "away": "La Salle Explorers",
     "home": "Dayton Flyers",
     "commence_time": "2026-12-31T00:00:00Z",
-    "seen_at": "2026-12-30T23:52:15.079105+00:00",
+    "seen_at": "2026-12-30T23:54:15.446316+00:00",
     "price_american": {
      "Dayton Flyers": -519,
      "La Salle Explorers": 400
@@ -581,9 +591,9 @@
      "La Salle Explorers": 0.192595,
      "Dayton Flyers": 0.807405
     },
-    "pinnacle_last_update": "2026-12-30T23:52:00Z",
+    "pinnacle_last_update": "2026-12-30T23:53:59Z",
     "via": "bot_poll",
-    "minutes_before_start": 7.7,
+    "minutes_before_start": 5.7,
     "usable_as_close": true
    },
    {
@@ -592,7 +602,7 @@
     "away": "Milwaukee Panthers",
     "home": "Detroit Mercy Titans",
     "commence_time": "2026-12-31T00:00:00Z",
-    "seen_at": "2026-12-30T23:52:15.079105+00:00",
+    "seen_at": "2026-12-30T23:54:15.446316+00:00",
     "price_american": {
      "Detroit Mercy Titans": 131,
      "Milwaukee Panthers": -154
@@ -601,9 +611,9 @@
      "Milwaukee Panthers": 0.583429,
      "Detroit Mercy Titans": 0.416571
     },
-    "pinnacle_last_update": "2026-12-30T23:52:00Z",
+    "pinnacle_last_update": "2026-12-30T23:53:59Z",
     "via": "bot_poll",
-    "minutes_before_start": 7.7,
+    "minutes_before_start": 5.7,
     "usable_as_close": true
    },
    {
@@ -612,7 +622,7 @@
     "away": "Davidson Wildcats",
     "home": "Duquesne Dukes",
     "commence_time": "2026-12-31T00:00:00Z",
-    "seen_at": "2026-12-30T23:52:15.079105+00:00",
+    "seen_at": "2026-12-30T23:54:15.446316+00:00",
     "price_american": {
      "Davidson Wildcats": -188,
      "Duquesne Dukes": 159
@@ -621,9 +631,9 @@
      "Davidson Wildcats": 0.628349,
      "Duquesne Dukes": 0.371651
     },
-    "pinnacle_last_update": "2026-12-30T23:52:00Z",
+    "pinnacle_last_update": "2026-12-30T23:53:59Z",
     "via": "bot_poll",
-    "minutes_before_start": 7.7,
+    "minutes_before_start": 5.7,
     "usable_as_close": true
    },
    {
@@ -632,7 +642,7 @@
     "away": "Saint Louis Billikens",
     "home": "Fordham Rams",
     "commence_time": "2026-12-31T00:00:00Z",
-    "seen_at": "2026-12-30T23:52:15.079105+00:00",
+    "seen_at": "2026-12-30T23:54:15.446316+00:00",
     "price_american": {
      "Fordham Rams": 185,
      "Saint Louis Billikens": -221
@@ -641,9 +651,9 @@
      "Saint Louis Billikens": 0.662407,
      "Fordham Rams": 0.337593
     },
-    "pinnacle_last_update": "2026-12-30T23:52:00Z",
+    "pinnacle_last_update": "2026-12-30T23:53:59Z",
     "via": "bot_poll",
-    "minutes_before_start": 7.7,
+    "minutes_before_start": 5.7,
     "usable_as_close": true
    },
    {
@@ -652,7 +662,7 @@
     "away": "Robert Morris Colonials",
     "home": "Fort Wayne Mastodons",
     "commence_time": "2026-12-31T00:00:00Z",
-    "seen_at": "2026-12-30T23:52:15.079105+00:00",
+    "seen_at": "2026-12-30T23:54:15.446316+00:00",
     "price_american": {
      "Fort Wayne Mastodons": -118,
      "Robert Morris Colonials": 101
@@ -661,9 +671,9 @@
      "Robert Morris Colonials": 0.478931,
      "Fort Wayne Mastodons": 0.521069
     },
-    "pinnacle_last_update": "2026-12-30T23:52:00Z",
+    "pinnacle_last_update": "2026-12-30T23:53:59Z",
     "via": "bot_poll",
-    "minutes_before_start": 7.7,
+    "minutes_before_start": 5.7,
     "usable_as_close": true
    },
    {
@@ -672,7 +682,7 @@
     "away": "Richmond Spiders",
     "home": "George Mason Patriots",
     "commence_time": "2026-12-31T00:00:00Z",
-    "seen_at": "2026-12-30T23:52:15.079105+00:00",
+    "seen_at": "2026-12-30T23:54:15.446316+00:00",
     "price_american": {
      "George Mason Patriots": -406,
      "Richmond Spiders": 323
@@ -681,9 +691,9 @@
      "Richmond Spiders": 0.227581,
      "George Mason Patriots": 0.772419
     },
-    "pinnacle_last_update": "2026-12-30T23:52:00Z",
+    "pinnacle_last_update": "2026-12-30T23:53:59Z",
     "via": "bot_poll",
-    "minutes_before_start": 7.7,
+    "minutes_before_start": 5.7,
     "usable_as_close": true
    },
    {
@@ -692,7 +702,7 @@
     "away": "IUPUI Jaguars",
     "home": "Northern Kentucky Norse",
     "commence_time": "2026-12-31T00:00:00Z",
-    "seen_at": "2026-12-30T23:52:15.079105+00:00",
+    "seen_at": "2026-12-30T23:54:15.446316+00:00",
     "price_american": {
      "IUPUI Jaguars": 121,
      "Northern Kentucky Norse": -141
@@ -701,9 +711,9 @@
      "IUPUI Jaguars": 0.436112,
      "Northern Kentucky Norse": 0.563888
     },
-    "pinnacle_last_update": "2026-12-30T23:52:00Z",
+    "pinnacle_last_update": "2026-12-30T23:53:59Z",
     "via": "bot_poll",
-    "minutes_before_start": 7.7,
+    "minutes_before_start": 5.7,
     "usable_as_close": true
    },
    {
@@ -712,7 +722,7 @@
     "away": "Green Bay Phoenix",
     "home": "Oakland Golden Grizzlies",
     "commence_time": "2026-12-31T00:00:00Z",
-    "seen_at": "2026-12-30T23:52:15.079105+00:00",
+    "seen_at": "2026-12-30T23:54:15.446316+00:00",
     "price_american": {
      "Green Bay Phoenix": 132,
      "Oakland Golden Grizzlies": -155
@@ -721,9 +731,9 @@
      "Green Bay Phoenix": 0.414904,
      "Oakland Golden Grizzlies": 0.585096
     },
-    "pinnacle_last_update": "2026-12-30T23:52:00Z",
+    "pinnacle_last_update": "2026-12-30T23:53:59Z",
     "via": "bot_poll",
-    "minutes_before_start": 7.7,
+    "minutes_before_start": 5.7,
     "usable_as_close": true
    },
    {
@@ -732,7 +742,7 @@
     "away": "Rhode Island Rams",
     "home": "Saint Joseph's Hawks",
     "commence_time": "2026-12-31T00:00:00Z",
-    "seen_at": "2026-12-30T23:52:15.079105+00:00",
+    "seen_at": "2026-12-30T23:54:15.446316+00:00",
     "price_american": {
      "Rhode Island Rams": 220,
      "Saint Joseph's Hawks": -265
@@ -741,9 +751,9 @@
      "Rhode Island Rams": 0.300907,
      "Saint Joseph's Hawks": 0.699093
     },
-    "pinnacle_last_update": "2026-12-30T23:52:00Z",
+    "pinnacle_last_update": "2026-12-30T23:53:59Z",
     "via": "bot_poll",
-    "minutes_before_start": 7.7,
+    "minutes_before_start": 5.7,
     "usable_as_close": true
    },
    {
@@ -752,7 +762,7 @@
     "away": "The Citadel Bulldogs",
     "home": "UNC Greensboro Spartans",
     "commence_time": "2026-12-31T00:00:00Z",
-    "seen_at": "2026-12-30T23:52:15.079105+00:00",
+    "seen_at": "2026-12-30T23:54:15.446316+00:00",
     "price_american": {
      "The Citadel Bulldogs": 262,
      "UNC Greensboro Spartans": -321
@@ -761,9 +771,9 @@
      "The Citadel Bulldogs": 0.265947,
      "UNC Greensboro Spartans": 0.734053
     },
-    "pinnacle_last_update": "2026-12-30T23:52:00Z",
+    "pinnacle_last_update": "2026-12-30T23:53:59Z",
     "via": "bot_poll",
-    "minutes_before_start": 7.7,
+    "minutes_before_start": 5.7,
     "usable_as_close": true
    },
    {
@@ -772,7 +782,7 @@
     "away": "New Orleans Pelicans",
     "home": "Detroit Pistons",
     "commence_time": "2026-12-31T00:10:00Z",
-    "seen_at": "2026-12-30T23:52:55.939191+00:00",
+    "seen_at": "2026-12-30T23:54:56.496673+00:00",
     "price_american": {
      "Detroit Pistons": -384,
      "New Orleans Pelicans": 332
@@ -781,9 +791,9 @@
      "New Orleans Pelicans": 0.225864,
      "Detroit Pistons": 0.774136
     },
-    "pinnacle_last_update": "2026-12-30T23:52:45Z",
+    "pinnacle_last_update": "2026-12-30T23:54:43Z",
     "via": "bot_poll",
-    "minutes_before_start": 17.1,
+    "minutes_before_start": 15.1,
     "usable_as_close": false
    },
    {
@@ -812,7 +822,7 @@
     "away": "Tulane Green Wave",
     "home": "UAB Blazers",
     "commence_time": "2026-12-31T00:30:00Z",
-    "seen_at": "2026-12-30T23:52:15.079105+00:00",
+    "seen_at": "2026-12-30T23:54:15.446316+00:00",
     "price_american": {
      "Tulane Green Wave": 160,
      "UAB Blazers": -188
@@ -821,9 +831,9 @@
      "Tulane Green Wave": 0.370752,
      "UAB Blazers": 0.629248
     },
-    "pinnacle_last_update": "2026-12-30T23:52:00Z",
+    "pinnacle_last_update": "2026-12-30T23:53:59Z",
     "via": "bot_poll",
-    "minutes_before_start": 37.7,
+    "minutes_before_start": 35.7,
     "usable_as_close": false
    },
    {
@@ -872,7 +882,7 @@
     "away": "Washington Wizards",
     "home": "Toronto Raptors",
     "commence_time": "2026-12-31T00:40:00Z",
-    "seen_at": "2026-12-30T23:52:55.939191+00:00",
+    "seen_at": "2026-12-30T23:54:56.496673+00:00",
     "price_american": {
      "Toronto Raptors": -271,
      "Washington Wizards": 242
@@ -881,9 +891,9 @@
      "Washington Wizards": 0.285864,
      "Toronto Raptors": 0.714136
     },
-    "pinnacle_last_update": "2026-12-30T23:52:45Z",
+    "pinnacle_last_update": "2026-12-30T23:54:43Z",
     "via": "bot_poll",
-    "minutes_before_start": 47.1,
+    "minutes_before_start": 45.1,
     "usable_as_close": false
    }
   ]
