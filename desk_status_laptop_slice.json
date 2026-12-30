@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-30T01:04:57.137678Z",
+ "generated_at": "2026-12-30T01:05:57.104642Z",
  "pt_date": "2026-12-29",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -65,8 +65,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-30T01:04:42.986980Z",
-   "daemon_heartbeat_age_s": 14.2,
+   "last_successful_scan_at": "2026-12-30T01:05:49.922513Z",
+   "daemon_heartbeat_age_s": 7.2,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -90,7 +90,7 @@
     "modes_armed": "[] while PAUSE_ENTRIES exists; modes_armed_file = the MODES_ARMED file, which exits also need"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-30T01:04:57.137678Z"
+    "cash_balance_usd": "2026-12-30T01:05:57.104642Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -147,8 +147,8 @@
     }
    ],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-30T01:04:42.986980Z",
-   "daemon_heartbeat_age_s": 14.2,
+   "last_successful_scan_at": "2026-12-30T01:05:49.922513Z",
+   "daemon_heartbeat_age_s": 7.2,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -172,7 +172,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-30T01:04:57.137678Z"
+    "cash_balance_usd": "2026-12-30T01:05:57.104642Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -220,7 +220,7 @@
  "invariants": {
   "pause_entries_active": true,
   "pause_entries_note": "new entries and hedge legs blocked (Kevin Dec 21); plain exits stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-  "last_check_at": "2026-12-30T01:04:41.429131+00:00",
+  "last_check_at": "2026-12-30T01:05:47.560102+00:00",
   "last_check_ok": true,
   "checks": {
    "positions:kalshi": "ok",
@@ -759,12 +759,92 @@
     "usable_as_close": true
    },
    {
+    "sport": "icehockey_nhl",
+    "event_id": "cf3589e758deb68e44f918cd909db615",
+    "away": "San Jose Sharks",
+    "home": "Calgary Flames",
+    "commence_time": "2026-12-30T01:10:00Z",
+    "seen_at": "2026-12-30T01:05:21.539335+00:00",
+    "price_american": {
+     "Calgary Flames": -123.0,
+     "San Jose Sharks": 111.0
+    },
+    "fair": {
+     "San Jose Sharks": 0.462147,
+     "Calgary Flames": 0.537853
+    },
+    "pinnacle_last_update": "2026-12-30T01:05:19Z",
+    "via": "t60_scan",
+    "minutes_before_start": 4.6,
+    "usable_as_close": true
+   },
+   {
+    "sport": "icehockey_nhl",
+    "event_id": "9f1c73bed52bcba35c3f83212e78f3e5",
+    "away": "Vegas Golden Knights",
+    "home": "Chicago Blackhawks",
+    "commence_time": "2026-12-30T01:10:00Z",
+    "seen_at": "2026-12-30T01:05:21.539335+00:00",
+    "price_american": {
+     "Chicago Blackhawks": 141.0,
+     "Vegas Golden Knights": -157.0
+    },
+    "fair": {
+     "Vegas Golden Knights": 0.595511,
+     "Chicago Blackhawks": 0.404489
+    },
+    "pinnacle_last_update": "2026-12-30T01:05:19Z",
+    "via": "t60_scan",
+    "minutes_before_start": 4.6,
+    "usable_as_close": true
+   },
+   {
+    "sport": "basketball_nba",
+    "event_id": "b219621a6cfcc507d0aaf8290c2600e0",
+    "away": "Miami Heat",
+    "home": "Dallas Mavericks",
+    "commence_time": "2026-12-30T01:10:00Z",
+    "seen_at": "2026-12-30T01:05:21.539335+00:00",
+    "price_american": {
+     "Dallas Mavericks": 116.0,
+     "Miami Heat": -126.0
+    },
+    "fair": {
+     "Miami Heat": 0.54633,
+     "Dallas Mavericks": 0.45367
+    },
+    "pinnacle_last_update": "2026-12-30T01:05:16Z",
+    "via": "t60_scan",
+    "minutes_before_start": 4.6,
+    "usable_as_close": true
+   },
+   {
+    "sport": "basketball_nba",
+    "event_id": "0fbfb5212bfa372cab98c23f8177d015",
+    "away": "San Antonio Spurs",
+    "home": "Memphis Grizzlies",
+    "commence_time": "2026-12-30T01:10:00Z",
+    "seen_at": "2026-12-30T01:05:21.539335+00:00",
+    "price_american": {
+     "Memphis Grizzlies": 204.0,
+     "San Antonio Spurs": -226.0
+    },
+    "fair": {
+     "San Antonio Spurs": 0.678196,
+     "Memphis Grizzlies": 0.321804
+    },
+    "pinnacle_last_update": "2026-12-30T01:05:16Z",
+    "via": "t60_scan",
+    "minutes_before_start": 4.6,
+    "usable_as_close": true
+   },
+   {
     "sport": "basketball_ncaab",
     "event_id": "234bc707ac290092cf9301880e952769",
     "away": "NC State Wolfpack",
     "home": "Miami Hurricanes",
-    "commence_time": "2026-12-30T01:05:00Z",
-    "seen_at": "2026-12-30T01:03:40.746911+00:00",
+    "commence_time": "2026-12-30T01:10:00Z",
+    "seen_at": "2026-12-30T01:05:42.777616+00:00",
     "price_american": {
      "Miami Hurricanes": -458,
      "NC State Wolfpack": 359
@@ -775,87 +855,7 @@
     },
     "pinnacle_last_update": "2026-12-30T00:59:48Z",
     "via": "bot_poll",
-    "minutes_before_start": 1.3,
-    "usable_as_close": true
-   },
-   {
-    "sport": "icehockey_nhl",
-    "event_id": "cf3589e758deb68e44f918cd909db615",
-    "away": "San Jose Sharks",
-    "home": "Calgary Flames",
-    "commence_time": "2026-12-30T01:10:00Z",
-    "seen_at": "2026-12-30T01:03:01.359265+00:00",
-    "price_american": {
-     "Calgary Flames": -123,
-     "San Jose Sharks": 111
-    },
-    "fair": {
-     "San Jose Sharks": 0.462147,
-     "Calgary Flames": 0.537853
-    },
-    "pinnacle_last_update": "2026-12-30T01:02:57Z",
-    "via": "bot_poll",
-    "minutes_before_start": 7.0,
-    "usable_as_close": true
-   },
-   {
-    "sport": "icehockey_nhl",
-    "event_id": "9f1c73bed52bcba35c3f83212e78f3e5",
-    "away": "Vegas Golden Knights",
-    "home": "Chicago Blackhawks",
-    "commence_time": "2026-12-30T01:10:00Z",
-    "seen_at": "2026-12-30T01:03:01.359265+00:00",
-    "price_american": {
-     "Chicago Blackhawks": 141,
-     "Vegas Golden Knights": -157
-    },
-    "fair": {
-     "Vegas Golden Knights": 0.595511,
-     "Chicago Blackhawks": 0.404489
-    },
-    "pinnacle_last_update": "2026-12-30T01:02:57Z",
-    "via": "bot_poll",
-    "minutes_before_start": 7.0,
-    "usable_as_close": true
-   },
-   {
-    "sport": "basketball_nba",
-    "event_id": "b219621a6cfcc507d0aaf8290c2600e0",
-    "away": "Miami Heat",
-    "home": "Dallas Mavericks",
-    "commence_time": "2026-12-30T01:10:00Z",
-    "seen_at": "2026-12-30T01:04:22.142841+00:00",
-    "price_american": {
-     "Dallas Mavericks": 116,
-     "Miami Heat": -126
-    },
-    "fair": {
-     "Miami Heat": 0.54633,
-     "Dallas Mavericks": 0.45367
-    },
-    "pinnacle_last_update": "2026-12-30T01:04:18Z",
-    "via": "bot_poll",
-    "minutes_before_start": 5.6,
-    "usable_as_close": true
-   },
-   {
-    "sport": "basketball_nba",
-    "event_id": "0fbfb5212bfa372cab98c23f8177d015",
-    "away": "San Antonio Spurs",
-    "home": "Memphis Grizzlies",
-    "commence_time": "2026-12-30T01:10:00Z",
-    "seen_at": "2026-12-30T01:04:22.142841+00:00",
-    "price_american": {
-     "Memphis Grizzlies": 204,
-     "San Antonio Spurs": -226
-    },
-    "fair": {
-     "San Antonio Spurs": 0.678196,
-     "Memphis Grizzlies": 0.321804
-    },
-    "pinnacle_last_update": "2026-12-30T01:04:18Z",
-    "via": "bot_poll",
-    "minutes_before_start": 5.6,
+    "minutes_before_start": 4.3,
     "usable_as_close": true
    },
    {
@@ -864,18 +864,18 @@
     "away": "Milwaukee Bucks",
     "home": "Oklahoma City Thunder",
     "commence_time": "2026-12-30T01:10:00Z",
-    "seen_at": "2026-12-30T01:04:22.142841+00:00",
+    "seen_at": "2026-12-30T01:05:21.539335+00:00",
     "price_american": {
-     "Milwaukee Bucks": 425,
-     "Oklahoma City Thunder": -531
+     "Milwaukee Bucks": 425.0,
+     "Oklahoma City Thunder": -531.0
     },
     "fair": {
      "Milwaukee Bucks": 0.18457,
      "Oklahoma City Thunder": 0.81543
     },
-    "pinnacle_last_update": "2026-12-30T01:04:18Z",
-    "via": "bot_poll",
-    "minutes_before_start": 5.6,
+    "pinnacle_last_update": "2026-12-30T01:05:16Z",
+    "via": "t60_scan",
+    "minutes_before_start": 4.6,
     "usable_as_close": true
    },
    {
@@ -884,7 +884,7 @@
     "away": "Valparaiso Beacons",
     "home": "Bradley Braves",
     "commence_time": "2026-12-30T02:00:00Z",
-    "seen_at": "2026-12-30T01:03:40.746911+00:00",
+    "seen_at": "2026-12-30T01:05:42.777616+00:00",
     "price_american": {
      "Bradley Braves": 200,
      "Valparaiso Beacons": -239
@@ -893,9 +893,29 @@
      "Valparaiso Beacons": 0.678977,
      "Bradley Braves": 0.321023
     },
-    "pinnacle_last_update": "2026-12-30T01:03:33Z",
+    "pinnacle_last_update": "2026-12-30T01:05:34Z",
     "via": "bot_poll",
-    "minutes_before_start": 56.3,
+    "minutes_before_start": 54.3,
+    "usable_as_close": false
+   },
+   {
+    "sport": "americanfootball_ncaaf",
+    "event_id": "6c1917fc0261e4f15e82c480e4eccedc",
+    "away": "Houston Cougars",
+    "home": "Oregon Ducks",
+    "commence_time": "2026-12-30T02:00:00Z",
+    "seen_at": "2026-12-30T01:05:21.539335+00:00",
+    "price_american": {
+     "Houston Cougars": 206.0,
+     "Oregon Ducks": -234.0
+    },
+    "fair": {
+     "Houston Cougars": 0.318083,
+     "Oregon Ducks": 0.681917
+    },
+    "pinnacle_last_update": "2026-12-30T01:05:16Z",
+    "via": "t60_scan",
+    "minutes_before_start": 54.6,
     "usable_as_close": false
    },
    {
@@ -904,7 +924,7 @@
     "away": "Fresno St Bulldogs",
     "home": "UC Irvine Anteaters",
     "commence_time": "2026-12-30T02:00:00Z",
-    "seen_at": "2026-12-30T01:03:40.746911+00:00",
+    "seen_at": "2026-12-30T01:05:42.777616+00:00",
     "price_american": {
      "Fresno St Bulldogs": 516,
      "UC Irvine Anteaters": -707
@@ -913,9 +933,49 @@
      "Fresno St Bulldogs": 0.156331,
      "UC Irvine Anteaters": 0.843669
     },
-    "pinnacle_last_update": "2026-12-30T01:03:33Z",
+    "pinnacle_last_update": "2026-12-30T01:05:34Z",
     "via": "bot_poll",
-    "minutes_before_start": 56.3,
+    "minutes_before_start": 54.3,
+    "usable_as_close": false
+   },
+   {
+    "sport": "icehockey_nhl",
+    "event_id": "3082078e6a56568eb27e7a87b641c9da",
+    "away": "St Louis Blues",
+    "home": "Colorado Avalanche",
+    "commence_time": "2026-12-30T02:10:00Z",
+    "seen_at": "2026-12-30T01:05:02.262047+00:00",
+    "price_american": {
+     "Colorado Avalanche": -201,
+     "St Louis Blues": 179
+    },
+    "fair": {
+     "St Louis Blues": 0.349273,
+     "Colorado Avalanche": 0.650727
+    },
+    "pinnacle_last_update": "2026-12-30T01:04:48Z",
+    "via": "bot_poll",
+    "minutes_before_start": 65.0,
+    "usable_as_close": false
+   },
+   {
+    "sport": "icehockey_nhl",
+    "event_id": "8c4290a778a296857e993e9afd56a4ce",
+    "away": "New Jersey Devils",
+    "home": "Utah Mammoth",
+    "commence_time": "2026-12-30T02:10:00Z",
+    "seen_at": "2026-12-30T01:05:02.262047+00:00",
+    "price_american": {
+     "New Jersey Devils": 110,
+     "Utah Mammoth": -121
+    },
+    "fair": {
+     "New Jersey Devils": 0.465165,
+     "Utah Mammoth": 0.534835
+    },
+    "pinnacle_last_update": "2026-12-30T01:04:48Z",
+    "via": "bot_poll",
+    "minutes_before_start": 65.0,
     "usable_as_close": false
    }
   ]
