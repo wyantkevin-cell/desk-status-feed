@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "feed_id": "desk_status_feed",
- "generated_at": "2026-12-30T23:51:57.320244Z",
+ "generated_at": "2026-12-30T23:53:57.349219Z",
  "pt_date": "2026-12-30",
  "public_url": "https://raw.githubusercontent.com/wyantkevin-cell/desk-status-feed/main/desk_status_feed.json",
  "read_only": true,
@@ -24,12 +24,12 @@
    "note": "not read: every box venue is laptop-written (venue_writers); its age/stale flag cannot change any venue, signal or invariant field"
   },
   "laptop": {
-   "generated_at": "2026-12-30T23:51:57.320244Z",
+   "generated_at": "2026-12-30T23:53:57.349219Z",
    "age_s": 0.0,
    "stale": false
   },
   "laptop_boxhost": {
-   "generated_at": "2026-12-30T23:52:09.741391Z",
+   "generated_at": "2026-12-30T23:54:09.443304Z",
    "age_s": 0.0,
    "stale": false,
    "via": "stale_desk_boxhost/stale_line/data/desk_status_box_slice.json",
@@ -41,16 +41,8 @@
    "venue": "kalshi",
    "stale": false,
    "status": "ok",
-   "cash_balance_usd": 48.3135,
-   "cash_detail": {
-    "shards_usd": {
-     "0": 9.6346,
-     "1": 2.0,
-     "2": 0.0,
-     "3": 36.6789
-    },
-    "shard_note": "an order spends only its own shard's cash; the bot auto-transfers between shards of this account"
-   },
+   "cash_balance_usd": null,
+   "cash_detail": null,
    "open_positions": [],
    "open_positions_count": 0,
    "open_stake_at_risk_usd": 0.0,
@@ -63,8 +55,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-30T23:51:18.718493Z",
-   "daemon_heartbeat_age_s": 38.6,
+   "last_successful_scan_at": "2026-12-30T23:53:21.015299Z",
+   "daemon_heartbeat_age_s": 36.3,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -81,15 +73,13 @@
     "settlements_today": "live_settlements.jsonl",
     "orders_today_by_state": "live_trades.jsonl via cap_status",
     "realized_pnl_today_usd": "same as realized_pnl_booked_usd (settlement booking verified, or no unsettled filled position)",
-    "cash_balance_usd": "GET api.elections.kalshi.com/trade-api/v2/portfolio/balance balance_breakdown (read-only); sum of exchange shards",
+    "cash_balance_usd": "null: balance read failed or not attempted (HTTP 429)",
     "last_successful_scan_at": "daemon_heartbeat.json last_cycle (backoff 0) else newest cycle/idle event in daemon.log",
     "armed": "false while stale_line/PAUSE_ENTRIES exists on this host; armed_configured = the LIVE_ARMED file, which still lists the venue so exits work",
     "kill_switch_active": "KILL_STALE file present",
     "modes_armed": "[] while PAUSE_ENTRIES exists; modes_armed_file = the MODES_ARMED file, which exits also need"
    },
-   "as_of": {
-    "cash_balance_usd": "2026-12-30T23:51:57.320244Z"
-   },
+   "as_of": {},
    "notes": [],
    "cap_reset_active": false,
    "cap_reset_at_pt": null,
@@ -105,7 +95,7 @@
    "entries_paused_since": "2026-12-23T09:45:43-08:00",
    "exits": "on",
    "slice_age_s": 0.0,
-   "slice_generated_at": "2026-12-30T23:51:57.320244Z"
+   "slice_generated_at": "2026-12-30T23:53:57.349219Z"
   },
   "polymarket_us": {
    "venue": "polymarket_us",
@@ -133,13 +123,13 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-30T23:51:13.771899Z",
-   "daemon_heartbeat_age_s": 6.7,
+   "last_successful_scan_at": "2026-12-30T23:53:15.488391Z",
+   "daemon_heartbeat_age_s": 6.3,
    "daemon_alive": true,
    "daemon_phase": "sleep",
    "daemon_iteration_age_s": null,
    "daemon_loop_stalled": false,
-   "last_loop_completed_at": "2026-12-30T23:51:13.771899+00:00",
+   "last_loop_completed_at": "2026-12-30T23:53:15.488391+00:00",
    "kill_switch_active": false,
    "armed": false,
    "armed_configured": false,
@@ -164,14 +154,14 @@
     "modes_armed": "[] while PAUSE_ENTRIES exists; modes_armed_file = the MODES_ARMED file, which exits also need"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-30T23:52:09.741391Z"
+    "cash_balance_usd": "2026-12-30T23:54:09.443304Z"
    },
    "notes": [],
    "open_at_risk_usd": 0.0,
    "daemon_backoff_s": 0.0,
    "entries": "paused_strict_pulse",
    "slice_age_s": 0.0,
-   "slice_generated_at": "2026-12-30T23:52:09.741391Z",
+   "slice_generated_at": "2026-12-30T23:54:09.443304Z",
    "modes_armed_file": [
     "seq_leg",
     "swing"
@@ -230,13 +220,13 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-30T23:51:13.771899Z",
-   "daemon_heartbeat_age_s": 6.7,
+   "last_successful_scan_at": "2026-12-30T23:53:15.488391Z",
+   "daemon_heartbeat_age_s": 6.3,
    "daemon_alive": true,
    "daemon_phase": "sleep",
    "daemon_iteration_age_s": null,
    "daemon_loop_stalled": false,
-   "last_loop_completed_at": "2026-12-30T23:51:13.771899+00:00",
+   "last_loop_completed_at": "2026-12-30T23:53:15.488391+00:00",
    "kill_switch_active": false,
    "armed": false,
    "armed_configured": false,
@@ -261,7 +251,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-30T23:52:09.741391Z"
+    "cash_balance_usd": "2026-12-30T23:54:09.443304Z"
    },
    "notes": [],
    "open_at_risk_usd": 2.0464,
@@ -274,7 +264,7 @@
     "swing"
    ],
    "slice_age_s": 0.0,
-   "slice_generated_at": "2026-12-30T23:52:09.741391Z",
+   "slice_generated_at": "2026-12-30T23:54:09.443304Z",
    "source": "laptop_boxhost",
    "writer": "laptop",
    "counted_in_totals": false
@@ -306,8 +296,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-30T23:51:18.718493Z",
-   "daemon_heartbeat_age_s": 38.6,
+   "last_successful_scan_at": "2026-12-30T23:53:21.015299Z",
+   "daemon_heartbeat_age_s": 36.3,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -331,7 +321,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-30T23:51:57.320244Z"
+    "cash_balance_usd": "2026-12-30T23:53:57.349219Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -346,7 +336,7 @@
     "swing"
    ],
    "slice_age_s": 0.0,
-   "slice_generated_at": "2026-12-30T23:51:57.320244Z",
+   "slice_generated_at": "2026-12-30T23:53:57.349219Z",
    "counted_in_totals": false
   },
   "gemini": {
@@ -371,13 +361,13 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-30T23:51:13.771899Z",
-   "daemon_heartbeat_age_s": 6.7,
+   "last_successful_scan_at": "2026-12-30T23:53:15.488391Z",
+   "daemon_heartbeat_age_s": 6.3,
    "daemon_alive": true,
    "daemon_phase": "sleep",
    "daemon_iteration_age_s": null,
    "daemon_loop_stalled": false,
-   "last_loop_completed_at": "2026-12-30T23:51:13.771899+00:00",
+   "last_loop_completed_at": "2026-12-30T23:53:15.488391+00:00",
    "kill_switch_active": false,
    "armed": false,
    "armed_configured": false,
@@ -402,7 +392,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-30T23:52:09.741391Z"
+    "cash_balance_usd": "2026-12-30T23:54:09.443304Z"
    },
    "notes": [],
    "open_at_risk_usd": 0.0,
@@ -415,15 +405,15 @@
     "swing"
    ],
    "slice_age_s": 0.0,
-   "slice_generated_at": "2026-12-30T23:52:09.741391Z",
+   "slice_generated_at": "2026-12-30T23:54:09.443304Z",
    "source": "laptop_boxhost",
    "writer": "laptop",
    "counted_in_totals": false
   }
  },
  "totals": {
-  "cash_balance_usd": 88.3246,
-  "cash_balance_usd_known_venues_only": 88.3246,
+  "cash_balance_usd": null,
+  "cash_balance_usd_known_venues_only": 40.0111,
   "open_stake_at_risk_usd": 0.0,
   "open_stake_at_risk_usd_known_venues_only": 0.0,
   "realized_pnl_today_usd": 0,
@@ -441,7 +431,9 @@
    "polymarket_us"
   ],
   "venues_stale_or_missing": [],
-  "venues_with_null_cash": [],
+  "venues_with_null_cash": [
+   "kalshi"
+  ],
   "note": "a total is null when any venue's component is null; *_known_venues_only sums only the venues that reported; Kalshi + Polymarket US only (Kevin Dec 23): retired venues are listed in retired_excluded and not counted",
   "venues_counted": [
    "kalshi",
@@ -554,7 +546,7 @@
   "box": {
    "pause_entries_active": true,
    "pause_entries_note": "new entries and hedge legs blocked (Kevin Dec 21); plain exits stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-   "last_check_at": "2026-12-30T23:51:12.233649+00:00",
+   "last_check_at": "2026-12-30T23:53:13.973635+00:00",
    "last_check_ok": true,
    "checks": {
     "positions:polymarket_us": "ok",
@@ -676,7 +668,7 @@
   "laptop": {
    "pause_entries_active": true,
    "pause_entries_note": "new entries and hedge legs blocked (Kevin Dec 21); plain exits stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-   "last_check_at": "2026-12-30T23:51:17.263153+00:00",
+   "last_check_at": "2026-12-30T23:53:19.367299+00:00",
    "last_check_ok": true,
    "checks": {
     "positions:kalshi": "ok",
@@ -1935,11 +1927,6 @@
   ],
   "cash_drag_11": {
    "by_venue": {
-    "kalshi": {
-     "cash_usd": 48.3135,
-     "open_at_risk_usd": 0,
-     "utilization_pct": 0.0
-    },
     "polymarket_us": {
      "cash_usd": 40.0111,
      "open_at_risk_usd": 0,
@@ -14579,7 +14566,7 @@
  },
  "laptop_boxhost_refresh": "ok",
  "clv_capture": {
-  "as_of": "2026-12-30T23:52:04.081226+00:00",
+  "as_of": "2026-12-30T23:53:59.696840+00:00",
   "rule": "every sample is separate: real fills, paper, pregame, in-play T+5, in-play T+15, sold by hand; books and venue-mid closes are never pooled",
   "real_fills_since_dec23": {},
   "real_fills_all_time": {
@@ -15174,18 +15161,18 @@
     "away": "Colgate Raiders",
     "home": "Bucknell Bison",
     "commence_time": "2026-12-31T00:00:00Z",
-    "seen_at": "2026-12-30T23:50:21.345162+00:00",
+    "seen_at": "2026-12-30T23:52:15.079105+00:00",
     "price_american": {
-     "Bucknell Bison": 146.0,
-     "Colgate Raiders": -171.0
+     "Bucknell Bison": 146,
+     "Colgate Raiders": -171
     },
     "fair": {
      "Colgate Raiders": 0.608189,
      "Bucknell Bison": 0.391811
     },
-    "pinnacle_last_update": "2026-12-30T23:50:18Z",
-    "via": "t60_scan",
-    "minutes_before_start": 9.6,
+    "pinnacle_last_update": "2026-12-30T23:52:00Z",
+    "via": "bot_poll",
+    "minutes_before_start": 7.7,
     "usable_as_close": true
    },
    {
@@ -15194,18 +15181,18 @@
     "away": "Wright St Raiders",
     "home": "Cleveland St Vikings",
     "commence_time": "2026-12-31T00:00:00Z",
-    "seen_at": "2026-12-30T23:50:21.345162+00:00",
+    "seen_at": "2026-12-30T23:52:15.079105+00:00",
     "price_american": {
-     "Cleveland St Vikings": 525.0,
-     "Wright St Raiders": -722.0
+     "Cleveland St Vikings": 525,
+     "Wright St Raiders": -722
     },
     "fair": {
      "Wright St Raiders": 0.845909,
      "Cleveland St Vikings": 0.154091
     },
-    "pinnacle_last_update": "2026-12-30T23:50:18Z",
-    "via": "t60_scan",
-    "minutes_before_start": 9.6,
+    "pinnacle_last_update": "2026-12-30T23:52:00Z",
+    "via": "bot_poll",
+    "minutes_before_start": 7.7,
     "usable_as_close": true
    },
    {
@@ -15214,18 +15201,18 @@
     "away": "La Salle Explorers",
     "home": "Dayton Flyers",
     "commence_time": "2026-12-31T00:00:00Z",
-    "seen_at": "2026-12-30T23:50:21.345162+00:00",
+    "seen_at": "2026-12-30T23:52:15.079105+00:00",
     "price_american": {
-     "Dayton Flyers": -519.0,
-     "La Salle Explorers": 400.0
+     "Dayton Flyers": -519,
+     "La Salle Explorers": 400
     },
     "fair": {
      "La Salle Explorers": 0.192595,
      "Dayton Flyers": 0.807405
     },
-    "pinnacle_last_update": "2026-12-30T23:50:19Z",
-    "via": "t60_scan",
-    "minutes_before_start": 9.6,
+    "pinnacle_last_update": "2026-12-30T23:52:00Z",
+    "via": "bot_poll",
+    "minutes_before_start": 7.7,
     "usable_as_close": true
    },
    {
@@ -15234,18 +15221,18 @@
     "away": "Milwaukee Panthers",
     "home": "Detroit Mercy Titans",
     "commence_time": "2026-12-31T00:00:00Z",
-    "seen_at": "2026-12-30T23:50:21.345162+00:00",
+    "seen_at": "2026-12-30T23:52:15.079105+00:00",
     "price_american": {
-     "Detroit Mercy Titans": 131.0,
-     "Milwaukee Panthers": -154.0
+     "Detroit Mercy Titans": 131,
+     "Milwaukee Panthers": -154
     },
     "fair": {
      "Milwaukee Panthers": 0.583429,
      "Detroit Mercy Titans": 0.416571
     },
-    "pinnacle_last_update": "2026-12-30T23:50:19Z",
-    "via": "t60_scan",
-    "minutes_before_start": 9.6,
+    "pinnacle_last_update": "2026-12-30T23:52:00Z",
+    "via": "bot_poll",
+    "minutes_before_start": 7.7,
     "usable_as_close": true
    },
    {
@@ -15254,18 +15241,18 @@
     "away": "Davidson Wildcats",
     "home": "Duquesne Dukes",
     "commence_time": "2026-12-31T00:00:00Z",
-    "seen_at": "2026-12-30T23:50:21.345162+00:00",
+    "seen_at": "2026-12-30T23:52:15.079105+00:00",
     "price_american": {
-     "Davidson Wildcats": -188.0,
-     "Duquesne Dukes": 159.0
+     "Davidson Wildcats": -188,
+     "Duquesne Dukes": 159
     },
     "fair": {
      "Davidson Wildcats": 0.628349,
      "Duquesne Dukes": 0.371651
     },
-    "pinnacle_last_update": "2026-12-30T23:50:19Z",
-    "via": "t60_scan",
-    "minutes_before_start": 9.6,
+    "pinnacle_last_update": "2026-12-30T23:52:00Z",
+    "via": "bot_poll",
+    "minutes_before_start": 7.7,
     "usable_as_close": true
    },
    {
@@ -15274,18 +15261,18 @@
     "away": "Saint Louis Billikens",
     "home": "Fordham Rams",
     "commence_time": "2026-12-31T00:00:00Z",
-    "seen_at": "2026-12-30T23:50:21.345162+00:00",
+    "seen_at": "2026-12-30T23:52:15.079105+00:00",
     "price_american": {
-     "Fordham Rams": 185.0,
-     "Saint Louis Billikens": -221.0
+     "Fordham Rams": 185,
+     "Saint Louis Billikens": -221
     },
     "fair": {
      "Saint Louis Billikens": 0.662407,
      "Fordham Rams": 0.337593
     },
-    "pinnacle_last_update": "2026-12-30T23:50:18Z",
-    "via": "t60_scan",
-    "minutes_before_start": 9.6,
+    "pinnacle_last_update": "2026-12-30T23:52:00Z",
+    "via": "bot_poll",
+    "minutes_before_start": 7.7,
     "usable_as_close": true
    },
    {
@@ -15294,18 +15281,18 @@
     "away": "Robert Morris Colonials",
     "home": "Fort Wayne Mastodons",
     "commence_time": "2026-12-31T00:00:00Z",
-    "seen_at": "2026-12-30T23:50:21.345162+00:00",
+    "seen_at": "2026-12-30T23:52:15.079105+00:00",
     "price_american": {
-     "Fort Wayne Mastodons": -118.0,
-     "Robert Morris Colonials": 101.0
+     "Fort Wayne Mastodons": -118,
+     "Robert Morris Colonials": 101
     },
     "fair": {
      "Robert Morris Colonials": 0.478931,
      "Fort Wayne Mastodons": 0.521069
     },
-    "pinnacle_last_update": "2026-12-30T23:50:19Z",
-    "via": "t60_scan",
-    "minutes_before_start": 9.6,
+    "pinnacle_last_update": "2026-12-30T23:52:00Z",
+    "via": "bot_poll",
+    "minutes_before_start": 7.7,
     "usable_as_close": true
    },
    {
@@ -15314,18 +15301,18 @@
     "away": "Richmond Spiders",
     "home": "George Mason Patriots",
     "commence_time": "2026-12-31T00:00:00Z",
-    "seen_at": "2026-12-30T23:50:21.345162+00:00",
+    "seen_at": "2026-12-30T23:52:15.079105+00:00",
     "price_american": {
-     "George Mason Patriots": -406.0,
-     "Richmond Spiders": 323.0
+     "George Mason Patriots": -406,
+     "Richmond Spiders": 323
     },
     "fair": {
      "Richmond Spiders": 0.227581,
      "George Mason Patriots": 0.772419
     },
-    "pinnacle_last_update": "2026-12-30T23:50:18Z",
-    "via": "t60_scan",
-    "minutes_before_start": 9.6,
+    "pinnacle_last_update": "2026-12-30T23:52:00Z",
+    "via": "bot_poll",
+    "minutes_before_start": 7.7,
     "usable_as_close": true
    },
    {
@@ -15334,18 +15321,18 @@
     "away": "IUPUI Jaguars",
     "home": "Northern Kentucky Norse",
     "commence_time": "2026-12-31T00:00:00Z",
-    "seen_at": "2026-12-30T23:50:21.345162+00:00",
+    "seen_at": "2026-12-30T23:52:15.079105+00:00",
     "price_american": {
-     "IUPUI Jaguars": 121.0,
-     "Northern Kentucky Norse": -141.0
+     "IUPUI Jaguars": 121,
+     "Northern Kentucky Norse": -141
     },
     "fair": {
      "IUPUI Jaguars": 0.436112,
      "Northern Kentucky Norse": 0.563888
     },
-    "pinnacle_last_update": "2026-12-30T23:50:19Z",
-    "via": "t60_scan",
-    "minutes_before_start": 9.6,
+    "pinnacle_last_update": "2026-12-30T23:52:00Z",
+    "via": "bot_poll",
+    "minutes_before_start": 7.7,
     "usable_as_close": true
    },
    {
@@ -15354,18 +15341,18 @@
     "away": "Green Bay Phoenix",
     "home": "Oakland Golden Grizzlies",
     "commence_time": "2026-12-31T00:00:00Z",
-    "seen_at": "2026-12-30T23:50:21.345162+00:00",
+    "seen_at": "2026-12-30T23:52:15.079105+00:00",
     "price_american": {
-     "Green Bay Phoenix": 132.0,
-     "Oakland Golden Grizzlies": -155.0
+     "Green Bay Phoenix": 132,
+     "Oakland Golden Grizzlies": -155
     },
     "fair": {
      "Green Bay Phoenix": 0.414904,
      "Oakland Golden Grizzlies": 0.585096
     },
-    "pinnacle_last_update": "2026-12-30T23:50:18Z",
-    "via": "t60_scan",
-    "minutes_before_start": 9.6,
+    "pinnacle_last_update": "2026-12-30T23:52:00Z",
+    "via": "bot_poll",
+    "minutes_before_start": 7.7,
     "usable_as_close": true
    },
    {
@@ -15374,18 +15361,18 @@
     "away": "Rhode Island Rams",
     "home": "Saint Joseph's Hawks",
     "commence_time": "2026-12-31T00:00:00Z",
-    "seen_at": "2026-12-30T23:50:21.345162+00:00",
+    "seen_at": "2026-12-30T23:52:15.079105+00:00",
     "price_american": {
-     "Rhode Island Rams": 220.0,
-     "Saint Joseph's Hawks": -265.0
+     "Rhode Island Rams": 220,
+     "Saint Joseph's Hawks": -265
     },
     "fair": {
      "Rhode Island Rams": 0.300907,
      "Saint Joseph's Hawks": 0.699093
     },
-    "pinnacle_last_update": "2026-12-30T23:50:18Z",
-    "via": "t60_scan",
-    "minutes_before_start": 9.6,
+    "pinnacle_last_update": "2026-12-30T23:52:00Z",
+    "via": "bot_poll",
+    "minutes_before_start": 7.7,
     "usable_as_close": true
    },
    {
@@ -15394,18 +15381,18 @@
     "away": "The Citadel Bulldogs",
     "home": "UNC Greensboro Spartans",
     "commence_time": "2026-12-31T00:00:00Z",
-    "seen_at": "2026-12-30T23:50:21.345162+00:00",
+    "seen_at": "2026-12-30T23:52:15.079105+00:00",
     "price_american": {
-     "The Citadel Bulldogs": 262.0,
-     "UNC Greensboro Spartans": -321.0
+     "The Citadel Bulldogs": 262,
+     "UNC Greensboro Spartans": -321
     },
     "fair": {
      "The Citadel Bulldogs": 0.265947,
      "UNC Greensboro Spartans": 0.734053
     },
-    "pinnacle_last_update": "2026-12-30T23:50:19Z",
-    "via": "t60_scan",
-    "minutes_before_start": 9.6,
+    "pinnacle_last_update": "2026-12-30T23:52:00Z",
+    "via": "bot_poll",
+    "minutes_before_start": 7.7,
     "usable_as_close": true
    },
    {
@@ -15414,7 +15401,7 @@
     "away": "New Orleans Pelicans",
     "home": "Detroit Pistons",
     "commence_time": "2026-12-31T00:10:00Z",
-    "seen_at": "2026-12-30T23:51:34.125361+00:00",
+    "seen_at": "2026-12-30T23:52:55.939191+00:00",
     "price_american": {
      "Detroit Pistons": -384,
      "New Orleans Pelicans": 332
@@ -15423,9 +15410,9 @@
      "New Orleans Pelicans": 0.225864,
      "Detroit Pistons": 0.774136
     },
-    "pinnacle_last_update": "2026-12-30T23:51:26Z",
+    "pinnacle_last_update": "2026-12-30T23:52:45Z",
     "via": "bot_poll",
-    "minutes_before_start": 18.4,
+    "minutes_before_start": 17.1,
     "usable_as_close": false
    },
    {
@@ -15434,7 +15421,7 @@
     "away": "Buffalo Sabres",
     "home": "Florida Panthers",
     "commence_time": "2026-12-31T00:10:00Z",
-    "seen_at": "2026-12-30T23:51:41.323202+00:00",
+    "seen_at": "2026-12-30T23:53:35.832693+00:00",
     "price_american": {
      "Buffalo Sabres": 166,
      "Florida Panthers": -186
@@ -15443,9 +15430,9 @@
      "Buffalo Sabres": 0.36631,
      "Florida Panthers": 0.63369
     },
-    "pinnacle_last_update": "2026-12-30T23:51:29Z",
+    "pinnacle_last_update": "2026-12-30T23:53:33Z",
     "via": "bot_poll",
-    "minutes_before_start": 18.3,
+    "minutes_before_start": 16.4,
     "usable_as_close": false
    },
    {
@@ -15454,18 +15441,18 @@
     "away": "Tulane Green Wave",
     "home": "UAB Blazers",
     "commence_time": "2026-12-31T00:30:00Z",
-    "seen_at": "2026-12-30T23:50:21.345162+00:00",
+    "seen_at": "2026-12-30T23:52:15.079105+00:00",
     "price_american": {
-     "Tulane Green Wave": 160.0,
-     "UAB Blazers": -188.0
+     "Tulane Green Wave": 160,
+     "UAB Blazers": -188
     },
     "fair": {
      "Tulane Green Wave": 0.370752,
      "UAB Blazers": 0.629248
     },
-    "pinnacle_last_update": "2026-12-30T23:50:19Z",
-    "via": "t60_scan",
-    "minutes_before_start": 39.6,
+    "pinnacle_last_update": "2026-12-30T23:52:00Z",
+    "via": "bot_poll",
+    "minutes_before_start": 37.7,
     "usable_as_close": false
    },
    {
@@ -15494,7 +15481,7 @@
     "away": "Edmonton Oilers",
     "home": "Boston Bruins",
     "commence_time": "2026-12-31T00:40:00Z",
-    "seen_at": "2026-12-30T23:51:41.323202+00:00",
+    "seen_at": "2026-12-30T23:53:35.832693+00:00",
     "price_american": {
      "Boston Bruins": 120,
      "Edmonton Oilers": -133
@@ -15503,9 +15490,9 @@
      "Edmonton Oilers": 0.556697,
      "Boston Bruins": 0.443303
     },
-    "pinnacle_last_update": "2026-12-30T23:51:29Z",
+    "pinnacle_last_update": "2026-12-30T23:53:34Z",
     "via": "bot_poll",
-    "minutes_before_start": 48.3,
+    "minutes_before_start": 46.4,
     "usable_as_close": false
    },
    {
@@ -15514,7 +15501,7 @@
     "away": "Washington Wizards",
     "home": "Toronto Raptors",
     "commence_time": "2026-12-31T00:40:00Z",
-    "seen_at": "2026-12-30T23:51:34.125361+00:00",
+    "seen_at": "2026-12-30T23:52:55.939191+00:00",
     "price_american": {
      "Toronto Raptors": -271,
      "Washington Wizards": 242
@@ -15523,9 +15510,9 @@
      "Washington Wizards": 0.285864,
      "Toronto Raptors": 0.714136
     },
-    "pinnacle_last_update": "2026-12-30T23:51:26Z",
+    "pinnacle_last_update": "2026-12-30T23:52:45Z",
     "via": "bot_poll",
-    "minutes_before_start": 48.4,
+    "minutes_before_start": 47.1,
     "usable_as_close": false
    }
   ]
