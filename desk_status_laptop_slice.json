@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-30T02:02:56.550791Z",
+ "generated_at": "2026-12-30T02:03:56.559765Z",
  "pt_date": "2026-12-29",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -65,8 +65,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-30T02:02:15.942104Z",
-   "daemon_heartbeat_age_s": 40.6,
+   "last_successful_scan_at": "2026-12-30T02:03:15.779361Z",
+   "daemon_heartbeat_age_s": 40.8,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -90,7 +90,7 @@
     "modes_armed": "[] while PAUSE_ENTRIES exists; modes_armed_file = the MODES_ARMED file, which exits also need"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-30T02:02:56.550791Z"
+    "cash_balance_usd": "2026-12-30T02:03:56.559765Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -147,8 +147,8 @@
     }
    ],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-30T02:02:15.942104Z",
-   "daemon_heartbeat_age_s": 40.6,
+   "last_successful_scan_at": "2026-12-30T02:03:15.779361Z",
+   "daemon_heartbeat_age_s": 40.8,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -172,7 +172,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-30T02:02:56.550791Z"
+    "cash_balance_usd": "2026-12-30T02:03:56.559765Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -192,8 +192,8 @@
   "pt_date": "2026-12-29",
   "dedupe": "distinct game-sides (sport|game|market|side|point) per PT day; a game-side counts once under its best outcome; flag_rows/unique_flag_ids are raw (each fair refresh is a new flag id)",
   "pregame": {
-   "flag_rows": 167,
-   "unique_flag_ids": 167,
+   "flag_rows": 168,
+   "unique_flag_ids": 168,
    "game_sides": 28,
    "games": 27,
    "game_sides_entered": 0,
@@ -204,14 +204,14 @@
    "fair_unverified_rows": 0
   },
   "inplay": {
-   "flag_rows": 316,
-   "unique_flag_ids": 316,
-   "game_sides": 44,
-   "games": 22,
+   "flag_rows": 320,
+   "unique_flag_ids": 320,
+   "game_sides": 46,
+   "games": 23,
    "game_sides_entered": 0,
    "game_sides_by_best_status": {
     "manual_hands_off_game": 2,
-    "no_qualifying_ask": 38,
+    "no_qualifying_ask": 40,
     "qualified_but_blocked": 4
    },
    "fair_unverified_rows": 0
@@ -220,7 +220,7 @@
  "invariants": {
   "pause_entries_active": true,
   "pause_entries_note": "new entries and hedge legs blocked (Kevin Dec 21); plain exits stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-  "last_check_at": "2026-12-30T02:02:13.040185+00:00",
+  "last_check_at": "2026-12-30T02:03:14.253500+00:00",
   "last_check_ok": true,
   "checks": {
    "positions:kalshi": "ok",
@@ -298,26 +298,6 @@
   "book": "pinnacle",
   "how_to_use": "skip the paid h2h call only when usable_as_close is true (seen within 10 minutes of the start); otherwise pay as before. fair = de-vigged, multiplicative",
   "games": [
-   {
-    "sport": "basketball_ncaab",
-    "event_id": "789fc672a7e1bc02e67870a13c325d88",
-    "away": "Maine Black Bears",
-    "home": "Brown Bears",
-    "commence_time": "2026-12-29T23:03:36Z",
-    "seen_at": "2026-12-29T22:59:01.141507+00:00",
-    "price_american": {
-     "Brown Bears": -497,
-     "Maine Black Bears": 385
-    },
-    "fair": {
-     "Maine Black Bears": 0.198507,
-     "Brown Bears": 0.801493
-    },
-    "pinnacle_last_update": "2026-12-29T22:58:54Z",
-    "via": "bot_poll",
-    "minutes_before_start": 4.6,
-    "usable_as_close": true
-   },
    {
     "sport": "basketball_ncaab",
     "event_id": "32b9775f096e2a7e0f7c41d7e35d20de",
@@ -924,18 +904,18 @@
     "away": "St Louis Blues",
     "home": "Colorado Avalanche",
     "commence_time": "2026-12-30T02:10:00Z",
-    "seen_at": "2026-12-30T02:00:59.413764+00:00",
+    "seen_at": "2026-12-30T02:03:09.372750+00:00",
     "price_american": {
-     "Colorado Avalanche": -201,
-     "St Louis Blues": 179
+     "Colorado Avalanche": -207,
+     "St Louis Blues": 184
     },
     "fair": {
-     "St Louis Blues": 0.349273,
-     "Colorado Avalanche": 0.650727
+     "St Louis Blues": 0.343063,
+     "Colorado Avalanche": 0.656937
     },
-    "pinnacle_last_update": "2026-12-30T02:00:38Z",
+    "pinnacle_last_update": "2026-12-30T02:02:57Z",
     "via": "bot_poll",
-    "minutes_before_start": 9.0,
+    "minutes_before_start": 6.8,
     "usable_as_close": true
    },
    {
@@ -944,7 +924,7 @@
     "away": "New Jersey Devils",
     "home": "Utah Mammoth",
     "commence_time": "2026-12-30T02:14:00Z",
-    "seen_at": "2026-12-30T02:00:59.413764+00:00",
+    "seen_at": "2026-12-30T02:03:09.372750+00:00",
     "price_american": {
      "New Jersey Devils": 108,
      "Utah Mammoth": -119
@@ -953,9 +933,9 @@
      "New Jersey Devils": 0.469433,
      "Utah Mammoth": 0.530567
     },
-    "pinnacle_last_update": "2026-12-30T02:00:38Z",
+    "pinnacle_last_update": "2026-12-30T02:02:57Z",
     "via": "bot_poll",
-    "minutes_before_start": 13.0,
+    "minutes_before_start": 10.8,
     "usable_as_close": false
    },
    {
@@ -964,7 +944,7 @@
     "away": "Philadelphia Flyers",
     "home": "Seattle Kraken",
     "commence_time": "2026-12-30T02:50:00Z",
-    "seen_at": "2026-12-30T02:00:59.413764+00:00",
+    "seen_at": "2026-12-30T02:03:09.372750+00:00",
     "price_american": {
      "Philadelphia Flyers": -130,
      "Seattle Kraken": 117
@@ -973,9 +953,9 @@
      "Philadelphia Flyers": 0.550869,
      "Seattle Kraken": 0.449131
     },
-    "pinnacle_last_update": "2026-12-30T02:00:38Z",
+    "pinnacle_last_update": "2026-12-30T02:02:57Z",
     "via": "bot_poll",
-    "minutes_before_start": 49.0,
+    "minutes_before_start": 46.8,
     "usable_as_close": false
    },
    {
@@ -984,7 +964,7 @@
     "away": "Pepperdine Waves",
     "home": "Loyola Marymount Lions",
     "commence_time": "2026-12-30T03:00:00Z",
-    "seen_at": "2026-12-30T02:02:22.632707+00:00",
+    "seen_at": "2026-12-30T02:03:09.131193+00:00",
     "price_american": {
      "Loyola Marymount Lions": 119,
      "Pepperdine Waves": -139
@@ -993,9 +973,9 @@
      "Pepperdine Waves": 0.560185,
      "Loyola Marymount Lions": 0.439815
     },
-    "pinnacle_last_update": "2026-12-30T02:02:21Z",
+    "pinnacle_last_update": "2026-12-30T02:03:03Z",
     "via": "bot_poll",
-    "minutes_before_start": 57.6,
+    "minutes_before_start": 56.8,
     "usable_as_close": false
    },
    {
@@ -1004,7 +984,7 @@
     "away": "Princeton Tigers",
     "home": "Saint Mary's Gaels",
     "commence_time": "2026-12-30T03:00:00Z",
-    "seen_at": "2026-12-30T02:02:22.632707+00:00",
+    "seen_at": "2026-12-30T02:03:09.131193+00:00",
     "price_american": {
      "Princeton Tigers": 838,
      "Saint Mary's Gaels": -1367
@@ -1013,9 +993,9 @@
      "Princeton Tigers": 0.102663,
      "Saint Mary's Gaels": 0.897337
     },
-    "pinnacle_last_update": "2026-12-30T02:02:21Z",
+    "pinnacle_last_update": "2026-12-30T02:03:03Z",
     "via": "bot_poll",
-    "minutes_before_start": 57.6,
+    "minutes_before_start": 56.8,
     "usable_as_close": false
    },
    {
@@ -1024,7 +1004,7 @@
     "away": "Yale Bulldogs",
     "home": "San Francisco Dons",
     "commence_time": "2026-12-30T03:00:00Z",
-    "seen_at": "2026-12-30T02:02:22.632707+00:00",
+    "seen_at": "2026-12-30T02:03:09.131193+00:00",
     "price_american": {
      "San Francisco Dons": -272,
      "Yale Bulldogs": 225
@@ -1033,9 +1013,9 @@
      "Yale Bulldogs": 0.296178,
      "San Francisco Dons": 0.703822
     },
-    "pinnacle_last_update": "2026-12-30T02:02:21Z",
+    "pinnacle_last_update": "2026-12-30T02:03:03Z",
     "via": "bot_poll",
-    "minutes_before_start": 57.6,
+    "minutes_before_start": 56.8,
     "usable_as_close": false
    },
    {
@@ -1044,7 +1024,7 @@
     "away": "San Diego St Aztecs",
     "home": "UCLA Bruins",
     "commence_time": "2026-12-30T03:00:00Z",
-    "seen_at": "2026-12-30T02:02:22.632707+00:00",
+    "seen_at": "2026-12-30T02:03:09.131193+00:00",
     "price_american": {
      "San Diego St Aztecs": 372,
      "UCLA Bruins": -477
@@ -1053,9 +1033,9 @@
      "San Diego St Aztecs": 0.203999,
      "UCLA Bruins": 0.796001
     },
-    "pinnacle_last_update": "2026-12-30T02:02:21Z",
+    "pinnacle_last_update": "2026-12-30T02:03:03Z",
     "via": "bot_poll",
-    "minutes_before_start": 57.6,
+    "minutes_before_start": 56.8,
     "usable_as_close": false
    },
    {
@@ -1064,7 +1044,7 @@
     "away": "Air Force Falcons",
     "home": "Utah Utes",
     "commence_time": "2026-12-30T03:00:00Z",
-    "seen_at": "2026-12-30T02:02:22.632707+00:00",
+    "seen_at": "2026-12-30T02:03:09.131193+00:00",
     "price_american": {
      "Air Force Falcons": 531,
      "Utah Utes": -733
@@ -1073,9 +1053,9 @@
      "Air Force Falcons": 0.152614,
      "Utah Utes": 0.847386
     },
-    "pinnacle_last_update": "2026-12-30T02:02:21Z",
+    "pinnacle_last_update": "2026-12-30T02:03:03Z",
     "via": "bot_poll",
-    "minutes_before_start": 57.6,
+    "minutes_before_start": 56.8,
     "usable_as_close": false
    }
   ]
