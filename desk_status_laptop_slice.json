@@ -1,8 +1,8 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-30T07:59:57.204833Z",
- "pt_date": "2026-12-29",
+ "generated_at": "2026-12-30T08:00:57.217456Z",
+ "pt_date": "2026-12-30",
  "core_strategies": {
   "version": "core_strategies_v9",
   "core_strategies_hash": "e474f4fb7f891049",
@@ -65,8 +65,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-30T07:59:55.443019Z",
-   "daemon_heartbeat_age_s": 1.8,
+   "last_successful_scan_at": "2026-12-30T08:00:57.429153Z",
+   "daemon_heartbeat_age_s": -0.2,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -90,7 +90,7 @@
     "modes_armed": "[] while PAUSE_ENTRIES exists; modes_armed_file = the MODES_ARMED file, which exits also need"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-30T07:59:57.204833Z"
+    "cash_balance_usd": "2026-12-30T08:00:57.217456Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -125,30 +125,17 @@
    "open_positions": [],
    "open_positions_count": 0,
    "open_stake_at_risk_usd": 0.0,
-   "realized_pnl_today_usd": -1.9992,
-   "realized_pnl_booked_usd": -1.9992,
+   "realized_pnl_today_usd": 0,
+   "realized_pnl_booked_usd": 0,
    "loss_cap_usd": null,
    "loss_budget_left_usd": null,
    "halted_by_daily_stop": false,
    "fills_today": [],
    "exits_today": [],
-   "settlements_today": [
-    {
-     "venue": "novig",
-     "position_id": "6bc150107c27c056",
-     "kind": "settlement",
-     "pnl_usd": -1.9992,
-     "fee_usd": 0.048,
-     "result": "loss",
-     "settled_at": "2026-12-29T22:45:58.513000+00:00",
-     "market": "East Carolina Pirates @ South Carolina Gamecocks - h2h",
-     "side": "East Carolina",
-     "evidence": "live_settlements.jsonl"
-    }
-   ],
+   "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-30T07:59:55.443019Z",
-   "daemon_heartbeat_age_s": 1.8,
+   "last_successful_scan_at": "2026-12-30T08:00:57.429153Z",
+   "daemon_heartbeat_age_s": -0.2,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -172,7 +159,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-30T07:59:57.204833Z"
+    "cash_balance_usd": "2026-12-30T08:00:57.217456Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -189,38 +176,31 @@
   }
  },
  "signals": {
-  "pt_date": "2026-12-29",
+  "pt_date": "2026-12-30",
   "dedupe": "distinct game-sides (sport|game|market|side|point) per PT day; a game-side counts once under its best outcome; flag_rows/unique_flag_ids are raw (each fair refresh is a new flag id)",
   "pregame": {
-   "flag_rows": 201,
-   "unique_flag_ids": 201,
-   "game_sides": 33,
-   "games": 32,
+   "flag_rows": 0,
+   "unique_flag_ids": 0,
+   "game_sides": 0,
+   "games": 0,
    "game_sides_entered": 0,
-   "game_sides_by_best_status": {
-    "no_qualifying_ask": 22,
-    "qualified_but_blocked": 11
-   },
-   "fair_unverified_rows": 7
+   "game_sides_by_best_status": {},
+   "fair_unverified_rows": 0
   },
   "inplay": {
-   "flag_rows": 610,
-   "unique_flag_ids": 610,
-   "game_sides": 68,
-   "games": 34,
+   "flag_rows": 0,
+   "unique_flag_ids": 0,
+   "game_sides": 0,
+   "games": 0,
    "game_sides_entered": 0,
-   "game_sides_by_best_status": {
-    "manual_hands_off_game": 2,
-    "no_qualifying_ask": 61,
-    "qualified_but_blocked": 5
-   },
+   "game_sides_by_best_status": {},
    "fair_unverified_rows": 0
   }
  },
  "invariants": {
   "pause_entries_active": true,
   "pause_entries_note": "new entries and hedge legs blocked (Kevin Dec 21); plain exits stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-  "last_check_at": "2026-12-30T07:59:54.131199+00:00",
+  "last_check_at": "2026-12-30T08:00:55.954991+00:00",
   "last_check_ok": true,
   "checks": {
    "positions:kalshi": "ok",
@@ -233,22 +213,6 @@
   },
   "mismatches": [],
   "last_alerts": [
-   {
-    "at": "2026-12-24T06:20:39.494072+00:00",
-    "event": "invariant_unreadable",
-    "unreadable": [
-     {
-      "check": "positions",
-      "error": "RuntimeError",
-      "venue": "novig"
-     },
-     {
-      "check": "history",
-      "error": "RuntimeError",
-      "venue": "novig"
-     }
-    ]
-   },
    {
     "at": "2026-12-24T09:27:48.207781+00:00",
     "event": "invariant_unreadable",
@@ -282,6 +246,14 @@
     "why": "elo_unknown_teams:basketball_ncaaw:10_of_74_games",
     "elo_version": "v1",
     "pt_date": "2026-12-29",
+    "action": "none (alert only)"
+   },
+   {
+    "at": "2026-12-30T08:00:18.404599+00:00",
+    "event": "elo_alert",
+    "why": "elo_pass_rate:basketball_nba:46%_of_118_sides",
+    "elo_version": "v1",
+    "pt_date": "2026-12-30",
     "action": "none (alert only)"
    }
   ]
