@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-30T00:25:57.032177Z",
+ "generated_at": "2026-12-30T00:27:56.817517Z",
  "pt_date": "2026-12-29",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -43,16 +43,8 @@
    "venue": "kalshi",
    "stale": false,
    "status": "ok",
-   "cash_balance_usd": 50.377,
-   "cash_detail": {
-    "shards_usd": {
-     "0": 8.6234,
-     "1": 2.0,
-     "2": 0.0,
-     "3": 39.7536
-    },
-    "shard_note": "an order spends only its own shard's cash; the bot auto-transfers between shards of this account"
-   },
+   "cash_balance_usd": null,
+   "cash_detail": null,
    "open_positions": [],
    "open_positions_count": 0,
    "open_stake_at_risk_usd": 0.0,
@@ -65,8 +57,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-30T00:24:56.913636Z",
-   "daemon_heartbeat_age_s": 60.1,
+   "last_successful_scan_at": "2026-12-30T00:27:07.385039Z",
+   "daemon_heartbeat_age_s": 49.4,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -83,15 +75,13 @@
     "settlements_today": "live_settlements.jsonl",
     "orders_today_by_state": "live_trades.jsonl via cap_status",
     "realized_pnl_today_usd": "same as realized_pnl_booked_usd (settlement booking verified, or no unsettled filled position)",
-    "cash_balance_usd": "GET api.elections.kalshi.com/trade-api/v2/portfolio/balance balance_breakdown (read-only); sum of exchange shards",
+    "cash_balance_usd": "null: balance read failed or not attempted (HTTP 429)",
     "last_successful_scan_at": "daemon_heartbeat.json last_cycle (backoff 0) else newest cycle/idle event in daemon.log",
     "armed": "false while stale_line/PAUSE_ENTRIES exists on this host; armed_configured = the LIVE_ARMED file, which still lists the venue so exits work",
     "kill_switch_active": "KILL_STALE file present",
     "modes_armed": "[] while PAUSE_ENTRIES exists; modes_armed_file = the MODES_ARMED file, which exits also need"
    },
-   "as_of": {
-    "cash_balance_usd": "2026-12-30T00:25:57.032177Z"
-   },
+   "as_of": {},
    "notes": [],
    "cap_reset_active": false,
    "cap_reset_at_pt": null,
@@ -147,8 +137,8 @@
     }
    ],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-30T00:24:56.913636Z",
-   "daemon_heartbeat_age_s": 60.1,
+   "last_successful_scan_at": "2026-12-30T00:27:07.385039Z",
+   "daemon_heartbeat_age_s": 49.4,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -172,7 +162,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-30T00:25:57.032177Z"
+    "cash_balance_usd": "2026-12-30T00:27:56.817517Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -219,7 +209,7 @@
  "invariants": {
   "pause_entries_active": true,
   "pause_entries_note": "new entries and hedge legs blocked (Kevin Dec 21); plain exits stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-  "last_check_at": "2026-12-30T00:26:16.763486+00:00",
+  "last_check_at": "2026-12-30T00:27:02.442960+00:00",
   "last_check_ok": true,
   "checks": {
    "positions:kalshi": "ok",
@@ -643,7 +633,7 @@
     "away": "Iona Gaels",
     "home": "Merrimack Warriors",
     "commence_time": "2026-12-30T00:30:00Z",
-    "seen_at": "2026-12-30T00:25:27.847430+00:00",
+    "seen_at": "2026-12-30T00:27:38.382841+00:00",
     "price_american": {
      "Iona Gaels": 151,
      "Merrimack Warriors": -178
@@ -652,9 +642,9 @@
      "Iona Gaels": 0.383565,
      "Merrimack Warriors": 0.616435
     },
-    "pinnacle_last_update": "2026-12-30T00:25:23Z",
+    "pinnacle_last_update": "2026-12-30T00:27:27Z",
     "via": "bot_poll",
-    "minutes_before_start": 4.5,
+    "minutes_before_start": 2.4,
     "usable_as_close": true
    },
    {
@@ -663,7 +653,7 @@
     "away": "Northwestern St Demons",
     "home": "Stephen F. Austin Lumberjacks",
     "commence_time": "2026-12-30T00:30:00Z",
-    "seen_at": "2026-12-30T00:25:27.847430+00:00",
+    "seen_at": "2026-12-30T00:27:38.382841+00:00",
     "price_american": {
      "Northwestern St Demons": 304,
      "Stephen F. Austin Lumberjacks": -379
@@ -672,9 +662,9 @@
      "Northwestern St Demons": 0.238289,
      "Stephen F. Austin Lumberjacks": 0.761711
     },
-    "pinnacle_last_update": "2026-12-30T00:25:22Z",
+    "pinnacle_last_update": "2026-12-30T00:27:27Z",
     "via": "bot_poll",
-    "minutes_before_start": 4.5,
+    "minutes_before_start": 2.4,
     "usable_as_close": true
    },
    {
@@ -683,7 +673,7 @@
     "away": "Denver Pioneers",
     "home": "Colorado Buffaloes",
     "commence_time": "2026-12-30T01:00:00Z",
-    "seen_at": "2026-12-30T00:25:27.847430+00:00",
+    "seen_at": "2026-12-30T00:27:38.382841+00:00",
     "price_american": {
      "Colorado Buffaloes": -1329,
      "Denver Pioneers": 822
@@ -692,9 +682,9 @@
      "Denver Pioneers": 0.104441,
      "Colorado Buffaloes": 0.895559
     },
-    "pinnacle_last_update": "2026-12-30T00:25:22Z",
+    "pinnacle_last_update": "2026-12-30T00:27:27Z",
     "via": "bot_poll",
-    "minutes_before_start": 34.5,
+    "minutes_before_start": 32.4,
     "usable_as_close": false
    },
    {
@@ -703,7 +693,7 @@
     "away": "Illinois St Redbirds",
     "home": "Evansville Purple Aces",
     "commence_time": "2026-12-30T01:00:00Z",
-    "seen_at": "2026-12-30T00:25:27.847430+00:00",
+    "seen_at": "2026-12-30T00:27:38.382841+00:00",
     "price_american": {
      "Evansville Purple Aces": 231,
      "Illinois St Redbirds": -280
@@ -712,9 +702,9 @@
      "Illinois St Redbirds": 0.709213,
      "Evansville Purple Aces": 0.290787
     },
-    "pinnacle_last_update": "2026-12-30T00:25:22Z",
+    "pinnacle_last_update": "2026-12-30T00:27:27Z",
     "via": "bot_poll",
-    "minutes_before_start": 34.5,
+    "minutes_before_start": 32.4,
     "usable_as_close": false
    },
    {
@@ -723,7 +713,7 @@
     "away": "UIC Flames",
     "home": "Murray St Racers",
     "commence_time": "2026-12-30T01:00:00Z",
-    "seen_at": "2026-12-30T00:25:27.847430+00:00",
+    "seen_at": "2026-12-30T00:27:38.382841+00:00",
     "price_american": {
      "Murray St Racers": -824,
      "UIC Flames": 582
@@ -732,9 +722,9 @@
      "UIC Flames": 0.141205,
      "Murray St Racers": 0.858795
     },
-    "pinnacle_last_update": "2026-12-30T00:25:22Z",
+    "pinnacle_last_update": "2026-12-30T00:27:27Z",
     "via": "bot_poll",
-    "minutes_before_start": 34.5,
+    "minutes_before_start": 32.4,
     "usable_as_close": false
    },
    {
@@ -743,7 +733,7 @@
     "away": "Chicago St Cougars",
     "home": "Northwestern Wildcats",
     "commence_time": "2026-12-30T01:00:00Z",
-    "seen_at": "2026-12-30T00:25:27.847430+00:00",
+    "seen_at": "2026-12-30T00:27:38.382841+00:00",
     "price_american": {
      "Chicago St Cougars": 954,
      "Northwestern Wildcats": -1673
@@ -752,9 +742,9 @@
      "Chicago St Cougars": 0.091362,
      "Northwestern Wildcats": 0.908638
     },
-    "pinnacle_last_update": "2026-12-30T00:25:22Z",
+    "pinnacle_last_update": "2026-12-30T00:27:27Z",
     "via": "bot_poll",
-    "minutes_before_start": 34.5,
+    "minutes_before_start": 32.4,
     "usable_as_close": false
    },
    {
@@ -763,7 +753,7 @@
     "away": "NC State Wolfpack",
     "home": "Miami Hurricanes",
     "commence_time": "2026-12-30T01:05:00Z",
-    "seen_at": "2026-12-30T00:25:27.847430+00:00",
+    "seen_at": "2026-12-30T00:27:38.382841+00:00",
     "price_american": {
      "Miami Hurricanes": -454,
      "NC State Wolfpack": 357
@@ -772,9 +762,9 @@
      "NC State Wolfpack": 0.210744,
      "Miami Hurricanes": 0.789256
     },
-    "pinnacle_last_update": "2026-12-30T00:25:22Z",
+    "pinnacle_last_update": "2026-12-30T00:27:27Z",
     "via": "bot_poll",
-    "minutes_before_start": 39.5,
+    "minutes_before_start": 37.4,
     "usable_as_close": false
    },
    {
@@ -783,7 +773,7 @@
     "away": "San Jose Sharks",
     "home": "Calgary Flames",
     "commence_time": "2026-12-30T01:10:00Z",
-    "seen_at": "2026-12-30T00:25:56.002635+00:00",
+    "seen_at": "2026-12-30T00:26:48.828780+00:00",
     "price_american": {
      "Calgary Flames": -129,
      "San Jose Sharks": 116
@@ -792,9 +782,9 @@
      "San Jose Sharks": 0.451107,
      "Calgary Flames": 0.548893
     },
-    "pinnacle_last_update": "2026-12-30T00:25:45Z",
+    "pinnacle_last_update": "2026-12-30T00:26:44Z",
     "via": "bot_poll",
-    "minutes_before_start": 44.1,
+    "minutes_before_start": 43.2,
     "usable_as_close": false
    },
    {
@@ -803,7 +793,7 @@
     "away": "Vegas Golden Knights",
     "home": "Chicago Blackhawks",
     "commence_time": "2026-12-30T01:10:00Z",
-    "seen_at": "2026-12-30T00:25:56.002635+00:00",
+    "seen_at": "2026-12-30T00:26:48.828780+00:00",
     "price_american": {
      "Chicago Blackhawks": 142,
      "Vegas Golden Knights": -158
@@ -812,9 +802,9 @@
      "Vegas Golden Knights": 0.597102,
      "Chicago Blackhawks": 0.402898
     },
-    "pinnacle_last_update": "2026-12-30T00:25:45Z",
+    "pinnacle_last_update": "2026-12-30T00:26:44Z",
     "via": "bot_poll",
-    "minutes_before_start": 44.1,
+    "minutes_before_start": 43.2,
     "usable_as_close": false
    },
    {
