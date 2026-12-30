@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "feed_id": "desk_status_feed",
- "generated_at": "2026-12-30T17:58:08.625725Z",
+ "generated_at": "2026-12-30T18:01:12.403708Z",
  "pt_date": "2026-12-30",
  "public_url": "https://raw.githubusercontent.com/wyantkevin-cell/desk-status-feed/main/desk_status_feed.json",
  "read_only": true,
@@ -24,12 +24,12 @@
    "note": "not read: every box venue is laptop-written (venue_writers); its age/stale flag cannot change any venue, signal or invariant field"
   },
   "laptop": {
-   "generated_at": "2026-12-30T17:58:08.625725Z",
+   "generated_at": "2026-12-30T18:01:12.403708Z",
    "age_s": 0.0,
    "stale": false
   },
   "laptop_boxhost": {
-   "generated_at": "2026-12-30T17:59:45.378227Z",
+   "generated_at": "2026-12-30T18:02:13.445191Z",
    "age_s": 0.0,
    "stale": true,
    "via": "stale_desk_boxhost/stale_line/data/desk_status_box_slice.json",
@@ -63,8 +63,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-30T17:56:03.841972Z",
-   "daemon_heartbeat_age_s": 124.8,
+   "last_successful_scan_at": "2026-12-30T18:00:22.379613Z",
+   "daemon_heartbeat_age_s": 50.0,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -88,7 +88,7 @@
     "modes_armed": "[] while PAUSE_ENTRIES exists; modes_armed_file = the MODES_ARMED file, which exits also need"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-30T17:58:08.625725Z"
+    "cash_balance_usd": "2026-12-30T18:01:12.403708Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -105,7 +105,7 @@
    "entries_paused_since": "2026-12-23T09:45:43-08:00",
    "exits": "on",
    "slice_age_s": 0.0,
-   "slice_generated_at": "2026-12-30T17:58:08.625725Z"
+   "slice_generated_at": "2026-12-30T18:01:12.403708Z"
   },
   "polymarket_us": {
    "venue": "polymarket_us",
@@ -139,7 +139,7 @@
    "notes": [
     "venue is laptop-written; the laptop box-venue slice is stale or missing (age_s=0.0), so every dynamic field is null"
    ],
-   "last_slice_generated_at": "2026-12-30T17:59:45.378227Z",
+   "last_slice_generated_at": "2026-12-30T18:02:13.445191Z",
    "slice_age_s": 0.0,
    "writer": "laptop",
    "last_known": {
@@ -181,7 +181,7 @@
    "notes": [
     "venue is laptop-written; the laptop box-venue slice is stale or missing (age_s=0.0), so every dynamic field is null"
    ],
-   "last_slice_generated_at": "2026-12-30T17:59:45.378227Z",
+   "last_slice_generated_at": "2026-12-30T18:02:13.445191Z",
    "slice_age_s": 0.0,
    "writer": "laptop",
    "last_known": {
@@ -219,8 +219,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-30T17:56:03.841972Z",
-   "daemon_heartbeat_age_s": 124.8,
+   "last_successful_scan_at": "2026-12-30T18:00:22.379613Z",
+   "daemon_heartbeat_age_s": 50.0,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -244,7 +244,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-30T17:58:08.625725Z"
+    "cash_balance_usd": "2026-12-30T18:01:12.403708Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -259,7 +259,7 @@
     "swing"
    ],
    "slice_age_s": 0.0,
-   "slice_generated_at": "2026-12-30T17:58:08.625725Z",
+   "slice_generated_at": "2026-12-30T18:01:12.403708Z",
    "counted_in_totals": false
   },
   "gemini": {
@@ -294,7 +294,7 @@
    "notes": [
     "venue is laptop-written; the laptop box-venue slice is stale or missing (age_s=0.0), so every dynamic field is null"
    ],
-   "last_slice_generated_at": "2026-12-30T17:59:45.378227Z",
+   "last_slice_generated_at": "2026-12-30T18:02:13.445191Z",
    "slice_age_s": 0.0,
    "writer": "laptop",
    "last_known": {
@@ -401,7 +401,7 @@
   "laptop": {
    "pause_entries_active": true,
    "pause_entries_note": "new entries and hedge legs blocked (Kevin Dec 21); plain exits stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-   "last_check_at": "2026-12-30T17:57:18.562350+00:00",
+   "last_check_at": "2026-12-30T17:59:59.599427+00:00",
    "last_check_ok": true,
    "checks": {
     "positions:kalshi": "ok",
@@ -14542,19 +14542,16 @@
   }
  },
  "t60_scans": {
-  "as_of": "2026-12-30T17:55:21.879014+00:00",
+  "as_of": "2026-12-30T18:00:22.236039+00:00",
   "paper_only": true,
   "enabled": true,
-  "result": "scanned",
+  "result": "covered_by_vm_scan",
   "why": null,
-  "remaining": 50653,
-  "burn_today": 678,
+  "remaining": null,
+  "burn_today": null,
   "credits_today": 40,
   "scans_today": 20,
-  "due": {
-   "basketball_ncaab": 1,
-   "basketball_ncaaw": 1
-  },
+  "due": null,
   "limits": {
    "min_balance": 15000,
    "max_burn_per_day": 3400
@@ -14641,7 +14638,7 @@
     "away": "Chattanooga Mocs",
     "home": "Western Carolina Catamounts",
     "commence_time": "2026-12-30T18:00:00Z",
-    "seen_at": "2026-12-30T17:57:03.328750+00:00",
+    "seen_at": "2026-12-30T17:59:04.283045+00:00",
     "price_american": {
      "Chattanooga Mocs": 122,
      "Western Carolina Catamounts": -142
@@ -14650,9 +14647,9 @@
      "Chattanooga Mocs": 0.434283,
      "Western Carolina Catamounts": 0.565717
     },
-    "pinnacle_last_update": "2026-12-30T17:56:53Z",
+    "pinnacle_last_update": "2026-12-30T17:59:02Z",
     "via": "bot_poll",
-    "minutes_before_start": 2.9,
+    "minutes_before_start": 0.9,
     "usable_as_close": true
    },
    {
@@ -14661,7 +14658,7 @@
     "away": "Army Knights",
     "home": "Holy Cross Crusaders",
     "commence_time": "2026-12-30T19:00:00Z",
-    "seen_at": "2026-12-30T17:57:03.328750+00:00",
+    "seen_at": "2026-12-30T18:01:07.235541+00:00",
     "price_american": {
      "Army Knights": -117,
      "Holy Cross Crusaders": 100
@@ -14670,9 +14667,9 @@
      "Army Knights": 0.518847,
      "Holy Cross Crusaders": 0.481153
     },
-    "pinnacle_last_update": "2026-12-30T17:56:53Z",
+    "pinnacle_last_update": "2026-12-30T18:00:49Z",
     "via": "bot_poll",
-    "minutes_before_start": 62.9,
+    "minutes_before_start": 58.9,
     "usable_as_close": false
    },
    {
@@ -14681,7 +14678,7 @@
     "away": "Boston Univ. Terriers",
     "home": "Loyola (MD) Greyhounds",
     "commence_time": "2026-12-30T19:00:00Z",
-    "seen_at": "2026-12-30T17:57:03.328750+00:00",
+    "seen_at": "2026-12-30T18:01:07.235541+00:00",
     "price_american": {
      "Boston Univ. Terriers": -551,
      "Loyola (MD) Greyhounds": 421
@@ -14690,9 +14687,9 @@
      "Boston Univ. Terriers": 0.815147,
      "Loyola (MD) Greyhounds": 0.184853
     },
-    "pinnacle_last_update": "2026-12-30T17:56:53Z",
+    "pinnacle_last_update": "2026-12-30T18:00:49Z",
     "via": "bot_poll",
-    "minutes_before_start": 62.9,
+    "minutes_before_start": 58.9,
     "usable_as_close": false
    },
    {
@@ -14701,7 +14698,7 @@
     "away": "Stanford Cardinal",
     "home": "Notre Dame Fighting Irish",
     "commence_time": "2026-12-30T19:00:00Z",
-    "seen_at": "2026-12-30T17:57:03.328750+00:00",
+    "seen_at": "2026-12-30T18:01:07.235541+00:00",
     "price_american": {
      "Notre Dame Fighting Irish": -243,
      "Stanford Cardinal": 203
@@ -14710,9 +14707,9 @@
      "Stanford Cardinal": 0.317802,
      "Notre Dame Fighting Irish": 0.682198
     },
-    "pinnacle_last_update": "2026-12-30T17:56:53Z",
+    "pinnacle_last_update": "2026-12-30T18:00:49Z",
     "via": "bot_poll",
-    "minutes_before_start": 62.9,
+    "minutes_before_start": 58.9,
     "usable_as_close": false
    },
    {
@@ -14721,7 +14718,7 @@
     "away": "Temple Owls",
     "home": "Rice Owls",
     "commence_time": "2026-12-30T19:00:00Z",
-    "seen_at": "2026-12-30T17:57:03.328750+00:00",
+    "seen_at": "2026-12-30T18:01:07.235541+00:00",
     "price_american": {
      "Rice Owls": 109,
      "Temple Owls": -127
@@ -14730,9 +14727,9 @@
      "Temple Owls": 0.539021,
      "Rice Owls": 0.460979
     },
-    "pinnacle_last_update": "2026-12-30T17:56:53Z",
+    "pinnacle_last_update": "2026-12-30T18:00:49Z",
     "via": "bot_poll",
-    "minutes_before_start": 62.9,
+    "minutes_before_start": 58.9,
     "usable_as_close": false
    }
   ]
