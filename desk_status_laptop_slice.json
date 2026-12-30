@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-30T02:31:56.843586Z",
+ "generated_at": "2026-12-30T02:32:56.800158Z",
  "pt_date": "2026-12-29",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -65,8 +65,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-30T02:31:00.897684Z",
-   "daemon_heartbeat_age_s": 55.9,
+   "last_successful_scan_at": "2026-12-30T02:32:45.157885Z",
+   "daemon_heartbeat_age_s": 11.6,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -90,7 +90,7 @@
     "modes_armed": "[] while PAUSE_ENTRIES exists; modes_armed_file = the MODES_ARMED file, which exits also need"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-30T02:31:56.843586Z"
+    "cash_balance_usd": "2026-12-30T02:32:56.800158Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -147,8 +147,8 @@
     }
    ],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-30T02:31:00.897684Z",
-   "daemon_heartbeat_age_s": 55.9,
+   "last_successful_scan_at": "2026-12-30T02:32:45.157885Z",
+   "daemon_heartbeat_age_s": 11.6,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -172,7 +172,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-30T02:31:56.843586Z"
+    "cash_balance_usd": "2026-12-30T02:32:56.800158Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -192,14 +192,14 @@
   "pt_date": "2026-12-29",
   "dedupe": "distinct game-sides (sport|game|market|side|point) per PT day; a game-side counts once under its best outcome; flag_rows/unique_flag_ids are raw (each fair refresh is a new flag id)",
   "pregame": {
-   "flag_rows": 169,
-   "unique_flag_ids": 169,
-   "game_sides": 28,
-   "games": 27,
+   "flag_rows": 174,
+   "unique_flag_ids": 174,
+   "game_sides": 29,
+   "games": 28,
    "game_sides_entered": 0,
    "game_sides_by_best_status": {
     "no_qualifying_ask": 19,
-    "qualified_but_blocked": 9
+    "qualified_but_blocked": 10
    },
    "fair_unverified_rows": 0
   },
@@ -220,7 +220,7 @@
  "invariants": {
   "pause_entries_active": true,
   "pause_entries_note": "new entries and hedge legs blocked (Kevin Dec 21); plain exits stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-  "last_check_at": "2026-12-30T02:30:59.347428+00:00",
+  "last_check_at": "2026-12-30T02:32:43.361618+00:00",
   "last_check_ok": true,
   "checks": {
    "positions:kalshi": "ok",
@@ -298,26 +298,6 @@
   "book": "pinnacle",
   "how_to_use": "skip the paid h2h call only when usable_as_close is true (seen within 10 minutes of the start); otherwise pay as before. fair = de-vigged, multiplicative",
   "games": [
-   {
-    "sport": "basketball_ncaab",
-    "event_id": "869b6bd4addbc48bf1444c216ccffe09",
-    "away": "Columbia Lions",
-    "home": "Albany Great Danes",
-    "commence_time": "2026-12-29T23:32:40Z",
-    "seen_at": "2026-12-29T23:28:25.170805+00:00",
-    "price_american": {
-     "Albany Great Danes": 267,
-     "Columbia Lions": -327
-    },
-    "fair": {
-     "Columbia Lions": 0.737568,
-     "Albany Great Danes": 0.262432
-    },
-    "pinnacle_last_update": "2026-12-29T23:28:24Z",
-    "via": "bot_poll",
-    "minutes_before_start": 4.2,
-    "usable_as_close": true
-   },
    {
     "sport": "basketball_ncaab",
     "event_id": "20771563994268bfbb649e8dd712c370",
@@ -1064,7 +1044,7 @@
     "away": "Brooklyn Nets",
     "home": "Portland Trail Blazers",
     "commence_time": "2026-12-30T03:10:00Z",
-    "seen_at": "2026-12-30T02:30:08.975209+00:00",
+    "seen_at": "2026-12-30T02:32:11.247709+00:00",
     "price_american": {
      "Brooklyn Nets": 302,
      "Portland Trail Blazers": -345
@@ -1073,9 +1053,9 @@
      "Brooklyn Nets": 0.242917,
      "Portland Trail Blazers": 0.757083
     },
-    "pinnacle_last_update": "2026-12-30T02:30:06Z",
+    "pinnacle_last_update": "2026-12-30T02:32:02Z",
     "via": "bot_poll",
-    "minutes_before_start": 39.9,
+    "minutes_before_start": 37.8,
     "usable_as_close": false
    },
    {
@@ -1084,7 +1064,7 @@
     "away": "Philadelphia 76ers",
     "home": "Sacramento Kings",
     "commence_time": "2026-12-30T03:10:00Z",
-    "seen_at": "2026-12-30T02:30:08.975209+00:00",
+    "seen_at": "2026-12-30T02:32:11.247709+00:00",
     "price_american": {
      "Philadelphia 76ers": -445,
      "Sacramento Kings": 352
@@ -1093,9 +1073,9 @@
      "Philadelphia 76ers": 0.78681,
      "Sacramento Kings": 0.21319
     },
-    "pinnacle_last_update": "2026-12-30T02:30:06Z",
+    "pinnacle_last_update": "2026-12-30T02:32:02Z",
     "via": "bot_poll",
-    "minutes_before_start": 39.9,
+    "minutes_before_start": 37.8,
     "usable_as_close": false
    }
   ]
