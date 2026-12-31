@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-31T16:35:56.548483Z",
+ "generated_at": "2026-12-31T16:36:56.910650Z",
  "pt_date": "2026-12-31",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -65,8 +65,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-31T16:35:02.037641Z",
-   "daemon_heartbeat_age_s": 54.5,
+   "last_successful_scan_at": "2026-12-31T16:36:02.104094Z",
+   "daemon_heartbeat_age_s": 54.8,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -90,7 +90,7 @@
     "modes_armed": "[] while PAUSE_ENTRIES exists; modes_armed_file = the MODES_ARMED file, which exits also need"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-31T16:35:56.548483Z"
+    "cash_balance_usd": "2026-12-31T16:36:56.910650Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -125,8 +125,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-31T16:35:02.037641Z",
-   "daemon_heartbeat_age_s": 54.5,
+   "last_successful_scan_at": "2026-12-31T16:36:02.104094Z",
+   "daemon_heartbeat_age_s": 54.8,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -195,27 +195,19 @@
  "invariants": {
   "pause_entries_active": true,
   "pause_entries_note": "new entries and hedge legs blocked (Kevin Dec 21); plain exits stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-  "last_check_at": "2026-12-31T16:35:00.493514+00:00",
+  "last_check_at": "2026-12-31T16:36:00.968972+00:00",
   "last_check_ok": true,
   "checks": {
    "positions:kalshi": "ok",
    "history:kalshi": "ok",
-   "positions:novig": "ok",
-   "history:novig": "ok",
+   "positions:novig": "unreadable",
+   "history:novig": "unreadable",
    "opposite_sides": "ok",
    "stakes": "ok",
    "worst_case": "ok"
   },
   "mismatches": [],
   "last_alerts": [
-   {
-    "at": "2026-12-29T08:06:53.719723+00:00",
-    "event": "elo_alert",
-    "why": "elo_pass_rate:basketball_nba:46%_of_106_sides",
-    "elo_version": "v1",
-    "pt_date": "2026-12-29",
-    "action": "none (alert only)"
-   },
    {
     "at": "2026-12-29T08:06:53.719723+00:00",
     "event": "elo_alert",
@@ -255,6 +247,22 @@
     "elo_version": "v1",
     "pt_date": "2026-12-31",
     "action": "none (alert only)"
+   },
+   {
+    "at": "2026-12-31T16:36:00.968972+00:00",
+    "event": "invariant_unreadable",
+    "unreadable": [
+     {
+      "check": "positions",
+      "error": "RuntimeError",
+      "venue": "novig"
+     },
+     {
+      "check": "history",
+      "error": "RuntimeError",
+      "venue": "novig"
+     }
+    ]
    }
   ]
  },
