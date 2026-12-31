@@ -6,7 +6,7 @@
  "used_by_bots": false,
  "armed": [],
  "orders": "none: this program has no order code and no venue keys",
- "generated_at": "2026-12-31T21:08:09Z",
+ "generated_at": "2026-12-31T21:10:12Z",
  "how_to_read": {
   "basketball": "ppm = points per minute. ppm_recent = last 5 game minutes, ppm_game = whole game, ppm_expected = pregame market total and spread split per team over regulation. recent_edge = who won the last 5 game minutes and by how much per minute.",
   "football": "scrimmage plays only (no kicks, kneels, spikes or wiped-out plays). success = 50% / 70% / 100% of the needed yards on 1st / 2nd / 3rd-4th down. epa = expected points added, our own model fitted on this season's plays. recent = each team's last 10 plays. expected_points = value of the current down and spot for the side with the ball.",
@@ -14,22 +14,22 @@
  },
  "leagues": {
   "nba": {
-   "live_games": 3,
+   "live_games": 4,
    "games_listed": 9,
-   "next_start": "2026-12-31T21:00:00Z",
-   "checked_at": "2026-12-31T21:08:08Z"
+   "next_start": "2026-12-31T23:00:00Z",
+   "checked_at": "2026-12-31T21:10:08Z"
   },
   "mens-college-basketball": {
-   "live_games": 16,
+   "live_games": 14,
    "games_listed": 47,
    "next_start": "2026-12-31T21:00:00Z",
-   "checked_at": "2026-12-31T21:08:08Z"
+   "checked_at": "2026-12-31T21:10:08Z"
   },
   "womens-college-basketball": {
-   "live_games": 20,
+   "live_games": 19,
    "games_listed": 71,
    "next_start": "2026-12-31T22:00:00Z",
-   "checked_at": "2026-12-31T21:07:58Z"
+   "checked_at": "2026-12-31T21:09:58Z"
   },
   "wnba": {
    "live_games": 0,
@@ -47,7 +47,7 @@
    "live_games": 2,
    "games_listed": 47,
    "next_start": "2027-01-01T00:30:00Z",
-   "checked_at": "2026-12-31T21:08:03Z"
+   "checked_at": "2026-12-31T21:10:03Z"
   }
  },
  "epa_model": {
@@ -71,10 +71,56 @@
   }
  },
  "live_count": {
-  "basketball": 39,
+  "basketball": 37,
   "football": 2
  },
  "basketball": [
+  {
+   "league": "womens-college-basketball",
+   "espn_id": "401917774",
+   "teams": {
+    "away": "Santa Clara Broncos",
+    "home": "Denver Pioneers"
+   },
+   "start": "2026-12-31T21:00:00Z",
+   "state": "live",
+   "period": 1,
+   "clock": "4:26",
+   "score": {
+    "away": 2,
+    "home": 17
+   },
+   "pregame_line": null,
+   "minutes_played": 5.57,
+   "window_min": 5.0,
+   "away": {
+    "points": 2,
+    "ppm_game": 0.359,
+    "ppm_recent": 0.4,
+    "points_recent": 2,
+    "ppm_expected": null,
+    "recent_minus_game": 0.041,
+    "recent_minus_expected": null
+   },
+   "home": {
+    "points": 17,
+    "ppm_game": 3.054,
+    "ppm_recent": 3.4,
+    "points_recent": 17,
+    "ppm_expected": null,
+    "recent_minus_game": 0.346,
+    "recent_minus_expected": null
+   },
+   "recent_edge": {
+    "team": "home",
+    "run": [
+     2,
+     17
+    ],
+    "margin_per_min": 3.0
+   },
+   "updated_at": "2026-12-31T21:09:58Z"
+  },
   {
    "league": "mens-college-basketball",
    "espn_id": "401911958",
@@ -123,53 +169,7 @@
     ],
     "margin_per_min": 2.4
    },
-   "updated_at": "2026-12-31T21:08:08Z"
-  },
-  {
-   "league": "mens-college-basketball",
-   "espn_id": "401929398",
-   "teams": {
-    "away": "Park University Gilbert Buccaneers",
-    "home": "Omaha Mavericks"
-   },
-   "start": "2026-12-31T19:00:00Z",
-   "state": "live",
-   "period": 2,
-   "clock": "0:19",
-   "score": {
-    "away": 73,
-    "home": 93
-   },
-   "pregame_line": null,
-   "minutes_played": 39.68,
-   "window_min": 5.0,
-   "away": {
-    "points": 73,
-    "ppm_game": 1.84,
-    "ppm_recent": 2.4,
-    "points_recent": 12,
-    "ppm_expected": null,
-    "recent_minus_game": 0.56,
-    "recent_minus_expected": null
-   },
-   "home": {
-    "points": 93,
-    "ppm_game": 2.344,
-    "ppm_recent": 4.4,
-    "points_recent": 22,
-    "ppm_expected": null,
-    "recent_minus_game": 2.056,
-    "recent_minus_expected": null
-   },
-   "recent_edge": {
-    "team": "home",
-    "run": [
-     12,
-     22
-    ],
-    "margin_per_min": 2.0
-   },
-   "updated_at": "2026-12-31T21:08:08Z"
+   "updated_at": "2026-12-31T21:10:08Z"
   },
   {
    "league": "womens-college-basketball",
@@ -215,53 +215,7 @@
     ],
     "margin_per_min": 1.8
    },
-   "updated_at": "2026-12-31T21:07:58Z"
-  },
-  {
-   "league": "womens-college-basketball",
-   "espn_id": "401914363",
-   "teams": {
-    "away": "Weber State Wildcats",
-    "home": "Northern Arizona Lumberjacks"
-   },
-   "start": "2026-12-31T20:00:00Z",
-   "state": "live",
-   "period": 3,
-   "clock": "7:40",
-   "score": {
-    "away": 50,
-    "home": 41
-   },
-   "pregame_line": null,
-   "minutes_played": 22.33,
-   "window_min": 5.0,
-   "away": {
-    "points": 50,
-    "ppm_game": 2.239,
-    "ppm_recent": 1.6,
-    "points_recent": 8,
-    "ppm_expected": null,
-    "recent_minus_game": -0.639,
-    "recent_minus_expected": null
-   },
-   "home": {
-    "points": 41,
-    "ppm_game": 1.836,
-    "ppm_recent": 3.4,
-    "points_recent": 17,
-    "ppm_expected": null,
-    "recent_minus_game": 1.564,
-    "recent_minus_expected": null
-   },
-   "recent_edge": {
-    "team": "home",
-    "run": [
-     8,
-     17
-    ],
-    "margin_per_min": 1.8
-   },
-   "updated_at": "2026-12-31T21:07:58Z"
+   "updated_at": "2026-12-31T21:09:58Z"
   },
   {
    "league": "nba",
@@ -311,7 +265,53 @@
     ],
     "margin_per_min": 1.8
    },
-   "updated_at": "2026-12-31T21:08:08Z"
+   "updated_at": "2026-12-31T21:10:08Z"
+  },
+  {
+   "league": "womens-college-basketball",
+   "espn_id": "401914363",
+   "teams": {
+    "away": "Weber State Wildcats",
+    "home": "Northern Arizona Lumberjacks"
+   },
+   "start": "2026-12-31T20:00:00Z",
+   "state": "live",
+   "period": 3,
+   "clock": "7:07",
+   "score": {
+    "away": 50,
+    "home": 43
+   },
+   "pregame_line": null,
+   "minutes_played": 22.88,
+   "window_min": 5.0,
+   "away": {
+    "points": 50,
+    "ppm_game": 2.185,
+    "ppm_recent": 1.6,
+    "points_recent": 8,
+    "ppm_expected": null,
+    "recent_minus_game": -0.585,
+    "recent_minus_expected": null
+   },
+   "home": {
+    "points": 43,
+    "ppm_game": 1.879,
+    "ppm_recent": 3.2,
+    "points_recent": 16,
+    "ppm_expected": null,
+    "recent_minus_game": 1.321,
+    "recent_minus_expected": null
+   },
+   "recent_edge": {
+    "team": "home",
+    "run": [
+     8,
+     16
+    ],
+    "margin_per_min": 1.6
+   },
+   "updated_at": "2026-12-31T21:09:58Z"
   },
   {
    "league": "mens-college-basketball",
@@ -361,7 +361,7 @@
     ],
     "margin_per_min": 1.6
    },
-   "updated_at": "2026-12-31T21:08:08Z"
+   "updated_at": "2026-12-31T21:10:08Z"
   },
   {
    "league": "nba",
@@ -411,57 +411,103 @@
     ],
     "margin_per_min": 1.6
    },
-   "updated_at": "2026-12-31T21:08:08Z"
+   "updated_at": "2026-12-31T21:10:08Z"
   },
   {
-   "league": "mens-college-basketball",
-   "espn_id": "401921113",
+   "league": "womens-college-basketball",
+   "espn_id": "401912827",
    "teams": {
-    "away": "North Alabama Lions",
-    "home": "Bellarmine Knights"
+    "away": "Kentucky Wildcats",
+    "home": "Florida Gators"
+   },
+   "start": "2026-12-31T20:00:00Z",
+   "state": "live",
+   "period": 3,
+   "clock": "6:35",
+   "score": {
+    "away": 47,
+    "home": 36
+   },
+   "pregame_line": {
+    "total": 133.5,
+    "home_margin": -20.5,
+    "book": "DraftKings"
+   },
+   "minutes_played": 23.42,
+   "window_min": 5.0,
+   "away": {
+    "points": 47,
+    "ppm_game": 2.007,
+    "ppm_recent": 0.8,
+    "points_recent": 4,
+    "ppm_expected": 1.925,
+    "recent_minus_game": -1.207,
+    "recent_minus_expected": -1.125
+   },
+   "home": {
+    "points": 36,
+    "ppm_game": 1.537,
+    "ppm_recent": 2.0,
+    "points_recent": 10,
+    "ppm_expected": 1.413,
+    "recent_minus_game": 0.463,
+    "recent_minus_expected": 0.587
+   },
+   "recent_edge": {
+    "team": "home",
+    "run": [
+     4,
+     10
+    ],
+    "margin_per_min": 1.2
+   },
+   "updated_at": "2026-12-31T21:09:58Z"
+  },
+  {
+   "league": "womens-college-basketball",
+   "espn_id": "401920175",
+   "teams": {
+    "away": "Stephen F. Austin Ladyjacks",
+    "home": "McNeese Cowgirls"
    },
    "start": "2026-12-31T19:00:00Z",
    "state": "live",
-   "period": 2,
-   "clock": "0:23",
+   "period": 4,
+   "clock": "0:00",
    "score": {
-    "away": 71,
-    "home": 63
+    "away": 81,
+    "home": 80
    },
-   "pregame_line": {
-    "total": 144.5,
-    "home_margin": 4.5,
-    "book": "Draft Kings"
-   },
-   "minutes_played": 39.62,
+   "pregame_line": null,
+   "minutes_played": 40.0,
    "window_min": 5.0,
    "away": {
-    "points": 71,
-    "ppm_game": 1.792,
-    "ppm_recent": 2.4,
-    "points_recent": 12,
-    "ppm_expected": 1.75,
-    "recent_minus_game": 0.608,
-    "recent_minus_expected": 0.65
+    "points": 81,
+    "ppm_game": 2.025,
+    "ppm_recent": 2.6,
+    "points_recent": 13,
+    "ppm_expected": null,
+    "recent_minus_game": 0.575,
+    "recent_minus_expected": null
    },
    "home": {
-    "points": 63,
-    "ppm_game": 1.59,
-    "ppm_recent": 1.4,
-    "points_recent": 7,
-    "ppm_expected": 1.863,
-    "recent_minus_game": -0.19,
-    "recent_minus_expected": -0.463
+    "points": 80,
+    "ppm_game": 2.0,
+    "ppm_recent": 1.6,
+    "points_recent": 8,
+    "ppm_expected": null,
+    "recent_minus_game": -0.4,
+    "recent_minus_expected": null
    },
    "recent_edge": {
     "team": "away",
     "run": [
-     12,
-     7
+     13,
+     8
     ],
     "margin_per_min": 1.0
    },
-   "updated_at": "2026-12-31T21:08:08Z"
+   "updated_at": "2026-12-31T21:09:58Z"
   },
   {
    "league": "womens-college-basketball",
@@ -473,41 +519,41 @@
    "start": "2026-12-31T19:00:00Z",
    "state": "live",
    "period": 4,
-   "clock": "3:59",
+   "clock": "3:05",
    "score": {
-    "away": 54,
-    "home": 56
+    "away": 56,
+    "home": 57
    },
    "pregame_line": null,
-   "minutes_played": 36.02,
+   "minutes_played": 36.92,
    "window_min": 5.0,
    "away": {
-    "points": 54,
-    "ppm_game": 1.499,
+    "points": 56,
+    "ppm_game": 1.517,
     "ppm_recent": 1.2,
     "points_recent": 6,
     "ppm_expected": null,
-    "recent_minus_game": -0.299,
+    "recent_minus_game": -0.317,
     "recent_minus_expected": null
    },
    "home": {
-    "points": 56,
-    "ppm_game": 1.555,
-    "ppm_recent": 2.2,
-    "points_recent": 11,
+    "points": 57,
+    "ppm_game": 1.544,
+    "ppm_recent": 2.0,
+    "points_recent": 10,
     "ppm_expected": null,
-    "recent_minus_game": 0.645,
+    "recent_minus_game": 0.456,
     "recent_minus_expected": null
    },
    "recent_edge": {
     "team": "home",
     "run": [
      6,
-     11
+     10
     ],
-    "margin_per_min": 1.0
+    "margin_per_min": 0.8
    },
-   "updated_at": "2026-12-31T21:07:58Z"
+   "updated_at": "2026-12-31T21:09:58Z"
   },
   {
    "league": "womens-college-basketball",
@@ -553,199 +599,57 @@
     ],
     "margin_per_min": 0.8
    },
-   "updated_at": "2026-12-31T21:07:58Z"
-  },
-  {
-   "league": "womens-college-basketball",
-   "espn_id": "401920175",
-   "teams": {
-    "away": "Stephen F. Austin Ladyjacks",
-    "home": "McNeese Cowgirls"
-   },
-   "start": "2026-12-31T19:00:00Z",
-   "state": "live",
-   "period": 4,
-   "clock": "0:00",
-   "score": {
-    "away": 79,
-    "home": 80
-   },
-   "pregame_line": null,
-   "minutes_played": 40.0,
-   "window_min": 5.0,
-   "away": {
-    "points": 79,
-    "ppm_game": 1.975,
-    "ppm_recent": 2.2,
-    "points_recent": 11,
-    "ppm_expected": null,
-    "recent_minus_game": 0.225,
-    "recent_minus_expected": null
-   },
-   "home": {
-    "points": 80,
-    "ppm_game": 2.0,
-    "ppm_recent": 1.6,
-    "points_recent": 8,
-    "ppm_expected": null,
-    "recent_minus_game": -0.4,
-    "recent_minus_expected": null
-   },
-   "recent_edge": {
-    "team": "away",
-    "run": [
-     11,
-     8
-    ],
-    "margin_per_min": 0.6
-   },
-   "updated_at": "2026-12-31T21:07:58Z"
-  },
-  {
-   "league": "womens-college-basketball",
-   "espn_id": "401918443",
-   "teams": {
-    "away": "Tarleton State Texans",
-    "home": "Jacksonville Dolphins"
-   },
-   "start": "2026-12-31T19:00:00Z",
-   "state": "live",
-   "period": 4,
-   "clock": "0:00",
-   "score": {
-    "away": 63,
-    "home": 74
-   },
-   "pregame_line": null,
-   "minutes_played": 40.0,
-   "window_min": 5.0,
-   "away": {
-    "points": 63,
-    "ppm_game": 1.575,
-    "ppm_recent": 2.2,
-    "points_recent": 11,
-    "ppm_expected": null,
-    "recent_minus_game": 0.625,
-    "recent_minus_expected": null
-   },
-   "home": {
-    "points": 74,
-    "ppm_game": 1.85,
-    "ppm_recent": 2.8,
-    "points_recent": 14,
-    "ppm_expected": null,
-    "recent_minus_game": 0.95,
-    "recent_minus_expected": null
-   },
-   "recent_edge": {
-    "team": "home",
-    "run": [
-     11,
-     14
-    ],
-    "margin_per_min": 0.6
-   },
-   "updated_at": "2026-12-31T21:07:58Z"
-  },
-  {
-   "league": "womens-college-basketball",
-   "espn_id": "401912828",
-   "teams": {
-    "away": "Texas Longhorns",
-    "home": "Georgia Lady Bulldogs"
-   },
-   "start": "2026-12-31T19:00:00Z",
-   "state": "live",
-   "period": 4,
-   "clock": "3:14",
-   "score": {
-    "away": 63,
-    "home": 45
-   },
-   "pregame_line": {
-    "total": 129.5,
-    "home_margin": -20.5,
-    "book": "DraftKings"
-   },
-   "minutes_played": 36.77,
-   "window_min": 5.0,
-   "away": {
-    "points": 63,
-    "ppm_game": 1.714,
-    "ppm_recent": 2.2,
-    "points_recent": 11,
-    "ppm_expected": 1.875,
-    "recent_minus_game": 0.486,
-    "recent_minus_expected": 0.325
-   },
-   "home": {
-    "points": 45,
-    "ppm_game": 1.224,
-    "ppm_recent": 1.6,
-    "points_recent": 8,
-    "ppm_expected": 1.363,
-    "recent_minus_game": 0.376,
-    "recent_minus_expected": 0.238
-   },
-   "recent_edge": {
-    "team": "away",
-    "run": [
-     11,
-     8
-    ],
-    "margin_per_min": 0.6
-   },
-   "updated_at": "2026-12-31T21:07:58Z"
+   "updated_at": "2026-12-31T21:09:58Z"
   },
   {
    "league": "mens-college-basketball",
-   "espn_id": "401911961",
+   "espn_id": "401905606",
    "teams": {
-    "away": "Arkansas State Red Wolves",
-    "home": "James Madison Dukes"
+    "away": "Missouri State Bears",
+    "home": "Sam Houston Bearkats"
    },
-   "start": "2026-12-31T19:00:00Z",
+   "start": "2026-12-31T20:30:00Z",
    "state": "live",
-   "period": 2,
-   "clock": "2:08",
+   "period": 1,
+   "clock": "1:25",
    "score": {
-    "away": 82,
-    "home": 86
+    "away": 32,
+    "home": 34
    },
    "pregame_line": {
-    "total": 164.5,
-    "home_margin": 2.5,
+    "total": 145.5,
+    "home_margin": 13.5,
     "book": "Draft Kings"
    },
-   "minutes_played": 37.87,
+   "minutes_played": 18.9,
    "window_min": 5.0,
    "away": {
-    "points": 82,
-    "ppm_game": 2.165,
-    "ppm_recent": 1.6,
-    "points_recent": 8,
-    "ppm_expected": 2.025,
-    "recent_minus_game": -0.565,
-    "recent_minus_expected": -0.425
+    "points": 32,
+    "ppm_game": 1.693,
+    "ppm_recent": 1.8,
+    "points_recent": 9,
+    "ppm_expected": 1.65,
+    "recent_minus_game": 0.107,
+    "recent_minus_expected": 0.15
    },
    "home": {
-    "points": 86,
-    "ppm_game": 2.271,
-    "ppm_recent": 2.0,
-    "points_recent": 10,
-    "ppm_expected": 2.087,
-    "recent_minus_game": -0.271,
-    "recent_minus_expected": -0.087
+    "points": 34,
+    "ppm_game": 1.799,
+    "ppm_recent": 2.6,
+    "points_recent": 13,
+    "ppm_expected": 1.988,
+    "recent_minus_game": 0.801,
+    "recent_minus_expected": 0.613
    },
    "recent_edge": {
     "team": "home",
     "run": [
-     8,
-     10
+     9,
+     13
     ],
-    "margin_per_min": 0.4
+    "margin_per_min": 0.8
    },
-   "updated_at": "2026-12-31T21:08:08Z"
+   "updated_at": "2026-12-31T21:10:08Z"
   },
   {
    "league": "mens-college-basketball",
@@ -757,45 +661,191 @@
    "start": "2026-12-31T19:00:00Z",
    "state": "live",
    "period": 2,
-   "clock": "0:33",
+   "clock": "0:17",
    "score": {
     "away": 74,
-    "home": 80
+    "home": 81
    },
    "pregame_line": {
     "total": 152.5,
     "home_margin": 6.5,
     "book": "Draft Kings"
    },
-   "minutes_played": 39.45,
+   "minutes_played": 39.72,
    "window_min": 5.0,
    "away": {
     "points": 74,
-    "ppm_game": 1.876,
+    "ppm_game": 1.863,
     "ppm_recent": 1.4,
     "points_recent": 7,
     "ppm_expected": 1.825,
-    "recent_minus_game": -0.476,
+    "recent_minus_game": -0.463,
     "recent_minus_expected": -0.425
    },
    "home": {
-    "points": 80,
-    "ppm_game": 2.028,
-    "ppm_recent": 1.8,
-    "points_recent": 9,
+    "points": 81,
+    "ppm_game": 2.039,
+    "ppm_recent": 2.0,
+    "points_recent": 10,
     "ppm_expected": 1.988,
-    "recent_minus_game": -0.228,
-    "recent_minus_expected": -0.188
+    "recent_minus_game": -0.039,
+    "recent_minus_expected": 0.012
    },
    "recent_edge": {
     "team": "home",
     "run": [
      7,
-     9
+     10
+    ],
+    "margin_per_min": 0.6
+   },
+   "updated_at": "2026-12-31T21:10:08Z"
+  },
+  {
+   "league": "womens-college-basketball",
+   "espn_id": "401914341",
+   "teams": {
+    "away": "Montana Lady Griz",
+    "home": "Northern Colorado Bears"
+   },
+   "start": "2026-12-31T21:00:00Z",
+   "state": "live",
+   "period": 1,
+   "clock": "4:22",
+   "score": {
+    "away": 5,
+    "home": 11
+   },
+   "pregame_line": null,
+   "minutes_played": 5.63,
+   "window_min": 5.0,
+   "away": {
+    "points": 5,
+    "ppm_game": 0.888,
+    "ppm_recent": 1.0,
+    "points_recent": 5,
+    "ppm_expected": null,
+    "recent_minus_game": 0.112,
+    "recent_minus_expected": null
+   },
+   "home": {
+    "points": 11,
+    "ppm_game": 1.953,
+    "ppm_recent": 1.6,
+    "points_recent": 8,
+    "ppm_expected": null,
+    "recent_minus_game": -0.353,
+    "recent_minus_expected": null
+   },
+   "recent_edge": {
+    "team": "home",
+    "run": [
+     5,
+     8
+    ],
+    "margin_per_min": 0.6
+   },
+   "updated_at": "2026-12-31T21:09:58Z"
+  },
+  {
+   "league": "mens-college-basketball",
+   "espn_id": "401917390",
+   "teams": {
+    "away": "Cal State Bakersfield Roadrunners",
+    "home": "Utah Valley Wolverines"
+   },
+   "start": "2026-12-31T21:00:00Z",
+   "state": "live",
+   "period": 1,
+   "clock": "14:25",
+   "score": {
+    "away": 13,
+    "home": 8
+   },
+   "pregame_line": {
+    "total": 150.5,
+    "home_margin": 6.5,
+    "book": "Draft Kings"
+   },
+   "minutes_played": 5.58,
+   "window_min": 5.0,
+   "away": {
+    "points": 13,
+    "ppm_game": 2.328,
+    "ppm_recent": 2.2,
+    "points_recent": 11,
+    "ppm_expected": 1.8,
+    "recent_minus_game": -0.128,
+    "recent_minus_expected": 0.4
+   },
+   "home": {
+    "points": 8,
+    "ppm_game": 1.433,
+    "ppm_recent": 1.6,
+    "points_recent": 8,
+    "ppm_expected": 1.962,
+    "recent_minus_game": 0.167,
+    "recent_minus_expected": -0.362
+   },
+   "recent_edge": {
+    "team": "away",
+    "run": [
+     11,
+     8
+    ],
+    "margin_per_min": 0.6
+   },
+   "updated_at": "2026-12-31T21:10:08Z"
+  },
+  {
+   "league": "mens-college-basketball",
+   "espn_id": "401911961",
+   "teams": {
+    "away": "Arkansas State Red Wolves",
+    "home": "James Madison Dukes"
+   },
+   "start": "2026-12-31T19:00:00Z",
+   "state": "live",
+   "period": 2,
+   "clock": "1:47",
+   "score": {
+    "away": 82,
+    "home": 88
+   },
+   "pregame_line": {
+    "total": 164.5,
+    "home_margin": 2.5,
+    "book": "Draft Kings"
+   },
+   "minutes_played": 38.22,
+   "window_min": 5.0,
+   "away": {
+    "points": 82,
+    "ppm_game": 2.146,
+    "ppm_recent": 1.6,
+    "points_recent": 8,
+    "ppm_expected": 2.025,
+    "recent_minus_game": -0.546,
+    "recent_minus_expected": -0.425
+   },
+   "home": {
+    "points": 88,
+    "ppm_game": 2.303,
+    "ppm_recent": 2.0,
+    "points_recent": 10,
+    "ppm_expected": 2.087,
+    "recent_minus_game": -0.303,
+    "recent_minus_expected": -0.087
+   },
+   "recent_edge": {
+    "team": "home",
+    "run": [
+     8,
+     10
     ],
     "margin_per_min": 0.4
    },
-   "updated_at": "2026-12-31T21:08:08Z"
+   "updated_at": "2026-12-31T21:10:08Z"
   },
   {
    "league": "womens-college-basketball",
@@ -845,7 +895,57 @@
     ],
     "margin_per_min": 0.4
    },
-   "updated_at": "2026-12-31T21:07:58Z"
+   "updated_at": "2026-12-31T21:09:58Z"
+  },
+  {
+   "league": "mens-college-basketball",
+   "espn_id": "401917911",
+   "teams": {
+    "away": "West Georgia Wolves",
+    "home": "Lipscomb Bisons"
+   },
+   "start": "2026-12-31T20:00:00Z",
+   "state": "live",
+   "period": 2,
+   "clock": "19:25",
+   "score": {
+    "away": 36,
+    "home": 41
+   },
+   "pregame_line": {
+    "total": 163.5,
+    "home_margin": 5.5,
+    "book": "Draft Kings"
+   },
+   "minutes_played": 20.58,
+   "window_min": 5.0,
+   "away": {
+    "points": 36,
+    "ppm_game": 1.749,
+    "ppm_recent": 1.4,
+    "points_recent": 7,
+    "ppm_expected": 1.975,
+    "recent_minus_game": -0.349,
+    "recent_minus_expected": -0.575
+   },
+   "home": {
+    "points": 41,
+    "ppm_game": 1.992,
+    "ppm_recent": 1.0,
+    "points_recent": 5,
+    "ppm_expected": 2.112,
+    "recent_minus_game": -0.992,
+    "recent_minus_expected": -1.112
+   },
+   "recent_edge": {
+    "team": "away",
+    "run": [
+     7,
+     5
+    ],
+    "margin_per_min": 0.4
+   },
+   "updated_at": "2026-12-31T21:10:08Z"
   },
   {
    "league": "nba",
@@ -895,7 +995,57 @@
     ],
     "margin_per_min": 0.4
    },
-   "updated_at": "2026-12-31T21:08:08Z"
+   "updated_at": "2026-12-31T21:10:08Z"
+  },
+  {
+   "league": "womens-college-basketball",
+   "espn_id": "401912828",
+   "teams": {
+    "away": "Texas Longhorns",
+    "home": "Georgia Lady Bulldogs"
+   },
+   "start": "2026-12-31T19:00:00Z",
+   "state": "live",
+   "period": 4,
+   "clock": "1:39",
+   "score": {
+    "away": 65,
+    "home": 47
+   },
+   "pregame_line": {
+    "total": 129.5,
+    "home_margin": -20.5,
+    "book": "DraftKings"
+   },
+   "minutes_played": 38.35,
+   "window_min": 5.0,
+   "away": {
+    "points": 65,
+    "ppm_game": 1.695,
+    "ppm_recent": 1.8,
+    "points_recent": 9,
+    "ppm_expected": 1.875,
+    "recent_minus_game": 0.105,
+    "recent_minus_expected": -0.075
+   },
+   "home": {
+    "points": 47,
+    "ppm_game": 1.226,
+    "ppm_recent": 1.6,
+    "points_recent": 8,
+    "ppm_expected": 1.363,
+    "recent_minus_game": 0.374,
+    "recent_minus_expected": 0.238
+   },
+   "recent_edge": {
+    "team": "away",
+    "run": [
+     9,
+     8
+    ],
+    "margin_per_min": 0.2
+   },
+   "updated_at": "2026-12-31T21:09:58Z"
   },
   {
    "league": "womens-college-basketball",
@@ -907,145 +1057,45 @@
    "start": "2026-12-31T19:00:00Z",
    "state": "live",
    "period": 5,
-   "clock": "2:22",
+   "clock": "2:16",
    "score": {
-    "away": 70,
-    "home": 74
+    "away": 71,
+    "home": 75
    },
    "pregame_line": {
     "total": 135.5,
     "home_margin": -2.5,
     "book": "DraftKings"
    },
-   "minutes_played": 42.63,
+   "minutes_played": 42.73,
    "window_min": 5.0,
    "away": {
-    "points": 70,
-    "ppm_game": 1.642,
-    "ppm_recent": 2.8,
-    "points_recent": 14,
+    "points": 71,
+    "ppm_game": 1.661,
+    "ppm_recent": 3.0,
+    "points_recent": 15,
     "ppm_expected": 1.725,
-    "recent_minus_game": 1.158,
-    "recent_minus_expected": 1.075
+    "recent_minus_game": 1.339,
+    "recent_minus_expected": 1.275
    },
    "home": {
-    "points": 74,
-    "ppm_game": 1.736,
-    "ppm_recent": 2.6,
-    "points_recent": 13,
+    "points": 75,
+    "ppm_game": 1.755,
+    "ppm_recent": 2.8,
+    "points_recent": 14,
     "ppm_expected": 1.663,
-    "recent_minus_game": 0.864,
-    "recent_minus_expected": 0.938
+    "recent_minus_game": 1.045,
+    "recent_minus_expected": 1.137
    },
    "recent_edge": {
     "team": "away",
     "run": [
-     14,
-     13
+     15,
+     14
     ],
     "margin_per_min": 0.2
    },
-   "updated_at": "2026-12-31T21:07:58Z"
-  },
-  {
-   "league": "mens-college-basketball",
-   "espn_id": "401917911",
-   "teams": {
-    "away": "West Georgia Wolves",
-    "home": "Lipscomb Bisons"
-   },
-   "start": "2026-12-31T20:00:00Z",
-   "state": "live",
-   "period": 1,
-   "clock": "0:00",
-   "score": {
-    "away": 36,
-    "home": 41
-   },
-   "pregame_line": {
-    "total": 163.5,
-    "home_margin": 5.5,
-    "book": "Draft Kings"
-   },
-   "minutes_played": 20.0,
-   "window_min": 5.0,
-   "away": {
-    "points": 36,
-    "ppm_game": 1.8,
-    "ppm_recent": 1.8,
-    "points_recent": 9,
-    "ppm_expected": 1.975,
-    "recent_minus_game": 0.0,
-    "recent_minus_expected": -0.175
-   },
-   "home": {
-    "points": 41,
-    "ppm_game": 2.05,
-    "ppm_recent": 2.0,
-    "points_recent": 10,
-    "ppm_expected": 2.112,
-    "recent_minus_game": -0.05,
-    "recent_minus_expected": -0.112
-   },
-   "recent_edge": {
-    "team": "home",
-    "run": [
-     9,
-     10
-    ],
-    "margin_per_min": 0.2
-   },
-   "updated_at": "2026-12-31T21:08:08Z"
-  },
-  {
-   "league": "womens-college-basketball",
-   "espn_id": "401912827",
-   "teams": {
-    "away": "Kentucky Wildcats",
-    "home": "Florida Gators"
-   },
-   "start": "2026-12-31T20:00:00Z",
-   "state": "live",
-   "period": 3,
-   "clock": "7:32",
-   "score": {
-    "away": 47,
-    "home": 33
-   },
-   "pregame_line": {
-    "total": 133.5,
-    "home_margin": -20.5,
-    "book": "DraftKings"
-   },
-   "minutes_played": 22.47,
-   "window_min": 5.0,
-   "away": {
-    "points": 47,
-    "ppm_game": 2.092,
-    "ppm_recent": 1.4,
-    "points_recent": 7,
-    "ppm_expected": 1.925,
-    "recent_minus_game": -0.692,
-    "recent_minus_expected": -0.525
-   },
-   "home": {
-    "points": 33,
-    "ppm_game": 1.469,
-    "ppm_recent": 1.4,
-    "points_recent": 7,
-    "ppm_expected": 1.413,
-    "recent_minus_game": -0.069,
-    "recent_minus_expected": -0.013
-   },
-   "recent_edge": {
-    "team": null,
-    "run": [
-     7,
-     7
-    ],
-    "margin_per_min": 0.0
-   },
-   "updated_at": "2026-12-31T21:07:58Z"
+   "updated_at": "2026-12-31T21:09:58Z"
   },
   {
    "league": "mens-college-basketball",
@@ -1095,96 +1145,7 @@
     ],
     "margin_per_min": 0.0
    },
-   "updated_at": "2026-12-31T21:08:08Z"
-  },
-  {
-   "league": "mens-college-basketball",
-   "espn_id": "401905606",
-   "teams": {
-    "away": "Missouri State Bears",
-    "home": "Sam Houston Bearkats"
-   },
-   "start": "2026-12-31T20:30:00Z",
-   "state": "live",
-   "period": 1,
-   "clock": "2:45",
-   "score": {
-    "away": 29,
-    "home": 29
-   },
-   "pregame_line": {
-    "total": 145.5,
-    "home_margin": 13.5,
-    "book": "Draft Kings"
-   },
-   "minutes_played": 17.25,
-   "window_min": 5.0,
-   "away": {
-    "points": 29,
-    "ppm_game": 1.681,
-    "ppm_recent": 1.6,
-    "points_recent": 8,
-    "ppm_expected": 1.65,
-    "recent_minus_game": -0.081,
-    "recent_minus_expected": -0.05
-   },
-   "home": {
-    "points": 29,
-    "ppm_game": 1.681,
-    "ppm_recent": 1.6,
-    "points_recent": 8,
-    "ppm_expected": 1.988,
-    "recent_minus_game": -0.081,
-    "recent_minus_expected": -0.387
-   },
-   "recent_edge": {
-    "team": null,
-    "run": [
-     8,
-     8
-    ],
-    "margin_per_min": 0.0
-   },
-   "updated_at": "2026-12-31T21:08:08Z"
-  },
-  {
-   "league": "womens-college-basketball",
-   "espn_id": "401914341",
-   "teams": {
-    "away": "Montana Lady Griz",
-    "home": "Northern Colorado Bears"
-   },
-   "start": "2026-12-31T21:00:00Z",
-   "state": "live",
-   "period": 1,
-   "clock": "5:55",
-   "score": {
-    "away": 5,
-    "home": 11
-   },
-   "pregame_line": null,
-   "minutes_played": 4.08,
-   "window_min": 5.0,
-   "away": {
-    "points": 5,
-    "ppm_game": 1.224,
-    "ppm_recent": null,
-    "points_recent": null,
-    "ppm_expected": null,
-    "recent_minus_game": null,
-    "recent_minus_expected": null
-   },
-   "home": {
-    "points": 11,
-    "ppm_game": 2.694,
-    "ppm_recent": null,
-    "points_recent": null,
-    "ppm_expected": null,
-    "recent_minus_game": null,
-    "recent_minus_expected": null
-   },
-   "recent_edge": null,
-   "updated_at": "2026-12-31T21:07:58Z"
+   "updated_at": "2026-12-31T21:10:08Z"
   },
   {
    "league": "mens-college-basketball",
@@ -1196,21 +1157,21 @@
    "start": "2026-12-31T21:00:00Z",
    "state": "live",
    "period": 1,
-   "clock": "16:50",
+   "clock": "15:24",
    "score": {
-    "away": 5,
-    "home": 3
+    "away": 9,
+    "home": 5
    },
    "pregame_line": {
     "total": 168.5,
     "home_margin": -2.5,
     "book": "Draft Kings"
    },
-   "minutes_played": 3.17,
+   "minutes_played": 4.6,
    "window_min": 5.0,
    "away": {
-    "points": 5,
-    "ppm_game": 1.579,
+    "points": 9,
+    "ppm_game": 1.957,
     "ppm_recent": null,
     "points_recent": null,
     "ppm_expected": 2.138,
@@ -1218,8 +1179,8 @@
     "recent_minus_expected": null
    },
    "home": {
-    "points": 3,
-    "ppm_game": 0.947,
+    "points": 5,
+    "ppm_game": 1.087,
     "ppm_recent": null,
     "points_recent": null,
     "ppm_expected": 2.075,
@@ -1227,50 +1188,7 @@
     "recent_minus_expected": null
    },
    "recent_edge": null,
-   "updated_at": "2026-12-31T21:08:08Z"
-  },
-  {
-   "league": "mens-college-basketball",
-   "espn_id": "401917390",
-   "teams": {
-    "away": "Cal State Bakersfield Roadrunners",
-    "home": "Utah Valley Wolverines"
-   },
-   "start": "2026-12-31T21:00:00Z",
-   "state": "live",
-   "period": 1,
-   "clock": "16:49",
-   "score": {
-    "away": 8,
-    "home": 4
-   },
-   "pregame_line": {
-    "total": 150.5,
-    "home_margin": 6.5,
-    "book": "Draft Kings"
-   },
-   "minutes_played": 3.18,
-   "window_min": 5.0,
-   "away": {
-    "points": 8,
-    "ppm_game": 2.513,
-    "ppm_recent": null,
-    "points_recent": null,
-    "ppm_expected": 1.8,
-    "recent_minus_game": null,
-    "recent_minus_expected": null
-   },
-   "home": {
-    "points": 4,
-    "ppm_game": 1.257,
-    "ppm_recent": null,
-    "points_recent": null,
-    "ppm_expected": 1.962,
-    "recent_minus_game": null,
-    "recent_minus_expected": null
-   },
-   "recent_edge": null,
-   "updated_at": "2026-12-31T21:08:08Z"
+   "updated_at": "2026-12-31T21:10:08Z"
   },
   {
    "league": "mens-college-basketball",
@@ -1313,46 +1231,7 @@
     "recent_minus_expected": null
    },
    "recent_edge": null,
-   "updated_at": "2026-12-31T21:08:08Z"
-  },
-  {
-   "league": "womens-college-basketball",
-   "espn_id": "401917774",
-   "teams": {
-    "away": "Santa Clara Broncos",
-    "home": "Denver Pioneers"
-   },
-   "start": "2026-12-31T21:00:00Z",
-   "state": "live",
-   "period": 1,
-   "clock": "5:35",
-   "score": {
-    "away": 2,
-    "home": 9
-   },
-   "pregame_line": null,
-   "minutes_played": 4.42,
-   "window_min": 5.0,
-   "away": {
-    "points": 2,
-    "ppm_game": 0.453,
-    "ppm_recent": null,
-    "points_recent": null,
-    "ppm_expected": null,
-    "recent_minus_game": null,
-    "recent_minus_expected": null
-   },
-   "home": {
-    "points": 9,
-    "ppm_game": 2.038,
-    "ppm_recent": null,
-    "points_recent": null,
-    "ppm_expected": null,
-    "recent_minus_game": null,
-    "recent_minus_expected": null
-   },
-   "recent_edge": null,
-   "updated_at": "2026-12-31T21:07:58Z"
+   "updated_at": "2026-12-31T21:10:08Z"
   },
   {
    "league": "womens-college-basketball",
@@ -1364,17 +1243,17 @@
    "start": "2026-12-31T21:00:00Z",
    "state": "live",
    "period": 1,
-   "clock": "7:30",
+   "clock": "6:00",
    "score": {
-    "away": 5,
+    "away": 9,
     "home": 1
    },
    "pregame_line": null,
-   "minutes_played": 2.5,
+   "minutes_played": 4.0,
    "window_min": 5.0,
    "away": {
-    "points": 5,
-    "ppm_game": 2.0,
+    "points": 9,
+    "ppm_game": 2.25,
     "ppm_recent": null,
     "points_recent": null,
     "ppm_expected": null,
@@ -1383,7 +1262,7 @@
    },
    "home": {
     "points": 1,
-    "ppm_game": 0.4,
+    "ppm_game": 0.25,
     "ppm_recent": null,
     "points_recent": null,
     "ppm_expected": null,
@@ -1391,7 +1270,7 @@
     "recent_minus_expected": null
    },
    "recent_edge": null,
-   "updated_at": "2026-12-31T21:07:58Z"
+   "updated_at": "2026-12-31T21:09:58Z"
   },
   {
    "league": "womens-college-basketball",
@@ -1403,9 +1282,9 @@
    "start": "2026-12-31T21:00:00Z",
    "state": "live",
    "period": 1,
-   "clock": "8:31",
+   "clock": "8:15",
    "score": {
-    "away": 2,
+    "away": 5,
     "home": 2
    },
    "pregame_line": {
@@ -1413,11 +1292,11 @@
     "home_margin": -8.5,
     "book": "DraftKings"
    },
-   "minutes_played": 1.48,
+   "minutes_played": 1.75,
    "window_min": 5.0,
    "away": {
-    "points": 2,
-    "ppm_game": 1.348,
+    "points": 5,
+    "ppm_game": 2.857,
     "ppm_recent": null,
     "points_recent": null,
     "ppm_expected": 2.087,
@@ -1426,7 +1305,7 @@
    },
    "home": {
     "points": 2,
-    "ppm_game": 1.348,
+    "ppm_game": 1.143,
     "ppm_recent": null,
     "points_recent": null,
     "ppm_expected": 1.875,
@@ -1434,7 +1313,7 @@
     "recent_minus_expected": null
    },
    "recent_edge": null,
-   "updated_at": "2026-12-31T21:07:58Z"
+   "updated_at": "2026-12-31T21:09:58Z"
   },
   {
    "league": "womens-college-basketball",
@@ -1446,17 +1325,17 @@
    "start": "2026-12-31T21:00:00Z",
    "state": "live",
    "period": 1,
-   "clock": "6:47",
+   "clock": "5:14",
    "score": {
-    "away": 4,
+    "away": 8,
     "home": 7
    },
    "pregame_line": null,
-   "minutes_played": 3.22,
+   "minutes_played": 4.77,
    "window_min": 5.0,
    "away": {
-    "points": 4,
-    "ppm_game": 1.244,
+    "points": 8,
+    "ppm_game": 1.678,
     "ppm_recent": null,
     "points_recent": null,
     "ppm_expected": null,
@@ -1465,7 +1344,7 @@
    },
    "home": {
     "points": 7,
-    "ppm_game": 2.176,
+    "ppm_game": 1.469,
     "ppm_recent": null,
     "points_recent": null,
     "ppm_expected": null,
@@ -1473,7 +1352,7 @@
     "recent_minus_expected": null
    },
    "recent_edge": null,
-   "updated_at": "2026-12-31T21:07:58Z"
+   "updated_at": "2026-12-31T21:09:58Z"
   },
   {
    "league": "mens-college-basketball",
@@ -1485,9 +1364,9 @@
    "start": "2026-12-31T21:00:00Z",
    "state": "live",
    "period": 1,
-   "clock": "16:30",
+   "clock": "15:35",
    "score": {
-    "away": 5,
+    "away": 8,
     "home": 10
    },
    "pregame_line": {
@@ -1495,11 +1374,11 @@
     "home_margin": -4.5,
     "book": "Draft Kings"
    },
-   "minutes_played": 3.5,
+   "minutes_played": 4.42,
    "window_min": 5.0,
    "away": {
-    "points": 5,
-    "ppm_game": 1.429,
+    "points": 8,
+    "ppm_game": 1.811,
     "ppm_recent": null,
     "points_recent": null,
     "ppm_expected": 1.988,
@@ -1508,7 +1387,7 @@
    },
    "home": {
     "points": 10,
-    "ppm_game": 2.857,
+    "ppm_game": 2.264,
     "ppm_recent": null,
     "points_recent": null,
     "ppm_expected": 1.875,
@@ -1516,7 +1395,7 @@
     "recent_minus_expected": null
    },
    "recent_edge": null,
-   "updated_at": "2026-12-31T21:08:08Z"
+   "updated_at": "2026-12-31T21:10:08Z"
   },
   {
    "league": "mens-college-basketball",
@@ -1528,21 +1407,21 @@
    "start": "2026-12-31T21:00:00Z",
    "state": "live",
    "period": 1,
-   "clock": "16:53",
+   "clock": "15:35",
    "score": {
-    "away": 8,
-    "home": 4
+    "away": 10,
+    "home": 6
    },
    "pregame_line": {
     "total": 153.5,
     "home_margin": 2.5,
     "book": "Draft Kings"
    },
-   "minutes_played": 3.12,
+   "minutes_played": 4.42,
    "window_min": 5.0,
    "away": {
-    "points": 8,
-    "ppm_game": 2.567,
+    "points": 10,
+    "ppm_game": 2.264,
     "ppm_recent": null,
     "points_recent": null,
     "ppm_expected": 1.887,
@@ -1550,8 +1429,8 @@
     "recent_minus_expected": null
    },
    "home": {
-    "points": 4,
-    "ppm_game": 1.283,
+    "points": 6,
+    "ppm_game": 1.358,
     "ppm_recent": null,
     "points_recent": null,
     "ppm_expected": 1.95,
@@ -1559,7 +1438,7 @@
     "recent_minus_expected": null
    },
    "recent_edge": null,
-   "updated_at": "2026-12-31T21:08:08Z"
+   "updated_at": "2026-12-31T21:10:08Z"
   },
   {
    "league": "womens-college-basketball",
@@ -1571,17 +1450,17 @@
    "start": "2026-12-31T21:00:00Z",
    "state": "live",
    "period": 1,
-   "clock": "5:52",
+   "clock": "5:11",
    "score": {
     "away": 8,
-    "home": 9
+    "home": 14
    },
    "pregame_line": null,
-   "minutes_played": 4.13,
+   "minutes_played": 4.82,
    "window_min": 5.0,
    "away": {
     "points": 8,
-    "ppm_game": 1.935,
+    "ppm_game": 1.661,
     "ppm_recent": null,
     "points_recent": null,
     "ppm_expected": null,
@@ -1589,8 +1468,8 @@
     "recent_minus_expected": null
    },
    "home": {
-    "points": 9,
-    "ppm_game": 2.177,
+    "points": 14,
+    "ppm_game": 2.907,
     "ppm_recent": null,
     "points_recent": null,
     "ppm_expected": null,
@@ -1598,7 +1477,7 @@
     "recent_minus_expected": null
    },
    "recent_edge": null,
-   "updated_at": "2026-12-31T21:07:58Z"
+   "updated_at": "2026-12-31T21:09:58Z"
   },
   {
    "league": "mens-college-basketball",
@@ -1610,9 +1489,9 @@
    "start": "2026-12-31T21:00:00Z",
    "state": "live",
    "period": 1,
-   "clock": "16:19",
+   "clock": "16:17",
    "score": {
-    "away": 2,
+    "away": 5,
     "home": 9
    },
    "pregame_line": {
@@ -1620,11 +1499,11 @@
     "home_margin": 9.5,
     "book": "Draft Kings"
    },
-   "minutes_played": 3.68,
+   "minutes_played": 3.72,
    "window_min": 5.0,
    "away": {
-    "points": 2,
-    "ppm_game": 0.543,
+    "points": 5,
+    "ppm_game": 1.345,
     "ppm_recent": null,
     "points_recent": null,
     "ppm_expected": 1.738,
@@ -1633,7 +1512,7 @@
    },
    "home": {
     "points": 9,
-    "ppm_game": 2.443,
+    "ppm_game": 2.422,
     "ppm_recent": null,
     "points_recent": null,
     "ppm_expected": 1.975,
@@ -1641,7 +1520,7 @@
     "recent_minus_expected": null
    },
    "recent_edge": null,
-   "updated_at": "2026-12-31T21:08:08Z"
+   "updated_at": "2026-12-31T21:10:08Z"
   },
   {
    "league": "womens-college-basketball",
@@ -1653,17 +1532,17 @@
    "start": "2026-12-31T21:00:00Z",
    "state": "live",
    "period": 1,
-   "clock": "7:31",
+   "clock": "6:05",
    "score": {
-    "away": 0,
+    "away": 2,
     "home": 8
    },
    "pregame_line": null,
-   "minutes_played": 2.48,
+   "minutes_played": 3.92,
    "window_min": 5.0,
    "away": {
-    "points": 0,
-    "ppm_game": 0.0,
+    "points": 2,
+    "ppm_game": 0.511,
     "ppm_recent": null,
     "points_recent": null,
     "ppm_expected": null,
@@ -1672,7 +1551,7 @@
    },
    "home": {
     "points": 8,
-    "ppm_game": 3.222,
+    "ppm_game": 2.043,
     "ppm_recent": null,
     "points_recent": null,
     "ppm_expected": null,
@@ -1680,7 +1559,7 @@
     "recent_minus_expected": null
    },
    "recent_edge": null,
-   "updated_at": "2026-12-31T21:07:58Z"
+   "updated_at": "2026-12-31T21:09:58Z"
   },
   {
    "league": "womens-college-basketball",
@@ -1692,17 +1571,17 @@
    "start": "2026-12-31T21:00:00Z",
    "state": "live",
    "period": 1,
-   "clock": "6:18",
+   "clock": "5:48",
    "score": {
     "away": 8,
-    "home": 5
+    "home": 6
    },
    "pregame_line": null,
-   "minutes_played": 3.7,
+   "minutes_played": 4.2,
    "window_min": 5.0,
    "away": {
     "points": 8,
-    "ppm_game": 2.162,
+    "ppm_game": 1.905,
     "ppm_recent": null,
     "points_recent": null,
     "ppm_expected": null,
@@ -1710,8 +1589,8 @@
     "recent_minus_expected": null
    },
    "home": {
-    "points": 5,
-    "ppm_game": 1.351,
+    "points": 6,
+    "ppm_game": 1.429,
     "ppm_recent": null,
     "points_recent": null,
     "ppm_expected": null,
@@ -1719,7 +1598,7 @@
     "recent_minus_expected": null
    },
    "recent_edge": null,
-   "updated_at": "2026-12-31T21:07:58Z"
+   "updated_at": "2026-12-31T21:09:58Z"
   },
   {
    "league": "mens-college-basketball",
@@ -1731,21 +1610,21 @@
    "start": "2026-12-31T21:00:00Z",
    "state": "live",
    "period": 1,
-   "clock": "17:06",
+   "clock": "15:53",
    "score": {
-    "away": 1,
-    "home": 5
+    "away": 6,
+    "home": 7
    },
    "pregame_line": {
     "total": 162.5,
     "home_margin": 7.5,
     "book": "Draft Kings"
    },
-   "minutes_played": 2.9,
+   "minutes_played": 4.12,
    "window_min": 5.0,
    "away": {
-    "points": 1,
-    "ppm_game": 0.345,
+    "points": 6,
+    "ppm_game": 1.457,
     "ppm_recent": null,
     "points_recent": null,
     "ppm_expected": 1.938,
@@ -1753,8 +1632,8 @@
     "recent_minus_expected": null
    },
    "home": {
-    "points": 5,
-    "ppm_game": 1.724,
+    "points": 7,
+    "ppm_game": 1.7,
     "ppm_recent": null,
     "points_recent": null,
     "ppm_expected": 2.125,
@@ -1762,7 +1641,7 @@
     "recent_minus_expected": null
    },
    "recent_edge": null,
-   "updated_at": "2026-12-31T21:08:08Z"
+   "updated_at": "2026-12-31T21:10:08Z"
   },
   {
    "league": "womens-college-basketball",
@@ -1774,17 +1653,17 @@
    "start": "2026-12-31T21:00:00Z",
    "state": "live",
    "period": 1,
-   "clock": "6:59",
+   "clock": "6:07",
    "score": {
-    "away": 4,
-    "home": 8
+    "away": 6,
+    "home": 10
    },
    "pregame_line": null,
-   "minutes_played": 3.02,
+   "minutes_played": 3.88,
    "window_min": 5.0,
    "away": {
-    "points": 4,
-    "ppm_game": 1.326,
+    "points": 6,
+    "ppm_game": 1.545,
     "ppm_recent": null,
     "points_recent": null,
     "ppm_expected": null,
@@ -1792,8 +1671,8 @@
     "recent_minus_expected": null
    },
    "home": {
-    "points": 8,
-    "ppm_game": 2.652,
+    "points": 10,
+    "ppm_game": 2.575,
     "ppm_recent": null,
     "points_recent": null,
     "ppm_expected": null,
@@ -1801,7 +1680,7 @@
     "recent_minus_expected": null
    },
    "recent_edge": null,
-   "updated_at": "2026-12-31T21:07:58Z"
+   "updated_at": "2026-12-31T21:09:58Z"
   },
   {
    "league": "womens-college-basketball",
@@ -1813,13 +1692,13 @@
    "start": "2026-12-31T21:00:00Z",
    "state": "live",
    "period": 1,
-   "clock": "8:16",
+   "clock": "7:25",
    "score": {
     "away": 0,
     "home": 4
    },
    "pregame_line": null,
-   "minutes_played": 1.73,
+   "minutes_played": 2.58,
    "window_min": 5.0,
    "away": {
     "points": 0,
@@ -1832,7 +1711,7 @@
    },
    "home": {
     "points": 4,
-    "ppm_game": 2.308,
+    "ppm_game": 1.548,
     "ppm_recent": null,
     "points_recent": null,
     "ppm_expected": null,
@@ -1840,7 +1719,50 @@
     "recent_minus_expected": null
    },
    "recent_edge": null,
-   "updated_at": "2026-12-31T21:07:58Z"
+   "updated_at": "2026-12-31T21:09:58Z"
+  },
+  {
+   "league": "nba",
+   "espn_id": "401910230",
+   "teams": {
+    "away": "Denver Nuggets",
+    "home": "Minnesota Timberwolves"
+   },
+   "start": "2026-12-31T21:00:00Z",
+   "state": "live",
+   "period": 1,
+   "clock": "11:26",
+   "score": {
+    "away": 3,
+    "home": 0
+   },
+   "pregame_line": {
+    "total": 229.5,
+    "home_margin": -2.5,
+    "book": "Draft Kings"
+   },
+   "minutes_played": 0.57,
+   "window_min": 5.0,
+   "away": {
+    "points": 3,
+    "ppm_game": 5.294,
+    "ppm_recent": null,
+    "points_recent": null,
+    "ppm_expected": 2.417,
+    "recent_minus_game": null,
+    "recent_minus_expected": null
+   },
+   "home": {
+    "points": 0,
+    "ppm_game": 0.0,
+    "ppm_recent": null,
+    "points_recent": null,
+    "ppm_expected": 2.365,
+    "recent_minus_game": null,
+    "recent_minus_expected": null
+   },
+   "recent_edge": null,
+   "updated_at": "2026-12-31T21:10:08Z"
   },
   {
    "league": "mens-college-basketball",
@@ -1983,6 +1905,52 @@
     "margin_per_min": 2.0
    },
    "updated_at": "2026-12-31T19:54:52Z"
+  },
+  {
+   "league": "mens-college-basketball",
+   "espn_id": "401929398",
+   "teams": {
+    "away": "Park University Gilbert Buccaneers",
+    "home": "Omaha Mavericks"
+   },
+   "start": "2026-12-31T19:00:00Z",
+   "state": "final",
+   "period": 2,
+   "clock": "0:00",
+   "score": {
+    "away": 73,
+    "home": 93
+   },
+   "pregame_line": null,
+   "minutes_played": 40.0,
+   "window_min": 5.0,
+   "away": {
+    "points": 73,
+    "ppm_game": 1.825,
+    "ppm_recent": 2.4,
+    "points_recent": 12,
+    "ppm_expected": null,
+    "recent_minus_game": 0.575,
+    "recent_minus_expected": null
+   },
+   "home": {
+    "points": 93,
+    "ppm_game": 2.325,
+    "ppm_recent": 4.4,
+    "points_recent": 22,
+    "ppm_expected": null,
+    "recent_minus_game": 2.075,
+    "recent_minus_expected": null
+   },
+   "recent_edge": {
+    "team": "home",
+    "run": [
+     12,
+     22
+    ],
+    "margin_per_min": 2.0
+   },
+   "updated_at": "2026-12-31T21:08:54Z"
   },
   {
    "league": "womens-college-basketball",
@@ -2217,6 +2185,56 @@
     "margin_per_min": 1.6
    },
    "updated_at": "2026-12-31T20:28:38Z"
+  },
+  {
+   "league": "mens-college-basketball",
+   "espn_id": "401921113",
+   "teams": {
+    "away": "North Alabama Lions",
+    "home": "Bellarmine Knights"
+   },
+   "start": "2026-12-31T19:00:00Z",
+   "state": "final",
+   "period": 2,
+   "clock": "0:00",
+   "score": {
+    "away": 73,
+    "home": 63
+   },
+   "pregame_line": {
+    "total": 144.5,
+    "home_margin": 4.5,
+    "book": "Draft Kings"
+   },
+   "minutes_played": 40.0,
+   "window_min": 5.0,
+   "away": {
+    "points": 73,
+    "ppm_game": 1.825,
+    "ppm_recent": 2.8,
+    "points_recent": 14,
+    "ppm_expected": 1.75,
+    "recent_minus_game": 0.975,
+    "recent_minus_expected": 1.05
+   },
+   "home": {
+    "points": 63,
+    "ppm_game": 1.575,
+    "ppm_recent": 1.4,
+    "points_recent": 7,
+    "ppm_expected": 1.863,
+    "recent_minus_game": -0.175,
+    "recent_minus_expected": -0.463
+   },
+   "recent_edge": {
+    "team": "away",
+    "run": [
+     14,
+     7
+    ],
+    "margin_per_min": 1.4
+   },
+   "updated_at": "2026-12-31T21:09:08Z"
   },
   {
    "league": "womens-college-basketball",
@@ -3718,6 +3736,52 @@
   },
   {
    "league": "womens-college-basketball",
+   "espn_id": "401918443",
+   "teams": {
+    "away": "Tarleton State Texans",
+    "home": "Jacksonville Dolphins"
+   },
+   "start": "2026-12-31T19:00:00Z",
+   "state": "final",
+   "period": 4,
+   "clock": "0:00",
+   "score": {
+    "away": 63,
+    "home": 74
+   },
+   "pregame_line": null,
+   "minutes_played": 40.0,
+   "window_min": 5.0,
+   "away": {
+    "points": 63,
+    "ppm_game": 1.575,
+    "ppm_recent": 2.2,
+    "points_recent": 11,
+    "ppm_expected": null,
+    "recent_minus_game": 0.625,
+    "recent_minus_expected": null
+   },
+   "home": {
+    "points": 74,
+    "ppm_game": 1.85,
+    "ppm_recent": 2.8,
+    "points_recent": 14,
+    "ppm_expected": null,
+    "recent_minus_game": 0.95,
+    "recent_minus_expected": null
+   },
+   "recent_edge": {
+    "team": "home",
+    "run": [
+     11,
+     14
+    ],
+    "margin_per_min": 0.6
+   },
+   "updated_at": "2026-12-31T21:09:28Z"
+  },
+  {
+   "league": "womens-college-basketball",
    "espn_id": "401918273",
    "teams": {
     "away": "Miami Hurricanes",
@@ -4385,56 +4449,6 @@
    "updated_at": "2026-12-31T20:40:23Z"
   },
   {
-   "league": "womens-college-basketball",
-   "espn_id": "401922865",
-   "teams": {
-    "away": "Arizona State Sun Devils",
-    "home": "Colorado Buffaloes"
-   },
-   "start": "2026-12-31T01:00:00Z",
-   "state": "final",
-   "period": 4,
-   "clock": "0:00",
-   "score": {
-    "away": 70,
-    "home": 54
-   },
-   "pregame_line": {
-    "total": 127.5,
-    "home_margin": -1.5,
-    "book": "DraftKings"
-   },
-   "minutes_played": 40.0,
-   "window_min": 5.0,
-   "away": {
-    "points": 70,
-    "ppm_game": 1.75,
-    "ppm_recent": 2.2,
-    "points_recent": 11,
-    "ppm_expected": 1.613,
-    "recent_minus_game": 0.45,
-    "recent_minus_expected": 0.588
-   },
-   "home": {
-    "points": 54,
-    "ppm_game": 1.35,
-    "ppm_recent": 2.0,
-    "points_recent": 10,
-    "ppm_expected": 1.575,
-    "recent_minus_game": 0.65,
-    "recent_minus_expected": 0.425
-   },
-   "recent_edge": {
-    "team": "away",
-    "run": [
-     11,
-     10
-    ],
-    "margin_per_min": 0.2
-   },
-   "updated_at": "2026-12-31T03:09:53Z"
-  },
-  {
    "league": "mens-college-basketball",
    "espn_id": "401920899",
    "teams": {
@@ -4911,56 +4925,6 @@
    "updated_at": "2026-12-31T20:50:43Z"
   },
   {
-   "league": "nba",
-   "espn_id": "401910221",
-   "teams": {
-    "away": "Washington Wizards",
-    "home": "Toronto Raptors"
-   },
-   "start": "2026-12-31T00:30:00Z",
-   "state": "final",
-   "period": 4,
-   "clock": "0:00",
-   "score": {
-    "away": 100,
-    "home": 113
-   },
-   "pregame_line": {
-    "total": 218.5,
-    "home_margin": 7.5,
-    "book": "Draft Kings"
-   },
-   "minutes_played": 48.0,
-   "window_min": 5.0,
-   "away": {
-    "points": 100,
-    "ppm_game": 2.083,
-    "ppm_recent": 2.0,
-    "points_recent": 10,
-    "ppm_expected": 2.198,
-    "recent_minus_game": -0.083,
-    "recent_minus_expected": -0.198
-   },
-   "home": {
-    "points": 113,
-    "ppm_game": 2.354,
-    "ppm_recent": 2.0,
-    "points_recent": 10,
-    "ppm_expected": 2.354,
-    "recent_minus_game": -0.354,
-    "recent_minus_expected": -0.354
-   },
-   "recent_edge": {
-    "team": null,
-    "run": [
-     10,
-     10
-    ],
-    "margin_per_min": 0.0
-   },
-   "updated_at": "2026-12-31T03:09:23Z"
-  },
-  {
    "league": "womens-college-basketball",
    "espn_id": "401919098",
    "teams": {
@@ -5063,8 +5027,8 @@
    },
    "start": "2026-12-31T19:00:00Z",
    "state": "live",
-   "period": 2,
-   "clock": "0:00",
+   "period": 3,
+   "clock": "15:00",
    "score": {
     "away": 0,
     "home": 17
@@ -5174,17 +5138,22 @@
    },
    "situation": {
     "possession": "home",
-    "down": 4,
-    "distance": 5,
-    "yards_to_endzone": 88,
-    "expected_points": 0.24
+    "down": 1,
+    "distance": 10,
+    "yards_to_endzone": 75,
+    "expected_points": 0.82
    },
-   "current_drive": null,
+   "current_drive": {
+    "team": "away",
+    "plays": 0,
+    "yards": 0,
+    "start": "UCLA 0"
+   },
    "last_play": {
-    "type": "End of Half",
-    "period": 2,
-    "clock_s_left": 0.0,
-    "at": "2026-12-31T20:39:30Z"
+    "type": "Kickoff",
+    "period": 3,
+    "clock_s_left": 900.0,
+    "at": "2026-12-31T21:08:53Z"
    },
    "recent_edge": {
     "team": "home",
@@ -5193,23 +5162,23 @@
    "fast_state": {
     "away_score": 0,
     "home_score": 17,
-    "period": 2,
-    "clock": "0:00",
-    "possession": null,
-    "down": null,
-    "distance": null,
-    "yards_to_endzone": null,
-    "expected_points": null,
+    "period": 3,
+    "clock": "15:00",
+    "possession": "home",
+    "down": 1,
+    "distance": 10,
+    "yards_to_endzone": 75,
+    "expected_points": 0.82,
     "provider": "statsperform"
    },
    "run_source": "espn play list",
-   "plays_seen": 87,
-   "updated_at": "2026-12-31T21:08:08Z",
+   "plays_seen": 88,
+   "updated_at": "2026-12-31T21:10:09Z",
    "seconds_from_play_to_us": {
     "espn_median": 46.8,
-    "espn_plays": 87,
+    "espn_plays": 88,
     "kalshi_median": 2.4,
-    "kalshi_plays": 86
+    "kalshi_plays": 87
    }
   },
   {
@@ -5293,13 +5262,24 @@
      ]
     }
    },
-   "situation": null,
-   "current_drive": null,
+   "situation": {
+    "possession": "home",
+    "down": 1,
+    "distance": 10,
+    "yards_to_endzone": 75,
+    "expected_points": 0.82
+   },
+   "current_drive": {
+    "team": "away",
+    "plays": 0,
+    "yards": 0,
+    "start": "MISS 0"
+   },
    "last_play": {
-    "type": "Rushing Touchdown",
+    "type": "Kickoff",
     "period": 1,
     "clock_s_left": 310.0,
-    "at": "2026-12-31T21:05:06Z"
+    "at": "2026-12-31T21:05:58Z"
    },
    "recent_edge": null,
    "fast_state": {
@@ -5307,21 +5287,21 @@
     "home_score": 0,
     "period": 1,
     "clock": "5:10",
-    "possession": "away",
-    "down": null,
-    "distance": null,
-    "yards_to_endzone": 3,
-    "expected_points": null,
+    "possession": "home",
+    "down": 1,
+    "distance": 10,
+    "yards_to_endzone": 75,
+    "expected_points": 0.82,
     "provider": "statsperform"
    },
    "run_source": "espn play list + 1 newer kalshi plays",
-   "plays_seen": 23,
-   "updated_at": "2026-12-31T21:08:05Z",
+   "plays_seen": 24,
+   "updated_at": "2026-12-31T21:10:05Z",
    "seconds_from_play_to_us": {
     "espn_median": 45.6,
-    "espn_plays": 22,
+    "espn_plays": 23,
     "kalshi_median": 2.4,
-    "kalshi_plays": 22
+    "kalshi_plays": 23
    }
   },
   {
