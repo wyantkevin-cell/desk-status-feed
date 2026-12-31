@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-31T18:29:56.712154Z",
+ "generated_at": "2026-12-31T18:30:56.576083Z",
  "pt_date": "2026-12-31",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -43,8 +43,16 @@
    "venue": "kalshi",
    "stale": false,
    "status": "ok",
-   "cash_balance_usd": null,
-   "cash_detail": null,
+   "cash_balance_usd": 47.3535,
+   "cash_detail": {
+    "shards_usd": {
+     "0": 8.6746,
+     "1": 2.0,
+     "2": 0.0,
+     "3": 36.6789
+    },
+    "shard_note": "an order spends only its own shard's cash; the bot auto-transfers between shards of this account"
+   },
    "open_positions": [],
    "open_positions_count": 0,
    "open_stake_at_risk_usd": 0.0,
@@ -57,8 +65,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-31T18:29:54.773015Z",
-   "daemon_heartbeat_age_s": 1.9,
+   "last_successful_scan_at": "2026-12-31T18:30:55.320273Z",
+   "daemon_heartbeat_age_s": 1.3,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -75,13 +83,15 @@
     "settlements_today": "live_settlements.jsonl",
     "orders_today_by_state": "live_trades.jsonl via cap_status",
     "realized_pnl_today_usd": "same as realized_pnl_booked_usd (settlement booking verified, or no unsettled filled position)",
-    "cash_balance_usd": "null: balance read failed or not attempted (HTTP 429)",
+    "cash_balance_usd": "GET api.elections.kalshi.com/trade-api/v2/portfolio/balance balance_breakdown (read-only); sum of exchange shards",
     "last_successful_scan_at": "daemon_heartbeat.json last_cycle (backoff 0) else newest cycle/idle event in daemon.log",
     "armed": "false while stale_line/PAUSE_ENTRIES exists on this host; armed_configured = the LIVE_ARMED file, which still lists the venue so exits work",
     "kill_switch_active": "KILL_STALE file present",
     "modes_armed": "[] while PAUSE_ENTRIES exists; modes_armed_file = the MODES_ARMED file, which exits also need"
    },
-   "as_of": {},
+   "as_of": {
+    "cash_balance_usd": "2026-12-31T18:30:56.576083Z"
+   },
    "notes": [],
    "cap_reset_active": false,
    "cap_reset_at_pt": null,
@@ -124,8 +134,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-31T18:29:54.773015Z",
-   "daemon_heartbeat_age_s": 1.9,
+   "last_successful_scan_at": "2026-12-31T18:30:55.320273Z",
+   "daemon_heartbeat_age_s": 1.3,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -149,7 +159,7 @@
     "modes_armed": "[] while PAUSE_ENTRIES exists; modes_armed_file = the MODES_ARMED file, which exits also need"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-31T18:29:56.712154Z"
+    "cash_balance_usd": "2026-12-31T18:30:56.576083Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -199,7 +209,7 @@
  "invariants": {
   "pause_entries_active": true,
   "pause_entries_note": "new entries and hedge legs blocked (Kevin Dec 21); plain exits stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-  "last_check_at": "2026-12-31T18:29:53.190590+00:00",
+  "last_check_at": "2026-12-31T18:30:53.781866+00:00",
   "last_check_ok": true,
   "checks": {
    "positions:kalshi": "ok",
@@ -388,7 +398,7 @@
     "away": "North Alabama Lions",
     "home": "Bellarmine Knights",
     "commence_time": "2026-12-31T19:00:00Z",
-    "seen_at": "2026-12-31T18:28:23.803918+00:00",
+    "seen_at": "2026-12-31T18:30:27.949894+00:00",
     "price_american": {
      "Bellarmine Knights": -201,
      "North Alabama Lions": 170
@@ -397,9 +407,9 @@
      "North Alabama Lions": 0.356762,
      "Bellarmine Knights": 0.643238
     },
-    "pinnacle_last_update": "2026-12-31T18:28:21Z",
+    "pinnacle_last_update": "2026-12-31T18:30:23Z",
     "via": "bot_poll",
-    "minutes_before_start": 31.6,
+    "minutes_before_start": 29.5,
     "usable_as_close": false
    },
    {
@@ -408,7 +418,7 @@
     "away": "Florida Gulf Coast Eagles",
     "home": "Central Arkansas Bears",
     "commence_time": "2026-12-31T19:00:00Z",
-    "seen_at": "2026-12-31T18:28:23.803918+00:00",
+    "seen_at": "2026-12-31T18:30:27.949894+00:00",
     "price_american": {
      "Central Arkansas Bears": -320,
      "Florida Gulf Coast Eagles": 262
@@ -417,9 +427,9 @@
      "Florida Gulf Coast Eagles": 0.266092,
      "Central Arkansas Bears": 0.733908
     },
-    "pinnacle_last_update": "2026-12-31T18:28:21Z",
+    "pinnacle_last_update": "2026-12-31T18:30:23Z",
     "via": "bot_poll",
-    "minutes_before_start": 31.6,
+    "minutes_before_start": 29.5,
     "usable_as_close": false
    },
    {
@@ -428,7 +438,7 @@
     "away": "North Carolina A&T Aggies",
     "home": "Elon Phoenix",
     "commence_time": "2026-12-31T19:00:00Z",
-    "seen_at": "2026-12-31T18:28:23.803918+00:00",
+    "seen_at": "2026-12-31T18:30:27.949894+00:00",
     "price_american": {
      "Elon Phoenix": -264,
      "North Carolina A&T Aggies": 219
@@ -437,9 +447,9 @@
      "North Carolina A&T Aggies": 0.301784,
      "Elon Phoenix": 0.698216
     },
-    "pinnacle_last_update": "2026-12-31T18:28:21Z",
+    "pinnacle_last_update": "2026-12-31T18:30:23Z",
     "via": "bot_poll",
-    "minutes_before_start": 31.6,
+    "minutes_before_start": 29.5,
     "usable_as_close": false
    },
    {
@@ -448,7 +458,7 @@
     "away": "Arkansas St Red Wolves",
     "home": "James Madison Dukes",
     "commence_time": "2026-12-31T19:00:00Z",
-    "seen_at": "2026-12-31T18:28:23.803918+00:00",
+    "seen_at": "2026-12-31T18:30:27.949894+00:00",
     "price_american": {
      "Arkansas St Red Wolves": 121,
      "James Madison Dukes": -141
@@ -457,9 +467,9 @@
      "Arkansas St Red Wolves": 0.436112,
      "James Madison Dukes": 0.563888
     },
-    "pinnacle_last_update": "2026-12-31T18:28:21Z",
+    "pinnacle_last_update": "2026-12-31T18:30:23Z",
     "via": "bot_poll",
-    "minutes_before_start": 31.6,
+    "minutes_before_start": 29.5,
     "usable_as_close": false
    },
    {
@@ -468,7 +478,7 @@
     "away": "UL Monroe Warhawks",
     "home": "Old Dominion Monarchs",
     "commence_time": "2026-12-31T19:00:00Z",
-    "seen_at": "2026-12-31T18:28:23.803918+00:00",
+    "seen_at": "2026-12-31T18:30:27.949894+00:00",
     "price_american": {
      "Old Dominion Monarchs": -1263,
      "UL Monroe Warhawks": 794
@@ -477,9 +487,9 @@
      "UL Monroe Warhawks": 0.107711,
      "Old Dominion Monarchs": 0.892289
     },
-    "pinnacle_last_update": "2026-12-31T18:28:21Z",
+    "pinnacle_last_update": "2026-12-31T18:30:23Z",
     "via": "bot_poll",
-    "minutes_before_start": 31.6,
+    "minutes_before_start": 29.5,
     "usable_as_close": false
    },
    {
@@ -488,7 +498,7 @@
     "away": "Austin Peay Governors",
     "home": "Queens University Royals",
     "commence_time": "2026-12-31T19:00:00Z",
-    "seen_at": "2026-12-31T18:28:23.803918+00:00",
+    "seen_at": "2026-12-31T18:30:27.949894+00:00",
     "price_american": {
      "Austin Peay Governors": 280,
      "Queens University Royals": -344
@@ -497,9 +507,9 @@
      "Austin Peay Governors": 0.25354,
      "Queens University Royals": 0.74646
     },
-    "pinnacle_last_update": "2026-12-31T18:28:21Z",
+    "pinnacle_last_update": "2026-12-31T18:30:23Z",
     "via": "bot_poll",
-    "minutes_before_start": 31.6,
+    "minutes_before_start": 29.5,
     "usable_as_close": false
    },
    {
@@ -528,7 +538,7 @@
     "away": "Campbell Fighting Camels",
     "home": "UNC Wilmington Seahawks",
     "commence_time": "2026-12-31T19:00:00Z",
-    "seen_at": "2026-12-31T18:28:23.803918+00:00",
+    "seen_at": "2026-12-31T18:30:27.949894+00:00",
     "price_american": {
      "Campbell Fighting Camels": 261,
      "UNC Wilmington Seahawks": -319
@@ -537,9 +547,9 @@
      "Campbell Fighting Camels": 0.266779,
      "UNC Wilmington Seahawks": 0.733221
     },
-    "pinnacle_last_update": "2026-12-31T18:28:21Z",
+    "pinnacle_last_update": "2026-12-31T18:30:23Z",
     "via": "bot_poll",
-    "minutes_before_start": 31.6,
+    "minutes_before_start": 29.5,
     "usable_as_close": false
    },
    {
@@ -548,7 +558,7 @@
     "away": "Drexel Dragons",
     "home": "William & Mary Tribe",
     "commence_time": "2026-12-31T19:00:00Z",
-    "seen_at": "2026-12-31T18:28:23.803918+00:00",
+    "seen_at": "2026-12-31T18:30:27.949894+00:00",
     "price_american": {
      "Drexel Dragons": 420,
      "William & Mary Tribe": -550
@@ -557,9 +567,9 @@
      "Drexel Dragons": 0.185185,
      "William & Mary Tribe": 0.814815
     },
-    "pinnacle_last_update": "2026-12-31T18:28:21Z",
+    "pinnacle_last_update": "2026-12-31T18:30:23Z",
     "via": "bot_poll",
-    "minutes_before_start": 31.6,
+    "minutes_before_start": 29.5,
     "usable_as_close": false
    },
    {
