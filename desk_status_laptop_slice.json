@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-31T16:37:56.929159Z",
+ "generated_at": "2026-12-31T16:38:31.942216Z",
  "pt_date": "2026-12-31",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -43,16 +43,8 @@
    "venue": "kalshi",
    "stale": false,
    "status": "ok",
-   "cash_balance_usd": 48.3135,
-   "cash_detail": {
-    "shards_usd": {
-     "0": 9.6346,
-     "1": 2.0,
-     "2": 0.0,
-     "3": 36.6789
-    },
-    "shard_note": "an order spends only its own shard's cash; the bot auto-transfers between shards of this account"
-   },
+   "cash_balance_usd": null,
+   "cash_detail": null,
    "open_positions": [],
    "open_positions_count": 0,
    "open_stake_at_risk_usd": 0.0,
@@ -65,10 +57,10 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-31T16:37:11.293592Z",
-   "daemon_heartbeat_age_s": 45.6,
-   "daemon_alive": true,
-   "kill_switch_active": false,
+   "last_successful_scan_at": null,
+   "daemon_heartbeat_age_s": null,
+   "daemon_alive": null,
+   "kill_switch_active": true,
    "armed": false,
    "modes_armed": [],
    "exit_mechanism_verified": true,
@@ -83,29 +75,24 @@
     "settlements_today": "live_settlements.jsonl",
     "orders_today_by_state": "live_trades.jsonl via cap_status",
     "realized_pnl_today_usd": "same as realized_pnl_booked_usd (settlement booking verified, or no unsettled filled position)",
-    "cash_balance_usd": "GET api.elections.kalshi.com/trade-api/v2/portfolio/balance balance_breakdown (read-only); sum of exchange shards",
+    "cash_balance_usd": "null: balance read failed or not attempted (HTTP 500)",
     "last_successful_scan_at": "daemon_heartbeat.json last_cycle (backoff 0) else newest cycle/idle event in daemon.log",
     "armed": "false while stale_line/PAUSE_ENTRIES exists on this host; armed_configured = the LIVE_ARMED file, which still lists the venue so exits work",
     "kill_switch_active": "KILL_STALE file present",
     "modes_armed": "[] while PAUSE_ENTRIES exists; modes_armed_file = the MODES_ARMED file, which exits also need"
    },
-   "as_of": {
-    "cash_balance_usd": "2026-12-31T16:37:56.929159Z"
-   },
+   "as_of": {},
    "notes": [],
    "cap_reset_active": false,
    "cap_reset_at_pt": null,
    "open_at_risk_usd": 0.0,
-   "daemon_backoff_s": 0.0,
+   "daemon_backoff_s": null,
    "entries": "paused_strict_pulse",
-   "armed_configured": true,
-   "modes_armed_file": [
-    "seq_leg",
-    "swing"
-   ],
+   "armed_configured": false,
+   "modes_armed_file": null,
    "armed_state": "paused_strict_pulse",
    "entries_paused_since": "2026-12-23T09:45:43-08:00",
-   "exits": "on"
+   "exits": "not_confirmed"
   },
   "novig": {
    "venue": "novig",
@@ -125,10 +112,10 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-31T16:37:11.293592Z",
-   "daemon_heartbeat_age_s": 45.6,
-   "daemon_alive": true,
-   "kill_switch_active": false,
+   "last_successful_scan_at": null,
+   "daemon_heartbeat_age_s": null,
+   "daemon_alive": null,
+   "kill_switch_active": true,
    "armed": false,
    "modes_armed": [],
    "exit_mechanism_verified": false,
@@ -143,7 +130,7 @@
     "settlements_today": "live_settlements.jsonl",
     "orders_today_by_state": "live_trades.jsonl via cap_status",
     "realized_pnl_today_usd": "same as realized_pnl_booked_usd (settlement booking verified, or no unsettled filled position)",
-    "cash_balance_usd": "null: balance read failed or not attempted (HTTP 423)",
+    "cash_balance_usd": "null: balance read failed or not attempted (HTTP 500)",
     "last_successful_scan_at": "daemon_heartbeat.json last_cycle (backoff 0) else newest cycle/idle event in daemon.log",
     "armed": "false while stale_line/PAUSE_ENTRIES exists on this host; armed_configured = the LIVE_ARMED file, which still lists the venue so exits work",
     "kill_switch_active": "KILL_STALE file present",
@@ -154,13 +141,10 @@
    "cap_reset_active": false,
    "cap_reset_at_pt": null,
    "open_at_risk_usd": 0.0,
-   "daemon_backoff_s": 0.0,
+   "daemon_backoff_s": null,
    "entries": "paused_strict_pulse",
-   "armed_configured": true,
-   "modes_armed_file": [
-    "seq_leg",
-    "swing"
-   ],
+   "armed_configured": false,
+   "modes_armed_file": null,
    "armed_state": "paused_strict_pulse",
    "entries_paused_since": "2026-12-23T09:45:43-08:00",
    "exits": "not_confirmed"
@@ -169,102 +153,17 @@
  "signals": {
   "pt_date": "2026-12-31",
   "dedupe": "distinct game-sides (sport|game|market|side|point) per PT day; a game-side counts once under its best outcome; flag_rows/unique_flag_ids are raw (each fair refresh is a new flag id)",
-  "pregame": {
-   "flag_rows": 24,
-   "unique_flag_ids": 24,
-   "game_sides": 9,
-   "games": 9,
-   "game_sides_entered": 0,
-   "game_sides_by_best_status": {
-    "no_qualifying_ask": 5,
-    "qualified_but_blocked": 2,
-    "skipped_stale_age_day": 2
-   },
-   "fair_unverified_rows": 12
-  },
-  "inplay": {
-   "flag_rows": 0,
-   "unique_flag_ids": 0,
-   "game_sides": 0,
-   "games": 0,
-   "game_sides_entered": 0,
-   "game_sides_by_best_status": {},
-   "fair_unverified_rows": 0
-  }
+  "pregame": null,
+  "inplay": null
  },
  "invariants": {
-  "pause_entries_active": true,
+  "pause_entries_active": false,
   "pause_entries_note": "new entries and hedge legs blocked (Kevin Dec 21); plain exits stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-  "last_check_at": "2026-12-31T16:37:09.077489+00:00",
-  "last_check_ok": true,
-  "checks": {
-   "positions:kalshi": "ok",
-   "history:kalshi": "ok",
-   "positions:novig": "unreadable",
-   "history:novig": "unreadable",
-   "opposite_sides": "ok",
-   "stakes": "ok",
-   "worst_case": "ok"
-  },
-  "mismatches": [],
-  "last_alerts": [
-   {
-    "at": "2026-12-29T08:06:53.719723+00:00",
-    "event": "elo_alert",
-    "why": "elo_unknown_teams:basketball_ncaaw:10_of_74_games",
-    "elo_version": "v1",
-    "pt_date": "2026-12-29",
-    "action": "none (alert only)"
-   },
-   {
-    "at": "2026-12-30T08:00:18.404599+00:00",
-    "event": "elo_alert",
-    "why": "elo_pass_rate:basketball_nba:46%_of_118_sides",
-    "elo_version": "v1",
-    "pt_date": "2026-12-30",
-    "action": "none (alert only)"
-   },
-   {
-    "at": "2026-12-31T06:33:34.761149+00:00",
-    "event": "invariant_unreadable",
-    "unreadable": [
-     {
-      "check": "positions",
-      "error": "RuntimeError",
-      "venue": "novig"
-     },
-     {
-      "check": "history",
-      "error": "RuntimeError",
-      "venue": "novig"
-     }
-    ]
-   },
-   {
-    "at": "2026-12-31T08:00:18.926542+00:00",
-    "event": "elo_alert",
-    "why": "elo_pass_rate:basketball_nba:46%_of_106_sides",
-    "elo_version": "v1",
-    "pt_date": "2026-12-31",
-    "action": "none (alert only)"
-   },
-   {
-    "at": "2026-12-31T16:36:00.968972+00:00",
-    "event": "invariant_unreadable",
-    "unreadable": [
-     {
-      "check": "positions",
-      "error": "RuntimeError",
-      "venue": "novig"
-     },
-     {
-      "check": "history",
-      "error": "RuntimeError",
-      "venue": "novig"
-     }
-    ]
-   }
-  ]
+  "last_check_at": null,
+  "last_check_ok": null,
+  "checks": null,
+  "mismatches": null,
+  "last_alerts": []
  },
  "desk_state": {
   "host": "laptop",
@@ -277,27 +176,6 @@
   "market": "h2h",
   "book": "pinnacle",
   "how_to_use": "skip the paid h2h call only when usable_as_close is true (seen within 10 minutes of the start); otherwise pay as before. fair = de-vigged, multiplicative",
-  "games": [
-   {
-    "sport": "americanfootball_ncaaf",
-    "event_id": "74d55d760fa01449a948b2394e5f9b75",
-    "away": "Florida Gators",
-    "home": "Nebraska Cornhuskers",
-    "commence_time": "2026-12-31T17:00:00Z",
-    "seen_at": "2026-12-31T16:35:21.917210+00:00",
-    "price_american": {
-     "Florida Gators": -115.0,
-     "Nebraska Cornhuskers": 105.0
-    },
-    "fair": {
-     "Florida Gators": 0.523017,
-     "Nebraska Cornhuskers": 0.476983
-    },
-    "pinnacle_last_update": "2026-12-31T16:35:15Z",
-    "via": "t60_scan",
-    "minutes_before_start": 24.6,
-    "usable_as_close": false
-   }
-  ]
+  "games": []
  }
 }
