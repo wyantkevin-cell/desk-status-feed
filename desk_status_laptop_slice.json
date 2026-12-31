@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-31T07:03:57.085836Z",
+ "generated_at": "2026-12-31T07:04:57.071700Z",
  "pt_date": "2026-12-30",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -65,8 +65,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-31T07:03:23.179391Z",
-   "daemon_heartbeat_age_s": 33.9,
+   "last_successful_scan_at": "2026-12-31T07:04:24.626907Z",
+   "daemon_heartbeat_age_s": 32.4,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -90,7 +90,7 @@
     "modes_armed": "[] while PAUSE_ENTRIES exists; modes_armed_file = the MODES_ARMED file, which exits also need"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-31T07:03:57.085836Z"
+    "cash_balance_usd": "2026-12-31T07:04:57.071700Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -111,8 +111,17 @@
    "venue": "novig",
    "stale": false,
    "status": "ok",
-   "cash_balance_usd": null,
-   "cash_detail": null,
+   "cash_balance_usd": 0.0,
+   "cash_detail": {
+    "bot_usable_cash_usd": 0.0,
+    "bot_usable_note": "trading-key subaccount cash; the bot sizes from this (all main-wallet cash was swept into it Dec 15 2026 2:41 PM PT; trade credits are excluded)",
+    "main_cash_wallet_usd": 0.0,
+    "main_cash_wallet_note": "swept into the bot subaccount (counted in bot_usable_cash_usd)",
+    "trade_credits_usd": 0.0,
+    "trade_credits_note": "0: the $10 Novig trade credit was used Dec 15 2026 (manual bet). Never counted as cash or bot-usable; its bet's settlement is P&L only, never cash + P&L.",
+    "open_positions_app_usd": 9.74,
+    "app_snapshot_as_of": "2026-12-15T14:41:00-08:00"
+   },
    "open_positions": [],
    "open_positions_count": 0,
    "open_stake_at_risk_usd": 0.0,
@@ -125,8 +134,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-31T07:03:23.179391Z",
-   "daemon_heartbeat_age_s": 33.9,
+   "last_successful_scan_at": "2026-12-31T07:04:24.626907Z",
+   "daemon_heartbeat_age_s": 32.4,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -143,13 +152,15 @@
     "settlements_today": "live_settlements.jsonl",
     "orders_today_by_state": "live_trades.jsonl via cap_status",
     "realized_pnl_today_usd": "same as realized_pnl_booked_usd (settlement booking verified, or no unsettled filled position)",
-    "cash_balance_usd": "null: balance read failed or not attempted (HTTP 423)",
+    "cash_balance_usd": "GET api.novig.com/v3/account/subaccounts/<key>/balance (read-only, signed, laptop only) = the bot subaccount's cash; the ONLY cash the trading key can spend",
     "last_successful_scan_at": "daemon_heartbeat.json last_cycle (backoff 0) else newest cycle/idle event in daemon.log",
     "armed": "LIVE_ARMED file (empty under KILL_STALE)",
     "kill_switch_active": "KILL_STALE file present",
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
-   "as_of": {},
+   "as_of": {
+    "cash_balance_usd": "2026-12-31T07:04:57.071700Z"
+   },
    "notes": [],
    "cap_reset_active": false,
    "cap_reset_at_pt": null,
@@ -195,7 +206,7 @@
  "invariants": {
   "pause_entries_active": true,
   "pause_entries_note": "new entries and hedge legs blocked (Kevin Dec 21); plain exits stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-  "last_check_at": "2026-12-31T07:03:21.904236+00:00",
+  "last_check_at": "2026-12-31T07:04:23.283661+00:00",
   "last_check_ok": true,
   "checks": {
    "positions:kalshi": "ok",
