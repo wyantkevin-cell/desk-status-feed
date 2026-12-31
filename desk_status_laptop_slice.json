@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-31T00:08:56.595672Z",
+ "generated_at": "2026-12-31T00:09:56.619698Z",
  "pt_date": "2026-12-30",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -65,8 +65,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-31T00:08:41.088200Z",
-   "daemon_heartbeat_age_s": 15.5,
+   "last_successful_scan_at": "2026-12-31T00:09:43.576675Z",
+   "daemon_heartbeat_age_s": 13.0,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -90,7 +90,7 @@
     "modes_armed": "[] while PAUSE_ENTRIES exists; modes_armed_file = the MODES_ARMED file, which exits also need"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-31T00:08:56.595672Z"
+    "cash_balance_usd": "2026-12-31T00:09:56.619698Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -134,8 +134,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-31T00:08:41.088200Z",
-   "daemon_heartbeat_age_s": 15.5,
+   "last_successful_scan_at": "2026-12-31T00:09:43.576675Z",
+   "daemon_heartbeat_age_s": 13.0,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -159,7 +159,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-31T00:08:56.595672Z"
+    "cash_balance_usd": "2026-12-31T00:09:56.619698Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -206,7 +206,7 @@
  "invariants": {
   "pause_entries_active": true,
   "pause_entries_note": "new entries and hedge legs blocked (Kevin Dec 21); plain exits stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-  "last_check_at": "2026-12-31T00:08:39.466888+00:00",
+  "last_check_at": "2026-12-31T00:09:42.099615+00:00",
   "last_check_ok": true,
   "checks": {
    "positions:kalshi": "ok",
@@ -276,6 +276,26 @@
   "book": "pinnacle",
   "how_to_use": "skip the paid h2h call only when usable_as_close is true (seen within 10 minutes of the start); otherwise pay as before. fair = de-vigged, multiplicative",
   "games": [
+   {
+    "sport": "icehockey_nhl",
+    "event_id": "82accebb69088402498766087ab25628",
+    "away": "Washington Capitals",
+    "home": "New York Islanders",
+    "commence_time": "2026-12-30T21:10:00Z",
+    "seen_at": "2026-12-30T21:05:22.157317+00:00",
+    "price_american": {
+     "New York Islanders": 133.0,
+     "Washington Capitals": -148.0
+    },
+    "fair": {
+     "Washington Capitals": 0.581675,
+     "New York Islanders": 0.418325
+    },
+    "pinnacle_last_update": "2026-12-30T21:05:23Z",
+    "via": "t60_scan",
+    "minutes_before_start": 4.6,
+    "usable_as_close": true
+   },
    {
     "sport": "basketball_ncaab",
     "event_id": "f397a9535619951b45220373042e8089",
@@ -677,6 +697,26 @@
     "usable_as_close": true
    },
    {
+    "sport": "icehockey_nhl",
+    "event_id": "07ccd6d514e65a8a31a3dd41323b6560",
+    "away": "Buffalo Sabres",
+    "home": "Florida Panthers",
+    "commence_time": "2026-12-31T00:08:20Z",
+    "seen_at": "2026-12-31T00:07:46.220057+00:00",
+    "price_american": {
+     "Buffalo Sabres": 168,
+     "Florida Panthers": -188
+    },
+    "fair": {
+     "Buffalo Sabres": 0.36371,
+     "Florida Panthers": 0.63629
+    },
+    "pinnacle_last_update": "2026-12-31T00:06:59Z",
+    "via": "bot_poll",
+    "minutes_before_start": 0.6,
+    "usable_as_close": true
+   },
+   {
     "sport": "basketball_nba",
     "event_id": "9a72878e17a23550f37b45ef493181a6",
     "away": "New Orleans Pelicans",
@@ -697,43 +737,23 @@
     "usable_as_close": true
    },
    {
-    "sport": "icehockey_nhl",
-    "event_id": "07ccd6d514e65a8a31a3dd41323b6560",
-    "away": "Buffalo Sabres",
-    "home": "Florida Panthers",
-    "commence_time": "2026-12-31T00:10:00Z",
-    "seen_at": "2026-12-31T00:07:46.220057+00:00",
-    "price_american": {
-     "Buffalo Sabres": 168,
-     "Florida Panthers": -188
-    },
-    "fair": {
-     "Buffalo Sabres": 0.36371,
-     "Florida Panthers": 0.63629
-    },
-    "pinnacle_last_update": "2026-12-31T00:06:59Z",
-    "via": "bot_poll",
-    "minutes_before_start": 2.2,
-    "usable_as_close": true
-   },
-   {
     "sport": "basketball_ncaab",
     "event_id": "ee61d6b96d1d5e521c6beed90d57b651",
     "away": "Tulane Green Wave",
     "home": "UAB Blazers",
     "commence_time": "2026-12-31T00:30:00Z",
-    "seen_at": "2026-12-31T00:07:46.043411+00:00",
+    "seen_at": "2026-12-31T00:09:46.889460+00:00",
     "price_american": {
-     "Tulane Green Wave": 160,
-     "UAB Blazers": -188
+     "Tulane Green Wave": 154,
+     "UAB Blazers": -182
     },
     "fair": {
-     "Tulane Green Wave": 0.370752,
-     "UAB Blazers": 0.629248
+     "Tulane Green Wave": 0.37889,
+     "UAB Blazers": 0.62111
     },
-    "pinnacle_last_update": "2026-12-31T00:07:45Z",
+    "pinnacle_last_update": "2026-12-31T00:09:26Z",
     "via": "bot_poll",
-    "minutes_before_start": 22.2,
+    "minutes_before_start": 20.2,
     "usable_as_close": false
    },
    {
@@ -742,18 +762,18 @@
     "away": "Edmonton Oilers",
     "home": "Boston Bruins",
     "commence_time": "2026-12-31T00:40:00Z",
-    "seen_at": "2026-12-31T00:07:46.220057+00:00",
+    "seen_at": "2026-12-31T00:09:47.096396+00:00",
     "price_american": {
-     "Boston Bruins": 123,
+     "Boston Bruins": 124,
      "Edmonton Oilers": -137
     },
     "fair": {
-     "Edmonton Oilers": 0.563142,
-     "Boston Bruins": 0.436858
+     "Edmonton Oilers": 0.564242,
+     "Boston Bruins": 0.435758
     },
-    "pinnacle_last_update": "2026-12-31T00:07:29Z",
+    "pinnacle_last_update": "2026-12-31T00:09:31Z",
     "via": "bot_poll",
-    "minutes_before_start": 32.2,
+    "minutes_before_start": 30.2,
     "usable_as_close": false
    },
    {
@@ -802,18 +822,18 @@
     "away": "Stetson Hatters",
     "home": "Arkansas-Little Rock Trojans",
     "commence_time": "2026-12-31T01:00:00Z",
-    "seen_at": "2026-12-31T00:07:46.043411+00:00",
+    "seen_at": "2026-12-31T00:09:46.889460+00:00",
     "price_american": {
-     "Arkansas-Little Rock Trojans": -307,
-     "Stetson Hatters": 252
+     "Arkansas-Little Rock Trojans": -311,
+     "Stetson Hatters": 255
     },
     "fair": {
-     "Stetson Hatters": 0.273588,
-     "Arkansas-Little Rock Trojans": 0.726412
+     "Stetson Hatters": 0.271278,
+     "Arkansas-Little Rock Trojans": 0.728722
     },
-    "pinnacle_last_update": "2026-12-31T00:07:45Z",
+    "pinnacle_last_update": "2026-12-31T00:09:26Z",
     "via": "bot_poll",
-    "minutes_before_start": 52.2,
+    "minutes_before_start": 50.2,
     "usable_as_close": false
    },
    {
@@ -822,7 +842,7 @@
     "away": "Xavier Musketeers",
     "home": "Georgetown Hoyas",
     "commence_time": "2026-12-31T01:00:00Z",
-    "seen_at": "2026-12-31T00:07:46.043411+00:00",
+    "seen_at": "2026-12-31T00:09:46.889460+00:00",
     "price_american": {
      "Georgetown Hoyas": 102,
      "Xavier Musketeers": -119
@@ -831,9 +851,9 @@
      "Xavier Musketeers": 0.52327,
      "Georgetown Hoyas": 0.47673
     },
-    "pinnacle_last_update": "2026-12-31T00:07:45Z",
+    "pinnacle_last_update": "2026-12-31T00:09:26Z",
     "via": "bot_poll",
-    "minutes_before_start": 52.2,
+    "minutes_before_start": 50.2,
     "usable_as_close": false
    },
    {
@@ -842,7 +862,7 @@
     "away": "GW Revolutionaries",
     "home": "Loyola (Chi) Ramblers",
     "commence_time": "2026-12-31T01:00:00Z",
-    "seen_at": "2026-12-31T00:07:46.043411+00:00",
+    "seen_at": "2026-12-31T00:09:46.889460+00:00",
     "price_american": {
      "GW Revolutionaries": -174,
      "Loyola (Chi) Ramblers": 148
@@ -851,9 +871,9 @@
      "GW Revolutionaries": 0.611634,
      "Loyola (Chi) Ramblers": 0.388366
     },
-    "pinnacle_last_update": "2026-12-31T00:07:45Z",
+    "pinnacle_last_update": "2026-12-31T00:09:26Z",
     "via": "bot_poll",
-    "minutes_before_start": 52.2,
+    "minutes_before_start": 50.2,
     "usable_as_close": false
    },
    {
@@ -862,7 +882,7 @@
     "away": "VCU Rams",
     "home": "St. Bonaventure Bonnies",
     "commence_time": "2026-12-31T01:00:00Z",
-    "seen_at": "2026-12-31T00:07:46.043411+00:00",
+    "seen_at": "2026-12-31T00:09:46.889460+00:00",
     "price_american": {
      "St. Bonaventure Bonnies": 224,
      "VCU Rams": -270
@@ -871,9 +891,9 @@
      "VCU Rams": 0.702763,
      "St. Bonaventure Bonnies": 0.297237
     },
-    "pinnacle_last_update": "2026-12-31T00:07:45Z",
+    "pinnacle_last_update": "2026-12-31T00:09:26Z",
     "via": "bot_poll",
-    "minutes_before_start": 52.2,
+    "minutes_before_start": 50.2,
     "usable_as_close": false
    },
    {
@@ -882,7 +902,7 @@
     "away": "South Florida Bulls",
     "home": "Tulsa Golden Hurricane",
     "commence_time": "2026-12-31T01:00:00Z",
-    "seen_at": "2026-12-31T00:07:46.043411+00:00",
+    "seen_at": "2026-12-31T00:09:46.889460+00:00",
     "price_american": {
      "South Florida Bulls": 159,
      "Tulsa Golden Hurricane": -188
@@ -891,9 +911,9 @@
      "South Florida Bulls": 0.371651,
      "Tulsa Golden Hurricane": 0.628349
     },
-    "pinnacle_last_update": "2026-12-31T00:07:45Z",
+    "pinnacle_last_update": "2026-12-31T00:09:26Z",
     "via": "bot_poll",
-    "minutes_before_start": 52.2,
+    "minutes_before_start": 50.2,
     "usable_as_close": false
    },
    {
@@ -902,7 +922,7 @@
     "away": "Louisville Cardinals",
     "home": "Virginia Tech Hokies",
     "commence_time": "2026-12-31T01:00:00Z",
-    "seen_at": "2026-12-31T00:07:46.043411+00:00",
+    "seen_at": "2026-12-31T00:09:46.889460+00:00",
     "price_american": {
      "Louisville Cardinals": -114,
      "Virginia Tech Hokies": -103
@@ -911,9 +931,9 @@
      "Louisville Cardinals": 0.512172,
      "Virginia Tech Hokies": 0.487828
     },
-    "pinnacle_last_update": "2026-12-31T00:07:45Z",
+    "pinnacle_last_update": "2026-12-31T00:09:26Z",
     "via": "bot_poll",
-    "minutes_before_start": 52.2,
+    "minutes_before_start": 50.2,
     "usable_as_close": false
    },
    {
@@ -922,7 +942,7 @@
     "away": "Colorado St Rams",
     "home": "Wisconsin Badgers",
     "commence_time": "2026-12-31T01:00:00Z",
-    "seen_at": "2026-12-31T00:07:46.043411+00:00",
+    "seen_at": "2026-12-31T00:09:46.889460+00:00",
     "price_american": {
      "Colorado St Rams": 464,
      "Wisconsin Badgers": -620
@@ -931,9 +951,9 @@
      "Colorado St Rams": 0.170746,
      "Wisconsin Badgers": 0.829254
     },
-    "pinnacle_last_update": "2026-12-31T00:07:45Z",
+    "pinnacle_last_update": "2026-12-31T00:09:26Z",
     "via": "bot_poll",
-    "minutes_before_start": 52.2,
+    "minutes_before_start": 50.2,
     "usable_as_close": false
    },
    {
