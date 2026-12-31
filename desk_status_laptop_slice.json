@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-31T21:05:56.712594Z",
+ "generated_at": "2026-12-31T21:06:56.753168Z",
  "pt_date": "2026-12-31",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -65,8 +65,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-31T21:04:36.093166Z",
-   "daemon_heartbeat_age_s": 80.6,
+   "last_successful_scan_at": "2026-12-31T21:06:42.063515Z",
+   "daemon_heartbeat_age_s": 14.7,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -90,7 +90,7 @@
     "modes_armed": "[] while PAUSE_ENTRIES exists; modes_armed_file = the MODES_ARMED file, which exits also need"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-31T21:05:56.712594Z"
+    "cash_balance_usd": "2026-12-31T21:06:56.753168Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -134,8 +134,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-31T21:04:36.093166Z",
-   "daemon_heartbeat_age_s": 80.6,
+   "last_successful_scan_at": "2026-12-31T21:06:42.063515Z",
+   "daemon_heartbeat_age_s": 14.7,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -159,7 +159,7 @@
     "modes_armed": "[] while PAUSE_ENTRIES exists; modes_armed_file = the MODES_ARMED file, which exits also need"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-31T21:05:56.712594Z"
+    "cash_balance_usd": "2026-12-31T21:06:56.753168Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -209,8 +209,8 @@
  "invariants": {
   "pause_entries_active": true,
   "pause_entries_note": "new entries and hedge legs blocked (Kevin Dec 21); plain exits stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-  "last_check_at": "2026-12-31T21:05:35.713451+00:00",
-  "last_check_ok": null,
+  "last_check_at": "2026-12-31T21:06:40.590991+00:00",
+  "last_check_ok": false,
   "checks": {
    "positions:kalshi": "ok",
    "history:kalshi": "ok",
@@ -220,16 +220,25 @@
    "stakes": "ok",
    "worst_case": "ok"
   },
-  "mismatches": [],
-  "last_alerts": [
+  "mismatches": [
    {
-    "at": "2026-12-29T08:06:53.719723+00:00",
-    "event": "elo_alert",
-    "why": "elo_unknown_teams:basketball_ncaaw:10_of_74_games",
-    "elo_version": "v1",
-    "pt_date": "2026-12-29",
-    "action": "none (alert only)"
+    "check": "positions",
+    "venue": "novig",
+    "market": "c9ad8f617de7",
+    "ledger_units": 0.0,
+    "venue_units": 200.0,
+    "positions": [],
+    "kind": "untracked_venue_position"
    },
+   {
+    "check": "history",
+    "venue": "novig",
+    "kind": "venue_fill_not_in_log",
+    "order": "48127e2bc015",
+    "at": "2026-12-31T21:05:20.381000+00:00"
+   }
+  ],
+  "last_alerts": [
    {
     "at": "2026-12-30T08:00:18.404599+00:00",
     "event": "elo_alert",
@@ -277,6 +286,30 @@
       "venue": "novig"
      }
     ]
+   },
+   {
+    "at": "2026-12-31T21:06:40.590991+00:00",
+    "event": "invariant_mismatch",
+    "mismatches": [
+     {
+      "check": "positions",
+      "kind": "untracked_venue_position",
+      "ledger_units": 0.0,
+      "market": "c9ad8f617de7",
+      "positions": [],
+      "venue": "novig",
+      "venue_units": 200.0
+     },
+     {
+      "at": "2026-12-31T21:05:20.381000+00:00",
+      "check": "history",
+      "kind": "venue_fill_not_in_log",
+      "order": "48127e2bc015",
+      "venue": "novig"
+     }
+    ],
+    "n": 2,
+    "pause_entries_written": false
    }
   ]
  },
@@ -918,18 +951,18 @@
     "away": "SE Missouri St Redhawks",
     "home": "Eastern Illinois Panthers",
     "commence_time": "2026-12-31T21:30:00Z",
-    "seen_at": "2026-12-31T21:05:21.324399+00:00",
+    "seen_at": "2026-12-31T21:06:28.840815+00:00",
     "price_american": {
-     "Eastern Illinois Panthers": 149.0,
-     "SE Missouri St Redhawks": -175.0
+     "Eastern Illinois Panthers": 149,
+     "SE Missouri St Redhawks": -175
     },
     "fair": {
      "SE Missouri St Redhawks": 0.613085,
      "Eastern Illinois Panthers": 0.386915
     },
-    "pinnacle_last_update": "2026-12-31T21:05:17Z",
-    "via": "t60_scan",
-    "minutes_before_start": 24.6,
+    "pinnacle_last_update": "2026-12-31T21:06:27Z",
+    "via": "bot_poll",
+    "minutes_before_start": 23.5,
     "usable_as_close": false
    },
    {
@@ -938,18 +971,18 @@
     "away": "UC San Diego Tritons",
     "home": "CSU Fullerton Titans",
     "commence_time": "2026-12-31T22:00:00Z",
-    "seen_at": "2026-12-31T21:05:21.324399+00:00",
+    "seen_at": "2026-12-31T21:06:28.840815+00:00",
     "price_american": {
-     "CSU Fullerton Titans": -284.0,
-     "UC San Diego Tritons": 235.0
+     "CSU Fullerton Titans": -284,
+     "UC San Diego Tritons": 235
     },
     "fair": {
      "UC San Diego Tritons": 0.287554,
      "CSU Fullerton Titans": 0.712446
     },
-    "pinnacle_last_update": "2026-12-31T21:05:17Z",
-    "via": "t60_scan",
-    "minutes_before_start": 54.6,
+    "pinnacle_last_update": "2026-12-31T21:06:27Z",
+    "via": "bot_poll",
+    "minutes_before_start": 53.5,
     "usable_as_close": false
    },
    {
@@ -958,18 +991,18 @@
     "away": "Marquette Golden Eagles",
     "home": "Creighton Bluejays",
     "commence_time": "2026-12-31T22:00:00Z",
-    "seen_at": "2026-12-31T21:05:21.324399+00:00",
+    "seen_at": "2026-12-31T21:06:28.840815+00:00",
     "price_american": {
-     "Creighton Bluejays": -124.0,
-     "Marquette Golden Eagles": 106.0
+     "Creighton Bluejays": -124,
+     "Marquette Golden Eagles": 106
     },
     "fair": {
      "Marquette Golden Eagles": 0.467212,
      "Creighton Bluejays": 0.532788
     },
-    "pinnacle_last_update": "2026-12-31T21:05:17Z",
-    "via": "t60_scan",
-    "minutes_before_start": 54.6,
+    "pinnacle_last_update": "2026-12-31T21:06:27Z",
+    "via": "bot_poll",
+    "minutes_before_start": 53.5,
     "usable_as_close": false
    },
    {
@@ -978,18 +1011,18 @@
     "away": "Southern Utah Thunderbirds",
     "home": "Eastern Washington Eagles",
     "commence_time": "2026-12-31T22:00:00Z",
-    "seen_at": "2026-12-31T21:05:21.324399+00:00",
+    "seen_at": "2026-12-31T21:06:28.840815+00:00",
     "price_american": {
-     "Eastern Washington Eagles": -241.0,
-     "Southern Utah Thunderbirds": 202.0
+     "Eastern Washington Eagles": -241,
+     "Southern Utah Thunderbirds": 202
     },
     "fair": {
      "Southern Utah Thunderbirds": 0.319043,
      "Eastern Washington Eagles": 0.680957
     },
-    "pinnacle_last_update": "2026-12-31T21:05:17Z",
-    "via": "t60_scan",
-    "minutes_before_start": 54.6,
+    "pinnacle_last_update": "2026-12-31T21:06:27Z",
+    "via": "bot_poll",
+    "minutes_before_start": 53.5,
     "usable_as_close": false
    },
    {
@@ -998,18 +1031,18 @@
     "away": "Middle Tennessee Blue Raiders",
     "home": "Jacksonville St Gamecocks",
     "commence_time": "2026-12-31T22:00:00Z",
-    "seen_at": "2026-12-31T21:05:21.324399+00:00",
+    "seen_at": "2026-12-31T21:06:28.840815+00:00",
     "price_american": {
-     "Jacksonville St Gamecocks": -118.0,
-     "Middle Tennessee Blue Raiders": 101.0
+     "Jacksonville St Gamecocks": -118,
+     "Middle Tennessee Blue Raiders": 101
     },
     "fair": {
      "Middle Tennessee Blue Raiders": 0.478931,
      "Jacksonville St Gamecocks": 0.521069
     },
-    "pinnacle_last_update": "2026-12-31T21:05:17Z",
-    "via": "t60_scan",
-    "minutes_before_start": 54.6,
+    "pinnacle_last_update": "2026-12-31T21:06:27Z",
+    "via": "bot_poll",
+    "minutes_before_start": 53.5,
     "usable_as_close": false
    },
    {
@@ -1018,18 +1051,18 @@
     "away": "Cal Poly Mustangs",
     "home": "UC Riverside Highlanders",
     "commence_time": "2026-12-31T22:00:00Z",
-    "seen_at": "2026-12-31T21:05:21.324399+00:00",
+    "seen_at": "2026-12-31T21:06:28.840815+00:00",
     "price_american": {
-     "Cal Poly Mustangs": 101.0,
-     "UC Riverside Highlanders": -118.0
+     "Cal Poly Mustangs": 101,
+     "UC Riverside Highlanders": -118
     },
     "fair": {
      "Cal Poly Mustangs": 0.478931,
      "UC Riverside Highlanders": 0.521069
     },
-    "pinnacle_last_update": "2026-12-31T21:05:17Z",
-    "via": "t60_scan",
-    "minutes_before_start": 54.6,
+    "pinnacle_last_update": "2026-12-31T21:06:27Z",
+    "via": "bot_poll",
+    "minutes_before_start": 53.5,
     "usable_as_close": false
    },
    {
@@ -1038,18 +1071,18 @@
     "away": "Eastern Kentucky Colonels",
     "home": "West Florida Argonauts",
     "commence_time": "2026-12-31T22:00:00Z",
-    "seen_at": "2026-12-31T21:05:21.324399+00:00",
+    "seen_at": "2026-12-31T21:06:28.840815+00:00",
     "price_american": {
-     "Eastern Kentucky Colonels": -105.0,
-     "West Florida Argonauts": -111.0
+     "Eastern Kentucky Colonels": -105,
+     "West Florida Argonauts": -111
     },
     "fair": {
      "Eastern Kentucky Colonels": 0.49332,
      "West Florida Argonauts": 0.50668
     },
-    "pinnacle_last_update": "2026-12-31T21:05:17Z",
-    "via": "t60_scan",
-    "minutes_before_start": 54.6,
+    "pinnacle_last_update": "2026-12-31T21:06:27Z",
+    "via": "bot_poll",
+    "minutes_before_start": 53.5,
     "usable_as_close": false
    }
   ]
