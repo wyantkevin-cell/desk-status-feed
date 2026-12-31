@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-31T22:26:57.382783Z",
+ "generated_at": "2026-12-31T22:27:57.359730Z",
  "pt_date": "2026-12-31",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -43,8 +43,16 @@
    "venue": "kalshi",
    "stale": false,
    "status": "ok",
-   "cash_balance_usd": null,
-   "cash_detail": null,
+   "cash_balance_usd": 49.3535,
+   "cash_detail": {
+    "shards_usd": {
+     "0": 10.6746,
+     "1": 2.0,
+     "2": 0.0,
+     "3": 36.6789
+    },
+    "shard_note": "an order spends only its own shard's cash; the bot auto-transfers between shards of this account"
+   },
    "open_positions": [],
    "open_positions_count": 0,
    "open_stake_at_risk_usd": 0.0,
@@ -57,8 +65,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-31T22:26:35.753186Z",
-   "daemon_heartbeat_age_s": 21.6,
+   "last_successful_scan_at": "2026-12-31T22:27:46.427942Z",
+   "daemon_heartbeat_age_s": 10.9,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -75,13 +83,15 @@
     "settlements_today": "live_settlements.jsonl",
     "orders_today_by_state": "live_trades.jsonl via cap_status",
     "realized_pnl_today_usd": "same as realized_pnl_booked_usd (settlement booking verified, or no unsettled filled position)",
-    "cash_balance_usd": "null: balance read failed or not attempted (HTTP 429)",
+    "cash_balance_usd": "GET api.elections.kalshi.com/trade-api/v2/portfolio/balance balance_breakdown (read-only); sum of exchange shards",
     "last_successful_scan_at": "daemon_heartbeat.json last_cycle (backoff 0) else newest cycle/idle event in daemon.log",
     "armed": "false while stale_line/PAUSE_ENTRIES exists on this host; armed_configured = the LIVE_ARMED file, which still lists the venue so exits work",
     "kill_switch_active": "KILL_STALE file present",
     "modes_armed": "[] while PAUSE_ENTRIES exists; modes_armed_file = the MODES_ARMED file, which exits also need"
    },
-   "as_of": {},
+   "as_of": {
+    "cash_balance_usd": "2026-12-31T22:27:57.359730Z"
+   },
    "notes": [],
    "cap_reset_active": false,
    "cap_reset_at_pt": null,
@@ -124,8 +134,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-31T22:26:35.753186Z",
-   "daemon_heartbeat_age_s": 21.6,
+   "last_successful_scan_at": "2026-12-31T22:27:46.427942Z",
+   "daemon_heartbeat_age_s": 10.9,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -149,7 +159,7 @@
     "modes_armed": "[] while PAUSE_ENTRIES exists; modes_armed_file = the MODES_ARMED file, which exits also need"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-31T22:26:57.382783Z"
+    "cash_balance_usd": "2026-12-31T22:27:57.359730Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -199,7 +209,7 @@
  "invariants": {
   "pause_entries_active": true,
   "pause_entries_note": "new entries and hedge legs blocked (Kevin Dec 21); plain exits stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-  "last_check_at": "2026-12-31T22:26:33.993807+00:00",
+  "last_check_at": "2026-12-31T22:27:42.176108+00:00",
   "last_check_ok": false,
   "checks": {
    "positions:kalshi": "ok",
@@ -901,18 +911,18 @@
     "away": "Brooklyn Nets",
     "home": "Sacramento Kings",
     "commence_time": "2026-12-31T23:10:00Z",
-    "seen_at": "2026-12-31T22:25:21.443177+00:00",
+    "seen_at": "2026-12-31T22:27:22.503187+00:00",
     "price_american": {
-     "Brooklyn Nets": -196.0,
-     "Sacramento Kings": 171.0
+     "Brooklyn Nets": -196,
+     "Sacramento Kings": 171
     },
     "fair": {
      "Brooklyn Nets": 0.642149,
      "Sacramento Kings": 0.357851
     },
-    "pinnacle_last_update": "2026-12-31T22:25:18Z",
-    "via": "t60_scan",
-    "minutes_before_start": 44.6,
+    "pinnacle_last_update": "2026-12-31T22:27:14Z",
+    "via": "bot_poll",
+    "minutes_before_start": 42.6,
     "usable_as_close": false
    },
    {
