@@ -1,8 +1,8 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-31T07:59:56.490007Z",
- "pt_date": "2026-12-30",
+ "generated_at": "2026-12-31T08:00:56.583834Z",
+ "pt_date": "2026-12-31",
  "core_strategies": {
   "version": "core_strategies_v9",
   "core_strategies_hash": "e474f4fb7f891049",
@@ -65,8 +65,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-31T07:58:47.162449Z",
-   "daemon_heartbeat_age_s": 69.3,
+   "last_successful_scan_at": "2026-12-31T08:00:47.620355Z",
+   "daemon_heartbeat_age_s": 9.0,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -90,7 +90,7 @@
     "modes_armed": "[] while PAUSE_ENTRIES exists; modes_armed_file = the MODES_ARMED file, which exits also need"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-31T07:59:56.490007Z"
+    "cash_balance_usd": "2026-12-31T08:00:56.583834Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -134,8 +134,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-31T07:58:47.162449Z",
-   "daemon_heartbeat_age_s": 69.3,
+   "last_successful_scan_at": "2026-12-31T08:00:47.620355Z",
+   "daemon_heartbeat_age_s": 9.0,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -159,7 +159,7 @@
     "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-31T07:59:56.490007Z"
+    "cash_balance_usd": "2026-12-31T08:00:56.583834Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -176,37 +176,31 @@
   }
  },
  "signals": {
-  "pt_date": "2026-12-30",
+  "pt_date": "2026-12-31",
   "dedupe": "distinct game-sides (sport|game|market|side|point) per PT day; a game-side counts once under its best outcome; flag_rows/unique_flag_ids are raw (each fair refresh is a new flag id)",
   "pregame": {
-   "flag_rows": 35,
-   "unique_flag_ids": 35,
-   "game_sides": 18,
-   "games": 18,
+   "flag_rows": 0,
+   "unique_flag_ids": 0,
+   "game_sides": 0,
+   "games": 0,
    "game_sides_entered": 0,
-   "game_sides_by_best_status": {
-    "no_qualifying_ask": 16,
-    "qualified_but_blocked": 2
-   },
+   "game_sides_by_best_status": {},
    "fair_unverified_rows": 0
   },
   "inplay": {
-   "flag_rows": 567,
-   "unique_flag_ids": 567,
-   "game_sides": 70,
-   "games": 35,
+   "flag_rows": 0,
+   "unique_flag_ids": 0,
+   "game_sides": 0,
+   "games": 0,
    "game_sides_entered": 0,
-   "game_sides_by_best_status": {
-    "no_qualifying_ask": 68,
-    "qualified_but_blocked": 2
-   },
+   "game_sides_by_best_status": {},
    "fair_unverified_rows": 0
   }
  },
  "invariants": {
   "pause_entries_active": true,
   "pause_entries_note": "new entries and hedge legs blocked (Kevin Dec 21); plain exits stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-  "last_check_at": "2026-12-31T07:58:45.742370+00:00",
+  "last_check_at": "2026-12-31T08:00:36.982004+00:00",
   "last_check_ok": true,
   "checks": {
    "positions:kalshi": "ok",
@@ -219,14 +213,6 @@
   },
   "mismatches": [],
   "last_alerts": [
-   {
-    "at": "2026-12-28T08:04:54.017877+00:00",
-    "event": "elo_alert",
-    "why": "elo_unknown_teams:basketball_ncaaw:4_of_77_games",
-    "elo_version": "v1",
-    "pt_date": "2026-12-28",
-    "action": "none (alert only)"
-   },
    {
     "at": "2026-12-29T08:06:53.719723+00:00",
     "event": "elo_alert",
@@ -266,6 +252,14 @@
       "venue": "novig"
      }
     ]
+   },
+   {
+    "at": "2026-12-31T08:00:18.926542+00:00",
+    "event": "elo_alert",
+    "why": "elo_pass_rate:basketball_nba:46%_of_106_sides",
+    "elo_version": "v1",
+    "pt_date": "2026-12-31",
+    "action": "none (alert only)"
    }
   ]
  },
