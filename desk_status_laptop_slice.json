@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-31T15:20:57.005072Z",
+ "generated_at": "2026-12-31T15:21:59.134314Z",
  "pt_date": "2026-12-31",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -65,8 +65,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-31T15:20:41.010576Z",
-   "daemon_heartbeat_age_s": 16.0,
+   "last_successful_scan_at": "2026-12-31T15:21:27.317246Z",
+   "daemon_heartbeat_age_s": 31.8,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -90,7 +90,7 @@
     "modes_armed": "[] while PAUSE_ENTRIES exists; modes_armed_file = the MODES_ARMED file, which exits also need"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-31T15:20:57.005072Z"
+    "cash_balance_usd": "2026-12-31T15:21:59.134314Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -134,8 +134,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2026-12-31T15:20:41.010576Z",
-   "daemon_heartbeat_age_s": 16.0,
+   "last_successful_scan_at": "2026-12-31T15:21:27.317246Z",
+   "daemon_heartbeat_age_s": 31.8,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -154,38 +154,42 @@
     "realized_pnl_today_usd": "same as realized_pnl_booked_usd (settlement booking verified, or no unsettled filled position)",
     "cash_balance_usd": "GET api.novig.com/v3/account/subaccounts/<key>/balance (read-only, signed, laptop only) = the bot subaccount's cash; the ONLY cash the trading key can spend",
     "last_successful_scan_at": "daemon_heartbeat.json last_cycle (backoff 0) else newest cycle/idle event in daemon.log",
-    "armed": "LIVE_ARMED file (empty under KILL_STALE)",
+    "armed": "false while stale_line/PAUSE_ENTRIES exists on this host; armed_configured = the LIVE_ARMED file, which still lists the venue so exits work",
     "kill_switch_active": "KILL_STALE file present",
-    "modes_armed": "MODES_ARMED file (empty under KILL_STALE)"
+    "modes_armed": "[] while PAUSE_ENTRIES exists; modes_armed_file = the MODES_ARMED file, which exits also need"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-31T15:20:57.005072Z"
+    "cash_balance_usd": "2026-12-31T15:21:59.134314Z"
    },
    "notes": [],
    "cap_reset_active": false,
    "cap_reset_at_pt": null,
    "open_at_risk_usd": 0.0,
    "daemon_backoff_s": 0.0,
-   "entries": "off_retired_dec19",
-   "exits": "on_until_last_position_closes",
-   "armed_file_lists_venue": true,
+   "entries": "paused_strict_pulse",
+   "armed_configured": true,
    "modes_armed_file": [
     "seq_leg",
     "swing"
-   ]
+   ],
+   "armed_state": "paused_strict_pulse",
+   "entries_paused_since": "2026-12-23T09:45:43-08:00",
+   "exits": "not_confirmed"
   }
  },
  "signals": {
   "pt_date": "2026-12-31",
   "dedupe": "distinct game-sides (sport|game|market|side|point) per PT day; a game-side counts once under its best outcome; flag_rows/unique_flag_ids are raw (each fair refresh is a new flag id)",
   "pregame": {
-   "flag_rows": 0,
-   "unique_flag_ids": 0,
-   "game_sides": 0,
-   "games": 0,
+   "flag_rows": 2,
+   "unique_flag_ids": 2,
+   "game_sides": 2,
+   "games": 2,
    "game_sides_entered": 0,
-   "game_sides_by_best_status": {},
-   "fair_unverified_rows": 0
+   "game_sides_by_best_status": {
+    "skipped_stale_age_day": 2
+   },
+   "fair_unverified_rows": 2
   },
   "inplay": {
    "flag_rows": 0,
@@ -200,7 +204,7 @@
  "invariants": {
   "pause_entries_active": true,
   "pause_entries_note": "new entries and hedge legs blocked (Kevin Dec 21); plain exits stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-  "last_check_at": "2026-12-31T15:20:39.548334+00:00",
+  "last_check_at": "2026-12-31T15:21:25.988320+00:00",
   "last_check_ok": true,
   "checks": {
    "positions:kalshi": "ok",
