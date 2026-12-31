@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-31T20:55:56.637291Z",
+ "generated_at": "2026-12-31T20:56:56.835737Z",
  "pt_date": "2026-12-31",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -43,8 +43,16 @@
    "venue": "kalshi",
    "stale": false,
    "status": "ok",
-   "cash_balance_usd": null,
-   "cash_detail": null,
+   "cash_balance_usd": 47.3535,
+   "cash_detail": {
+    "shards_usd": {
+     "0": 8.6746,
+     "1": 2.0,
+     "2": 0.0,
+     "3": 36.6789
+    },
+    "shard_note": "an order spends only its own shard's cash; the bot auto-transfers between shards of this account"
+   },
    "open_positions": [],
    "open_positions_count": 0,
    "open_stake_at_risk_usd": 0.0,
@@ -58,8 +66,8 @@
    "settlements_today": [],
    "orders_today_by_state": {},
    "last_successful_scan_at": "2026-12-31T20:54:15.347985Z",
-   "daemon_heartbeat_age_s": 101.3,
-   "daemon_alive": true,
+   "daemon_heartbeat_age_s": 161.5,
+   "daemon_alive": false,
    "kill_switch_active": false,
    "armed": false,
    "modes_armed": [],
@@ -75,13 +83,15 @@
     "settlements_today": "live_settlements.jsonl",
     "orders_today_by_state": "live_trades.jsonl via cap_status",
     "realized_pnl_today_usd": "same as realized_pnl_booked_usd (settlement booking verified, or no unsettled filled position)",
-    "cash_balance_usd": "null: balance read failed or not attempted (HTTP 429)",
+    "cash_balance_usd": "GET api.elections.kalshi.com/trade-api/v2/portfolio/balance balance_breakdown (read-only); sum of exchange shards",
     "last_successful_scan_at": "daemon_heartbeat.json last_cycle (backoff 0) else newest cycle/idle event in daemon.log",
     "armed": "false while stale_line/PAUSE_ENTRIES exists on this host; armed_configured = the LIVE_ARMED file, which still lists the venue so exits work",
     "kill_switch_active": "KILL_STALE file present",
     "modes_armed": "[] while PAUSE_ENTRIES exists; modes_armed_file = the MODES_ARMED file, which exits also need"
    },
-   "as_of": {},
+   "as_of": {
+    "cash_balance_usd": "2026-12-31T20:56:56.835737Z"
+   },
    "notes": [],
    "cap_reset_active": false,
    "cap_reset_at_pt": null,
@@ -95,7 +105,7 @@
    ],
    "armed_state": "paused_strict_pulse",
    "entries_paused_since": "2026-12-23T09:45:43-08:00",
-   "exits": "on"
+   "exits": "not_confirmed"
   },
   "novig": {
    "venue": "novig",
@@ -125,8 +135,8 @@
    "settlements_today": [],
    "orders_today_by_state": {},
    "last_successful_scan_at": "2026-12-31T20:54:15.347985Z",
-   "daemon_heartbeat_age_s": 101.3,
-   "daemon_alive": true,
+   "daemon_heartbeat_age_s": 161.5,
+   "daemon_alive": false,
    "kill_switch_active": false,
    "armed": false,
    "modes_armed": [],
@@ -149,7 +159,7 @@
     "modes_armed": "[] while PAUSE_ENTRIES exists; modes_armed_file = the MODES_ARMED file, which exits also need"
    },
    "as_of": {
-    "cash_balance_usd": "2026-12-31T20:55:56.637291Z"
+    "cash_balance_usd": "2026-12-31T20:56:56.835737Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -788,18 +798,18 @@
     "away": "North Florida Ospreys",
     "home": "Abilene Christian Wildcats",
     "commence_time": "2026-12-31T21:00:00Z",
-    "seen_at": "2026-12-31T20:55:21.327617+00:00",
+    "seen_at": "2026-12-31T20:56:40.898215+00:00",
     "price_american": {
-     "Abilene Christian Wildcats": -297.0,
-     "North Florida Ospreys": 244.0
+     "Abilene Christian Wildcats": -297,
+     "North Florida Ospreys": 244
     },
     "fair": {
      "North Florida Ospreys": 0.279838,
      "Abilene Christian Wildcats": 0.720162
     },
-    "pinnacle_last_update": "2026-12-31T20:55:16Z",
-    "via": "t60_scan",
-    "minutes_before_start": 4.6,
+    "pinnacle_last_update": "2026-12-31T20:56:23Z",
+    "via": "bot_poll",
+    "minutes_before_start": 3.3,
     "usable_as_close": true
    },
    {
@@ -808,18 +818,18 @@
     "away": "Northeastern Huskies",
     "home": "Charleston Cougars",
     "commence_time": "2026-12-31T21:00:00Z",
-    "seen_at": "2026-12-31T20:55:21.327617+00:00",
+    "seen_at": "2026-12-31T20:56:40.898215+00:00",
     "price_american": {
-     "Charleston Cougars": -300.0,
-     "Northeastern Huskies": 246.0
+     "Charleston Cougars": -300,
+     "Northeastern Huskies": 246
     },
     "fair": {
      "Northeastern Huskies": 0.278164,
      "Charleston Cougars": 0.721836
     },
-    "pinnacle_last_update": "2026-12-31T20:55:16Z",
-    "via": "t60_scan",
-    "minutes_before_start": 4.6,
+    "pinnacle_last_update": "2026-12-31T20:56:22Z",
+    "via": "bot_poll",
+    "minutes_before_start": 3.3,
     "usable_as_close": true
    },
    {
@@ -828,18 +838,18 @@
     "away": "South Alabama Jaguars",
     "home": "Marshall Thundering Herd",
     "commence_time": "2026-12-31T21:00:00Z",
-    "seen_at": "2026-12-31T20:55:21.327617+00:00",
+    "seen_at": "2026-12-31T20:56:40.898215+00:00",
     "price_american": {
-     "Marshall Thundering Herd": -419.0,
-     "South Alabama Jaguars": 333.0
+     "Marshall Thundering Herd": -419,
+     "South Alabama Jaguars": 333
     },
     "fair": {
      "South Alabama Jaguars": 0.222435,
      "Marshall Thundering Herd": 0.777565
     },
-    "pinnacle_last_update": "2026-12-31T20:55:16Z",
-    "via": "t60_scan",
-    "minutes_before_start": 4.6,
+    "pinnacle_last_update": "2026-12-31T20:56:23Z",
+    "via": "bot_poll",
+    "minutes_before_start": 3.3,
     "usable_as_close": true
    },
    {
@@ -848,18 +858,18 @@
     "away": "Portland St Vikings",
     "home": "Montana St Bobcats",
     "commence_time": "2026-12-31T21:00:00Z",
-    "seen_at": "2026-12-31T20:55:21.327617+00:00",
+    "seen_at": "2026-12-31T20:56:40.898215+00:00",
     "price_american": {
-     "Montana St Bobcats": -328.0,
-     "Portland St Vikings": 267.0
+     "Montana St Bobcats": -328,
+     "Portland St Vikings": 267
     },
     "fair": {
      "Portland St Vikings": 0.262293,
      "Montana St Bobcats": 0.737707
     },
     "pinnacle_last_update": "2026-12-31T20:54:35Z",
-    "via": "t60_scan",
-    "minutes_before_start": 4.6,
+    "via": "bot_poll",
+    "minutes_before_start": 3.3,
     "usable_as_close": true
    },
    {
@@ -868,18 +878,18 @@
     "away": "Florida Int'l Golden Panthers",
     "home": "New Mexico St Aggies",
     "commence_time": "2026-12-31T21:00:00Z",
-    "seen_at": "2026-12-31T20:55:21.327617+00:00",
+    "seen_at": "2026-12-31T20:56:40.898215+00:00",
     "price_american": {
-     "Florida Int'l Golden Panthers": 109.0,
-     "New Mexico St Aggies": -127.0
+     "Florida Int'l Golden Panthers": 109,
+     "New Mexico St Aggies": -127
     },
     "fair": {
      "Florida Int'l Golden Panthers": 0.460979,
      "New Mexico St Aggies": 0.539021
     },
-    "pinnacle_last_update": "2026-12-31T20:55:16Z",
-    "via": "t60_scan",
-    "minutes_before_start": 4.6,
+    "pinnacle_last_update": "2026-12-31T20:56:21Z",
+    "via": "bot_poll",
+    "minutes_before_start": 3.3,
     "usable_as_close": true
    },
    {
@@ -888,18 +898,18 @@
     "away": "CSU Northridge Matadors",
     "home": "Sacramento St Hornets",
     "commence_time": "2026-12-31T21:00:00Z",
-    "seen_at": "2026-12-31T20:55:21.327617+00:00",
+    "seen_at": "2026-12-31T20:56:40.898215+00:00",
     "price_american": {
-     "CSU Northridge Matadors": -127.0,
-     "Sacramento St Hornets": 108.0
+     "CSU Northridge Matadors": -127,
+     "Sacramento St Hornets": 108
     },
     "fair": {
      "CSU Northridge Matadors": 0.537829,
      "Sacramento St Hornets": 0.462171
     },
-    "pinnacle_last_update": "2026-12-31T20:55:16Z",
-    "via": "t60_scan",
-    "minutes_before_start": 4.6,
+    "pinnacle_last_update": "2026-12-31T20:56:24Z",
+    "via": "bot_poll",
+    "minutes_before_start": 3.3,
     "usable_as_close": true
    },
    {
@@ -908,18 +918,18 @@
     "away": "CSU Bakersfield Roadrunners",
     "home": "Utah Valley Wolverines",
     "commence_time": "2026-12-31T21:00:00Z",
-    "seen_at": "2026-12-31T20:55:21.327617+00:00",
+    "seen_at": "2026-12-31T20:56:40.898215+00:00",
     "price_american": {
-     "CSU Bakersfield Roadrunners": 215.0,
-     "Utah Valley Wolverines": -258.0
+     "CSU Bakersfield Roadrunners": 215,
+     "Utah Valley Wolverines": -258
     },
     "fair": {
      "CSU Bakersfield Roadrunners": 0.3058,
      "Utah Valley Wolverines": 0.6942
     },
-    "pinnacle_last_update": "2026-12-31T20:55:16Z",
-    "via": "t60_scan",
-    "minutes_before_start": 4.6,
+    "pinnacle_last_update": "2026-12-31T20:56:24Z",
+    "via": "bot_poll",
+    "minutes_before_start": 3.3,
     "usable_as_close": true
    },
    {
@@ -928,18 +938,18 @@
     "away": "Northern Arizona Lumberjacks",
     "home": "Weber State Wildcats",
     "commence_time": "2026-12-31T21:00:00Z",
-    "seen_at": "2026-12-31T20:55:21.327617+00:00",
+    "seen_at": "2026-12-31T20:56:40.898215+00:00",
     "price_american": {
-     "Northern Arizona Lumberjacks": -198.0,
-     "Weber State Wildcats": 167.0
+     "Northern Arizona Lumberjacks": -198,
+     "Weber State Wildcats": 167
     },
     "fair": {
      "Northern Arizona Lumberjacks": 0.639513,
      "Weber State Wildcats": 0.360487
     },
-    "pinnacle_last_update": "2026-12-31T20:55:16Z",
-    "via": "t60_scan",
-    "minutes_before_start": 4.6,
+    "pinnacle_last_update": "2026-12-31T20:56:24Z",
+    "via": "bot_poll",
+    "minutes_before_start": 3.3,
     "usable_as_close": true
    },
    {
@@ -968,18 +978,18 @@
     "away": "SE Missouri St Redhawks",
     "home": "Eastern Illinois Panthers",
     "commence_time": "2026-12-31T21:30:00Z",
-    "seen_at": "2026-12-31T20:55:21.327617+00:00",
+    "seen_at": "2026-12-31T20:56:40.898215+00:00",
     "price_american": {
-     "Eastern Illinois Panthers": 149.0,
-     "SE Missouri St Redhawks": -175.0
+     "Eastern Illinois Panthers": 149,
+     "SE Missouri St Redhawks": -175
     },
     "fair": {
      "SE Missouri St Redhawks": 0.613085,
      "Eastern Illinois Panthers": 0.386915
     },
-    "pinnacle_last_update": "2026-12-31T20:55:16Z",
-    "via": "t60_scan",
-    "minutes_before_start": 34.6,
+    "pinnacle_last_update": "2026-12-31T20:56:23Z",
+    "via": "bot_poll",
+    "minutes_before_start": 33.3,
     "usable_as_close": false
    },
    {
@@ -988,7 +998,7 @@
     "away": "UC San Diego Tritons",
     "home": "CSU Fullerton Titans",
     "commence_time": "2026-12-31T22:00:00Z",
-    "seen_at": "2026-12-31T20:54:40.337078+00:00",
+    "seen_at": "2026-12-31T20:56:40.898215+00:00",
     "price_american": {
      "CSU Fullerton Titans": -284,
      "UC San Diego Tritons": 235
@@ -997,9 +1007,9 @@
      "UC San Diego Tritons": 0.287554,
      "CSU Fullerton Titans": 0.712446
     },
-    "pinnacle_last_update": "2026-12-31T20:54:35Z",
+    "pinnacle_last_update": "2026-12-31T20:56:23Z",
     "via": "bot_poll",
-    "minutes_before_start": 65.3,
+    "minutes_before_start": 63.3,
     "usable_as_close": false
    },
    {
@@ -1008,7 +1018,7 @@
     "away": "Marquette Golden Eagles",
     "home": "Creighton Bluejays",
     "commence_time": "2026-12-31T22:00:00Z",
-    "seen_at": "2026-12-31T20:54:40.337078+00:00",
+    "seen_at": "2026-12-31T20:56:40.898215+00:00",
     "price_american": {
      "Creighton Bluejays": -124,
      "Marquette Golden Eagles": 106
@@ -1017,9 +1027,9 @@
      "Marquette Golden Eagles": 0.467212,
      "Creighton Bluejays": 0.532788
     },
-    "pinnacle_last_update": "2026-12-31T20:54:35Z",
+    "pinnacle_last_update": "2026-12-31T20:56:21Z",
     "via": "bot_poll",
-    "minutes_before_start": 65.3,
+    "minutes_before_start": 63.3,
     "usable_as_close": false
    },
    {
@@ -1028,7 +1038,7 @@
     "away": "Southern Utah Thunderbirds",
     "home": "Eastern Washington Eagles",
     "commence_time": "2026-12-31T22:00:00Z",
-    "seen_at": "2026-12-31T20:54:40.337078+00:00",
+    "seen_at": "2026-12-31T20:56:40.898215+00:00",
     "price_american": {
      "Eastern Washington Eagles": -241,
      "Southern Utah Thunderbirds": 202
@@ -1037,9 +1047,9 @@
      "Southern Utah Thunderbirds": 0.319043,
      "Eastern Washington Eagles": 0.680957
     },
-    "pinnacle_last_update": "2026-12-31T20:54:34Z",
+    "pinnacle_last_update": "2026-12-31T20:56:23Z",
     "via": "bot_poll",
-    "minutes_before_start": 65.3,
+    "minutes_before_start": 63.3,
     "usable_as_close": false
    },
    {
@@ -1048,7 +1058,7 @@
     "away": "Middle Tennessee Blue Raiders",
     "home": "Jacksonville St Gamecocks",
     "commence_time": "2026-12-31T22:00:00Z",
-    "seen_at": "2026-12-31T20:54:40.337078+00:00",
+    "seen_at": "2026-12-31T20:56:40.898215+00:00",
     "price_american": {
      "Jacksonville St Gamecocks": -118,
      "Middle Tennessee Blue Raiders": 101
@@ -1057,9 +1067,9 @@
      "Middle Tennessee Blue Raiders": 0.478931,
      "Jacksonville St Gamecocks": 0.521069
     },
-    "pinnacle_last_update": "2026-12-31T20:54:35Z",
+    "pinnacle_last_update": "2026-12-31T20:56:23Z",
     "via": "bot_poll",
-    "minutes_before_start": 65.3,
+    "minutes_before_start": 63.3,
     "usable_as_close": false
    },
    {
@@ -1068,7 +1078,7 @@
     "away": "Cal Poly Mustangs",
     "home": "UC Riverside Highlanders",
     "commence_time": "2026-12-31T22:00:00Z",
-    "seen_at": "2026-12-31T20:54:40.337078+00:00",
+    "seen_at": "2026-12-31T20:56:40.898215+00:00",
     "price_american": {
      "Cal Poly Mustangs": 101,
      "UC Riverside Highlanders": -118
@@ -1077,9 +1087,9 @@
      "Cal Poly Mustangs": 0.478931,
      "UC Riverside Highlanders": 0.521069
     },
-    "pinnacle_last_update": "2026-12-31T20:54:35Z",
+    "pinnacle_last_update": "2026-12-31T20:56:22Z",
     "via": "bot_poll",
-    "minutes_before_start": 65.3,
+    "minutes_before_start": 63.3,
     "usable_as_close": false
    },
    {
@@ -1088,7 +1098,7 @@
     "away": "Eastern Kentucky Colonels",
     "home": "West Florida Argonauts",
     "commence_time": "2026-12-31T22:00:00Z",
-    "seen_at": "2026-12-31T20:54:40.337078+00:00",
+    "seen_at": "2026-12-31T20:56:40.898215+00:00",
     "price_american": {
      "Eastern Kentucky Colonels": -105,
      "West Florida Argonauts": -111
@@ -1097,9 +1107,9 @@
      "Eastern Kentucky Colonels": 0.49332,
      "West Florida Argonauts": 0.50668
     },
-    "pinnacle_last_update": "2026-12-31T20:54:35Z",
+    "pinnacle_last_update": "2026-12-31T20:56:23Z",
     "via": "bot_poll",
-    "minutes_before_start": 65.3,
+    "minutes_before_start": 63.3,
     "usable_as_close": false
    }
   ]
