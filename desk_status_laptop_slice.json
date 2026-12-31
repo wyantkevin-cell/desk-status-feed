@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2026-12-31T21:52:39.664145Z",
+ "generated_at": "2026-12-31T21:52:57.083628Z",
  "pt_date": "2026-12-31",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -43,8 +43,16 @@
    "venue": "kalshi",
    "stale": false,
    "status": "ok",
-   "cash_balance_usd": null,
-   "cash_detail": null,
+   "cash_balance_usd": 49.3535,
+   "cash_detail": {
+    "shards_usd": {
+     "0": 10.6746,
+     "1": 2.0,
+     "2": 0.0,
+     "3": 36.6789
+    },
+    "shard_note": "an order spends only its own shard's cash; the bot auto-transfers between shards of this account"
+   },
    "open_positions": [],
    "open_positions_count": 0,
    "open_stake_at_risk_usd": 0.0,
@@ -57,9 +65,9 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": null,
-   "daemon_heartbeat_age_s": null,
-   "daemon_alive": null,
+   "last_successful_scan_at": "2026-12-31T21:51:58.688485Z",
+   "daemon_heartbeat_age_s": 58.4,
+   "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
    "modes_armed": [],
@@ -75,18 +83,20 @@
     "settlements_today": "live_settlements.jsonl",
     "orders_today_by_state": "live_trades.jsonl via cap_status",
     "realized_pnl_today_usd": "same as realized_pnl_booked_usd (settlement booking verified, or no unsettled filled position)",
-    "cash_balance_usd": "null: balance read failed or not attempted (HTTP 500)",
+    "cash_balance_usd": "GET api.elections.kalshi.com/trade-api/v2/portfolio/balance balance_breakdown (read-only); sum of exchange shards",
     "last_successful_scan_at": "daemon_heartbeat.json last_cycle (backoff 0) else newest cycle/idle event in daemon.log",
     "armed": "false while stale_line/PAUSE_ENTRIES exists on this host; armed_configured = the LIVE_ARMED file, which still lists the venue so exits work",
     "kill_switch_active": "KILL_STALE file present",
     "modes_armed": "[] while PAUSE_ENTRIES exists; modes_armed_file = the MODES_ARMED file, which exits also need"
    },
-   "as_of": {},
+   "as_of": {
+    "cash_balance_usd": "2026-12-31T21:52:57.083628Z"
+   },
    "notes": [],
    "cap_reset_active": false,
    "cap_reset_at_pt": null,
    "open_at_risk_usd": 0.0,
-   "daemon_backoff_s": null,
+   "daemon_backoff_s": 0.0,
    "entries": "paused_strict_pulse",
    "armed_configured": true,
    "modes_armed_file": [
@@ -95,14 +105,23 @@
    ],
    "armed_state": "paused_strict_pulse",
    "entries_paused_since": "2026-12-23T09:45:43-08:00",
-   "exits": "not_confirmed"
+   "exits": "on"
   },
   "novig": {
    "venue": "novig",
    "stale": false,
    "status": "ok",
-   "cash_balance_usd": null,
-   "cash_detail": null,
+   "cash_balance_usd": 14.0651,
+   "cash_detail": {
+    "bot_usable_cash_usd": 14.0651,
+    "bot_usable_note": "trading-key subaccount cash; the bot sizes from this (all main-wallet cash was swept into it Dec 15 2026 2:41 PM PT; trade credits are excluded)",
+    "main_cash_wallet_usd": 0.0,
+    "main_cash_wallet_note": "swept into the bot subaccount (counted in bot_usable_cash_usd)",
+    "trade_credits_usd": 0.0,
+    "trade_credits_note": "0: the $10 Novig trade credit was used Dec 15 2026 (manual bet). Never counted as cash or bot-usable; its bet's settlement is P&L only, never cash + P&L.",
+    "open_positions_app_usd": 9.74,
+    "app_snapshot_as_of": "2026-12-15T14:41:00-08:00"
+   },
    "open_positions": [],
    "open_positions_count": 0,
    "open_stake_at_risk_usd": 0.0,
@@ -115,9 +134,9 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": null,
-   "daemon_heartbeat_age_s": null,
-   "daemon_alive": null,
+   "last_successful_scan_at": "2026-12-31T21:51:58.688485Z",
+   "daemon_heartbeat_age_s": 58.4,
+   "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
    "modes_armed": [],
@@ -133,18 +152,20 @@
     "settlements_today": "live_settlements.jsonl",
     "orders_today_by_state": "live_trades.jsonl via cap_status",
     "realized_pnl_today_usd": "same as realized_pnl_booked_usd (settlement booking verified, or no unsettled filled position)",
-    "cash_balance_usd": "null: balance read failed or not attempted (HTTP 500)",
+    "cash_balance_usd": "GET api.novig.com/v3/account/subaccounts/<key>/balance (read-only, signed, laptop only) = the bot subaccount's cash; the ONLY cash the trading key can spend",
     "last_successful_scan_at": "daemon_heartbeat.json last_cycle (backoff 0) else newest cycle/idle event in daemon.log",
     "armed": "false while stale_line/PAUSE_ENTRIES exists on this host; armed_configured = the LIVE_ARMED file, which still lists the venue so exits work",
     "kill_switch_active": "KILL_STALE file present",
     "modes_armed": "[] while PAUSE_ENTRIES exists; modes_armed_file = the MODES_ARMED file, which exits also need"
    },
-   "as_of": {},
+   "as_of": {
+    "cash_balance_usd": "2026-12-31T21:52:57.083628Z"
+   },
    "notes": [],
    "cap_reset_active": false,
    "cap_reset_at_pt": null,
    "open_at_risk_usd": 0.0,
-   "daemon_backoff_s": null,
+   "daemon_backoff_s": 0.0,
    "entries": "paused_strict_pulse",
    "armed_configured": true,
    "modes_armed_file": [
@@ -159,17 +180,138 @@
  "signals": {
   "pt_date": "2026-12-31",
   "dedupe": "distinct game-sides (sport|game|market|side|point) per PT day; a game-side counts once under its best outcome; flag_rows/unique_flag_ids are raw (each fair refresh is a new flag id)",
-  "pregame": null,
-  "inplay": null
+  "pregame": {
+   "flag_rows": 59,
+   "unique_flag_ids": 59,
+   "game_sides": 14,
+   "games": 14,
+   "game_sides_entered": 0,
+   "game_sides_by_best_status": {
+    "no_qualifying_ask": 10,
+    "qualified_but_blocked": 2,
+    "skipped_stale_age_day": 2
+   },
+   "fair_unverified_rows": 32
+  },
+  "inplay": {
+   "flag_rows": 204,
+   "unique_flag_ids": 204,
+   "game_sides": 34,
+   "games": 17,
+   "game_sides_entered": 0,
+   "game_sides_by_best_status": {
+    "no_qualifying_ask": 32,
+    "qualified_but_blocked": 2
+   },
+   "fair_unverified_rows": 0
+  }
  },
  "invariants": {
   "pause_entries_active": true,
   "pause_entries_note": "new entries and hedge legs blocked (Kevin Dec 21); plain exits stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-  "last_check_at": null,
-  "last_check_ok": null,
-  "checks": null,
-  "mismatches": null,
-  "last_alerts": []
+  "last_check_at": "2026-12-31T21:51:57.191254+00:00",
+  "last_check_ok": false,
+  "checks": {
+   "positions:kalshi": "ok",
+   "history:kalshi": "ok",
+   "positions:novig": "mismatch",
+   "history:novig": "mismatch",
+   "opposite_sides": "ok",
+   "stakes": "ok",
+   "worst_case": "ok"
+  },
+  "mismatches": [
+   {
+    "check": "positions",
+    "venue": "novig",
+    "market": "c9ad8f617de7",
+    "ledger_units": 0.0,
+    "venue_units": 200.0,
+    "positions": [],
+    "kind": "untracked_venue_position"
+   },
+   {
+    "check": "history",
+    "venue": "novig",
+    "kind": "venue_fill_not_in_log",
+    "order": "48127e2bc015",
+    "at": "2026-12-31T21:05:20.381000+00:00"
+   }
+  ],
+  "last_alerts": [
+   {
+    "at": "2026-12-30T08:00:18.404599+00:00",
+    "event": "elo_alert",
+    "why": "elo_pass_rate:basketball_nba:46%_of_118_sides",
+    "elo_version": "v1",
+    "pt_date": "2026-12-30",
+    "action": "none (alert only)"
+   },
+   {
+    "at": "2026-12-31T06:33:34.761149+00:00",
+    "event": "invariant_unreadable",
+    "unreadable": [
+     {
+      "check": "positions",
+      "error": "RuntimeError",
+      "venue": "novig"
+     },
+     {
+      "check": "history",
+      "error": "RuntimeError",
+      "venue": "novig"
+     }
+    ]
+   },
+   {
+    "at": "2026-12-31T08:00:18.926542+00:00",
+    "event": "elo_alert",
+    "why": "elo_pass_rate:basketball_nba:46%_of_106_sides",
+    "elo_version": "v1",
+    "pt_date": "2026-12-31",
+    "action": "none (alert only)"
+   },
+   {
+    "at": "2026-12-31T16:36:00.968972+00:00",
+    "event": "invariant_unreadable",
+    "unreadable": [
+     {
+      "check": "positions",
+      "error": "RuntimeError",
+      "venue": "novig"
+     },
+     {
+      "check": "history",
+      "error": "RuntimeError",
+      "venue": "novig"
+     }
+    ]
+   },
+   {
+    "at": "2026-12-31T21:06:40.590991+00:00",
+    "event": "invariant_mismatch",
+    "mismatches": [
+     {
+      "check": "positions",
+      "kind": "untracked_venue_position",
+      "ledger_units": 0.0,
+      "market": "c9ad8f617de7",
+      "positions": [],
+      "venue": "novig",
+      "venue_units": 200.0
+     },
+     {
+      "at": "2026-12-31T21:05:20.381000+00:00",
+      "check": "history",
+      "kind": "venue_fill_not_in_log",
+      "order": "48127e2bc015",
+      "venue": "novig"
+     }
+    ],
+    "n": 2,
+    "pause_entries_written": false
+   }
+  ]
  },
  "desk_state": {
   "host": "laptop",
@@ -349,18 +491,18 @@
     "away": "Pittsburgh Penguins",
     "home": "Ottawa Senators",
     "commence_time": "2026-12-31T19:08:22Z",
-    "seen_at": "2026-12-31T19:05:22.133744+00:00",
+    "seen_at": "2026-12-31T19:07:48.558455+00:00",
     "price_american": {
-     "Ottawa Senators": -198.0,
-     "Pittsburgh Penguins": 176.0
+     "Ottawa Senators": -198,
+     "Pittsburgh Penguins": 176
     },
     "fair": {
      "Pittsburgh Penguins": 0.35288,
      "Ottawa Senators": 0.64712
     },
-    "pinnacle_last_update": "2026-12-31T19:05:16Z",
-    "via": "t60_scan",
-    "minutes_before_start": 3.0,
+    "pinnacle_last_update": "2026-12-31T19:07:41Z",
+    "via": "bot_poll",
+    "minutes_before_start": 0.6,
     "usable_as_close": true
    },
    {
@@ -369,18 +511,18 @@
     "away": "Carolina Hurricanes",
     "home": "Detroit Red Wings",
     "commence_time": "2026-12-31T19:08:32Z",
-    "seen_at": "2026-12-31T19:05:22.133744+00:00",
+    "seen_at": "2026-12-31T19:07:48.558455+00:00",
     "price_american": {
-     "Carolina Hurricanes": -250.0,
-     "Detroit Red Wings": 219.0
+     "Carolina Hurricanes": -250,
+     "Detroit Red Wings": 219
     },
     "fair": {
      "Carolina Hurricanes": 0.694989,
      "Detroit Red Wings": 0.305011
     },
-    "pinnacle_last_update": "2026-12-31T19:05:16Z",
-    "via": "t60_scan",
-    "minutes_before_start": 3.2,
+    "pinnacle_last_update": "2026-12-31T19:07:41Z",
+    "via": "bot_poll",
+    "minutes_before_start": 0.7,
     "usable_as_close": true
    },
    {
@@ -389,38 +531,18 @@
     "away": "Washington Capitals",
     "home": "Columbus Blue Jackets",
     "commence_time": "2026-12-31T19:08:52Z",
-    "seen_at": "2026-12-31T19:05:22.133744+00:00",
+    "seen_at": "2026-12-31T19:07:48.558455+00:00",
     "price_american": {
-     "Columbus Blue Jackets": 114.0,
-     "Washington Capitals": -126.0
+     "Columbus Blue Jackets": 114,
+     "Washington Capitals": -126
     },
     "fair": {
      "Washington Capitals": 0.544024,
      "Columbus Blue Jackets": 0.455976
     },
-    "pinnacle_last_update": "2026-12-31T19:05:16Z",
-    "via": "t60_scan",
-    "minutes_before_start": 3.5,
-    "usable_as_close": true
-   },
-   {
-    "sport": "icehockey_nhl",
-    "event_id": "302ea8c3354a7e856039f838aeeeaaf9",
-    "away": "Montr\u00e9al Canadiens",
-    "home": "Tampa Bay Lightning",
-    "commence_time": "2026-12-31T19:09:36Z",
-    "seen_at": "2026-12-31T19:05:22.133744+00:00",
-    "price_american": {
-     "Montr\u00e9al Canadiens": -104.0,
-     "Tampa Bay Lightning": -106.0
-    },
-    "fair": {
-     "Montr\u00e9al Canadiens": 0.497677,
-     "Tampa Bay Lightning": 0.502323
-    },
-    "pinnacle_last_update": "2026-12-31T19:05:16Z",
-    "via": "t60_scan",
-    "minutes_before_start": 4.2,
+    "pinnacle_last_update": "2026-12-31T19:07:41Z",
+    "via": "bot_poll",
+    "minutes_before_start": 1.1,
     "usable_as_close": true
    },
    {
@@ -449,18 +571,18 @@
     "away": "Louisiana Tech Bulldogs",
     "home": "Coastal Carolina Chanticleers",
     "commence_time": "2026-12-31T20:00:00Z",
-    "seen_at": "2026-12-31T19:55:21.275221+00:00",
+    "seen_at": "2026-12-31T19:59:57.220987+00:00",
     "price_american": {
-     "Coastal Carolina Chanticleers": -102.0,
-     "Louisiana Tech Bulldogs": -114.0
+     "Coastal Carolina Chanticleers": -102,
+     "Louisiana Tech Bulldogs": -114
     },
     "fair": {
      "Louisiana Tech Bulldogs": 0.513376,
      "Coastal Carolina Chanticleers": 0.486624
     },
-    "pinnacle_last_update": "2026-12-31T19:55:15Z",
-    "via": "t60_scan",
-    "minutes_before_start": 4.6,
+    "pinnacle_last_update": "2026-12-31T19:59:41Z",
+    "via": "bot_poll",
+    "minutes_before_start": 0.0,
     "usable_as_close": true
    },
    {
@@ -469,18 +591,18 @@
     "away": "Louisiana Ragin' Cajuns",
     "home": "Georgia Southern Eagles",
     "commence_time": "2026-12-31T20:00:00Z",
-    "seen_at": "2026-12-31T19:55:21.275221+00:00",
+    "seen_at": "2026-12-31T19:59:57.220987+00:00",
     "price_american": {
-     "Georgia Southern Eagles": -107.0,
-     "Louisiana Ragin' Cajuns": -109.0
+     "Georgia Southern Eagles": -107,
+     "Louisiana Ragin' Cajuns": -109
     },
     "fair": {
      "Louisiana Ragin' Cajuns": 0.502226,
      "Georgia Southern Eagles": 0.497774
     },
-    "pinnacle_last_update": "2026-12-31T19:55:15Z",
-    "via": "t60_scan",
-    "minutes_before_start": 4.6,
+    "pinnacle_last_update": "2026-12-31T19:59:41Z",
+    "via": "bot_poll",
+    "minutes_before_start": 0.0,
     "usable_as_close": true
    },
    {
@@ -489,18 +611,18 @@
     "away": "West Georgia Wolves",
     "home": "Lipscomb Bisons",
     "commence_time": "2026-12-31T20:00:00Z",
-    "seen_at": "2026-12-31T19:55:21.275221+00:00",
+    "seen_at": "2026-12-31T19:59:57.220987+00:00",
     "price_american": {
-     "Lipscomb Bisons": -219.0,
-     "West Georgia Wolves": 184.0
+     "Lipscomb Bisons": -219,
+     "West Georgia Wolves": 184
     },
     "fair": {
      "West Georgia Wolves": 0.339015,
      "Lipscomb Bisons": 0.660985
     },
-    "pinnacle_last_update": "2026-12-31T19:55:15Z",
-    "via": "t60_scan",
-    "minutes_before_start": 4.6,
+    "pinnacle_last_update": "2026-12-31T19:59:41Z",
+    "via": "bot_poll",
+    "minutes_before_start": 0.0,
     "usable_as_close": true
    },
    {
@@ -509,38 +631,18 @@
     "away": "Jacksonville Dolphins",
     "home": "UT-Arlington Mavericks",
     "commence_time": "2026-12-31T20:00:00Z",
-    "seen_at": "2026-12-31T19:55:21.275221+00:00",
+    "seen_at": "2026-12-31T19:59:57.220987+00:00",
     "price_american": {
-     "Jacksonville Dolphins": 142.0,
-     "UT-Arlington Mavericks": -167.0
+     "Jacksonville Dolphins": 142,
+     "UT-Arlington Mavericks": -167
     },
     "fair": {
      "Jacksonville Dolphins": 0.397831,
      "UT-Arlington Mavericks": 0.602169
     },
-    "pinnacle_last_update": "2026-12-31T19:55:15Z",
-    "via": "t60_scan",
-    "minutes_before_start": 4.6,
-    "usable_as_close": true
-   },
-   {
-    "sport": "icehockey_nhl",
-    "event_id": "7f574a0b266a333e413928b1db45dea6",
-    "away": "St Louis Blues",
-    "home": "Vegas Golden Knights",
-    "commence_time": "2026-12-31T20:08:56Z",
-    "seen_at": "2026-12-31T20:05:21.224234+00:00",
-    "price_american": {
-     "St Louis Blues": 144.0,
-     "Vegas Golden Knights": -160.0
-    },
-    "fair": {
-     "St Louis Blues": 0.399754,
-     "Vegas Golden Knights": 0.600246
-    },
-    "pinnacle_last_update": "2026-12-31T20:05:24Z",
-    "via": "t60_scan",
-    "minutes_before_start": 3.6,
+    "pinnacle_last_update": "2026-12-31T19:59:41Z",
+    "via": "bot_poll",
+    "minutes_before_start": 0.0,
     "usable_as_close": true
    },
    {
