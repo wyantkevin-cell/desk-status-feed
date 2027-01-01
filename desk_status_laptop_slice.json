@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2027-01-01T19:54:57.951341Z",
+ "generated_at": "2027-01-01T19:56:56.710166Z",
  "pt_date": "2027-01-01",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -65,8 +65,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2027-01-01T19:54:29.062813Z",
-   "daemon_heartbeat_age_s": 28.9,
+   "last_successful_scan_at": "2027-01-01T19:56:15.401259Z",
+   "daemon_heartbeat_age_s": 41.3,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -90,7 +90,7 @@
     "modes_armed": "[] while PAUSE_ENTRIES exists; modes_armed_file = the MODES_ARMED file, which exits also need"
    },
    "as_of": {
-    "cash_balance_usd": "2027-01-01T19:54:57.951341Z"
+    "cash_balance_usd": "2027-01-01T19:56:56.710166Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -134,8 +134,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2027-01-01T19:54:29.062813Z",
-   "daemon_heartbeat_age_s": 28.9,
+   "last_successful_scan_at": "2027-01-01T19:56:15.401259Z",
+   "daemon_heartbeat_age_s": 41.3,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -159,7 +159,7 @@
     "modes_armed": "[] while PAUSE_ENTRIES exists; modes_armed_file = the MODES_ARMED file, which exits also need"
    },
    "as_of": {
-    "cash_balance_usd": "2027-01-01T19:54:57.951341Z"
+    "cash_balance_usd": "2027-01-01T19:56:56.710166Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -192,19 +192,21 @@
    "fair_unverified_rows": 0
   },
   "inplay": {
-   "flag_rows": 0,
-   "unique_flag_ids": 0,
-   "game_sides": 0,
-   "games": 0,
+   "flag_rows": 2,
+   "unique_flag_ids": 2,
+   "game_sides": 2,
+   "games": 1,
    "game_sides_entered": 0,
-   "game_sides_by_best_status": {},
+   "game_sides_by_best_status": {
+    "no_qualifying_ask": 2
+   },
    "fair_unverified_rows": 0
   }
  },
  "invariants": {
   "pause_entries_active": true,
   "pause_entries_note": "new entries and hedge legs blocked (Kevin Dec 21); plain exits stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-  "last_check_at": "2027-01-01T19:54:26.158916+00:00",
+  "last_check_at": "2027-01-01T19:56:06.272850+00:00",
   "last_check_ok": true,
   "checks": {
    "positions:kalshi": "ok",
@@ -469,7 +471,7 @@
     "away": "Iona Gaels",
     "home": "Siena Saints",
     "commence_time": "2027-01-01T20:00:00Z",
-    "seen_at": "2027-01-01T19:54:47.201170+00:00",
+    "seen_at": "2027-01-01T19:56:46.461293+00:00",
     "price_american": {
      "Iona Gaels": 277,
      "Siena Saints": -340
@@ -478,9 +480,9 @@
      "Iona Gaels": 0.255547,
      "Siena Saints": 0.744453
     },
-    "pinnacle_last_update": "2027-01-01T19:54:45Z",
+    "pinnacle_last_update": "2027-01-01T19:56:43Z",
     "via": "bot_poll",
-    "minutes_before_start": 5.2,
+    "minutes_before_start": 3.2,
     "usable_as_close": true
    },
    {
@@ -489,7 +491,7 @@
     "away": "Boston Bruins",
     "home": "Chicago Blackhawks",
     "commence_time": "2027-01-01T20:10:00Z",
-    "seen_at": "2027-01-01T19:54:05.550644+00:00",
+    "seen_at": "2027-01-01T19:56:09.962391+00:00",
     "price_american": {
      "Boston Bruins": -117,
      "Chicago Blackhawks": 106
@@ -498,9 +500,49 @@
      "Boston Bruins": 0.526222,
      "Chicago Blackhawks": 0.473778
     },
-    "pinnacle_last_update": "2027-01-01T19:53:49Z",
+    "pinnacle_last_update": "2027-01-01T19:56:01Z",
     "via": "bot_poll",
-    "minutes_before_start": 15.9,
+    "minutes_before_start": 13.8,
+    "usable_as_close": false
+   },
+   {
+    "sport": "basketball_ncaab",
+    "event_id": "9eb85c17dc63339be5ac93ef340d328c",
+    "away": "Drake Bulldogs",
+    "home": "Murray St Racers",
+    "commence_time": "2027-01-01T21:00:00Z",
+    "seen_at": "2027-01-01T19:56:46.461293+00:00",
+    "price_american": {
+     "Drake Bulldogs": 982,
+     "Murray St Racers": -1752
+    },
+    "fair": {
+     "Drake Bulldogs": 0.089001,
+     "Murray St Racers": 0.910999
+    },
+    "pinnacle_last_update": "2027-01-01T19:56:43Z",
+    "via": "bot_poll",
+    "minutes_before_start": 63.2,
+    "usable_as_close": false
+   },
+   {
+    "sport": "basketball_ncaab",
+    "event_id": "68af42c668fabc145b027991b4bf6b3b",
+    "away": "Presbyterian Blue Hose",
+    "home": "Radford Highlanders",
+    "commence_time": "2027-01-01T21:00:00Z",
+    "seen_at": "2027-01-01T19:56:46.461293+00:00",
+    "price_american": {
+     "Presbyterian Blue Hose": 101,
+     "Radford Highlanders": -118
+    },
+    "fair": {
+     "Presbyterian Blue Hose": 0.478931,
+     "Radford Highlanders": 0.521069
+    },
+    "pinnacle_last_update": "2027-01-01T19:56:43Z",
+    "via": "bot_poll",
+    "minutes_before_start": 63.2,
     "usable_as_close": false
    }
   ]
