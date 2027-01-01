@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2027-01-01T00:06:57.031958Z",
+ "generated_at": "2027-01-01T00:07:57.105331Z",
  "pt_date": "2026-12-31",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -43,8 +43,16 @@
    "venue": "kalshi",
    "stale": false,
    "status": "ok",
-   "cash_balance_usd": null,
-   "cash_detail": null,
+   "cash_balance_usd": 49.3535,
+   "cash_detail": {
+    "shards_usd": {
+     "0": 10.6746,
+     "1": 2.0,
+     "2": 0.0,
+     "3": 36.6789
+    },
+    "shard_note": "an order spends only its own shard's cash; the bot auto-transfers between shards of this account"
+   },
    "open_positions": [],
    "open_positions_count": 0,
    "open_stake_at_risk_usd": 0.0,
@@ -58,7 +66,7 @@
    "settlements_today": [],
    "orders_today_by_state": {},
    "last_successful_scan_at": "2027-01-01T00:06:41.974997Z",
-   "daemon_heartbeat_age_s": 15.1,
+   "daemon_heartbeat_age_s": 75.1,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -75,13 +83,15 @@
     "settlements_today": "live_settlements.jsonl",
     "orders_today_by_state": "live_trades.jsonl via cap_status",
     "realized_pnl_today_usd": "same as realized_pnl_booked_usd (settlement booking verified, or no unsettled filled position)",
-    "cash_balance_usd": "null: balance read failed or not attempted (HTTP 429)",
+    "cash_balance_usd": "GET api.elections.kalshi.com/trade-api/v2/portfolio/balance balance_breakdown (read-only); sum of exchange shards",
     "last_successful_scan_at": "daemon_heartbeat.json last_cycle (backoff 0) else newest cycle/idle event in daemon.log",
     "armed": "false while stale_line/PAUSE_ENTRIES exists on this host; armed_configured = the LIVE_ARMED file, which still lists the venue so exits work",
     "kill_switch_active": "KILL_STALE file present",
     "modes_armed": "[] while PAUSE_ENTRIES exists; modes_armed_file = the MODES_ARMED file, which exits also need"
    },
-   "as_of": {},
+   "as_of": {
+    "cash_balance_usd": "2027-01-01T00:07:57.105331Z"
+   },
    "notes": [],
    "cap_reset_active": false,
    "cap_reset_at_pt": null,
@@ -125,7 +135,7 @@
    "settlements_today": [],
    "orders_today_by_state": {},
    "last_successful_scan_at": "2027-01-01T00:06:41.974997Z",
-   "daemon_heartbeat_age_s": 15.1,
+   "daemon_heartbeat_age_s": 75.1,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
@@ -149,7 +159,7 @@
     "modes_armed": "[] while PAUSE_ENTRIES exists; modes_armed_file = the MODES_ARMED file, which exits also need"
    },
    "as_of": {
-    "cash_balance_usd": "2027-01-01T00:06:57.031958Z"
+    "cash_balance_usd": "2027-01-01T00:07:57.105331Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -601,7 +611,7 @@
     "away": "UConn Huskies",
     "home": "Butler Bulldogs",
     "commence_time": "2027-01-01T00:10:00Z",
-    "seen_at": "2027-01-01T00:05:40.988783+00:00",
+    "seen_at": "2027-01-01T00:07:42.987271+00:00",
     "price_american": {
      "Butler Bulldogs": 382,
      "UConn Huskies": -491
@@ -612,7 +622,7 @@
     },
     "pinnacle_last_update": "2026-12-31T23:59:52Z",
     "via": "bot_poll",
-    "minutes_before_start": 4.3,
+    "minutes_before_start": 2.3,
     "usable_as_close": true
    },
    {
@@ -641,7 +651,7 @@
     "away": "North Texas Mean Green",
     "home": "Wichita St Shockers",
     "commence_time": "2027-01-01T01:00:00Z",
-    "seen_at": "2027-01-01T00:05:40.988783+00:00",
+    "seen_at": "2027-01-01T00:07:42.987271+00:00",
     "price_american": {
      "North Texas Mean Green": 370,
      "Wichita St Shockers": -474
@@ -650,9 +660,9 @@
      "North Texas Mean Green": 0.204868,
      "Wichita St Shockers": 0.795132
     },
-    "pinnacle_last_update": "2027-01-01T00:05:38Z",
+    "pinnacle_last_update": "2027-01-01T00:07:40Z",
     "via": "bot_poll",
-    "minutes_before_start": 54.3,
+    "minutes_before_start": 52.3,
     "usable_as_close": false
    },
    {
@@ -661,7 +671,7 @@
     "away": "Winnipeg Jets",
     "home": "Calgary Flames",
     "commence_time": "2027-01-01T01:10:00Z",
-    "seen_at": "2027-01-01T00:05:41.158968+00:00",
+    "seen_at": "2027-01-01T00:07:43.182579+00:00",
     "price_american": {
      "Calgary Flames": 119,
      "Winnipeg Jets": -131
@@ -670,9 +680,9 @@
      "Winnipeg Jets": 0.553959,
      "Calgary Flames": 0.446041
     },
-    "pinnacle_last_update": "2027-01-01T00:05:31Z",
+    "pinnacle_last_update": "2027-01-01T00:07:35Z",
     "via": "bot_poll",
-    "minutes_before_start": 64.3,
+    "minutes_before_start": 62.3,
     "usable_as_close": false
    },
    {
@@ -681,7 +691,7 @@
     "away": "Los Angeles Lakers",
     "home": "New Orleans Pelicans",
     "commence_time": "2027-01-01T01:10:00Z",
-    "seen_at": "2027-01-01T00:05:00.937062+00:00",
+    "seen_at": "2027-01-01T00:07:01.811664+00:00",
     "price_american": {
      "Los Angeles Lakers": -503,
      "New Orleans Pelicans": 390
@@ -690,9 +700,9 @@
      "Los Angeles Lakers": 0.803436,
      "New Orleans Pelicans": 0.196564
     },
-    "pinnacle_last_update": "2027-01-01T00:04:52Z",
+    "pinnacle_last_update": "2027-01-01T00:06:52Z",
     "via": "bot_poll",
-    "minutes_before_start": 65.0,
+    "minutes_before_start": 63.0,
     "usable_as_close": false
    },
    {
@@ -701,7 +711,7 @@
     "away": "Miami Heat",
     "home": "Oklahoma City Thunder",
     "commence_time": "2027-01-01T01:10:00Z",
-    "seen_at": "2027-01-01T00:05:00.937062+00:00",
+    "seen_at": "2027-01-01T00:07:01.811664+00:00",
     "price_american": {
      "Miami Heat": 116,
      "Oklahoma City Thunder": -128
@@ -710,9 +720,9 @@
      "Miami Heat": 0.451951,
      "Oklahoma City Thunder": 0.548049
     },
-    "pinnacle_last_update": "2027-01-01T00:04:52Z",
+    "pinnacle_last_update": "2027-01-01T00:06:52Z",
     "via": "bot_poll",
-    "minutes_before_start": 65.0,
+    "minutes_before_start": 63.0,
     "usable_as_close": false
    }
   ]
