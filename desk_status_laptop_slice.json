@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2027-01-01T01:34:56.745825Z",
+ "generated_at": "2027-01-01T01:35:57.862604Z",
  "pt_date": "2026-12-31",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -65,9 +65,9 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2027-01-01T01:32:21.497977Z",
-   "daemon_heartbeat_age_s": 155.2,
-   "daemon_alive": false,
+   "last_successful_scan_at": "2027-01-01T01:35:01.530020Z",
+   "daemon_heartbeat_age_s": 56.3,
+   "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
    "modes_armed": [],
@@ -90,7 +90,7 @@
     "modes_armed": "[] while PAUSE_ENTRIES exists; modes_armed_file = the MODES_ARMED file, which exits also need"
    },
    "as_of": {
-    "cash_balance_usd": "2027-01-01T01:34:56.745825Z"
+    "cash_balance_usd": "2027-01-01T01:35:57.862604Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -105,7 +105,7 @@
    ],
    "armed_state": "paused_strict_pulse",
    "entries_paused_since": "2026-12-23T09:45:43-08:00",
-   "exits": "not_confirmed"
+   "exits": "on"
   },
   "novig": {
    "venue": "novig",
@@ -134,9 +134,9 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2027-01-01T01:32:21.497977Z",
-   "daemon_heartbeat_age_s": 155.2,
-   "daemon_alive": false,
+   "last_successful_scan_at": "2027-01-01T01:35:01.530020Z",
+   "daemon_heartbeat_age_s": 56.3,
+   "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
    "modes_armed": [],
@@ -159,7 +159,7 @@
     "modes_armed": "[] while PAUSE_ENTRIES exists; modes_armed_file = the MODES_ARMED file, which exits also need"
    },
    "as_of": {
-    "cash_balance_usd": "2027-01-01T01:34:56.745825Z"
+    "cash_balance_usd": "2027-01-01T01:35:57.862604Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -181,13 +181,13 @@
   "pt_date": "2026-12-31",
   "dedupe": "distinct game-sides (sport|game|market|side|point) per PT day; a game-side counts once under its best outcome; flag_rows/unique_flag_ids are raw (each fair refresh is a new flag id)",
   "pregame": {
-   "flag_rows": 59,
-   "unique_flag_ids": 59,
-   "game_sides": 14,
-   "games": 14,
+   "flag_rows": 61,
+   "unique_flag_ids": 61,
+   "game_sides": 15,
+   "games": 15,
    "game_sides_entered": 0,
    "game_sides_by_best_status": {
-    "no_qualifying_ask": 10,
+    "no_qualifying_ask": 11,
     "qualified_but_blocked": 2,
     "skipped_stale_age_day": 2
    },
@@ -209,7 +209,7 @@
  "invariants": {
   "pause_entries_active": true,
   "pause_entries_note": "new entries and hedge legs blocked (Kevin Dec 21); plain exits stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-  "last_check_at": "2027-01-01T01:32:18.267133+00:00",
+  "last_check_at": "2027-01-01T01:35:57.730307+00:00",
   "last_check_ok": false,
   "checks": {
    "positions:kalshi": "ok",
@@ -591,18 +591,18 @@
     "away": "UC Santa Barbara Gauchos",
     "home": "Cal Baptist Lancers",
     "commence_time": "2027-01-01T02:00:00Z",
-    "seen_at": "2027-01-01T01:34:21.332953+00:00",
+    "seen_at": "2027-01-01T01:35:21.747207+00:00",
     "price_american": {
-     "Cal Baptist Lancers": 378,
-     "UC Santa Barbara Gauchos": -486
+     "Cal Baptist Lancers": 378.0,
+     "UC Santa Barbara Gauchos": -486.0
     },
     "fair": {
      "UC Santa Barbara Gauchos": 0.798562,
      "Cal Baptist Lancers": 0.201438
     },
-    "pinnacle_last_update": "2027-01-01T01:34:21Z",
-    "via": "bot_poll",
-    "minutes_before_start": 25.6,
+    "pinnacle_last_update": "2027-01-01T01:35:14Z",
+    "via": "t60_scan",
+    "minutes_before_start": 24.6,
     "usable_as_close": false
    },
    {
@@ -611,18 +611,18 @@
     "away": "Utah Tech Trailblazers",
     "home": "Idaho Vandals",
     "commence_time": "2027-01-01T02:00:00Z",
-    "seen_at": "2027-01-01T01:34:21.332953+00:00",
+    "seen_at": "2027-01-01T01:35:21.747207+00:00",
     "price_american": {
-     "Idaho Vandals": -239,
-     "Utah Tech Trailblazers": 200
+     "Idaho Vandals": -239.0,
+     "Utah Tech Trailblazers": 200.0
     },
     "fair": {
      "Utah Tech Trailblazers": 0.321023,
      "Idaho Vandals": 0.678977
     },
-    "pinnacle_last_update": "2027-01-01T01:34:21Z",
-    "via": "bot_poll",
-    "minutes_before_start": 25.6,
+    "pinnacle_last_update": "2027-01-01T01:35:14Z",
+    "via": "t60_scan",
+    "minutes_before_start": 24.6,
     "usable_as_close": false
    },
    {
@@ -631,7 +631,7 @@
     "away": "New York Rangers",
     "home": "Dallas Stars",
     "commence_time": "2027-01-01T02:10:00Z",
-    "seen_at": "2027-01-01T01:33:38.618148+00:00",
+    "seen_at": "2027-01-01T01:35:42.609555+00:00",
     "price_american": {
      "Dallas Stars": -129,
      "New York Rangers": 117
@@ -640,9 +640,9 @@
      "New York Rangers": 0.449964,
      "Dallas Stars": 0.550036
     },
-    "pinnacle_last_update": "2027-01-01T01:33:29Z",
+    "pinnacle_last_update": "2027-01-01T01:35:41Z",
     "via": "bot_poll",
-    "minutes_before_start": 36.4,
+    "minutes_before_start": 34.3,
     "usable_as_close": false
    },
    {
@@ -651,18 +651,18 @@
     "away": "New York Knicks",
     "home": "Phoenix Suns",
     "commence_time": "2027-01-01T02:11:00Z",
-    "seen_at": "2027-01-01T01:33:38.243989+00:00",
+    "seen_at": "2027-01-01T01:35:42.403955+00:00",
     "price_american": {
-     "New York Knicks": -115,
-     "Phoenix Suns": 104
+     "New York Knicks": -116,
+     "Phoenix Suns": 105
     },
     "fair": {
-     "New York Knicks": 0.521797,
-     "Phoenix Suns": 0.478203
+     "New York Knicks": 0.524019,
+     "Phoenix Suns": 0.475981
     },
-    "pinnacle_last_update": "2027-01-01T01:19:08Z",
+    "pinnacle_last_update": "2027-01-01T01:35:35Z",
     "via": "bot_poll",
-    "minutes_before_start": 37.4,
+    "minutes_before_start": 35.3,
     "usable_as_close": false
    }
   ]
