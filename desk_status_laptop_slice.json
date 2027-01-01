@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2027-01-01T00:09:56.942501Z",
+ "generated_at": "2027-01-01T00:10:56.982449Z",
  "pt_date": "2026-12-31",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -65,9 +65,9 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2027-01-01T00:06:41.974997Z",
-   "daemon_heartbeat_age_s": 195.0,
-   "daemon_alive": false,
+   "last_successful_scan_at": "2027-01-01T00:10:15.129494Z",
+   "daemon_heartbeat_age_s": 41.9,
+   "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
    "modes_armed": [],
@@ -90,7 +90,7 @@
     "modes_armed": "[] while PAUSE_ENTRIES exists; modes_armed_file = the MODES_ARMED file, which exits also need"
    },
    "as_of": {
-    "cash_balance_usd": "2027-01-01T00:09:56.942501Z"
+    "cash_balance_usd": "2027-01-01T00:10:56.982449Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -105,7 +105,7 @@
    ],
    "armed_state": "paused_strict_pulse",
    "entries_paused_since": "2026-12-23T09:45:43-08:00",
-   "exits": "not_confirmed"
+   "exits": "on"
   },
   "novig": {
    "venue": "novig",
@@ -134,9 +134,9 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2027-01-01T00:06:41.974997Z",
-   "daemon_heartbeat_age_s": 195.0,
-   "daemon_alive": false,
+   "last_successful_scan_at": "2027-01-01T00:10:15.129494Z",
+   "daemon_heartbeat_age_s": 41.9,
+   "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
    "modes_armed": [],
@@ -159,7 +159,7 @@
     "modes_armed": "[] while PAUSE_ENTRIES exists; modes_armed_file = the MODES_ARMED file, which exits also need"
    },
    "as_of": {
-    "cash_balance_usd": "2027-01-01T00:09:56.942501Z"
+    "cash_balance_usd": "2027-01-01T00:10:56.982449Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -209,7 +209,7 @@
  "invariants": {
   "pause_entries_active": true,
   "pause_entries_note": "new entries and hedge legs blocked (Kevin Dec 21); plain exits stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-  "last_check_at": "2027-01-01T00:06:39.846849+00:00",
+  "last_check_at": "2027-01-01T00:10:13.392611+00:00",
   "last_check_ok": false,
   "checks": {
    "positions:kalshi": "ok",
@@ -325,26 +325,6 @@
   "book": "pinnacle",
   "how_to_use": "skip the paid h2h call only when usable_as_close is true (seen within 10 minutes of the start); otherwise pay as before. fair = de-vigged, multiplicative",
   "games": [
-   {
-    "sport": "basketball_nba",
-    "event_id": "ca33b55d99e905c3ed048ef900ce25c4",
-    "away": "Denver Nuggets",
-    "home": "Minnesota Timberwolves",
-    "commence_time": "2026-12-31T21:10:00Z",
-    "seen_at": "2026-12-31T21:05:21.324399+00:00",
-    "price_american": {
-     "Denver Nuggets": -135.0,
-     "Minnesota Timberwolves": 125.0
-    },
-    "fair": {
-     "Denver Nuggets": 0.563805,
-     "Minnesota Timberwolves": 0.436195
-    },
-    "pinnacle_last_update": "2026-12-31T21:05:19Z",
-    "via": "t60_scan",
-    "minutes_before_start": 4.6,
-    "usable_as_close": true
-   },
    {
     "sport": "basketball_ncaab",
     "event_id": "97701826fb0b87b001f928fae465c632",
@@ -611,18 +591,18 @@
     "away": "UConn Huskies",
     "home": "Butler Bulldogs",
     "commence_time": "2027-01-01T00:15:00Z",
-    "seen_at": "2027-01-01T00:09:45.139751+00:00",
+    "seen_at": "2027-01-01T00:10:21.570614+00:00",
     "price_american": {
-     "Butler Bulldogs": 382,
-     "UConn Huskies": -491
+     "Butler Bulldogs": 382.0,
+     "UConn Huskies": -491.0
     },
     "fair": {
      "UConn Huskies": 0.800177,
      "Butler Bulldogs": 0.199823
     },
     "pinnacle_last_update": "2026-12-31T23:59:52Z",
-    "via": "bot_poll",
-    "minutes_before_start": 5.2,
+    "via": "t60_scan",
+    "minutes_before_start": 4.6,
     "usable_as_close": true
    },
    {
@@ -631,7 +611,7 @@
     "away": "Baylor Bears",
     "home": "Missouri Tigers",
     "commence_time": "2027-01-01T00:30:00Z",
-    "seen_at": "2027-01-01T00:05:21.564410+00:00",
+    "seen_at": "2027-01-01T00:10:21.570614+00:00",
     "price_american": {
      "Baylor Bears": 145.0,
      "Missouri Tigers": -161.0
@@ -640,9 +620,9 @@
      "Baylor Bears": 0.3982,
      "Missouri Tigers": 0.6018
     },
-    "pinnacle_last_update": "2027-01-01T00:05:19Z",
+    "pinnacle_last_update": "2027-01-01T00:10:17Z",
     "via": "t60_scan",
-    "minutes_before_start": 24.6,
+    "minutes_before_start": 19.6,
     "usable_as_close": false
    },
    {
@@ -651,18 +631,18 @@
     "away": "North Texas Mean Green",
     "home": "Wichita St Shockers",
     "commence_time": "2027-01-01T01:00:00Z",
-    "seen_at": "2027-01-01T00:09:45.139751+00:00",
+    "seen_at": "2027-01-01T00:10:21.570614+00:00",
     "price_american": {
-     "North Texas Mean Green": 370,
-     "Wichita St Shockers": -474
+     "North Texas Mean Green": 370.0,
+     "Wichita St Shockers": -474.0
     },
     "fair": {
      "North Texas Mean Green": 0.204868,
      "Wichita St Shockers": 0.795132
     },
-    "pinnacle_last_update": "2027-01-01T00:09:42Z",
-    "via": "bot_poll",
-    "minutes_before_start": 50.2,
+    "pinnacle_last_update": "2027-01-01T00:09:56Z",
+    "via": "t60_scan",
+    "minutes_before_start": 49.6,
     "usable_as_close": false
    },
    {
@@ -671,18 +651,18 @@
     "away": "Winnipeg Jets",
     "home": "Calgary Flames",
     "commence_time": "2027-01-01T01:10:00Z",
-    "seen_at": "2027-01-01T00:09:45.314508+00:00",
+    "seen_at": "2027-01-01T00:10:21.570614+00:00",
     "price_american": {
-     "Calgary Flames": 119,
-     "Winnipeg Jets": -131
+     "Calgary Flames": 119.0,
+     "Winnipeg Jets": -131.0
     },
     "fair": {
      "Winnipeg Jets": 0.553959,
      "Calgary Flames": 0.446041
     },
-    "pinnacle_last_update": "2027-01-01T00:09:36Z",
-    "via": "bot_poll",
-    "minutes_before_start": 60.2,
+    "pinnacle_last_update": "2027-01-01T00:10:18Z",
+    "via": "t60_scan",
+    "minutes_before_start": 59.6,
     "usable_as_close": false
    },
    {
@@ -691,18 +671,18 @@
     "away": "Los Angeles Lakers",
     "home": "New Orleans Pelicans",
     "commence_time": "2027-01-01T01:10:00Z",
-    "seen_at": "2027-01-01T00:09:03.945998+00:00",
+    "seen_at": "2027-01-01T00:10:21.570614+00:00",
     "price_american": {
-     "Los Angeles Lakers": -503,
-     "New Orleans Pelicans": 390
+     "Los Angeles Lakers": -503.0,
+     "New Orleans Pelicans": 390.0
     },
     "fair": {
      "Los Angeles Lakers": 0.803436,
      "New Orleans Pelicans": 0.196564
     },
-    "pinnacle_last_update": "2027-01-01T00:08:55Z",
-    "via": "bot_poll",
-    "minutes_before_start": 60.9,
+    "pinnacle_last_update": "2027-01-01T00:10:15Z",
+    "via": "t60_scan",
+    "minutes_before_start": 59.6,
     "usable_as_close": false
    },
    {
@@ -711,18 +691,18 @@
     "away": "Miami Heat",
     "home": "Oklahoma City Thunder",
     "commence_time": "2027-01-01T01:10:00Z",
-    "seen_at": "2027-01-01T00:09:03.945998+00:00",
+    "seen_at": "2027-01-01T00:10:21.570614+00:00",
     "price_american": {
-     "Miami Heat": 116,
-     "Oklahoma City Thunder": -128
+     "Miami Heat": 116.0,
+     "Oklahoma City Thunder": -128.0
     },
     "fair": {
      "Miami Heat": 0.451951,
      "Oklahoma City Thunder": 0.548049
     },
-    "pinnacle_last_update": "2027-01-01T00:08:55Z",
-    "via": "bot_poll",
-    "minutes_before_start": 60.9,
+    "pinnacle_last_update": "2027-01-01T00:10:15Z",
+    "via": "t60_scan",
+    "minutes_before_start": 59.6,
     "usable_as_close": false
    }
   ]
