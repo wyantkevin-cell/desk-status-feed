@@ -6,7 +6,7 @@
  "used_by_bots": false,
  "armed": [],
  "orders": "none: this program has no order code and no venue keys",
- "generated_at": "2027-01-01T04:39:40Z",
+ "generated_at": "2027-01-01T04:41:40Z",
  "how_to_read": {
   "basketball": "ppm = points per minute. ppm_recent = last 5 game minutes, ppm_game = whole game, ppm_expected = pregame market total and spread split per team over regulation. recent_edge = who won the last 5 game minutes and by how much per minute.",
   "football": "scrimmage plays only (no kicks, kneels, spikes or wiped-out plays). success = 50% / 70% / 100% of the needed yards on 1st / 2nd / 3rd-4th down. epa = expected points added, our own model fitted on this season's plays. recent = each team's last 10 plays. expected_points = value of the current down and spot for the side with the ball.",
@@ -14,10 +14,10 @@
  },
  "leagues": {
   "nba": {
-   "live_games": 1,
+   "live_games": 0,
    "games_listed": 9,
    "next_start": null,
-   "checked_at": "2027-01-01T04:39:28Z"
+   "checked_at": "2027-01-01T04:39:58Z"
   },
   "mens-college-basketball": {
    "live_games": 0,
@@ -35,19 +35,19 @@
    "live_games": 0,
    "games_listed": 3,
    "next_start": "2027-05-07T23:30:00Z",
-   "checked_at": "2027-01-01T04:36:18Z"
+   "checked_at": "2027-01-01T04:41:18Z"
   },
   "nfl": {
-   "live_games": 1,
+   "live_games": 0,
    "games_listed": 16,
    "next_start": "2027-01-02T21:30:00Z",
-   "checked_at": "2027-01-01T04:39:28Z"
+   "checked_at": "2027-01-01T04:39:58Z"
   },
   "college-football": {
    "live_games": 0,
    "games_listed": 47,
    "next_start": "2027-01-01T17:00:00Z",
-   "checked_at": "2027-01-01T04:36:28Z"
+   "checked_at": "2027-01-01T04:41:28Z"
   }
  },
  "epa_model": {
@@ -71,60 +71,10 @@
   }
  },
  "live_count": {
-  "basketball": 1,
-  "football": 1
+  "basketball": 0,
+  "football": 0
  },
  "basketball": [
-  {
-   "league": "nba",
-   "espn_id": "401910234",
-   "teams": {
-    "away": "New York Knicks",
-    "home": "Phoenix Suns"
-   },
-   "start": "2027-01-01T02:00:00Z",
-   "state": "live",
-   "period": 4,
-   "clock": "6.9",
-   "score": {
-    "away": 102,
-    "home": 121
-   },
-   "pregame_line": {
-    "total": 215.5,
-    "home_margin": -1.5,
-    "book": "Draft Kings"
-   },
-   "minutes_played": 47.88,
-   "window_min": 5.0,
-   "away": {
-    "points": 102,
-    "ppm_game": 2.13,
-    "ppm_recent": 1.6,
-    "points_recent": 8,
-    "ppm_expected": 2.26,
-    "recent_minus_game": -0.53,
-    "recent_minus_expected": -0.66
-   },
-   "home": {
-    "points": 121,
-    "ppm_game": 2.527,
-    "ppm_recent": 1.4,
-    "points_recent": 7,
-    "ppm_expected": 2.229,
-    "recent_minus_game": -1.127,
-    "recent_minus_expected": -0.829
-   },
-   "recent_edge": {
-    "team": "away",
-    "run": [
-     8,
-     7
-    ],
-    "margin_per_min": 0.2
-   },
-   "updated_at": "2027-01-01T04:39:28Z"
-  },
   {
    "league": "womens-college-basketball",
    "espn_id": "401923030",
@@ -5676,6 +5626,56 @@
    "updated_at": "2027-01-01T03:51:57Z"
   },
   {
+   "league": "nba",
+   "espn_id": "401910234",
+   "teams": {
+    "away": "New York Knicks",
+    "home": "Phoenix Suns"
+   },
+   "start": "2027-01-01T02:00:00Z",
+   "state": "final",
+   "period": 4,
+   "clock": "0:00",
+   "score": {
+    "away": 102,
+    "home": 121
+   },
+   "pregame_line": {
+    "total": 215.5,
+    "home_margin": -1.5,
+    "book": "Draft Kings"
+   },
+   "minutes_played": 47.88,
+   "window_min": 5.0,
+   "away": {
+    "points": 102,
+    "ppm_game": 2.13,
+    "ppm_recent": 1.6,
+    "points_recent": 8,
+    "ppm_expected": 2.26,
+    "recent_minus_game": -0.53,
+    "recent_minus_expected": -0.66
+   },
+   "home": {
+    "points": 121,
+    "ppm_game": 2.527,
+    "ppm_recent": 1.4,
+    "points_recent": 7,
+    "ppm_expected": 2.229,
+    "recent_minus_game": -1.127,
+    "recent_minus_expected": -0.829
+   },
+   "recent_edge": {
+    "team": "away",
+    "run": [
+     8,
+     7
+    ],
+    "margin_per_min": 0.2
+   },
+   "updated_at": "2027-01-01T04:39:58Z"
+  },
+  {
    "league": "womens-college-basketball",
    "espn_id": "401919098",
    "teams": {
@@ -6196,164 +6196,6 @@
  ],
  "football": [
   {
-   "league": "nfl",
-   "espn_id": "401873156",
-   "teams": {
-    "away": "Baltimore Ravens",
-    "home": "Cincinnati Bengals"
-   },
-   "start": "2027-01-01T01:15:00Z",
-   "state": "live",
-   "period": 5,
-   "clock": "4:42",
-   "score": {
-    "away": 30,
-    "home": 37
-   },
-   "pregame_line": {
-    "total": 52.5,
-    "home_margin": 11.5,
-    "book": "Draft Kings"
-   },
-   "away": {
-    "team": "Baltimore Ravens",
-    "abbr": "BAL",
-    "score": 30,
-    "game": {
-     "plays": 63,
-     "yards_per_play": 7.7,
-     "success_rate": 0.524,
-     "epa_per_play": 0.064
-    },
-    "recent": {
-     "plays": 10,
-     "yards_per_play": 4.5,
-     "success_rate": 0.4,
-     "epa_per_play": -0.692
-    },
-    "recent_minus_game": {
-     "yards_per_play": -3.2,
-     "success_rate": -0.124,
-     "epa_per_play": -0.756
-    },
-    "drives": {
-     "finished": 11,
-     "scoring": 6,
-     "last": [
-      {
-       "result": "Field Goal",
-       "plays": 7,
-       "yards": 33,
-       "start": "BAL 40",
-       "time": "3:41"
-      },
-      {
-       "result": "Fumble",
-       "plays": 6,
-       "yards": 45,
-       "start": "BAL 25",
-       "time": "2:04"
-      },
-      {
-       "result": "Downs",
-       "plays": 5,
-       "yards": 0,
-       "start": "BAL 26",
-       "time": "2:17"
-      }
-     ]
-    }
-   },
-   "home": {
-    "team": "Cincinnati Bengals",
-    "abbr": "CIN",
-    "score": 37,
-    "game": {
-     "plays": 73,
-     "yards_per_play": 5.88,
-     "success_rate": 0.493,
-     "epa_per_play": 0.169
-    },
-    "recent": {
-     "plays": 10,
-     "yards_per_play": 8.7,
-     "success_rate": 0.6,
-     "epa_per_play": 0.616
-    },
-    "recent_minus_game": {
-     "yards_per_play": 2.82,
-     "success_rate": 0.107,
-     "epa_per_play": 0.447
-    },
-    "drives": {
-     "finished": 11,
-     "scoring": 7,
-     "last": [
-      {
-       "result": "Touchdown",
-       "plays": 4,
-       "yards": 70,
-       "start": "CIN 30",
-       "time": "2:32"
-      },
-      {
-       "result": "End of Half",
-       "plays": 6,
-       "yards": 34,
-       "start": "CIN 31",
-       "time": "0:56"
-      },
-      {
-       "result": "Touchdown",
-       "plays": 8,
-       "yards": 61,
-       "start": "CIN 39",
-       "time": "2:53"
-      }
-     ]
-    }
-   },
-   "situation": {
-    "possession": "home",
-    "down": 1,
-    "distance": 10,
-    "yards_to_endzone": 26,
-    "expected_points": 4.24
-   },
-   "current_drive": null,
-   "last_play": {
-    "type": "Sack",
-    "period": 5,
-    "clock_s_left": 290.0,
-    "at": "2027-01-01T04:38:45Z"
-   },
-   "recent_edge": {
-    "team": "home",
-    "epa_per_play_gap": 1.308
-   },
-   "fast_state": {
-    "away_score": 30,
-    "home_score": 37,
-    "period": 5,
-    "clock": "4:42",
-    "possession": "home",
-    "down": 1,
-    "distance": 10,
-    "yards_to_endzone": 26,
-    "expected_points": 4.24,
-    "provider": null
-   },
-   "run_source": "espn play list + 1 newer kalshi plays",
-   "plays_seen": 198,
-   "updated_at": "2027-01-01T04:39:28Z",
-   "seconds_from_play_to_us": {
-    "espn_median": 48.2,
-    "espn_plays": 197,
-    "kalshi_median": 16.8,
-    "kalshi_plays": 206
-   }
-  },
-  {
    "league": "college-football",
    "espn_id": "401874429",
    "teams": {
@@ -6492,6 +6334,147 @@
     "espn_plays": 180,
     "kalshi_median": 2.6,
     "kalshi_plays": 162
+   }
+  },
+  {
+   "league": "nfl",
+   "espn_id": "401873156",
+   "teams": {
+    "away": "Baltimore Ravens",
+    "home": "Cincinnati Bengals"
+   },
+   "start": "2027-01-01T01:15:00Z",
+   "state": "final",
+   "period": 5,
+   "clock": "0:00",
+   "score": {
+    "away": 30,
+    "home": 37
+   },
+   "pregame_line": {
+    "total": 52.5,
+    "home_margin": 11.5,
+    "book": "Draft Kings"
+   },
+   "away": {
+    "team": "Baltimore Ravens",
+    "abbr": "BAL",
+    "score": 30,
+    "game": {
+     "plays": 63,
+     "yards_per_play": 7.7,
+     "success_rate": 0.524,
+     "epa_per_play": 0.064
+    },
+    "recent": {
+     "plays": 10,
+     "yards_per_play": 4.5,
+     "success_rate": 0.4,
+     "epa_per_play": -0.692
+    },
+    "recent_minus_game": {
+     "yards_per_play": -3.2,
+     "success_rate": -0.124,
+     "epa_per_play": -0.756
+    },
+    "drives": {
+     "finished": 11,
+     "scoring": 6,
+     "last": [
+      {
+       "result": "Field Goal",
+       "plays": 7,
+       "yards": 33,
+       "start": "BAL 40",
+       "time": "3:41"
+      },
+      {
+       "result": "Fumble",
+       "plays": 6,
+       "yards": 45,
+       "start": "BAL 25",
+       "time": "2:04"
+      },
+      {
+       "result": "Downs",
+       "plays": 5,
+       "yards": 0,
+       "start": "BAL 26",
+       "time": "2:25"
+      }
+     ]
+    }
+   },
+   "home": {
+    "team": "Cincinnati Bengals",
+    "abbr": "CIN",
+    "score": 37,
+    "game": {
+     "plays": 73,
+     "yards_per_play": 5.88,
+     "success_rate": 0.493,
+     "epa_per_play": 0.169
+    },
+    "recent": {
+     "plays": 10,
+     "yards_per_play": 8.7,
+     "success_rate": 0.6,
+     "epa_per_play": 0.616
+    },
+    "recent_minus_game": {
+     "yards_per_play": 2.82,
+     "success_rate": 0.107,
+     "epa_per_play": 0.447
+    },
+    "drives": {
+     "finished": 11,
+     "scoring": 7,
+     "last": [
+      {
+       "result": "Touchdown",
+       "plays": 4,
+       "yards": 70,
+       "start": "CIN 30",
+       "time": "2:32"
+      },
+      {
+       "result": "End of Half",
+       "plays": 6,
+       "yards": 34,
+       "start": "CIN 31",
+       "time": "0:56"
+      },
+      {
+       "result": "Touchdown",
+       "plays": 8,
+       "yards": 61,
+       "start": "CIN 39",
+       "time": "2:53"
+      }
+     ]
+    }
+   },
+   "situation": null,
+   "current_drive": null,
+   "last_play": {
+    "type": "Sack",
+    "period": 5,
+    "clock_s_left": 290.0,
+    "at": "2027-01-01T04:38:45Z"
+   },
+   "recent_edge": {
+    "team": "home",
+    "epa_per_play_gap": 1.308
+   },
+   "fast_state": null,
+   "run_source": "espn play list",
+   "plays_seen": 198,
+   "updated_at": "2027-01-01T04:39:58Z",
+   "seconds_from_play_to_us": {
+    "espn_median": 48.2,
+    "espn_plays": 197,
+    "kalshi_median": 16.8,
+    "kalshi_plays": 206
    }
   },
   {
