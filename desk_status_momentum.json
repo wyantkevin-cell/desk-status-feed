@@ -6,7 +6,7 @@
  "used_by_bots": false,
  "armed": [],
  "orders": "none: this program has no order code and no venue keys",
- "generated_at": "2027-01-02T03:00:25Z",
+ "generated_at": "2027-01-02T03:02:25Z",
  "how_to_read": {
   "basketball": "ppm = points per minute. ppm_recent = last 5 game minutes, ppm_game = whole game, ppm_expected = pregame market total and spread split per team over regulation. recent_edge = who won the last 5 game minutes and by how much per minute.",
   "football": "scrimmage plays only (no kicks, kneels, spikes or wiped-out plays). success = 50% / 70% / 100% of the needed yards on 1st / 2nd / 3rd-4th down. epa = expected points added, our own model fitted on this season's plays. recent = each team's last 10 plays. expected_points = value of the current down and spot for the side with the ball.",
@@ -14,16 +14,16 @@
  },
  "leagues": {
   "nba": {
-   "live_games": 5,
+   "live_games": 4,
    "games_listed": 6,
    "next_start": null,
-   "checked_at": "2027-01-02T03:00:12Z"
+   "checked_at": "2027-01-02T03:02:12Z"
   },
   "mens-college-basketball": {
    "live_games": 0,
    "games_listed": 13,
    "next_start": null,
-   "checked_at": "2027-01-02T02:55:57Z"
+   "checked_at": "2027-01-02T03:00:57Z"
   },
   "womens-college-basketball": {
    "live_games": 0,
@@ -35,19 +35,19 @@
    "live_games": 0,
    "games_listed": 3,
    "next_start": "2027-05-07T23:30:00Z",
-   "checked_at": "2027-01-02T02:57:12Z"
+   "checked_at": "2027-01-02T03:02:12Z"
   },
   "nfl": {
    "live_games": 0,
    "games_listed": 16,
    "next_start": "2027-01-02T21:30:00Z",
-   "checked_at": "2027-01-02T02:55:57Z"
+   "checked_at": "2027-01-02T03:00:57Z"
   },
   "college-football": {
    "live_games": 0,
    "games_listed": 47,
    "next_start": "2027-01-02T17:00:00Z",
-   "checked_at": "2027-01-02T02:55:27Z"
+   "checked_at": "2027-01-02T03:00:27Z"
   }
  },
  "epa_model": {
@@ -71,109 +71,59 @@
   }
  },
  "live_count": {
-  "basketball": 5,
+  "basketball": 4,
   "football": 0
  },
  "basketball": [
   {
    "league": "nba",
-   "espn_id": "401910237",
+   "espn_id": "401910238",
    "teams": {
-    "away": "LA Clippers",
-    "home": "Toronto Raptors"
+    "away": "Philadelphia 76ers",
+    "home": "Milwaukee Bucks"
    },
-   "start": "2027-01-02T00:30:00Z",
+   "start": "2027-01-02T01:00:00Z",
    "state": "live",
    "period": 4,
-   "clock": "0.1",
+   "clock": "7:52",
    "score": {
-    "away": 95,
-    "home": 130
+    "away": 94,
+    "home": 87
    },
    "pregame_line": {
-    "total": 219.5,
-    "home_margin": 9.5,
+    "total": 229.5,
+    "home_margin": -11.5,
     "book": "Draft Kings"
    },
-   "minutes_played": 48.0,
+   "minutes_played": 40.7,
    "window_min": 5.0,
    "away": {
-    "points": 95,
-    "ppm_game": 1.979,
-    "ppm_recent": 2.2,
-    "points_recent": 11,
-    "ppm_expected": 2.188,
-    "recent_minus_game": 0.221,
-    "recent_minus_expected": 0.013
+    "points": 94,
+    "ppm_game": 2.31,
+    "ppm_recent": 2.4,
+    "points_recent": 12,
+    "ppm_expected": 2.51,
+    "recent_minus_game": 0.09,
+    "recent_minus_expected": -0.11
    },
    "home": {
-    "points": 130,
-    "ppm_game": 2.708,
-    "ppm_recent": 3.4,
-    "points_recent": 17,
-    "ppm_expected": 2.385,
-    "recent_minus_game": 0.692,
-    "recent_minus_expected": 1.015
+    "points": 87,
+    "ppm_game": 2.138,
+    "ppm_recent": 1.4,
+    "points_recent": 7,
+    "ppm_expected": 2.271,
+    "recent_minus_game": -0.738,
+    "recent_minus_expected": -0.871
    },
    "recent_edge": {
-    "team": "home",
+    "team": "away",
     "run": [
-     11,
-     17
+     12,
+     7
     ],
-    "margin_per_min": 1.2
+    "margin_per_min": 1.0
    },
-   "updated_at": "2027-01-02T03:00:12Z"
-  },
-  {
-   "league": "nba",
-   "espn_id": "401910236",
-   "teams": {
-    "away": "Orlando Magic",
-    "home": "Detroit Pistons"
-   },
-   "start": "2027-01-02T00:30:00Z",
-   "state": "live",
-   "period": 4,
-   "clock": "1:43",
-   "score": {
-    "away": 102,
-    "home": 119
-   },
-   "pregame_line": {
-    "total": 213.5,
-    "home_margin": 6.5,
-    "book": "Draft Kings"
-   },
-   "minutes_played": 46.6,
-   "window_min": 5.0,
-   "away": {
-    "points": 102,
-    "ppm_game": 2.189,
-    "ppm_recent": 1.8,
-    "points_recent": 9,
-    "ppm_expected": 2.156,
-    "recent_minus_game": -0.389,
-    "recent_minus_expected": -0.356
-   },
-   "home": {
-    "points": 119,
-    "ppm_game": 2.554,
-    "ppm_recent": 2.6,
-    "points_recent": 13,
-    "ppm_expected": 2.292,
-    "recent_minus_game": 0.046,
-    "recent_minus_expected": 0.308
-   },
-   "recent_edge": {
-    "team": "home",
-    "run": [
-     9,
-     13
-    ],
-    "margin_per_min": 0.8
-   },
-   "updated_at": "2027-01-02T03:00:24Z"
+   "updated_at": "2027-01-02T03:02:19Z"
   },
   {
    "league": "nba",
@@ -185,95 +135,45 @@
    "start": "2027-01-02T01:30:00Z",
    "state": "live",
    "period": 3,
-   "clock": "8:47",
+   "clock": "7:33",
    "score": {
-    "away": 71,
-    "home": 55
+    "away": 74,
+    "home": 61
    },
    "pregame_line": {
     "total": 219.5,
     "home_margin": 13.5,
     "book": "Draft Kings"
    },
-   "minutes_played": 27.22,
+   "minutes_played": 28.82,
    "window_min": 5.0,
    "away": {
-    "points": 71,
-    "ppm_game": 2.609,
+    "points": 74,
+    "ppm_game": 2.568,
+    "ppm_recent": 2.0,
+    "points_recent": 10,
+    "ppm_expected": 2.146,
+    "recent_minus_game": -0.568,
+    "recent_minus_expected": -0.146
+   },
+   "home": {
+    "points": 61,
+    "ppm_game": 2.117,
     "ppm_recent": 2.8,
     "points_recent": 14,
-    "ppm_expected": 2.146,
-    "recent_minus_game": 0.191,
-    "recent_minus_expected": 0.654
-   },
-   "home": {
-    "points": 55,
-    "ppm_game": 2.021,
-    "ppm_recent": 2.4,
-    "points_recent": 12,
     "ppm_expected": 2.427,
-    "recent_minus_game": 0.379,
-    "recent_minus_expected": -0.027
+    "recent_minus_game": 0.683,
+    "recent_minus_expected": 0.373
    },
    "recent_edge": {
-    "team": "away",
+    "team": "home",
     "run": [
-     14,
-     12
+     10,
+     14
     ],
-    "margin_per_min": 0.4
+    "margin_per_min": 0.8
    },
-   "updated_at": "2027-01-02T03:00:12Z"
-  },
-  {
-   "league": "nba",
-   "espn_id": "401910238",
-   "teams": {
-    "away": "Philadelphia 76ers",
-    "home": "Milwaukee Bucks"
-   },
-   "start": "2027-01-02T01:00:00Z",
-   "state": "live",
-   "period": 4,
-   "clock": "8:23",
-   "score": {
-    "away": 91,
-    "home": 83
-   },
-   "pregame_line": {
-    "total": 229.5,
-    "home_margin": -11.5,
-    "book": "Draft Kings"
-   },
-   "minutes_played": 39.62,
-   "window_min": 5.0,
-   "away": {
-    "points": 91,
-    "ppm_game": 2.297,
-    "ppm_recent": 1.8,
-    "points_recent": 9,
-    "ppm_expected": 2.51,
-    "recent_minus_game": -0.497,
-    "recent_minus_expected": -0.71
-   },
-   "home": {
-    "points": 83,
-    "ppm_game": 2.095,
-    "ppm_recent": 1.8,
-    "points_recent": 9,
-    "ppm_expected": 2.271,
-    "recent_minus_game": -0.295,
-    "recent_minus_expected": -0.471
-   },
-   "recent_edge": {
-    "team": null,
-    "run": [
-     9,
-     9
-    ],
-    "margin_per_min": 0.0
-   },
-   "updated_at": "2027-01-02T03:00:12Z"
+   "updated_at": "2027-01-02T03:02:13Z"
   },
   {
    "league": "nba",
@@ -285,7 +185,7 @@
    "start": "2027-01-02T02:30:00Z",
    "state": "live",
    "period": 1,
-   "clock": "2:04",
+   "clock": "1:59",
    "score": {
     "away": 27,
     "home": 22
@@ -295,35 +195,85 @@
     "home_margin": -9.5,
     "book": "Draft Kings"
    },
-   "minutes_played": 9.93,
+   "minutes_played": 10.02,
    "window_min": 5.0,
    "away": {
     "points": 27,
-    "ppm_game": 2.718,
-    "ppm_recent": 2.6,
-    "points_recent": 13,
+    "ppm_game": 2.695,
+    "ppm_recent": 2.2,
+    "points_recent": 11,
     "ppm_expected": 2.438,
-    "recent_minus_game": -0.118,
-    "recent_minus_expected": 0.163
+    "recent_minus_game": -0.495,
+    "recent_minus_expected": -0.237
    },
    "home": {
     "points": 22,
-    "ppm_game": 2.215,
+    "ppm_game": 2.196,
     "ppm_recent": 2.6,
     "points_recent": 13,
     "ppm_expected": 2.24,
-    "recent_minus_game": 0.385,
+    "recent_minus_game": 0.404,
     "recent_minus_expected": 0.36
+   },
+   "recent_edge": {
+    "team": "home",
+    "run": [
+     11,
+     13
+    ],
+    "margin_per_min": 0.4
+   },
+   "updated_at": "2027-01-02T03:02:12Z"
+  },
+  {
+   "league": "nba",
+   "espn_id": "401910236",
+   "teams": {
+    "away": "Orlando Magic",
+    "home": "Detroit Pistons"
+   },
+   "start": "2027-01-02T00:30:00Z",
+   "state": "live",
+   "period": 4,
+   "clock": "29.7",
+   "score": {
+    "away": 104,
+    "home": 119
+   },
+   "pregame_line": {
+    "total": 213.5,
+    "home_margin": 6.5,
+    "book": "Draft Kings"
+   },
+   "minutes_played": 47.51,
+   "window_min": 5.0,
+   "away": {
+    "points": 104,
+    "ppm_game": 2.189,
+    "ppm_recent": 2.2,
+    "points_recent": 11,
+    "ppm_expected": 2.156,
+    "recent_minus_game": 0.011,
+    "recent_minus_expected": 0.044
+   },
+   "home": {
+    "points": 119,
+    "ppm_game": 2.505,
+    "ppm_recent": 2.2,
+    "points_recent": 11,
+    "ppm_expected": 2.292,
+    "recent_minus_game": -0.305,
+    "recent_minus_expected": -0.092
    },
    "recent_edge": {
     "team": null,
     "run": [
-     13,
-     13
+     11,
+     11
     ],
     "margin_per_min": 0.0
    },
-   "updated_at": "2027-01-02T03:00:12Z"
+   "updated_at": "2027-01-02T03:02:12Z"
   },
   {
    "league": "womens-college-basketball",
@@ -712,6 +662,56 @@
     "margin_per_min": 1.2
    },
    "updated_at": "2027-01-02T00:53:01Z"
+  },
+  {
+   "league": "nba",
+   "espn_id": "401910237",
+   "teams": {
+    "away": "LA Clippers",
+    "home": "Toronto Raptors"
+   },
+   "start": "2027-01-02T00:30:00Z",
+   "state": "final",
+   "period": 4,
+   "clock": "0:00",
+   "score": {
+    "away": 95,
+    "home": 130
+   },
+   "pregame_line": {
+    "total": 219.5,
+    "home_margin": 9.5,
+    "book": "Draft Kings"
+   },
+   "minutes_played": 48.0,
+   "window_min": 5.0,
+   "away": {
+    "points": 95,
+    "ppm_game": 1.979,
+    "ppm_recent": 2.2,
+    "points_recent": 11,
+    "ppm_expected": 2.188,
+    "recent_minus_game": 0.221,
+    "recent_minus_expected": 0.013
+   },
+   "home": {
+    "points": 130,
+    "ppm_game": 2.708,
+    "ppm_recent": 3.4,
+    "points_recent": 17,
+    "ppm_expected": 2.385,
+    "recent_minus_game": 0.692,
+    "recent_minus_expected": 1.015
+   },
+   "recent_edge": {
+    "team": "home",
+    "run": [
+     11,
+     17
+    ],
+    "margin_per_min": 1.2
+   },
+   "updated_at": "2027-01-02T03:00:57Z"
   },
   {
    "league": "mens-college-basketball",
