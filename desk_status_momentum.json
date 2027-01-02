@@ -6,7 +6,7 @@
  "used_by_bots": false,
  "armed": [],
  "orders": "none: this program has no order code and no venue keys",
- "generated_at": "2027-01-02T00:24:15Z",
+ "generated_at": "2027-01-02T00:26:15Z",
  "how_to_read": {
   "basketball": "ppm = points per minute. ppm_recent = last 5 game minutes, ppm_game = whole game, ppm_expected = pregame market total and spread split per team over regulation. recent_edge = who won the last 5 game minutes and by how much per minute.",
   "football": "scrimmage plays only (no kicks, kneels, spikes or wiped-out plays). success = 50% / 70% / 100% of the needed yards on 1st / 2nd / 3rd-4th down. epa = expected points added, our own model fitted on this season's plays. recent = each team's last 10 plays. expected_points = value of the current down and spot for the side with the ball.",
@@ -17,19 +17,19 @@
    "live_games": 0,
    "games_listed": 6,
    "next_start": "2027-01-02T00:30:00Z",
-   "checked_at": "2027-01-02T00:24:11Z"
+   "checked_at": "2027-01-02T00:26:11Z"
   },
   "mens-college-basketball": {
    "live_games": 1,
    "games_listed": 13,
    "next_start": null,
-   "checked_at": "2027-01-02T00:24:11Z"
+   "checked_at": "2027-01-02T00:26:11Z"
   },
   "womens-college-basketball": {
    "live_games": 3,
    "games_listed": 18,
    "next_start": null,
-   "checked_at": "2027-01-02T00:24:01Z"
+   "checked_at": "2027-01-02T00:26:01Z"
   },
   "wnba": {
    "live_games": 0,
@@ -41,13 +41,13 @@
    "live_games": 0,
    "games_listed": 16,
    "next_start": "2027-01-02T21:30:00Z",
-   "checked_at": "2027-01-02T00:20:56Z"
+   "checked_at": "2027-01-02T00:25:56Z"
   },
   "college-football": {
-   "live_games": 1,
+   "live_games": 0,
    "games_listed": 47,
    "next_start": "2027-01-02T17:00:00Z",
-   "checked_at": "2027-01-02T00:24:11Z"
+   "checked_at": "2027-01-02T00:25:26Z"
   }
  },
  "epa_model": {
@@ -72,7 +72,7 @@
  },
  "live_count": {
   "basketball": 4,
-  "football": 1
+  "football": 0
  },
  "basketball": [
   {
@@ -84,42 +84,88 @@
    },
    "start": "2027-01-01T23:00:00Z",
    "state": "live",
-   "period": 3,
-   "clock": "0:00",
+   "period": 4,
+   "clock": "9:14",
    "score": {
-    "away": 51,
-    "home": 30
+    "away": 54,
+    "home": 31
    },
    "pregame_line": null,
-   "minutes_played": 30.0,
+   "minutes_played": 30.77,
    "window_min": 5.0,
    "away": {
-    "points": 51,
-    "ppm_game": 1.7,
+    "points": 54,
+    "ppm_game": 1.755,
     "ppm_recent": 3.0,
     "points_recent": 15,
     "ppm_expected": null,
-    "recent_minus_game": 1.3,
+    "recent_minus_game": 1.245,
     "recent_minus_expected": null
    },
    "home": {
-    "points": 30,
-    "ppm_game": 1.0,
-    "ppm_recent": 0.0,
-    "points_recent": 0,
+    "points": 31,
+    "ppm_game": 1.008,
+    "ppm_recent": 0.2,
+    "points_recent": 1,
     "ppm_expected": null,
-    "recent_minus_game": -1.0,
+    "recent_minus_game": -0.808,
     "recent_minus_expected": null
    },
    "recent_edge": {
     "team": "away",
     "run": [
      15,
-     0
+     1
     ],
-    "margin_per_min": 3.0
+    "margin_per_min": 2.8
    },
-   "updated_at": "2027-01-02T00:24:01Z"
+   "updated_at": "2027-01-02T00:26:01Z"
+  },
+  {
+   "league": "womens-college-basketball",
+   "espn_id": "401922390",
+   "teams": {
+    "away": "Valparaiso Beacons",
+    "home": "Bradley Braves"
+   },
+   "start": "2027-01-02T00:00:00Z",
+   "state": "live",
+   "period": 2,
+   "clock": "9:16",
+   "score": {
+    "away": 15,
+    "home": 14
+   },
+   "pregame_line": null,
+   "minutes_played": 10.73,
+   "window_min": 5.0,
+   "away": {
+    "points": 15,
+    "ppm_game": 1.398,
+    "ppm_recent": 0.6,
+    "points_recent": 3,
+    "ppm_expected": null,
+    "recent_minus_game": -0.798,
+    "recent_minus_expected": null
+   },
+   "home": {
+    "points": 14,
+    "ppm_game": 1.304,
+    "ppm_recent": 2.2,
+    "points_recent": 11,
+    "ppm_expected": null,
+    "recent_minus_game": 0.896,
+    "recent_minus_expected": null
+   },
+   "recent_edge": {
+    "team": "home",
+    "run": [
+     3,
+     11
+    ],
+    "margin_per_min": 1.6
+   },
+   "updated_at": "2027-01-02T00:26:01Z"
   },
   {
    "league": "mens-college-basketball",
@@ -131,7 +177,7 @@
    "start": "2027-01-02T00:00:00Z",
    "state": "live",
    "period": 1,
-   "clock": "12:12",
+   "clock": "11:54",
    "score": {
     "away": 25,
     "home": 9
@@ -141,24 +187,24 @@
     "home_margin": -9.5,
     "book": "Draft Kings"
    },
-   "minutes_played": 7.8,
+   "minutes_played": 8.1,
    "window_min": 5.0,
    "away": {
     "points": 25,
-    "ppm_game": 3.205,
+    "ppm_game": 3.086,
     "ppm_recent": 3.2,
     "points_recent": 16,
     "ppm_expected": 1.85,
-    "recent_minus_game": -0.005,
+    "recent_minus_game": 0.114,
     "recent_minus_expected": 1.35
    },
    "home": {
     "points": 9,
-    "ppm_game": 1.154,
+    "ppm_game": 1.111,
     "ppm_recent": 1.8,
     "points_recent": 9,
     "ppm_expected": 1.613,
-    "recent_minus_game": 0.646,
+    "recent_minus_game": 0.689,
     "recent_minus_expected": 0.188
    },
    "recent_edge": {
@@ -169,7 +215,7 @@
     ],
     "margin_per_min": 1.4
    },
-   "updated_at": "2027-01-02T00:24:11Z"
+   "updated_at": "2027-01-02T00:26:11Z"
   },
   {
    "league": "womens-college-basketball",
@@ -181,30 +227,30 @@
    "start": "2027-01-01T23:00:00Z",
    "state": "live",
    "period": 3,
-   "clock": "0:36",
+   "clock": "0:00",
    "score": {
     "away": 62,
     "home": 41
    },
    "pregame_line": null,
-   "minutes_played": 29.4,
+   "minutes_played": 30.0,
    "window_min": 5.0,
    "away": {
     "points": 62,
-    "ppm_game": 2.109,
+    "ppm_game": 2.067,
     "ppm_recent": 2.4,
     "points_recent": 12,
     "ppm_expected": null,
-    "recent_minus_game": 0.291,
+    "recent_minus_game": 0.333,
     "recent_minus_expected": null
    },
    "home": {
     "points": 41,
-    "ppm_game": 1.395,
+    "ppm_game": 1.367,
     "ppm_recent": 1.2,
     "points_recent": 6,
     "ppm_expected": null,
-    "recent_minus_game": -0.195,
+    "recent_minus_game": -0.167,
     "recent_minus_expected": null
    },
    "recent_edge": {
@@ -215,53 +261,7 @@
     ],
     "margin_per_min": 1.2
    },
-   "updated_at": "2027-01-02T00:24:01Z"
-  },
-  {
-   "league": "womens-college-basketball",
-   "espn_id": "401922390",
-   "teams": {
-    "away": "Valparaiso Beacons",
-    "home": "Bradley Braves"
-   },
-   "start": "2027-01-02T00:00:00Z",
-   "state": "live",
-   "period": 1,
-   "clock": "0:00",
-   "score": {
-    "away": 15,
-    "home": 12
-   },
-   "pregame_line": null,
-   "minutes_played": 10.0,
-   "window_min": 5.0,
-   "away": {
-    "points": 15,
-    "ppm_game": 1.5,
-    "ppm_recent": 0.6,
-    "points_recent": 3,
-    "ppm_expected": null,
-    "recent_minus_game": -0.9,
-    "recent_minus_expected": null
-   },
-   "home": {
-    "points": 12,
-    "ppm_game": 1.2,
-    "ppm_recent": 1.8,
-    "points_recent": 9,
-    "ppm_expected": null,
-    "recent_minus_game": 0.6,
-    "recent_minus_expected": null
-   },
-   "recent_edge": {
-    "team": "home",
-    "run": [
-     3,
-     9
-    ],
-    "margin_per_min": 1.2
-   },
-   "updated_at": "2027-01-02T00:24:01Z"
+   "updated_at": "2027-01-02T00:26:01Z"
   },
   {
    "league": "womens-college-basketball",
@@ -1621,9 +1621,9 @@
     "home": "Georgia Bulldogs"
    },
    "start": "2027-01-01T21:00:00Z",
-   "state": "live",
+   "state": "final",
    "period": 4,
-   "clock": "1:03",
+   "clock": "0:00",
    "score": {
     "away": 15,
     "home": 31
@@ -1704,16 +1704,9 @@
      "epa_per_play": 0.03
     },
     "drives": {
-     "finished": 8,
+     "finished": 9,
      "scoring": 4,
      "last": [
-      {
-       "result": "Punt",
-       "plays": 4,
-       "yards": 11,
-       "start": "UGA 25",
-       "time": "2:27"
-      },
       {
        "result": "Touchdown",
        "plays": 15,
@@ -1727,53 +1720,38 @@
        "yards": 61,
        "start": "UGA 39",
        "time": "3:59"
+      },
+      {
+       "result": "End Of Quarter",
+       "plays": 2,
+       "yards": 0,
+       "start": "UGA 41",
+       "time": "1:10"
       }
      ]
     }
    },
-   "situation": {
-    "possession": "home",
-    "down": 1,
-    "distance": 10,
-    "yards_to_endzone": 62,
-    "expected_points": 1.27
-   },
-   "current_drive": {
-    "team": "away",
-    "plays": 0,
-    "yards": 0,
-    "start": "UGA 0"
-   },
+   "situation": null,
+   "current_drive": null,
    "last_play": {
-    "type": "Kickoff",
+    "type": "End of Game",
     "period": 4,
-    "clock_s_left": 70.0,
-    "at": "2027-01-02T00:21:48Z"
+    "clock_s_left": 0.0,
+    "at": "2027-01-02T00:24:50Z"
    },
    "recent_edge": {
     "team": "away",
     "epa_per_play_gap": 0.305
    },
-   "fast_state": {
-    "away_score": 15,
-    "home_score": 31,
-    "period": 4,
-    "clock": "1:11",
-    "possession": "away",
-    "down": null,
-    "distance": 2,
-    "yards_to_endzone": 2,
-    "expected_points": null,
-    "provider": "statsperform"
-   },
+   "fast_state": null,
    "run_source": "espn play list",
-   "plays_seen": 151,
-   "updated_at": "2027-01-02T00:24:02Z",
+   "plays_seen": 152,
+   "updated_at": "2027-01-02T00:25:32Z",
    "seconds_from_play_to_us": {
     "espn_median": 45.5,
-    "espn_plays": 151,
+    "espn_plays": 152,
     "kalshi_median": 2.7,
-    "kalshi_plays": 155
+    "kalshi_plays": 158
    }
   },
   {
