@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "feed_id": "desk_status_feed",
- "generated_at": "2027-01-02T11:53:57.160117Z",
+ "generated_at": "2027-01-02T11:55:57.161841Z",
  "pt_date": "2027-01-02",
  "public_url": "https://raw.githubusercontent.com/wyantkevin-cell/desk-status-feed/main/desk_status_feed.json",
  "read_only": true,
@@ -24,12 +24,12 @@
    "note": "not read: every box venue is laptop-written (venue_writers); its age/stale flag cannot change any venue, signal or invariant field"
   },
   "laptop": {
-   "generated_at": "2027-01-02T11:53:57.160117Z",
-   "age_s": 0.0,
+   "generated_at": "2027-01-02T11:55:57.162842Z",
+   "age_s": -0.0,
    "stale": false
   },
   "laptop_boxhost": {
-   "generated_at": "2027-01-02T11:54:09.048920Z",
+   "generated_at": "2027-01-02T11:56:09.973315Z",
    "age_s": 0.0,
    "stale": false,
    "via": "stale_desk_boxhost/stale_line/data/desk_status_box_slice.json",
@@ -41,16 +41,8 @@
    "venue": "kalshi",
    "stale": false,
    "status": "ok",
-   "cash_balance_usd": 49.3535,
-   "cash_detail": {
-    "shards_usd": {
-     "0": 10.6746,
-     "1": 2.0,
-     "2": 0.0,
-     "3": 36.6789
-    },
-    "shard_note": "an order spends only its own shard's cash; the bot auto-transfers between shards of this account"
-   },
+   "cash_balance_usd": null,
+   "cash_detail": null,
    "open_positions": [],
    "open_positions_count": 0,
    "open_stake_at_risk_usd": 0.0,
@@ -63,8 +55,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2027-01-02T11:53:28.680786Z",
-   "daemon_heartbeat_age_s": 28.5,
+   "last_successful_scan_at": "2027-01-02T11:55:29.187472Z",
+   "daemon_heartbeat_age_s": 28.0,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -81,15 +73,13 @@
     "settlements_today": "live_settlements.jsonl",
     "orders_today_by_state": "live_trades.jsonl via cap_status",
     "realized_pnl_today_usd": "same as realized_pnl_booked_usd (settlement booking verified, or no unsettled filled position)",
-    "cash_balance_usd": "GET api.elections.kalshi.com/trade-api/v2/portfolio/balance balance_breakdown (read-only); sum of exchange shards",
+    "cash_balance_usd": "null: balance read failed or not attempted (HTTP 429)",
     "last_successful_scan_at": "daemon_heartbeat.json last_cycle (backoff 0) else newest cycle/idle event in daemon.log",
     "armed": "false while stale_line/PAUSE_ENTRIES exists on this host; armed_configured = the LIVE_ARMED file, which still lists the venue so exits work",
     "kill_switch_active": "KILL_STALE file present",
     "modes_armed": "[] while PAUSE_ENTRIES exists; modes_armed_file = the MODES_ARMED file, which exits also need"
    },
-   "as_of": {
-    "cash_balance_usd": "2027-01-02T11:53:57.160117Z"
-   },
+   "as_of": {},
    "notes": [],
    "cap_reset_active": false,
    "cap_reset_at_pt": null,
@@ -104,8 +94,8 @@
    "armed_state": "lanes_armed",
    "entries_paused_since": "2026-12-23T09:45:43-08:00",
    "exits": "on",
-   "slice_age_s": 0.0,
-   "slice_generated_at": "2027-01-02T11:53:57.160117Z",
+   "slice_age_s": -0.0,
+   "slice_generated_at": "2027-01-02T11:55:57.162842Z",
    "old_bot": {
     "armed": false,
     "armed_state": "paused_strict_pulse",
@@ -123,7 +113,7 @@
      "armed": true,
      "state": "armed",
      "buying": true,
-     "as_of": "2027-01-02T11:54:06.055029+00:00",
+     "as_of": "2027-01-02T11:56:11.329644+00:00",
      "orders_today": 0,
      "resting_bids": 0,
      "open_positions": 0,
@@ -133,7 +123,7 @@
      "armed": true,
      "state": "armed",
      "buying": true,
-     "as_of": "2027-01-02T11:54:06.120566+00:00",
+     "as_of": "2027-01-02T11:56:11.421359+00:00",
      "orders_today": 0,
      "resting_bids": 0,
      "open_positions": 0,
@@ -143,7 +133,7 @@
      "armed": false,
      "state": "off",
      "buying": false,
-     "as_of": "2027-01-02T11:54:06.650077+00:00",
+     "as_of": "2027-01-02T11:56:11.751358+00:00",
      "orders_today": 0,
      "resting_bids": 0,
      "open_positions": 0,
@@ -151,7 +141,7 @@
     },
     "armed": true,
     "state": "armed",
-    "as_of": "2027-01-02T11:54:06.055029+00:00",
+    "as_of": "2027-01-02T11:56:11.329644+00:00",
     "orders_today": 0,
     "resting_bids": 0,
     "open_positions": 0,
@@ -191,13 +181,13 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2027-01-02T11:53:13.566749Z",
-   "daemon_heartbeat_age_s": 10.8,
+   "last_successful_scan_at": "2027-01-02T11:55:16.516206Z",
+   "daemon_heartbeat_age_s": 11.7,
    "daemon_alive": true,
    "daemon_phase": "sleep",
    "daemon_iteration_age_s": null,
    "daemon_loop_stalled": false,
-   "last_loop_completed_at": "2027-01-02T11:53:13.566749+00:00",
+   "last_loop_completed_at": "2027-01-02T11:55:16.516206+00:00",
    "kill_switch_active": false,
    "armed": true,
    "armed_configured": false,
@@ -222,14 +212,14 @@
     "modes_armed": "[] while PAUSE_ENTRIES exists; modes_armed_file = the MODES_ARMED file, which exits also need"
    },
    "as_of": {
-    "cash_balance_usd": "2027-01-02T11:54:09.048920Z"
+    "cash_balance_usd": "2027-01-02T11:56:09.973315Z"
    },
    "notes": [],
    "open_at_risk_usd": 0.0,
    "daemon_backoff_s": 0.0,
    "entries": "on",
    "slice_age_s": 0.0,
-   "slice_generated_at": "2027-01-02T11:54:09.048920Z",
+   "slice_generated_at": "2027-01-02T11:56:09.973315Z",
    "modes_armed_file": [
     "seq_leg",
     "swing"
@@ -255,7 +245,7 @@
      "armed": true,
      "state": "armed",
      "buying": true,
-     "as_of": "2027-01-02T11:54:10.348114+00:00",
+     "as_of": "2027-01-02T11:56:11.038023+00:00",
      "orders_today": 0,
      "resting_bids": 0,
      "open_positions": 0,
@@ -265,7 +255,7 @@
      "armed": true,
      "state": "armed",
      "buying": true,
-     "as_of": "2027-01-02T11:54:10.485451+00:00",
+     "as_of": "2027-01-02T11:56:11.177011+00:00",
      "orders_today": 0,
      "resting_bids": 0,
      "open_positions": 0,
@@ -275,7 +265,7 @@
      "armed": false,
      "state": "off",
      "buying": false,
-     "as_of": "2027-01-02T11:54:06.872576+00:00",
+     "as_of": "2027-01-02T11:56:07.990068+00:00",
      "orders_today": 0,
      "resting_bids": 0,
      "open_positions": 0,
@@ -283,7 +273,7 @@
     },
     "armed": true,
     "state": "armed",
-    "as_of": "2027-01-02T11:54:06.872576+00:00",
+    "as_of": "2027-01-02T11:56:07.990068+00:00",
     "orders_today": 0,
     "resting_bids": 0,
     "open_positions": 0,
@@ -324,8 +314,8 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2027-01-02T11:53:28.680786Z",
-   "daemon_heartbeat_age_s": 28.5,
+   "last_successful_scan_at": "2027-01-02T11:55:29.187472Z",
+   "daemon_heartbeat_age_s": 28.0,
    "daemon_alive": true,
    "kill_switch_active": false,
    "armed": true,
@@ -349,7 +339,7 @@
     "modes_armed": "[] while PAUSE_ENTRIES exists; modes_armed_file = the MODES_ARMED file, which exits also need"
    },
    "as_of": {
-    "cash_balance_usd": "2027-01-02T11:53:57.160117Z"
+    "cash_balance_usd": "2027-01-02T11:55:57.162842Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -365,8 +355,8 @@
    "armed_state": "lanes_armed",
    "entries_paused_since": "2026-12-23T09:45:43-08:00",
    "exits": "not_confirmed",
-   "slice_age_s": 0.0,
-   "slice_generated_at": "2027-01-02T11:53:57.160117Z",
+   "slice_age_s": -0.0,
+   "slice_generated_at": "2027-01-02T11:55:57.162842Z",
    "counted_in_totals": true,
    "old_bot": {
     "armed": false,
@@ -385,7 +375,7 @@
      "armed": true,
      "state": "armed",
      "buying": true,
-     "as_of": "2027-01-02T11:54:07.107513+00:00",
+     "as_of": "2027-01-02T11:56:08.842370+00:00",
      "orders_today": 0,
      "resting_bids": 0,
      "open_positions": 0,
@@ -395,7 +385,7 @@
      "armed": true,
      "state": "armed",
      "buying": true,
-     "as_of": "2027-01-02T11:54:07.228656+00:00",
+     "as_of": "2027-01-02T11:56:08.938573+00:00",
      "orders_today": 0,
      "resting_bids": 0,
      "open_positions": 0,
@@ -404,7 +394,7 @@
     "combo": "not possible: this venue has no way to buy a combo through its API",
     "armed": true,
     "state": "armed",
-    "as_of": "2027-01-02T11:54:07.107513+00:00",
+    "as_of": "2027-01-02T11:56:08.842370+00:00",
     "orders_today": 0,
     "resting_bids": 0,
     "open_positions": 0,
@@ -438,13 +428,13 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2027-01-02T11:53:13.566749Z",
-   "daemon_heartbeat_age_s": 10.8,
+   "last_successful_scan_at": "2027-01-02T11:55:16.516206Z",
+   "daemon_heartbeat_age_s": 11.7,
    "daemon_alive": true,
    "daemon_phase": "sleep",
    "daemon_iteration_age_s": null,
    "daemon_loop_stalled": false,
-   "last_loop_completed_at": "2027-01-02T11:53:13.566749+00:00",
+   "last_loop_completed_at": "2027-01-02T11:55:16.516206+00:00",
    "kill_switch_active": false,
    "armed": true,
    "armed_configured": true,
@@ -469,14 +459,14 @@
     "modes_armed": "[] while PAUSE_ENTRIES exists; modes_armed_file = the MODES_ARMED file, which exits also need"
    },
    "as_of": {
-    "cash_balance_usd": "2027-01-02T11:54:09.048920Z"
+    "cash_balance_usd": "2027-01-02T11:56:09.973315Z"
    },
    "notes": [],
    "open_at_risk_usd": 0.0,
    "daemon_backoff_s": 0.0,
    "entries": "on",
    "slice_age_s": 0.0,
-   "slice_generated_at": "2027-01-02T11:54:09.048920Z",
+   "slice_generated_at": "2027-01-02T11:56:09.973315Z",
    "modes_armed_file": [
     "seq_leg",
     "swing"
@@ -503,7 +493,7 @@
      "armed": true,
      "state": "armed",
      "buying": true,
-     "as_of": "2027-01-02T11:54:10.184758+00:00",
+     "as_of": "2027-01-02T11:56:07.500308+00:00",
      "orders_today": 0,
      "resting_bids": 0,
      "open_positions": 0,
@@ -513,7 +503,7 @@
      "armed": true,
      "state": "armed",
      "buying": true,
-     "as_of": "2027-01-02T11:54:10.306240+00:00",
+     "as_of": "2027-01-02T11:56:07.602222+00:00",
      "orders_today": 0,
      "resting_bids": 0,
      "open_positions": 0,
@@ -522,7 +512,7 @@
     "combo": "not possible: this venue has no way to buy a combo through its API",
     "armed": true,
     "state": "armed",
-    "as_of": "2027-01-02T11:54:10.184758+00:00",
+    "as_of": "2027-01-02T11:56:07.500308+00:00",
     "orders_today": 0,
     "resting_bids": 0,
     "open_positions": 0,
@@ -557,13 +547,13 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2027-01-02T11:53:13.566749Z",
-   "daemon_heartbeat_age_s": -1.1,
+   "last_successful_scan_at": "2027-01-02T11:55:16.516206Z",
+   "daemon_heartbeat_age_s": 11.7,
    "daemon_alive": true,
-   "daemon_phase": "cycle",
-   "daemon_iteration_age_s": -1.1,
+   "daemon_phase": "sleep",
+   "daemon_iteration_age_s": null,
    "daemon_loop_stalled": false,
-   "last_loop_completed_at": "2027-01-02T11:53:13.566749+00:00",
+   "last_loop_completed_at": "2027-01-02T11:55:16.516206+00:00",
    "kill_switch_active": false,
    "armed": true,
    "armed_configured": true,
@@ -588,7 +578,7 @@
     "modes_armed": "[] while PAUSE_ENTRIES exists; modes_armed_file = the MODES_ARMED file, which exits also need"
    },
    "as_of": {
-    "cash_balance_usd": "2027-01-02T11:54:09.048920Z"
+    "cash_balance_usd": "2027-01-02T11:56:09.973315Z"
    },
    "notes": [],
    "open_at_risk_usd": 0.0,
@@ -601,7 +591,7 @@
    "entries_paused_since": "2026-12-23T09:45:43-08:00",
    "exits": "on",
    "slice_age_s": 0.0,
-   "slice_generated_at": "2027-01-02T11:54:09.048920Z",
+   "slice_generated_at": "2027-01-02T11:56:09.973315Z",
    "source": "laptop_boxhost",
    "writer": "laptop",
    "counted_in_totals": true,
@@ -622,7 +612,7 @@
      "armed": true,
      "state": "armed",
      "buying": true,
-     "as_of": "2027-01-02T11:54:08.750415+00:00",
+     "as_of": "2027-01-02T11:56:10.942990+00:00",
      "orders_today": 0,
      "resting_bids": 0,
      "open_positions": 0,
@@ -632,7 +622,7 @@
      "armed": true,
      "state": "armed",
      "buying": true,
-     "as_of": "2027-01-02T11:54:08.994144+00:00",
+     "as_of": "2027-01-02T11:56:11.068466+00:00",
      "orders_today": 0,
      "resting_bids": 0,
      "open_positions": 0,
@@ -641,7 +631,7 @@
     "combo": "not possible: this venue has no way to buy a combo through its API",
     "armed": true,
     "state": "armed",
-    "as_of": "2027-01-02T11:54:08.750415+00:00",
+    "as_of": "2027-01-02T11:56:10.942990+00:00",
     "orders_today": 0,
     "resting_bids": 0,
     "open_positions": 0,
@@ -656,8 +646,8 @@
   }
  },
  "totals": {
-  "cash_balance_usd": 144.3174,
-  "cash_balance_usd_known_venues_only": 144.3174,
+  "cash_balance_usd": null,
+  "cash_balance_usd_known_venues_only": 94.9639,
   "open_stake_at_risk_usd": 0.0,
   "open_stake_at_risk_usd_known_venues_only": 0.0,
   "realized_pnl_today_usd": 0,
@@ -678,7 +668,9 @@
    "gemini"
   ],
   "venues_stale_or_missing": [],
-  "venues_with_null_cash": [],
+  "venues_with_null_cash": [
+   "kalshi"
+  ],
   "note": "sum of the five trading venues, old bot + bot lanes (Kevin Dec 31); a total is null when any venue's part is null; *_known_venues_only sums only the venues that reported; an unresolved old row counts at full cost until the old bot books it",
   "resting_bids": 0,
   "resting_bids_known_venues_only": 0,
@@ -706,7 +698,7 @@
   "published by the LAPTOP to wyantkevin-cell/desk-status-feed (no Pages): built every 5 min (Task Scheduler, hidden) and right after a fill/exit; published on change at most once per 5 min (forced: 2 min) and at least every 30 min. Box venues come from the box's own slice file and carry its age; stale beyond 900 s -> null"
  ],
  "gemini_predict_cash": {
-  "as_of": "2027-01-02T11:53:09.183764+00:00",
+  "as_of": "2027-01-02T11:55:12.307014+00:00",
   "cash_amount_usd": 0.0077,
   "usd_available_usd": 15.0077,
   "available_usd": 15.0077,
@@ -768,7 +760,7 @@
   "box": {
    "pause_entries_active": true,
    "pause_entries_note": "new entries and hedge legs blocked (Kevin Dec 21); plain exits stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-   "last_check_at": "2027-01-02T11:53:08.400816+00:00",
+   "last_check_at": "2027-01-02T11:55:11.483610+00:00",
    "last_check_ok": true,
    "checks": {
     "positions:gemini": "ok",
@@ -872,7 +864,7 @@
   "laptop": {
    "pause_entries_active": true,
    "pause_entries_note": "new entries and hedge legs blocked (Kevin Dec 21); plain exits stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-   "last_check_at": "2027-01-02T11:53:27.144670+00:00",
+   "last_check_at": "2027-01-02T11:55:27.844744+00:00",
    "last_check_ok": true,
    "checks": {
     "positions:kalshi": "ok",
@@ -2187,11 +2179,6 @@
   ],
   "cash_drag_11": {
    "by_venue": {
-    "kalshi": {
-     "cash_usd": 49.3535,
-     "open_at_risk_usd": 0,
-     "utilization_pct": 0.0
-    },
     "polymarket_us": {
      "cash_usd": 50.8911,
      "open_at_risk_usd": 0,
@@ -17088,7 +17075,7 @@
   "settled_samples_note": "settled_trades of the last 21 days, four samples with their own denominators, never added up. captured_live = read before the start; backfilled = recovered later from the price service's own history; missing always has a reason in why_not. Use this instead of real_fills_all_time for the old bot's pregame closes: that block was counted before the backfill."
  },
  "t60_scans": {
-  "as_of": "2027-01-02T11:50:21.324403+00:00",
+  "as_of": "2027-01-02T11:55:21.343550+00:00",
   "paper_only": true,
   "enabled": false,
   "result": "off",
@@ -17154,7 +17141,7 @@
   }
  },
  "clv_daily": {
-  "as_of": "2027-01-02T11:53:57.160117+00:00",
+  "as_of": "2027-01-02T11:55:57.161841+00:00",
   "latest_settled_date": "2026-12-31",
   "settled_rows": 182,
   "days": [
