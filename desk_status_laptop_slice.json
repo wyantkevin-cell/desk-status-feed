@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "slice": "laptop",
- "generated_at": "2027-01-02T01:32:19.945861Z",
+ "generated_at": "2027-01-02T01:34:56.486469Z",
  "pt_date": "2027-01-01",
  "core_strategies": {
   "version": "core_strategies_v9",
@@ -65,9 +65,9 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2027-01-02T01:28:57.046284Z",
-   "daemon_heartbeat_age_s": 202.9,
-   "daemon_alive": false,
+   "last_successful_scan_at": "2027-01-02T01:34:20.794768Z",
+   "daemon_heartbeat_age_s": 35.7,
+   "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
    "modes_armed": [],
@@ -90,7 +90,7 @@
     "modes_armed": "[] while PAUSE_ENTRIES exists; modes_armed_file = the MODES_ARMED file, which exits also need"
    },
    "as_of": {
-    "cash_balance_usd": "2027-01-02T01:32:19.945861Z"
+    "cash_balance_usd": "2027-01-02T01:34:56.486469Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -105,7 +105,7 @@
    ],
    "armed_state": "paused_strict_pulse",
    "entries_paused_since": "2026-12-23T09:45:43-08:00",
-   "exits": "not_confirmed"
+   "exits": "on"
   },
   "novig": {
    "venue": "novig",
@@ -134,9 +134,9 @@
    "exits_today": [],
    "settlements_today": [],
    "orders_today_by_state": {},
-   "last_successful_scan_at": "2027-01-02T01:28:57.046284Z",
-   "daemon_heartbeat_age_s": 202.9,
-   "daemon_alive": false,
+   "last_successful_scan_at": "2027-01-02T01:34:20.794768Z",
+   "daemon_heartbeat_age_s": 35.7,
+   "daemon_alive": true,
    "kill_switch_active": false,
    "armed": false,
    "modes_armed": [],
@@ -159,7 +159,7 @@
     "modes_armed": "[] while PAUSE_ENTRIES exists; modes_armed_file = the MODES_ARMED file, which exits also need"
    },
    "as_of": {
-    "cash_balance_usd": "2027-01-02T01:32:19.945861Z"
+    "cash_balance_usd": "2027-01-02T01:34:56.486469Z"
    },
    "notes": [],
    "cap_reset_active": false,
@@ -181,13 +181,14 @@
   "pt_date": "2027-01-01",
   "dedupe": "distinct game-sides (sport|game|market|side|point) per PT day; a game-side counts once under its best outcome; flag_rows/unique_flag_ids are raw (each fair refresh is a new flag id)",
   "pregame": {
-   "flag_rows": 3,
-   "unique_flag_ids": 3,
-   "game_sides": 2,
-   "games": 2,
+   "flag_rows": 8,
+   "unique_flag_ids": 8,
+   "game_sides": 7,
+   "games": 7,
    "game_sides_entered": 0,
    "game_sides_by_best_status": {
-    "no_qualifying_ask": 2
+    "no_qualifying_ask": 4,
+    "qualified_but_blocked": 3
    },
    "fair_unverified_rows": 0
   },
@@ -206,7 +207,7 @@
  "invariants": {
   "pause_entries_active": true,
   "pause_entries_note": "new entries and hedge legs blocked (Kevin Dec 21); plain exits stay on; clearing is manual (delete stale_line/PAUSE_ENTRIES)",
-  "last_check_at": "2027-01-02T01:31:29.016744+00:00",
+  "last_check_at": "2027-01-02T01:34:18.821705+00:00",
   "last_check_ok": true,
   "checks": {
    "positions:kalshi": "ok",
@@ -411,7 +412,7 @@
     "away": "Dallas Mavericks",
     "home": "Houston Rockets",
     "commence_time": "2027-01-02T01:40:00Z",
-    "seen_at": "2027-01-02T01:30:51.826155+00:00",
+    "seen_at": "2027-01-02T01:32:55.288777+00:00",
     "price_american": {
      "Dallas Mavericks": 565,
      "Houston Rockets": -745
@@ -420,9 +421,9 @@
      "Dallas Mavericks": 0.145708,
      "Houston Rockets": 0.854292
     },
-    "pinnacle_last_update": "2027-01-02T01:30:50Z",
+    "pinnacle_last_update": "2027-01-02T01:32:48Z",
     "via": "bot_poll",
-    "minutes_before_start": 9.1,
+    "minutes_before_start": 7.1,
     "usable_as_close": true
    }
   ]
